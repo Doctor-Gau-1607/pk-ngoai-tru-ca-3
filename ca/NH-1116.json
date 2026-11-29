@@ -1,0 +1,793 @@
+{
+ "ma_ca": "NH-1116",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_dau_bung_chuc_nang",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Đau bụng chức năng tái diễn",
+  "chan_doan_phai_loai_tru": [
+   "Viêm ruột thừa",
+   "Nhiễm giun",
+   "Lồng ruột"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Tiếp xúc hóa chất (nhà vừa xịt thuốc diệt côn trùng)",
+  "thuoc_dang_dung": "Vitamin, thực phẩm chức năng (kẹo dẻo vitamin tổng hợp)",
+  "ly_do_that_su_den_kham": "Nghi ngờ tác dụng phụ của thuốc"
+ },
+ "benh_nhan": {
+  "ten": "Lê Hoàng Phúc",
+  "tuoi": 4,
+  "gioi": "Nam",
+  "nghe": "Trẻ mẫu giáo",
+  "can_nang": 16,
+  "chieu_cao": 101,
+  "xung_ho": "Bé 4 tuổi, tự xưng 'con', gọi bác sĩ là 'bác sĩ', nói câu ngắn, chỉ tay vào giữa bụng. Mẹ là người kể bệnh chính: gọi bác sĩ là 'bác sĩ', xưng 'em'; bác sĩ gọi mẹ là 'chị'.",
+  "tinh_cach": "Bé hiếu động, thích đi học, hết đau là chạy chơi ngay, nói ít khi bị hỏi dồn. Mẹ 31 tuổi, kế toán, cẩn thận, hay lo, hay đọc bài trên mạng; mỗi lần bé kêu đau là bế, xoa bụng, hỏi dồn 'đau chỗ nào, có sao không con'.",
+  "kieu_nhieu": "Mẹ tự cho bé uống thuốc 5 ngày trước khi khám nhưng chỉ nói chung 'thuốc đau bụng'; chỉ nói tên thuốc, liều, số ngày khi bác sĩ hỏi cụ thể. Mẹ coi kẹo vitamin và men vi sinh 'không phải thuốc' nên chỉ nhắc khi bác sĩ hỏi vitamin, thực phẩm chức năng, men vi sinh. Mẹ ngại nói thẳng nỗi lo về thuốc, chỉ kể khi bác sĩ hỏi chị lo điều gì.",
+  "nguoi_nha": "Mẹ bé, chị Thảo, 31 tuổi, đi cùng. Hầu hết câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha); khi bác sĩ hỏi thẳng bé (vd 'Phúc đau chỗ nào?') thì bé trả lời ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Thảo)",
+  "ngoai_hinh": {
+   "da": "#ecc29c",
+   "toc": "#1b1410",
+   "kieuToc": "tre",
+   "ao": "#7bc47f",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#e3b48e",
+    "toc": "#24190f",
+    "kieuToc": "dai",
+    "ao": "#b78fc9",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé đau bụng từng cơn nhiều tuần, đã cho uống thuốc vài hôm không đỡ",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai 4 tuổi, 16 kg, mẹ đưa đến vì đau bụng từng cơn nhiều tuần nay, đã cho uống thuốc vài hôm không đỡ. Sinh hiệu: nhiệt 36,9 °C, mạch 98 l/p, nhịp thở 22 l/p, SpO₂ 99%. Bé tỉnh, ngồi trong lòng mẹ, chơi được với đồ chơi ở phòng chờ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho bé Phúc nhập viện 'làm hết xét nghiệm' vì mẹ lo thuốc hại gan là không có chỉ định: bé tỉnh, ăn chơi, bụng mềm, không sốt, tăng cân đều, không dấu báo động (QĐ 3312/2015, Đau bụng chức năng Bảng 1; WHO 2013 mục 9.4.1 chỉ coi là cấp cứu tiềm tàng khi đau hơn 4 giờ). Bé nằm viện, mẹ nghỉ làm, chi phí tăng, mẹ càng tin bé có bệnh thực thể nặng, ngược mục tiêu cho bé sinh hoạt bình thường (QĐ 3312 mục 4.1).",
+    "chuyen_tuyen": "Chuyển bé Phúc lên bệnh viện nhi để nội soi hoặc CT vì 'nghi ngộ độc hóa chất' hay 'nghi ruột thừa' là quá tay: bé không có hội chứng cường cholin (QĐ 3610/2015, mục 2.1), không đau khu trú hố chậu phải (WHO 2013 mục 9.4.2); WSES 2020 (khuyến cáo 1.14.2) khuyên không CT thường quy đầu tiên cho trẻ đau hố chậu phải; nội soi chỉ cân nhắc khi có chỉ định (QĐ 3312 mục 3.2). Gia đình tốn công, bé chịu thủ thuật không cần, kết quả nhiều khả năng bình thường."
+   },
+   "loi_mo": "Bác sĩ ơi, bé nhà em bị đau bụng hoài, cả tháng nay luôn. Em cho uống thuốc mấy hôm rồi mà không bớt. Bác sĩ coi giùm xem bé bị gì.",
+   "sinh_hieu": {
+    "mach": 98,
+    "ha": "Không đo",
+    "nhiet": "36,9",
+    "nhip_tho": 22,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé đau bụng từng cơn đã nhiều tuần, mẹ nói 'cả tháng nay'. Năm ngày nay mẹ cho bé uống thuốc đau bụng mua ở nhà thuốc nhưng không bớt.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thuốc đã tự dùng"
+    },
+    {
+     "id": "tinh_chat_dau",
+     "noi_dung": "Bé chỉ tay vào giữa bụng, quanh rốn và hơi lên trên rốn, nói 'bụng con kêu, nóng nóng'. Mỗi cơn 15–30 phút, bé ôm bụng nằm im, hết thì chạy chơi. Khoảng 3–4 cơn mỗi tuần, hay vào chiều tối (4–7 giờ), cả ngày đi học lẫn cuối tuần. Không lan đi đâu, không thức giấc ban đêm vì đau. Mẹ đếm lại trên lịch: cơn đầu cách đây 10 tuần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vị trí, tính chất, nhịp, thời gian cơn đau"
+    },
+    {
+     "id": "canh_bao_am",
+     "noi_dung": "Không sốt, không ỉa lỏng, không ỉa máu hay phân đen, không sụt cân, không phát ban, không đau khớp, không loét miệng, không vàng da. Bé vẫn ăn, vẫn chơi. Sáng hôm đau lần đầu bé nôn một lần ra thức ăn, không dịch vàng xanh, không máu; từ đó không nôn lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu báo động (QĐ 3312 Bảng 1); nôn chỉ một lần lúc khởi phát"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Khoảng 10 tuần trước, buổi tối nhà thuê người xịt thuốc diệt gián, muỗi; bé ngủ trong phòng vừa xịt. Sáng hôm sau bé đau bụng lần đầu và nôn một lần. Mẹ mở cửa thông gió ngay. Bé không chảy dãi, không vã mồ hôi, không run giật, không li bì, không khó thở. Cả nhà không ai khác bị gì. Mẹ không nhớ tên thuốc, chai đã bỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc hóa chất lúc khởi phát; triệu chứng ngộ độc cấp"
+    },
+    {
+     "id": "dai_tien",
+     "noi_dung": "Mỗi ngày đi cầu 1 lần, phân thành khuôn, không rặn, không máu, không nhầy; đau không đổi theo đi cầu. Tiểu bình thường. Ăn cơm, cháo bình thường, uống hai hộp sữa tươi mỗi ngày không đau thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đại tiện, tiểu tiện, ăn uống"
+    },
+    {
+     "id": "giun",
+     "noi_dung": "Trường phát thuốc tẩy giun cách đây khoảng 6 tháng, bé uống một lần. Bé không ngứa hậu môn, không gãi mông ban đêm, không khó ngủ hay thức giấc nửa đêm, không thấy giun trong phân, không xanh xao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giun (tuổi mẫu giáo)"
+    },
+    {
+     "id": "boi_canh",
+     "noi_dung": "Bé thích đi học, vào lớp không khóc, cô nói bé chơi tốt với bạn. Ngủ ngon. Gia đình ổn, không chuyển nhà. Cơn đau không đổi theo ngày đi học hay cuối tuần. Khi bé kêu đau mẹ bế, xoa bụng, hỏi dồn rồi cho uống thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bối cảnh tâm lý, phản ứng của mẹ"
+    },
+    {
+     "id": "thuoc_tu_mua",
+     "noi_dung": "Bà nội bảo mua 'No-spa'. Mẹ mua ở nhà thuốc, không có toa, cho bé uống nửa viên (viên 40 mg) mỗi lần, ngày 2 lần, đã 5 ngày; đau vẫn như cũ. Mẹ không cho kháng sinh, thuốc hạ sốt hay thuốc nào khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc tự dùng: tên, liều, số ngày"
+    },
+    {
+     "id": "vitamin",
+     "noi_dung": "Khoảng 4 tháng nay, mỗi ngày bé ăn 2 viên kẹo dẻo vitamin tổng hợp mua trên mạng ('tăng đề kháng'), chưa ngưng. Không uống men vi sinh, sắt hay canxi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ coi kẹo vitamin không phải thuốc nên không tự kể. Chỉ nói khi bác sĩ hỏi thêm bé có uống vitamin, thực phẩm chức năng, men vi sinh hay thuốc bổ nào khác.",
+     "k": 1,
+     "y": "Vitamin, thực phẩm chức năng đang dùng"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Hai hôm trước mẹ đọc bài trên mạng nói thuốc chống co thắt tự mua và kẹo vitamin có thể hại gan, hại ruột trẻ nhỏ. Bé uống No-spa 5 ngày không đỡ, mẹ sợ thuốc làm bé đau thêm và hại gan, nên hôm nay mới đưa đi; mẹ muốn bác sĩ cho biết thuốc có hại bé không và 'kiểm tra gan cho chắc'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể. Chỉ nói khi bác sĩ hỏi vì sao hôm nay mới đưa bé đi khám, hoặc hỏi chị đang lo điều gì nhất, hoặc hỏi quanh chuyện thuốc bé dùng.",
+     "k": 1,
+     "y": "Nỗi lo thật: tác dụng phụ của thuốc"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh đủ tháng, tiêm chủng theo lịch, không dị ứng thuốc, chưa nằm viện. Gia đình không ai bị viêm ruột, loét dạ dày, bệnh gan. Sổ sức khỏe: ba tháng trước 15,6 kg, 99 cm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử, tăng trưởng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, hồng hào, niêm mạc ẩm, không xanh xao, không vàng da, không phù. Cân nặng 16 kg, cao 101 cm, tăng đều so với sổ sức khỏe.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng cân đối, không chướng, nhu động ruột bình thường. Ấn nhẹ quanh rốn bé hơi nhăn mặt nhưng không đau rõ, không phản ứng thành bụng. Ấn sâu hố chậu phải không đau, nhảy tại chỗ không đau. Không khối u, gan lách không to; không đau khu trú ở góc phần tư nào.",
+     "k": 1,
+     "hien": "Bụng mềm, ấn quanh rốn không đau rõ."
+    },
+    "mat": {
+     "a": "Đồng tử hai bên 3 mm, đều, co giãn bình thường với ánh sáng; không chảy nước mắt.",
+     "k": 1,
+     "hien": "Đồng tử hai bên 3 mm, đều, phản xạ ánh sáng tốt."
+    },
+    "tim": {
+     "a": "Tim đều 98 l/p, T1 T2 rõ, không âm thổi, không nhịp chậm.",
+     "k": 0,
+     "hien": "Tim đều, tần số 98 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "Tim đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p, không co lõm. Rì rào phế nang rõ hai bên, không ran, không dấu hiệu tăng tiết phế quản.",
+     "k": 0,
+     "hien": "Nhịp thở 22 l/p, không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh táo, không run giật cơ, không co cứng; phản xạ gân xương bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "soi_phan": {
+     "v": "a",
+     "r": "Không thấy trứng giun, không thấy ký sinh trùng. Không hồng cầu, không bạch cầu.",
+     "n": "Chấp nhận, không bắt buộc: trẻ mẫu giáo cần loại giun, soi phân tìm trứng (QĐ 3312/2015, Nhiễm ký sinh trùng đường ruột mục 3.1a, 3.1d); bé không ngứa hậu môn, đã tẩy giun 6 tháng trước."
+    },
+    "bang_keo_hau_mon": {
+     "v": "a",
+     "r": "Không thấy trứng giun kim trên băng keo.",
+     "n": "Chấp nhận, không bắt buộc: giun kim gặp nhiều ở tuổi 3–7, chẩn đoán bằng quệt hoặc băng keo hậu môn buổi sáng vài ngày liên tiếp (QĐ 3312 mục 3.1b); bé không ngứa hậu môn, không khó ngủ."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, mật, tụy, lách, thận bình thường. Không thấy ruột thừa viêm, không dịch tự do, không hạch mạc treo to, không hình ảnh lồng ruột.",
+     "n": "Chấp nhận, không bắt buộc: QĐ 3312 (Đau bụng chức năng mục 3.2) nêu siêu âm bất thường dưới 1% nhưng dễ làm nên được khuyến cáo rộng rãi, đồng thời chỉ xét nghiệm khi có dấu báo động (xem sổ mâu thuẫn). Nếu nghi viêm ruột thừa ở trẻ thì siêu âm là hình ảnh đầu tiên (WSES 2025 khuyến cáo 3.2)."
+    },
+    "ctm": {
+     "r": "BC 7,6 G/L · Neutrophil 50% · Eos 3% · Hb 122 g/L · TC 310 G/L",
+     "n": "Không cần: không dấu báo động, không nghi viêm ruột thừa, không xanh xao (QĐ 3312 mục 3.2)."
+    },
+    "crp": {
+     "r": "2 mg/L",
+     "n": "Không cần: CRP và bạch cầu chỉ có ích khi đang nghi viêm ruột thừa ở trẻ (WSES 2020 khuyến cáo 1.6.1)."
+    },
+    "liver": {
+     "r": "AST 26 · ALT 16 U/L",
+     "n": "Không cần: không vàng da, gan không to (QĐ 3312 Bảng 1). Nỗi lo của mẹ trả lời bằng khám và giải thích. Tác dụng phụ trên gan của drotaverin, kẹo vitamin: không có trong tài liệu đã tải."
+    },
+    "pche": {
+     "r": "Cholinesterase huyết tương trong giới hạn bình thường.",
+     "n": "Không cần: ngộ độc phospho hữu cơ cần bệnh sử nhiễm độc cấp rõ ràng và hội chứng cường cholin (QĐ 3610/2015, mục 2.1); bé không có, đã 10 tuần sau phơi nhiễm. Hoạt chất trong thuốc xịt gia dụng: không có trong tài liệu đã tải."
+    },
+    "ct_bung": {
+     "n": "Không cần: không dấu báo động; WSES 2020 (khuyến cáo 1.14.2) không CT thường quy đầu tiên; tia xạ."
+    },
+    "noi_soi": {
+     "n": "Không cần: nội soi ở trẻ đau bụng tái diễn chỉ cân nhắc khi có chỉ định (QĐ 3312 mục 3.2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đau bụng chức năng tái diễn ở trẻ 4 tuổi (đau bụng chức năng ở trẻ em theo Rome III), chưa có dấu hiệu báo động",
+     "ok": 1,
+     "n": "Đau từng cơn quanh rốn, ≥ 1 lần/tuần, 10 tuần (≥ 2 tháng), khám bụng bình thường, không dấu báo động, tăng cân đều (QĐ 3312/2015, Đau bụng chức năng mục 3.1, mục 3.2 Bảng 2). Rome IV, Rome V cho trẻ: không có trong tài liệu đã tải (ca thỏa cả ba)."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Ít nghĩ: đau quanh rốn không đặc hiệu (WHO 2013 mục 9.4.1); viêm ruột thừa có đau và đau ấn liên tục hố chậu phải, kèm sốt, chán ăn (mục 9.4.2). Bé ấn sâu hố chậu phải không đau, không sốt, đã 10 tuần."
+    },
+    {
+     "t": "Nhiễm giun (giun đũa, giun kim)",
+     "n": "Ít nghĩ: không ngứa hậu môn, không khó ngủ, không xanh xao, đã tẩy giun 6 tháng trước (QĐ 3312, Nhiễm ký sinh trùng đường ruột mục 3.1a–3.1b); giun kim hay gặp ở tuổi mẫu giáo nên soi phân hoặc băng keo xác nhận."
+    },
+    {
+     "t": "Lồng ruột",
+     "n": "Không phù hợp: không khóc thét từng cơn kèm nôn, không co chân, không ỉa phân thạch nho, không khối bụng (WHO 2013 mục 9.4.4); bé khỏe giữa các cơn suốt 10 tuần. Guideline lồng ruột riêng: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngộ độc hóa chất (thuốc xịt côn trùng)",
+     "n": "Không phù hợp: không hội chứng muscarin (đồng tử 3 mm, mạch 98 l/p, không vã mồ hôi, không chảy dãi), nicotin (không run giật cơ), thần kinh trung ương (tỉnh táo) (QĐ 3610/2015, mục 2.1). Loại hóa chất: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tác dụng phụ của drotaverin tự mua hoặc kẹo vitamin",
+     "n": "Không giải thích được: đau bắt đầu 10 tuần trước, kẹo vitamin dùng từ trước cơn đầu, drotaverin chỉ 5 ngày gần đây. Tác dụng phụ ở trẻ của hai loại này: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hội chứng ruột kích thích, táo bón chức năng, đau bụng migraine, nhiễm khuẩn tiết niệu",
+     "n": "Không phù hợp: đi cầu 1 lần/ngày, phân thành khuôn, đau không đổi theo đại tiện (QĐ 3312 Bảng 2: hội chứng ruột kích thích cần cải thiện sau đại tiện hoặc đổi phân); cơn 15–30 phút, không nôn, không đau đầu (đau bụng migraine cơn ≥ 1 giờ); tiểu bình thường, không sốt."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích chẩn đoán tích cực: đau bụng chức năng (ruột nhạy cảm, liên quan đường truyền ruột – não), không phải bệnh nặng, không ảnh hưởng sức khỏe sau này; trả lời nỗi lo về thuốc và hóa chất của mẹ",
+     "v": "c",
+     "n": "QĐ 3312 (Đau bụng chức năng mục 4.1): khẳng định không ảnh hưởng sức khỏe tương lai, giải thích cơ chế tăng nhạy cảm nội tạng và ruột – não; ESPGHAN/NASPGHAN 2025 (Best practice statement 1): giáo dục ngay buổi khám đầu, nói rõ kỳ vọng về xét nghiệm."
+    },
+    {
+     "t": "Mục tiêu đầu tiên là bé sinh hoạt bình thường, đi học đều; mẹ phản ứng vừa đủ khi bé kêu đau (an ủi ngắn, không hỏi dồn), phối hợp với cô giáo",
+     "v": "c",
+     "n": "QĐ 3312 (Đau bụng chức năng mục 4.1: mục tiêu đầu không phải hết hẳn đau mà đi học đều; mục 4.2: thái độ gia đình vừa đủ)."
+    },
+    {
+     "t": "Hỏi rõ và rà toàn bộ thuốc, vitamin, thực phẩm chức năng bé đang dùng (tên, liều, số ngày); không tự cho thuốc khi chưa hỏi nhân viên y tế",
+     "v": "c",
+     "n": "ESPGHAN/NASPGHAN 2025 (phần Probiotics, Rationale: nên hỏi nhân viên y tế trước khi dùng probiotic; Best practice statement 4: thuốc giảm đau không kê toa cần thận trọng ngoài liều và thời gian hướng dẫn)."
+    },
+    {
+     "t": "Không làm xét nghiệm thường quy (công thức máu, CRP, nước tiểu, men gan, cholinesterase, CT, nội soi); chỉ soi phân hoặc băng keo hậu môn, siêu âm bụng nếu muốn yên tâm",
+     "v": "c",
+     "n": "QĐ 3312 (mục 3.2): chỉ xét nghiệm khi có dấu báo động; siêu âm bất thường dưới 1%. WSES 2020 (khuyến cáo 1.14.2): không CT thường quy đầu tiên. QĐ 3610/2015 (mục 2.1): ngộ độc phospho hữu cơ cần hội chứng cường cholin."
+    },
+    {
+     "t": "Dặn đưa bé đến ngay nếu đau bụng liên tục hơn 4 giờ, đau khu trú hố chậu phải, sốt, nôn nhiều hoặc dịch vàng xanh, ỉa lỏng, ỉa máu hoặc phân đen, khóc thét từng cơn co chân, bụng chướng, sụt cân, vàng da",
+     "v": "c",
+     "n": "WHO 2013 (mục 9.4.1: đau > 4 giờ là cấp cứu tiềm tàng; mục 9.4.2, 9.4.4). QĐ 3312 (Đau bụng chức năng Bảng 1)."
+    },
+    {
+     "t": "Hẹn tái khám sau khoảng 4 tuần, mang nhật ký cơn đau (ngày, giờ, bao lâu, bé làm gì lúc đó)",
+     "v": "c",
+     "n": "Khoảng thời gian tái khám: không có trong tài liệu đã tải; người viết chọn 4 tuần để đánh giá đáp ứng với can thiệp không dùng thuốc (QĐ 3312 mục 4.1–4.2)."
+    },
+    {
+     "t": "Ngưng No-spa (drotaverin) mẹ tự mua và kẹo vitamin không cần thiết (dùng tiếp cũng không bị coi là sai)",
+     "v": "a",
+     "n": "Drotaverin đã 5 ngày không đỡ. ESPGHAN/NASPGHAN 2025: drotaverine 'không gợi ý' (có điều kiện, chứng cứ thấp); QĐ 3312 (mục 4.4) cho thuốc chống co thắt giảm nhẹ triệu chứng (xem sổ mâu thuẫn: không nguồn nào nói có hại). Liều drotaverin cho trẻ 4 tuổi, an toàn của kẹo vitamin ở trẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thuốc: chống co thắt, ức chế H2, Bifidobacterium infantis (QĐ 3312) hoặc không dùng thuốc thường quy (ESPGHAN/NASPGHAN 2025)",
+     "v": "a",
+     "n": "Hai nguồn khác nhau, đã ghi trong sổ mâu thuẫn. QĐ 3312 (mục 4.3–4.4): thuốc chỉ giảm nhẹ triệu chứng; ESPGHAN/NASPGHAN 2025: mebeverine, drotaverine 'không gợi ý', chống co thắt kháng cholinergic không có bằng chứng ủng hộ hay bác bỏ. Liều cho trẻ 4 tuổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cho kháng sinh hoặc thuốc giải độc (atropin, PAM) vì nghi ngộ độc thuốc xịt; chụp CT bụng để loại ruột thừa",
+     "v": "w",
+     "n": "Không nhiễm trùng, kháng sinh thuộc nhóm 'không gợi ý' (ESPGHAN/NASPGHAN 2025); atropin, PAM chỉ dùng khi có hội chứng cường cholin (QĐ 3610/2015 mục 2.1, 3.1); WSES 2020 (khuyến cáo 1.14.2) không CT thường quy, WSES 2025 (khuyến cáo 3.2) siêu âm trước."
+    },
+    {
+     "t": "Mổ thăm dò hoặc cắt ruột thừa dự phòng vì đau bụng tái diễn",
+     "v": "h",
+     "n": "ESPGHAN/NASPGHAN 2025 (Best practice statement 10): khuyến cáo mạnh chống phẫu thuật."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đau bụng chức năng tái diễn (đau bụng chức năng ở trẻ em theo Rome III) ở bé trai 4 tuổi",
+     "Chưa có dấu hiệu báo động; bụng mềm, không đau khu trú; tăng cân đều",
+     "Biểu hiện không điển hình: tuổi 4, đau không theo ngày đi học, một lần nôn lúc khởi phát; mẹ lo và phản ứng nhiều mỗi lần bé kêu đau",
+     "Đã loại viêm ruột thừa, nhiễm giun, lồng ruột trên lâm sàng; không có hội chứng ngộ độc hóa chất sau lần xịt thuốc côn trùng",
+     "Tự dùng drotaverin (No-spa) 5 ngày không đỡ; kẹo vitamin tổng hợp 4 tháng; nỗi lo thật của mẹ: thuốc làm hại gan"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm đúng: hỏi bệnh (vị trí, nhịp, thời gian cơn đau, dấu báo động, nôn, đại tiện, giun, bối cảnh, tiếp xúc hóa chất, thuốc tự dùng và vitamin) → khám (toàn trạng, tăng trưởng, bụng kỹ, đồng tử, mạch, thần kinh) → xét nghiệm tối thiểu → chẩn đoán → xử trí.",
+     "Vì sao là đau bụng chức năng: đau từng cơn quanh rốn 15–30 phút, 3–4 lần/tuần, 10 tuần, không dấu báo động, khám bụng bình thường (QĐ 3312, Đau bụng chức năng mục 3.1, Bảng 1). Rome III: đau từng cơn hoặc liên tục, không đủ tiêu chuẩn rối loạn khác, ≥ 1 lần/tuần và ≥ 2 tháng (mục 3.2, Bảng 2). Rome IV, Rome V cho trẻ: không có trong tài liệu đã tải; Rome V (2026) chỉ có phân loại 'đau bụng chức năng chưa xác định' (Bảng 2, H1b). Đau bụng mạn ở trẻ chỉ khoảng 8% có nguyên nhân thực thể (QĐ 3312 mục 1). Loại viêm ruột thừa, giun, lồng ruột: xem mục chẩn đoán loại trừ.",
+     "Vì sao không điển hình mà vẫn chức năng: thiếu căng thẳng ở trường không loại trừ chẩn đoán; QĐ 3312 (mục 3.1) chỉ cần không dấu báo động và khám bình thường. Một lần nôn lúc khởi phát (nôn là dấu báo động, Bảng 1) nhưng chỉ một lần, 10 tuần trước, bé tăng cân đều nên không phải dấu báo động đang hoạt động.",
+     "Vì sao không nghĩ ngộ độc hóa chất: hội chứng muscarin (đồng tử < 2 mm, đau bụng, nôn, ỉa chảy, tăng tiết, mạch < 60 l/p), nicotin, thần kinh trung ương (QĐ 3610/2015, mục 2.1); bé đồng tử 3 mm, mạch 98 l/p, không vã mồ hôi, không run giật, tỉnh táo. Vì sao chưa cần xét nghiệm gan: không vàng da, gan không to (QĐ 3312 Bảng 1, mục 3.2); tác dụng phụ trên gan của drotaverin, kẹo vitamin ở trẻ: không có trong tài liệu đã tải."
+    ],
+    "phan_tich_xu_tri": [
+     "Giáo dục là điều trị đầu tiên: bệnh lành tính, cơ chế tăng nhạy cảm nội tạng và ruột – não, thuyên giảm tự nhiên 30–70% (QĐ 3312 mục 4.1, 5); cần dành thời gian giải thích trước khi điều trị (ESPGHAN/NASPGHAN 2025, Best practice statement 1). Can thiệp hành vi: an ủi ngắn, đi học đều (QĐ 3312 mục 4.1–4.2).",
+     "Thuốc tự mua: hai cách đều chấp nhận (QĐ 3312 mục 4.4 cho thuốc chống co thắt; ESPGHAN/NASPGHAN 2025 không gợi ý drotaverine); đã 5 ngày không đỡ nên ngưng, không kê thêm; kẹo vitamin không có chỉ định.",
+     "Với nguồn lực đầy đủ, vẫn KHÔNG làm công thức máu, CRP, nước tiểu, men gan, cholinesterase, CT, nội soi vì không đổi quyết định (QĐ 3312 mục 3.2); không phẫu thuật (ESPGHAN/NASPGHAN 2025, Best practice statement 10). Dặn dấu hiệu quay lại (WHO 2013 mục 9.4.1, 9.4.2, 9.4.4; QĐ 3312 Bảng 1) và hẹn 4 tuần (do người viết chọn)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc điều trị đau bụng chức năng",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không có",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "Điều trị đầu tay là giáo dục và can thiệp hành vi (QĐ 3312, Đau bụng chức năng mục 4.1–4.2; ESPGHAN/NASPGHAN 2025, Best practice statement 1). Thuốc chỉ giảm nhẹ triệu chứng (QĐ 3312 mục 4.4); liều cho trẻ 4 tuổi không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "No-spa (drotaverin) 40 mg mẹ tự mua: NGƯNG",
+      "ham_luong": "Viên 40 mg, mẹ cho nửa viên",
+      "lieu": "Ngừng dùng",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng tiếp",
+      "ghi_chu": "Dùng 5 ngày không đỡ; ESPGHAN/NASPGHAN 2025 không gợi ý drotaverine, QĐ 3312 mục 4.4 cho phép thuốc chống co thắt (xem sổ mâu thuẫn). Liều và tác dụng phụ ở trẻ 4 tuổi: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Kẹo dẻo vitamin tổng hợp (thực phẩm chức năng)",
+      "ham_luong": "Theo nhãn",
+      "lieu": "Không có chỉ định thường quy",
+      "duong": "Uống",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Ngưng (dùng tiếp cũng chấp nhận)",
+      "ghi_chu": "An toàn và lợi ích trong đau bụng chức năng: không có trong tài liệu đã tải (ESPGHAN/NASPGHAN 2025 xếp vitamin D ngoài phạm vi khuyến cáo)."
+     }
+    ],
+    "dan_do": [
+     "Bé bị đau bụng chức năng: ruột nhạy cảm hơn bình thường, không phải bệnh nặng, không để lại hậu quả sau này (QĐ 3312 mục 4.1). Bụng, mắt, mạch, thần kinh của bé không có dấu ngộ độc (QĐ 3610 mục 2.1).",
+     "Chị lo thuốc làm hại gan: bé không vàng da, gan không to; tài liệu về tác dụng phụ của No-spa và kẹo vitamin ở trẻ không có nên bác sĩ chỉ nói được là bé chưa có dấu hiệu bất thường nào. Ngưng No-spa; không tự cho bé uống thuốc đau bụng, kháng sinh hay thực phẩm chức năng khi chưa hỏi nhân viên y tế (ESPGHAN/NASPGHAN 2025, Best practice statement 3, 4).",
+     "Khi bé kêu đau: an ủi ngắn, nằm nghỉ vài phút rồi chơi tiếp, vẫn đi học đều (QĐ 3312 mục 4.1–4.2). Ghi nhật ký cơn đau, tái khám sau 4 tuần.",
+     "Đưa bé đến ngay nếu đau bụng liên tục hơn 4 giờ, đau chỉ ở hố chậu phải, sốt, nôn nhiều hoặc nôn vàng xanh, ỉa lỏng, ỉa máu hay phân đen, khóc thét từng cơn co chân, bụng chướng, sụt cân, vàng da (WHO 2013 mục 9.4.1, 9.4.2, 9.4.4; QĐ 3312 Bảng 1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Tái khám sau 4 tuần. Mẹ nói bé còn đau bụng nhưng thưa hơn trước. Sinh hiệu: nhiệt 36,8 °C, mạch 96 l/p, nhịp thở 22 l/p, SpO₂ 99%. Bé tỉnh, nhanh nhẹn, chạy chơi trong phòng khám.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển bé Phúc đi khám tiêu hóa nhi để nội soi hay làm thêm xét nghiệm khi cơn đã giảm từ 3–4 xuống 1–2 lần/tuần, bé đi học đều, tăng cân là quá tay: đau bụng chức năng thuyên giảm tự nhiên 30–70% (QĐ 3312/2015, mục 5), mục tiêu đầu là sinh hoạt bình thường chứ không phải hết hẳn đau (mục 4.1); nội soi chỉ cân nhắc khi có chỉ định (mục 3.2). Bé chịu thủ thuật không cần; mẹ tin 'chưa hết đau là còn bệnh nặng', lo lắng của gia đình càng làm tăng đau (mục 4.2)."
+   },
+   "loi_mo": "Dạ bác sĩ, bé đỡ hơn rồi mà chưa hết hẳn, vẫn còn kêu đau bụng. Em ngưng thuốc với kẹo rồi như bác sĩ dặn. Em lo sao chưa hết, hay mình làm thêm xét nghiệm gì không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "Không đo",
+    "nhiet": "36,8",
+    "nhip_tho": 22,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Bé còn đau nhưng thưa hơn: nhật ký của mẹ ghi hai tuần đầu 3 cơn/tuần, hai tuần sau 1–2 cơn/tuần. Cơn ngắn hơn, khoảng 5–10 phút, bé nói 'bụng hơi kêu' rồi chơi tiếp, không còn ôm bụng nằm im.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến sau 4 tuần: tần suất, mức độ"
+    },
+    {
+     "id": "canh_bao_am2",
+     "noi_dung": "Không sốt, không nôn, không ỉa lỏng, không ỉa máu, không sụt cân. Bé ăn ngon, ngủ ngon, đi học đều, không nghỉ buổi nào vì đau. Cơn còn lại vẫn vào chiều tối, vài lần cuối tuần; đi cầu 1 lần/ngày phân thành khuôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu báo động âm tính, sinh hoạt bình thường (QĐ 3312 Bảng 1, mục 4.1)"
+    },
+    {
+     "id": "lam_theo_dan",
+     "noi_dung": "Mẹ đã ngưng No-spa và ngưng kẹo vitamin từ sau lần khám trước. Mẹ bớt hỏi dồn, chỉ xoa bụng một lúc rồi cho bé chơi tiếp, nhưng đôi khi vẫn lo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ lời dặn"
+    },
+    {
+     "id": "men_vi_sinh",
+     "noi_dung": "Hai tuần nay vì thấy chưa hết đau, mẹ mua men vi sinh dạng gói (nhãn ghi Lactobacillus acidophilus và Bifidobacterium, mỗi gói 1 tỉ vi khuẩn), cho bé uống mỗi ngày 1 gói. Còn khoảng 8 gói trong hộp 20 gói. Mẹ nghĩ men vi sinh 'không phải thuốc' nên không kể.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể. Chỉ nói khi bác sĩ hỏi từ sau lần khám trước bé có uống thêm men vi sinh, thực phẩm chức năng hay thuốc gì mới không.",
+     "k": 1,
+     "y": "Men vi sinh tự mua"
+    },
+    {
+     "id": "ly_do_that2",
+     "noi_dung": "Mẹ lo 'chưa hết đau' nghĩa là thuốc hay hóa chất vẫn còn ảnh hưởng trong người bé, sợ bỏ sót bệnh nên muốn làm thêm xét nghiệm và siêu âm; mẹ chấp nhận nghe nếu bác sĩ giải thích rõ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể. Chỉ nói khi bác sĩ hỏi chị đang lo điều gì khi bé chưa hết hẳn đau.",
+     "k": 1,
+     "y": "Nỗi lo khi đỡ một phần"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, hồng hào, niêm mạc ẩm, không xanh xao. Cân nặng 16,4 kg (tăng 0,4 kg sau 4 tuần), cao 101,5 cm.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng cân đối, mềm, không chướng, nhu động bình thường. Ấn khắp bụng không đau, hố chậu phải ấn sâu không đau. Gan lách không to, không khối.",
+     "k": 1,
+     "hien": "Bụng mềm, ấn khắp bụng không đau."
+    },
+    "tim": {
+     "a": "Tim đều 96 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 96 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "Tim đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p, không co lõm. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 22 l/p, không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "soi_phan": {
+     "v": "a",
+     "r": "Không thấy trứng giun, không thấy ký sinh trùng.",
+     "n": "Chấp nhận, không bắt buộc: không cần lặp nếu lượt 1 đã làm (QĐ 3312/2015, Nhiễm ký sinh trùng đường ruột mục 3.1a, 3.1d)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, mật, tụy, lách, thận bình thường. Không hạch mạc treo to, không dịch tự do.",
+     "n": "Chấp nhận, không bắt buộc: siêu âm bất thường dưới 1% (QĐ 3312 Đau bụng chức năng mục 3.2); làm một lần là đủ."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đau bụng chức năng tái diễn đáp ứng một phần với can thiệp không dùng thuốc (còn 1–2 cơn/tuần, ngắn hơn, bé sinh hoạt và đi học bình thường)",
+     "ok": 1,
+     "n": "Cơn giảm từ 3–4 xuống 1–2/tuần sau 4 tuần, không dấu báo động, tăng cân. Mục tiêu đầu không phải hết hẳn đau mà sinh hoạt bình thường (QĐ 3312/2015, Đau bụng chức năng mục 4.1); thuyên giảm tự nhiên 30–70% (mục 5). Số tuần phải chờ và tiêu chuẩn 'thất bại điều trị': không có trong tài liệu đã tải; ca dùng mục tiêu mục 4.1 (bé đã đạt)."
+    },
+    {
+     "t": "Thất bại điều trị hoặc bệnh thực thể bị bỏ sót (viêm ruột, celiac, bệnh dạ dày)",
+     "n": "Ít nghĩ: đỡ rõ, không dấu báo động, tăng 0,4 kg (QĐ 3312 Bảng 1); nếu có dấu báo động thì mở lại chẩn đoán."
+    },
+    {
+     "t": "Tác dụng phụ hay tồn dư của thuốc, hóa chất",
+     "n": "Không giải thích được: đã ngưng No-spa và kẹo vitamin 4 tuần mà bé vẫn còn cơn; tác dụng phụ ở trẻ: không có trong tài liệu đã tải."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận bé đang đỡ đúng hướng, giải thích chưa hết hẳn đau là bình thường, tiếp tục can thiệp không dùng thuốc (đi học đều, phản ứng vừa đủ)",
+     "v": "c",
+     "n": "QĐ 3312 (Đau bụng chức năng mục 4.1, 4.2, 5: thuyên giảm tự nhiên 30–70%). ESPGHAN/NASPGHAN 2025 (Best practice statement 1): mục tiêu thực tế."
+    },
+    {
+     "t": "Không làm thêm xét nghiệm hay chẩn đoán hình ảnh ở lượt này; giải thích vì sao cho mẹ",
+     "v": "c",
+     "n": "QĐ 3312 (mục 3.2): chỉ xét nghiệm khi có dấu báo động; siêu âm bất thường dưới 1%. Bé đỡ dần, không dấu báo động, tăng cân."
+    },
+    {
+     "t": "Hỏi lại thuốc, thực phẩm chức năng mới từ sau lần khám trước, nhận ra men vi sinh mẹ tự mua; dùng thử có theo dõi trong thời gian ngắn hoặc ngưng (không bắt buộc)",
+     "v": "a",
+     "n": "Hai nguồn, ghi cả hai: ESPGHAN 2023 (mục Functional abdominal pain disorders, tr. 241–242): có thể dùng L. reuteri DSM 17938 10^8–2×10^8 CFU/ngày để giảm mức đau (khuyến cáo yếu, chứng cứ trung bình); ESPGHAN/NASPGHAN 2025: probiotic nhiều chủng 'có thể gợi ý' (có điều kiện, chứng cứ thấp), chế phẩm khác chưa đủ bằng chứng theo chủng (Best practice statement 3). Sản phẩm của mẹ không thuộc chủng được khuyến cáo; liều cho sản phẩm này: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thêm liệu pháp thư giãn, tưởng tượng có hướng dẫn qua bản ghi âm tại nhà",
+     "v": "a",
+     "n": "ESPGHAN/NASPGHAN 2025: thôi miên khuyến cáo (mạnh, chứng cứ trung bình), có thể qua bản ghi âm; nhận thức hành vi khuyến cáo mạnh. Nghiên cứu ở tuổi 5–18; hiệu quả ở trẻ 4 tuổi: không có trong tài liệu đã tải. QĐ 3312 (mục 4.5): điều trị tâm bệnh là bước sau khi điều trị ban đầu còn triệu chứng; làm sớm hay chờ đều chấp nhận."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay; hẹn tái khám sau khoảng 6 tuần với nhật ký đau",
+     "v": "c",
+     "n": "WHO 2013 (mục 9.4.1, 9.4.2, 9.4.4); QĐ 3312 (Bảng 1). Khoảng thời gian tái khám: không có trong tài liệu đã tải; người viết chọn 6 tuần."
+    },
+    {
+     "t": "Thêm kháng sinh 'cho chắc', chụp CT hoặc nội soi dạ dày vì chưa hết đau",
+     "v": "w",
+     "n": "Không có nhiễm trùng, không dấu báo động; kháng sinh thuộc nhóm 'không gợi ý' (ESPGHAN/NASPGHAN 2025); nội soi chỉ khi có chỉ định (QĐ 3312 mục 3.2); WSES 2020 (khuyến cáo 1.14.2) không CT thường quy."
+    },
+    {
+     "t": "Mổ thăm dò hoặc cắt ruột thừa dự phòng",
+     "v": "h",
+     "n": "ESPGHAN/NASPGHAN 2025 (Best practice statement 10): khuyến cáo mạnh chống phẫu thuật."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đau bụng chức năng tái diễn đáp ứng một phần sau 4 tuần can thiệp không dùng thuốc",
+     "Không dấu hiệu báo động; tăng 0,4 kg; bụng mềm không đau",
+     "Mẹ đã tuân thủ: ngưng No-spa và kẹo vitamin, bớt hỏi dồn; tự mua thêm men vi sinh dạng gói",
+     "Nỗi lo của mẹ: chưa hết đau là còn dư thuốc hay hóa chất, sợ bỏ sót bệnh"
+    ],
+    "phan_tich_chan_doan": [
+     "Phân biệt hồi phục chậm bình thường với thất bại điều trị sớm: bé đạt mục tiêu đầu của QĐ 3312 (mục 4.1: sinh hoạt bình thường, đi học đều), cơn thưa và ngắn hơn, tăng cân, không dấu báo động (Bảng 1); thuyên giảm tự nhiên 30–70% (mục 5). Tiêu chuẩn 'thất bại' và số tuần phải chờ: không có trong tài liệu đã tải; thất bại mới gợi ý khi có dấu báo động mới hoặc mất mục tiêu sinh hoạt.",
+     "Vì sao ngưng thuốc và kẹo mà còn đau không có nghĩa là do thuốc: đau có từ 10 tuần trước, trước cả đợt No-spa; tác dụng phụ ở trẻ của các thuốc này không có trong tài liệu đã tải."
+    ],
+    "phan_tich_xu_tri": [
+     "Tiếp tục giáo dục, đi học đều, phản ứng vừa đủ vì đã có tiến bộ (QĐ 3312 mục 4.1–4.2); không leo thang, không xét nghiệm thêm vì không đổi quyết định (mục 3.2).",
+     "Men vi sinh: ESPGHAN 2023 (L. reuteri DSM 17938) và ESPGHAN/NASPGHAN 2025 (đa chủng 'có thể gợi ý', chế phẩm khác chưa đủ bằng chứng) khác nhau về chủng, không nguồn nào nói có hại; dùng thử có theo dõi hoặc ngưng đều đúng (sổ mâu thuẫn). Liệu pháp tâm lý: ESPGHAN/NASPGHAN 2025 khuyến cáo (mạnh); QĐ 3312 mục 4.5 dùng khi triệu chứng kéo dài; cả hai cách chấp nhận.",
+     "An toàn: dấu hiệu quay lại (WHO 2013 mục 9.4.1) và hẹn 6 tuần (do người viết chọn)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không có",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "Bé đang đỡ nhờ can thiệp không dùng thuốc (QĐ 3312, Đau bụng chức năng mục 4.1–4.2, 5)."
+     },
+     {
+      "thuoc": "Men vi sinh dạng gói mẹ tự mua (Lactobacillus acidophilus, Bifidobacterium)",
+      "ham_luong": "1 tỉ vi khuẩn/gói theo nhãn",
+      "lieu": "Mẹ đang cho 1 gói/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Theo nhãn sản phẩm",
+      "so_ngay": "Dùng hết hộp rồi dừng, hoặc dừng ngay (đều chấp nhận)",
+      "ghi_chu": "ESPGHAN/NASPGHAN 2025 (Best practice statement 3): theo dõi hiệu quả và an toàn; ESPGHAN 2023 nêu L. reuteri DSM 17938 10^8–2×10^8 CFU/ngày; liều cho sản phẩm của mẹ: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Bé đang đỡ đúng hướng: cơn thưa, ngắn hơn, bé đi học đều. Chưa hết hẳn đau là bình thường (QĐ 3312 mục 4.1, 5). Chưa cần xét nghiệm vì không có dấu báo động (mục 3.2); bé ngưng thuốc và kẹo 4 tuần mà vẫn còn cơn nên không phải do thuốc còn đọng lại.",
+     "Men vi sinh: cho hết hộp đang có rồi dừng, hoặc dừng ngay; không mua thêm khi chưa hỏi bác sĩ (ESPGHAN/NASPGHAN 2025, Best practice statement 3). Có thể cho bé nghe bản thư giãn có hướng dẫn vài phút mỗi tối nếu bé thích.",
+     "Tiếp tục đi học đều, an ủi ngắn khi bé kêu đau, ghi nhật ký; tái khám sau khoảng 6 tuần hoặc sớm khi có dấu báo động (WHO 2013 mục 9.4.1, 9.4.2, 9.4.4; QĐ 3312 Bảng 1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3",
+   "tiep_don": "Tái khám sau 6 tuần. Mẹ nói bé hết đau bụng gần một tháng nay. Sinh hiệu: nhiệt 36,7 °C, mạch 94 l/p, nhịp thở 21 l/p, SpO₂ 99%. Bé tỉnh, hoạt bát, tự trèo lên ghế khám.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển bé Phúc đi khám tiêu hóa nhi hoặc nội soi 'cho chắc' khi bé đã hết đau gần 4 tuần, tăng cân, không dấu báo động là quá tay: xét nghiệm chỉ khi có dấu báo động, nội soi chỉ cân nhắc khi có chỉ định (QĐ 3312/2015, Đau bụng chức năng mục 3.2), phẫu thuật bị chống mạnh (ESPGHAN/NASPGHAN 2025, Best practice statement 10). Gia đình tốn công và tiền, mẹ tin bé còn bệnh tiềm ẩn nên lo lắng kéo dài, có thể làm tăng hành vi đau (mục 4.2)."
+   },
+   "loi_mo": "Dạ bác sĩ, bé hết đau bụng cũng gần một tháng rồi. Em đến cho bác sĩ coi lại, với hỏi mấy chuyện: có cần cho bé uống men vi sinh tiếp không, với bé có cần kiểm tra gan thận gì cho chắc không bác sĩ, vì hồi trước em cho bé uống thuốc với kẹo.",
+   "sinh_hieu": {
+    "mach": 94,
+    "ha": "Không đo",
+    "nhiet": "36,7",
+    "nhip_tho": 21,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "het_dau",
+     "noi_dung": "Gần 4 tuần nay bé không kêu đau bụng lần nào. Hai tuần sau lần khám trước còn 2 cơn ngắn rồi hết hẳn. Mẹ cho bé uống hết hộp men vi sinh trong khoảng 2 tuần rồi dừng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến: hết đau, men vi sinh"
+    },
+    {
+     "id": "canh_bao_am3",
+     "noi_dung": "Không sốt, không nôn, không ỉa lỏng, không ỉa máu, không sụt cân. Bé ăn ngon, ngủ ngon, đi học đều. Cân nặng ở trường 16,9 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu báo động âm tính, tăng cân (QĐ 3312 Bảng 1)"
+    },
+    {
+     "id": "tay_giun_truong",
+     "noi_dung": "Trường báo tháng 12 sẽ phát thuốc tẩy giun cho lớp; lần trước bé uống cách đây khoảng 8 tháng. Mẹ hỏi bé có nên uống không. Bé không sốt, không ốm gì.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đợt tẩy giun của trường"
+    },
+    {
+     "id": "ly_do_that3",
+     "noi_dung": "Mẹ vẫn lấn cấn chuyện thuốc xịt côn trùng, No-spa và kẹo vitamin có để lại hại gan thận không, nên muốn kiểm tra gan thận một lần cho yên tâm; mẹ cũng hỏi nhà có xịt thuốc lại được không.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể thêm. Chỉ nói khi bác sĩ hỏi chị còn lo điều gì sau khi bé đã hết đau.",
+     "k": 1,
+     "y": "Nỗi lo còn lại của mẹ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, hồng hào, niêm mạc ẩm, không xanh xao, không vàng da. Cân nặng 16,9 kg, cao 102 cm; tăng đều.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng cân đối, mềm, không chướng, ấn khắp bụng không đau, gan lách không to, không khối.",
+     "k": 1,
+     "hien": "Bụng mềm, ấn khắp bụng không đau."
+    }
+   },
+   "cls": {
+    "liver": {
+     "r": "AST 25 · ALT 16 U/L",
+     "n": "Không cần: đã khỏi, không vàng da, gan không to (QĐ 3312 mục 3.2, Bảng 1); tác dụng phụ trên gan của thuốc đã dùng ở trẻ: không có trong tài liệu đã tải."
+    },
+    "abdus": {
+     "r": "Gan, mật, tụy, lách, thận bình thường.",
+     "n": "Không cần: đã hết bệnh; siêu âm bất thường dưới 1% (QĐ 3312 mục 3.2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đau bụng chức năng tái diễn đã thuyên giảm hoàn toàn (hết đau gần 4 tuần), không dấu báo động",
+     "ok": 1,
+     "n": "Hết cơn đau, ăn ngủ tốt, tăng cân, khám bình thường; thuyên giảm tự nhiên 30–70% (QĐ 3312/2015, Đau bụng chức năng mục 5). Tiêu chuẩn thời gian để coi là khỏi: không có trong tài liệu đã tải; mục 5 nêu 25–66% trẻ còn đau hoặc có triệu chứng khác về sau."
+    },
+    {
+     "t": "Tổn thương gan, thận do No-spa hoặc kẹo vitamin",
+     "n": "Không có cơ sở: không vàng da, gan không to (QĐ 3312 Bảng 1), tiểu bình thường; tác dụng phụ trên gan thận của các thuốc này ở trẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tái phát hoặc bệnh thực thể bị bỏ sót",
+     "n": "Không có dấu hiệu: hết đau, tăng cân 0,5 kg trong 6 tuần, bụng bình thường (QĐ 3312 Bảng 1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận bé đã khỏi, kết thúc theo dõi chủ động, không hẹn khám định kỳ vô thời hạn; mang nhật ký khi quay lại",
+     "v": "c",
+     "n": "QĐ 3312 (Đau bụng chức năng mục 5: thuyên giảm tự nhiên 30–70%; mục 3.2: chỉ xét nghiệm khi có dấu báo động). Việc không hẹn định kỳ là quyết định của người viết: tài liệu đã tải không nêu lịch theo dõi sau khi khỏi."
+    },
+    {
+     "t": "Giải thích vì sao không cần xét nghiệm gan thận, siêu âm hay nội soi 'cho yên tâm'; trả lời nỗi lo của mẹ về thuốc và thuốc xịt côn trùng",
+     "v": "c",
+     "n": "QĐ 3312 (mục 3.2, Bảng 1); ESPGHAN/NASPGHAN 2025 (Best practice statement 1): nói rõ kỳ vọng về xét nghiệm. Tác dụng phụ trên gan thận của thuốc đã dùng và độc tính mạn của thuốc xịt gia dụng ở trẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay và khi nào cần khám lại vì đau tái diễn",
+     "v": "c",
+     "n": "WHO 2013 (mục 9.4.1, 9.4.2, 9.4.4); QĐ 3312 (Bảng 1); QĐ 3610/2015 (mục 2.1: nôn, ỉa chảy, đồng tử co, mạch chậm, run giật là dấu ngộ độc cấp)."
+    },
+    {
+     "t": "Men vi sinh: ngưng khi đã hết đau (dùng thêm không bắt buộc)",
+     "v": "a",
+     "n": "ESPGHAN/NASPGHAN 2025 (Best practice statement 3): dùng khi theo dõi được hiệu quả; ESPGHAN 2023 chỉ nêu lợi ích giảm mức đau khi đang đau. Không nguồn nào nói có hại; thời gian dùng tối ưu: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tẩy giun theo đợt của trường: bé ≥ 24 tháng uống albendazole 400 mg liều duy nhất (hoặc mebendazole 500 mg), không uống khi sốt > 38,5 °C; tần suất 6 tháng/lần hoặc 1–2 lần/năm tùy vùng",
+     "v": "a",
+     "n": "QĐ 3312/2015 (Nhiễm ký sinh trùng đường ruột mục 4): sổ giun 6 tháng một lần. QĐ 6437/2018 (mục II.1, II.2, III.1): từ 12 tháng, sốt > 38,5 °C chống chỉ định, 1–2 lần/năm theo tỉ lệ nhiễm vùng, ≥ 24 tháng albendazole 400 mg hoặc mebendazole 500 mg liều đơn. WHO 2017: albendazole 400 mg hằng năm hoặc 6 tháng/lần khi tỉ lệ nhiễm ≥ 20%. Tỉ lệ nhiễm giun tại địa phương: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chuyển khám tiêu hóa, nội soi, làm men gan, creatinin, siêu âm 'cho chắc' hoặc cho thuốc dự phòng lâu dài khi bé đã hết bệnh",
+     "v": "w",
+     "n": "Không dấu báo động; nội soi chỉ cân nhắc khi có chỉ định (QĐ 3312 mục 3.2); thuốc chỉ giảm nhẹ triệu chứng khi đang đau (mục 4.4); lãng phí và duy trì lo lắng của mẹ (mục 4.2)."
+    },
+    {
+     "t": "Mổ thăm dò hoặc cắt ruột thừa dự phòng",
+     "v": "h",
+     "n": "ESPGHAN/NASPGHAN 2025 (Best practice statement 10): khuyến cáo mạnh chống phẫu thuật."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đau bụng chức năng tái diễn đã khỏi (hết đau gần 4 tuần), ổn định, tăng cân",
+     "Không dấu hiệu báo động, không dấu gan thận bất thường",
+     "Mẹ đã dùng hết men vi sinh tự mua; không còn dùng No-spa và kẹo vitamin",
+     "Nỗi lo còn lại: thuốc và thuốc xịt côn trùng có hại gan thận; đợt tẩy giun của trường"
+    ],
+    "phan_tich_chan_doan": [
+     "Bé khỏi sau can thiệp không dùng thuốc: giáo dục, đi học đều, mẹ phản ứng vừa đủ (QĐ 3312 mục 4.1–4.2, 5). Hết đau không chứng minh men vi sinh có tác dụng vì thuyên giảm tự nhiên cao (QĐ 3312 mục 5: 30–70%); nhóm chứng trong ESPGHAN/NASPGHAN 2025 cũng có tỉ lệ thành công đáng kể.",
+     "Không cần kiểm tra gan thận: không vàng da, gan không to, tiểu bình thường, không dấu báo động (QĐ 3312 Bảng 1, mục 3.2); tác dụng phụ trên gan thận của các thuốc đã dùng ở trẻ: không có trong tài liệu đã tải. Nguy cơ về sau: 25–66% trẻ còn đau hoặc có triệu chứng khác; 29% thành hội chứng ruột kích thích ở tuổi trưởng thành (QĐ 3312 mục 5)."
+    ],
+    "phan_tich_xu_tri": [
+     "Kết thúc theo dõi chủ động là quyết định có căn cứ: không dấu báo động, đã khỏi, xét nghiệm không đổi quyết định (QĐ 3312 mục 3.2, 5). Men vi sinh không cần duy trì; thuốc xịt côn trùng: không có trong tài liệu đã tải nên chỉ nhắc dấu hiệu ngộ độc cấp cần đi khám (QĐ 3610 mục 2.1).",
+     "Tẩy giun của trường: hai nguồn về tần suất (QĐ 3312 mục 4: 6 tháng/lần; QĐ 6437/2018 mục II.2 và WHO 2017: 1–2 lần/năm tùy tỉ lệ nhiễm vùng), cùng liều albendazole 400 mg đơn (QĐ 6437 mục III.1; WHO 2017); cho uống hay không đều chấp nhận. Không thuốc duy trì, không nội soi, không phẫu thuật (ESPGHAN/NASPGHAN 2025)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không có",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "Bé đã khỏi nhờ can thiệp không dùng thuốc (QĐ 3312, Đau bụng chức năng mục 4.1–4.2, 5)."
+     },
+     {
+      "thuoc": "Albendazole (nếu mẹ chọn cho bé uống theo đợt tẩy giun của trường, không kê tại phòng khám)",
+      "ham_luong": "400 mg",
+      "lieu": "400 mg uống 1 lần (bé 4 tuổi, ≥ 24 tháng)",
+      "duong": "Uống, sau ăn",
+      "thoi_diem": "Theo đợt của trường, khi bé không sốt",
+      "so_ngay": "1 liều duy nhất",
+      "ghi_chu": "QĐ 6437/2018 (mục III.1, III.2), WHO 2017 (albendazole 400 mg); QĐ 3312/2015 (Nhiễm ký sinh trùng đường ruột mục 4): sổ giun 6 tháng/lần. Không bắt buộc."
+     }
+    ],
+    "dan_do": [
+     "Bé đã khỏi đau bụng chức năng nhờ cả nhà làm đúng: cho đi học, an ủi vừa đủ (QĐ 3312 mục 4.1–4.2, 5). Không cần thuốc, không cần xét nghiệm thêm.",
+     "Chị lo thuốc và kẹo hại gan thận: bé không vàng da, gan không to, tiểu bình thường; tài liệu về tác dụng phụ ở trẻ không có nên không làm xét nghiệm không cần thiết (QĐ 3312 mục 3.2). Men vi sinh và kẹo vitamin không cần uống tiếp (ESPGHAN/NASPGHAN 2025, Best practice statement 3).",
+     "Thuốc xịt côn trùng: tài liệu đã tải không có hướng dẫn mức an toàn cho trẻ; nếu bé nôn, ỉa chảy, vã mồ hôi, chảy dãi, đồng tử co nhỏ, run giật sau tiếp xúc hóa chất thì đưa đi khám ngay (QĐ 3610/2015 mục 2.1). Tẩy giun của trường: bé không sốt thì uống albendazole 400 mg một liều (QĐ 6437/2018 mục III.1; WHO 2017).",
+     "Khám lại nếu đau bụng quay lại thành cơn đều (từ 1 lần/tuần) hoặc có dấu báo động: đau liên tục hơn 4 giờ, đau chỉ ở hố chậu phải, sốt, nôn nhiều, ỉa lỏng, ỉa máu, sụt cân, vàng da (WHO 2013 mục 9.4.1; QĐ 3312 Bảng 1). Mang nhật ký cơn đau khi quay lại."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau lượt 1 mẹ ngưng No-spa và kẹo vitamin, bớt hỏi dồn, cho bé đi học đều. Sau 4 tuần cơn đau thưa (1–2 cơn/tuần, ngắn hơn) nhưng chưa hết; không thêm xét nghiệm, mẹ tự dùng men vi sinh vài tuần. Lượt 3 sau 6 tuần: hết đau gần 4 tuần, tăng cân, không dấu báo động, kết thúc theo dõi chủ động; mẹ yên tâm không cần kiểm tra gan thận. Kết cục: ổn định, khỏi bệnh.",
+ "nhieu": [
+  "Tự uống thuốc trước 5 ngày: mẹ chỉ nói 'thuốc đau bụng'; phải hỏi tên, liều, số ngày mới biết là No-spa (drotaverin) nửa viên 40 mg × 2 lần/ngày; kẹo vitamin và men vi sinh mẹ coi 'không phải thuốc'.",
+  "Tiếp xúc hóa chất (xịt thuốc diệt côn trùng) là yếu tố khởi phát: loại trừ ngộ độc cấp bằng khám đồng tử, mạch, mồ hôi, thần kinh (QĐ 3610/2015 mục 2.1), không cần xét nghiệm độc chất.",
+  "Nguồn lực đầy đủ: vẫn phải biện luận vì sao không làm công thức máu, CRP, nước tiểu, men gan, cholinesterase, CT, nội soi khi không có dấu báo động."
+ ],
+ "bai_hoc_bien": [
+  "Hỏi cụ thể từng thuốc (tên, nơi mua, liều, số ngày) và hỏi riêng vitamin, thực phẩm chức năng, men vi sinh: bệnh nhân hay không coi chúng là thuốc.",
+  "Hỏi 'chị đang lo điều gì nhất' để tìm nỗi sợ thật (thuốc làm hại gan); trả lời bằng khám và giải thích, không bằng xét nghiệm không có chỉ định.",
+  "Đau bụng chức năng không điển hình (bé 4 tuổi, không liên quan trường học, một lần nôn lúc khởi phát): vẫn chẩn đoán dựa trên không có dấu báo động đang hoạt động và khám bình thường.",
+  "Phân biệt hồi phục chậm với thất bại điều trị: đỡ một phần mà bé đi học đều và tăng cân thì tiếp tục can thiệp không dùng thuốc, không leo thang xét nghiệm.",
+  "Khi bé khỏi: kết thúc theo dõi chủ động, trả lời từng câu hỏi của mẹ và dặn ngưỡng quay lại."
+ ],
+ "diem_nho": [
+  "Đau bụng mạn ở trẻ: chủ yếu chức năng, khoảng 8% có nguyên nhân thực thể; dấu báo động ở bệnh sử và khám thực thể (QĐ 3312/2015, Đau bụng chức năng mục 1, Bảng 1).",
+  "Rome III đau bụng chức năng ở trẻ em: đau từng cơn hoặc liên tục, ≥ 1 lần/tuần, ≥ 2 tháng, không rối loạn khác (QĐ 3312 Bảng 2). Rome IV, Rome V cho trẻ: không có trong tài liệu đã tải.",
+  "Điều trị đầu tay là giáo dục và can thiệp hành vi; mục tiêu đầu là sinh hoạt, đi học bình thường, không phải hết hẳn đau (QĐ 3312 mục 4.1–4.2); thuyên giảm tự nhiên 30–70% (mục 5).",
+  "ESPGHAN/NASPGHAN 2025: không gợi ý drotaverine, mebeverine, kháng sinh; thôi miên, nhận thức hành vi khuyến cáo mạnh; chống phẫu thuật (mạnh). QĐ 3312 mục 4.3–4.4 vẫn cho H2, chống co thắt, Bifidobacterium infantis.",
+  "Ngộ độc phospho hữu cơ: hội chứng muscarin (đồng tử < 2 mm, đau bụng, nôn, ỉa chảy, tăng tiết, mạch < 60 l/p), nicotin (máy cơ, co cứng), thần kinh trung ương (QĐ 3610/2015 mục 2.1)."
+ ],
+ "nguon": [
+  "QĐ 3312 – BYT, QĐ 3312/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em – TL-0037 – ĐÃ ĐỌC: Đau bụng chức năng (mục 1–5, Bảng 1, 2, tr. 344–347); Nhiễm ký sinh trùng đường ruột (mục 3.1, 4, tr. 335–338, 343)",
+  "ESPGHAN/NASPGHAN 2025 – Guidelines for treatment of IBS and functional abdominal pain-NOS in children aged 4–18 years. JPGN 2025, doi:10.1002/jpn3.70070 (kho tltk-10000-ca, 03 Nhi ngoại trú/Quốc tế) – ĐÃ ĐỌC: Executive summary, Probiotics, Hypnotherapy, CBT, nhóm không gợi ý, Best practice statements 1–6, 10",
+  "ESPGHAN 2023 – Szajewska H, et al. Probiotics for the management of pediatric gastrointestinal disorders. JPGN 2023;76(2):232-247 – TL-0258 – ĐÃ ĐỌC: Functional Abdominal Pain Disorders (tr. 241–242)",
+  "QĐ 3610 – BYT, QĐ 3610/QĐ-BYT 2015, Hướng dẫn chẩn đoán và xử trí ngộ độc – TL-0035 – ĐÃ ĐỌC: Ngộ độc phospho hữu cơ (mục 6: 1–3.1.1, tr. 31–33)",
+  "WHO 2013 – Pocket book of hospital care for children, 2nd edition – TL-0250 – ĐÃ ĐỌC: mục 9.4.1 (tr. 281), 9.4.2 (tr. 282), 9.4.4 (tr. 284)",
+  "Rome V 2026 – Drossman DA, et al. Gastroenterology 2026;170(6):1083-1098 – TL-0252 – ĐÃ ĐỌC: Bảng 2 (H1b); không có tiêu chuẩn nhi chi tiết",
+  "WSES 2020 – Di Saverio S, et al. World J Emerg Surg 2020;15:27 – TL-0263 – ĐÃ ĐỌC: khuyến cáo 1.6.1, 1.14.1, 1.14.2. WSES 2025 – JAMA Surg 2026;161(3):283-295 – TL-0053 – ĐÃ ĐỌC: khuyến cáo 3.2",
+  "QĐ 6437 – BYT, QĐ 6437/QĐ-BYT 2018, Hướng dẫn tẩy giun uống ruột tại cộng đồng – TL-0173 – ĐÃ ĐỌC: mục II.1–II.2, III.1–III.2. WHO 2017 STH – TL-0248 – ĐÃ ĐỌC: Recommendations",
+  "KHÔNG CÓ TRONG TÀI LIỆU ĐÃ TẢI: tiêu chuẩn Rome IV, Rome V cho đau bụng chức năng ở trẻ; liều, tác dụng phụ của drotaverin ở trẻ; an toàn của kẹo vitamin; độc tính gan thận của thuốc đã dùng; hoạt chất và độc tính mạn của thuốc xịt côn trùng gia dụng; liều men vi sinh đa chủng của mẹ; hiệu quả thôi miên, nhận thức hành vi ở trẻ 4 tuổi; tiêu chuẩn 'thất bại điều trị' và số tuần chờ; lịch tái khám đau bụng chức năng; tỉ lệ nhiễm giun địa phương; guideline lồng ruột."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (29/11/2026): viết theo đặc tả sổ cái NH-1116 (3 lượt, không điển hình, đỡ một phần, tự uống thuốc trước 5 ngày, nguồn lực đầy đủ, ổn định khỏi).",
+  "Tài liệu đã đọc: TL-0037 (QĐ 3312, Đau bụng chức năng tr. 344–347; Nhiễm KST tr. 335–338, 343), ESPGHAN/NASPGHAN 2025 (kho cũ), TL-0258 (ESPGHAN 2023 tr. 241–242), TL-0035 (QĐ 3610 mục 6), TL-0250 (WHO 2013 mục 9.4.1–9.4.4), TL-0252 (Rome V 2026), TL-0263 (WSES 2020), TL-0053 (WSES 2025), TL-0173 (QĐ 6437/2018), TL-0248 (WHO 2017).",
+  "Áp dụng sổ mâu thuẫn: NH-1114 mục 1–3 (thuốc, chế độ ăn, xét nghiệm, Rome III), NH-0934 (tần suất tẩy giun, từ 12 tháng). Mâu thuẫn mới: men vi sinh L. reuteri DSM 17938 (ESPGHAN 2023) so với đa chủng (ESPGHAN/NASPGHAN 2025); thời điểm liệu pháp tâm lý (QĐ 3312 mục 4.5) – xem NH-1116_mau_thuan.md.",
+  "Tim, phổi dùng tệp bình thường (mạch 98, 96, 94 l/p). Không có ảnh da. Không đề xuất mục danh mục mới (dùng 'pche', 'mat' đã có)."
+ ]
+}
