@@ -1,0 +1,733 @@
+{
+ "ma_ca": "NH-0725",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_sot_xuat_huyet_dengue_so_sinh",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Sốt xuất huyết Dengue (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Sốt phát ban virus",
+   "Nhiễm khuẩn huyết",
+   "Sởi"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Trẻ nhũ nhi (sơ sinh bú mẹ hoàn toàn)",
+  "yeu_to_khoi_phat": "Sau ăn hải sản (mẹ ăn ghẹ và tôm trưa hôm trước, tối bé sốt: dễ ngộ nhận là dị ứng)",
+  "thuoc_dang_dung": "Không",
+  "ly_do_that_su_den_kham": "Sợ mắc ung thư (mẹ sợ chấm đỏ kèm tiểu cầu thấp là ung thư máu, như con của dì họ)"
+ },
+ "benh_nhan": {
+  "ten": "Đỗ Gia Huy",
+  "tuoi": 0.01,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi (sơ sinh)",
+  "can_nang": 3.25,
+  "chieu_cao": 50.5,
+  "xung_ho": "Bé trai 4 ngày tuổi (lượt 1), chỉ khóc, ngủ, bú. Mẹ là người kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em' và gọi bé là 'cháu' hoặc 'bé Huy'.",
+  "tinh_cach": "Mẹ 30 tuổi, nhân viên ngân hàng đang nghỉ thai sản, con đầu lòng. Nói mạch lạc, hợp tác, làm đúng lời dặn; hay tra mạng nên dễ lo xa. Bà nội ở cùng, nấu hải sản \"cho nhiều sữa\".",
+  "kieu_nhieu": "Bệnh nhân hợp tác tốt: mẹ kể rõ diễn biến, mang giấy ra viện của mình và của bé, đồng ý mọi xét nghiệm sau khi được giải thích. Mẹ không tự nối bệnh của mình quanh ngày sinh với bệnh của con (không phải cố giấu, hỏi là kể) và chỉ nói nỗi sợ ung thư khi được hỏi 'chị lo nhất điều gì'.",
+  "nguoi_nha": "Mẹ bé, chị Quỳnh, 30 tuổi, bế bé đi cùng. Mọi câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha); bé chỉ khóc, ngủ, bú.",
+  "ten_nguoi_nha": "Mẹ bé (chị Quỳnh)",
+  "ngoai_hinh": {
+   "da": "#f3cfae",
+   "toc": "#1d1512",
+   "kieuToc": "tre",
+   "ao": "#fbe3a7",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#ebbd98",
+    "toc": "#2b1e17",
+    "kieuToc": "dai",
+    "ao": "#9cc3d5",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 4 ngày tuổi sốt từ tối qua, hôm nay nổi chấm đỏ ở chân; mẹ nghĩ do mình ăn hải sản",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · ngày bệnh thứ 2 (bé 4 ngày tuổi)",
+   "tiep_don": "Bé trai 4 ngày tuổi, 3,25 kg, mẹ bế đến vì sốt từ tối qua, sáng nay nổi chấm đỏ ở chân; mẹ cho rằng do mình ăn hải sản. Sinh hiệu: nhiệt nách 38,6 °C, mạch 154 l/p, nhịp thở 50 l/p, SpO₂ 98%. Bé tỉnh, khóc vừa, hơi mệt.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Cho bé Huy về với paracetamol và hẹn khám lại vì tin là 'dị ứng hải sản' là bỏ sót một trẻ dưới 1 tháng sốt 38,6 °C, nhóm nguy cơ cao (NICE NG143 mục 1.2.12); sốt trên 38 °C và bú kém là dấu hiệu nguy hiểm ở sơ sinh, chưa cấy máu, chưa chọc dò tủy thì chưa loại được nhiễm khuẩn huyết, viêm màng não (WHO 2013 mục 3.6, 3.8). Nếu là sốt xuất huyết thì nhũ nhi thuộc nhóm nên nhập viện (QĐ 2760/2023 mục IV.A), và giai đoạn nguy hiểm vào ngày bệnh 3–7 (mục II.2) rơi đúng những ngày bé ở nhà, nơi không đo được Hct, không truyền dịch được.",
+    "theo_doi": "Giữ bé tại phòng khám vài giờ, chờ công thức máu 'đỡ' rồi cho về là sai căn cứ: nhập viện quyết định theo tuổi và sốt, không theo kết quả xét nghiệm (NICE NG143 mục 1.2.12, 1.5.3–1.5.4). Bé cần cấy máu, chọc dò tủy trước kháng sinh khi có thể (WHO 2013 mục 3.8) và theo dõi Hct mỗi 4–6 giờ khi có dấu hiệu cảnh báo (QĐ 2760/2023 mục IV.B1.3), việc của khoa nội trú chứ không của phòng khám ngoại trú.",
+    "chuyen_tuyen": "Chuyển bé lên bệnh viện Nhi trung ương vì mẹ lo bệnh máu là quá tay: bệnh viện này có khoa Nhi – Sơ sinh và hồi sức sơ sinh (thiết kế ca), đủ cấy máu, chọc dò tủy, truyền dịch, theo dõi Hct (QĐ 2760/2023 mục IV.B1.3); NICE NG143 mục 1.4.3 chỉ yêu cầu chuyển bác sĩ nhi chuyên khoa, và QĐ 2760/2023 Phụ lục 13 mục 2 chỉ đặt hội chẩn tuyến trên khi sốc thất bại, suy tạng, xuất huyết nặng. Đường xa làm chậm cấy máu và thêm một chuyến xe cho trẻ 4 ngày tuổi đang sốt, mà điều trị không đổi."
+   },
+   "loi_mo": "Bác sĩ ơi, trưa hôm qua em ăn ghẹ với tôm, tối bé nóng, sáng nay em thấy chân bé nổi chấm đỏ li ti. Có phải bé dị ứng hải sản qua sữa em không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 154,
+    "ha": "Không đo",
+    "nhiet": "38,6 (nách)",
+    "nhip_tho": 50,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé 4 ngày tuổi, sốt từ tối qua; sáng nay mẹ tắm bé thấy vài chấm đỏ li ti ở cẳng chân và bụng. Trưa hôm qua mẹ ăn ghẹ hấp và tôm bà nội nấu, nên mẹ nghĩ bé dị ứng qua sữa mẹ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Mẹ đo nách bằng nhiệt kế điện tử: 38,3 °C lúc 9 giờ tối qua, 38,5 °C nửa đêm, 38,6 °C sáng nay; chưa đo hậu môn. Chưa cho thuốc hạ sốt, chỉ cởi bớt áo. Không rét run, không co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến sốt, ngày bệnh thứ 2 (QĐ 2760/2023 mục II.1)"
+    },
+    {
+     "id": "bu_tieu",
+     "noi_dung": "Bú mẹ hoàn toàn, thường 8 cữ/ngày; từ tối qua mỗi cữ ngắn hơn, bé nhả vú sớm nhưng vẫn tự đòi bú, nuốt không sặc, không nôn. Từ tối qua thay 6 tã ướt, nước tiểu vàng nhạt, phân vàng 3 lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú kém (dấu hiệu nguy hiểm ở sơ sinh), lượng nước tiểu"
+    },
+    {
+     "id": "nguy_hiem_am",
+     "noi_dung": "Bé không li bì, không co giật, không tím tái, không thở nhanh khó thở, không rên, không nôn, không vàng da tăng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm toàn thân ở sơ sinh (WHO 2013 mục 3.6)"
+    },
+    {
+     "id": "me_om",
+     "noi_dung": "Mẹ sốt cao 39 °C trong 2 ngày trước sinh, đau mỏi người, nhức hai hố mắt, nổi ban nhẹ ở thân. Vào bệnh viện chuyển dạ vẫn sốt 38,0 °C, xét nghiệm tiểu cầu 82 G/L, NS1 dương tính; bác sĩ sản ghi 'sốt xuất huyết Dengue' và dặn theo dõi sốt của bé trong tuần đầu. Mẹ hết sốt sau sinh 1 ngày, ra viện cùng bé sáng ngày thứ 4; mẹ tưởng mẹ khỏi là hết, không nghĩ liên quan đến con.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mẹ bị sốt xuất huyết quanh ngày sinh (QĐ 2760/2023 mục IV.C.2.6 mục 4)"
+    },
+    {
+     "id": "sinh",
+     "noi_dung": "Sinh thường đủ 39 tuần, 3,4 kg, Apgar tốt, ối trong. Tiêm vitamin K, viêm gan B, lao ở viện. Lấy máu gót chân sàng lọc ngày 2. Vàng da nhẹ ngày thứ 3, tự hết. Bé chưa được làm công thức máu hay NS1 sau sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử sinh; chưa xét nghiệm cho bé dù mẹ bị bệnh (QĐ 2760/2023 mục IV.C.2.6 mục 4)"
+    },
+    {
+     "id": "kem",
+     "noi_dung": "Bé không ho, sổ mũi, nôn, tiêu chảy; không chảy máu rốn hay mũi, phân không có máu. Rốn khô.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nhiễm khuẩn nơi khác, xuất huyết niêm mạc"
+    },
+    {
+     "id": "hai_san",
+     "noi_dung": "Trưa hôm qua mẹ ăn ghẹ hấp và tôm lần đầu từ khi sinh (trước đó kiêng). Trong nhà không ai dị ứng hải sản. Bé chỉ bú mẹ, chưa dùng sữa ngoài hay nước đường.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Yếu tố khởi phát gây ngộ nhận: ăn hải sản (nhiễu về thời gian)"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Bé không dùng thuốc nào: chưa paracetamol, không men vi sinh, không nước lá, không thuốc cam. Mẹ chỉ uống viên sắt và canxi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thuốc đang dùng: không"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Mưa nhiều, nhà có chậu cây đọng nước; mấy đêm trước sinh mẹ nằm không màn. Từ khi về nhà bé nằm trong mùng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Dịch tễ (QĐ 2760/2023 Phụ lục 22 mục 2.1)"
+    },
+    {
+     "id": "lo_ung_thu",
+     "noi_dung": "Mẹ sợ bé bị ung thư máu: con của dì họ mất vì bạch cầu cấp lúc 2 tuổi, khởi đầu cũng sốt và nổi chấm đỏ. Mẹ tra mạng thấy 'chấm đỏ kèm sốt là ung thư máu', không dám nói, chỉ nêu chuyện hải sản.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể. Chỉ nói khi bác sĩ hỏi 'chị lo nhất điều gì', hoặc hỏi trong nhà có ai mắc bệnh máu, ung thư.",
+     "k": 0,
+     "y": "Lý do thật đến khám: sợ mắc ung thư (QĐ 2760/2023 Phụ lục 25 mục 2.1)"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 3,25 kg (cân sinh 3,40 kg). Nhiệt nách 38,6 °C. Tỉnh, khóc vừa, dỗ nín được, vận động tay chân tự nhiên, môi hồng, niêm mạc ẩm, không vàng da, không vân tím. Tay chân ấm, mao mạch hồi sắc 2 giây.",
+     "k": 1,
+     "hien": "Cân 3,25 kg. Tỉnh, khóc vừa, dỗ nín được, môi hồng, tay chân ấm."
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng, mềm, đập theo mạch. Cổ mềm. Không hạch. Không phù mi. Kết mạc không đỏ, không ghèn.",
+     "k": 1,
+     "hien": "Thóp phẳng, mềm. Cổ mềm."
+    },
+    "tim": {
+     "a": "Tim nhanh đều 154 l/p, T1 T2 rõ, không âm thổi. Mạch bẹn hai bên đều, rõ.",
+     "k": 0,
+     "hien": "Tim đều, tần số 154 l/p."
+    },
+    "phoi": {
+     "a": "Nhịp thở 50 l/p, đều. Không rút lõm lồng ngực, không rên, không khò khè. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 50 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Gan bờ dưới sườn 1 cm, mềm; không sờ thấy lách. Rốn khô, không đỏ, không rỉ dịch.",
+     "k": 1,
+     "hien": "Bụng mềm, không chướng. Rốn khô."
+    },
+    "da": {
+     "a": "Da ấm, hồng ửng ở mặt và ngực (da xung huyết). Khoảng 12 chấm đỏ đường kính 1 mm rải rác ở mặt trước hai cẳng chân và hai bên bụng, căng da hoặc ấn kính không mất (chấm xuất huyết). Không bầm, không ban dát, không vàng da. Vết chích gót khô, không chảy máu.",
+     "k": 1,
+     "hien": "Da ấm, hồng ửng ở mặt và ngực. Có chấm đỏ li ti ở cẳng chân và bụng."
+    },
+    "than_kinh": {
+     "a": "Khóc vừa, quắp tay chân, phản xạ bú và nắm tốt, trương lực cơ bình thường, không co giật, không dấu màng não.",
+     "k": 0,
+     "hien": "Trương lực bình thường, phản xạ bú và nắm tốt."
+    },
+    "quan_sat_bu_me": {
+     "a": "Mẹ cho bú: bé ngậm bắt vú được, mút vài phút rồi nhả vú, nghỉ nhiều; có tiếng nuốt, không sặc. Cữ bú ngắn hơn bình thường.",
+     "k": 1,
+     "hien": "Mẹ cho bú: bé ngậm bắt vú được, mút vài phút rồi nhả vú, nghỉ nhiều; có tiếng nuốt, không sặc."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "ab": 1,
+     "r": "BC 4,6 G/L (neu 38%, lym 52%) · Hb 160 g/L · Hct 0,49 · TC 118 G/L",
+     "bang": {
+      "wbc": 4.6,
+      "neu_pct": 38,
+      "neu": 1.75,
+      "lym_pct": 52,
+      "lym": 2.39,
+      "mono_pct": 8,
+      "mono": 0.37,
+      "eos_pct": 1.5,
+      "eos": 0.07,
+      "baso_pct": 0.5,
+      "baso": 0.02,
+      "rbc": 5.0,
+      "hgb": 160,
+      "hct": 0.49,
+      "mcv": 98.0,
+      "mch": 32.0,
+      "mchc": 327,
+      "rdw": 14.4,
+      "plt": 118
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn; khoảng tham chiếu sơ sinh: không có trong tài liệu đã tải, nên đọc theo diễn tiến. Lấy Hct 0,49 làm mốc: Hct tăng trên 20% so với ban đầu là cô đặc máu (QĐ 2760/2023 mục II.2.2).",
+     "n": "Cần làm: mẹ sốt xuất huyết quanh sinh thì trẻ cần công thức máu và huyết thanh chẩn đoán (QĐ 2760/2023 mục IV.C.2.6 mục 4); sốt dưới 1 tháng cần công thức máu (NICE NG143 mục 1.5.3). Bạch cầu giảm, tiểu cầu giảm nhưng còn trên 100 G/L, Hct chưa cao: đúng giai đoạn sốt (mục II.1.2)."
+    },
+    "ns1": {
+     "v": "e",
+     "r": "Dengue NS1 dương tính; IgM, IgG âm tính.",
+     "n": "Cần làm: trẻ sinh từ mẹ sốt xuất huyết cần huyết thanh chẩn đoán (QĐ 2760/2023 mục IV.C.2.6 mục 4); NS1 làm từ ngày 1 đến ngày 7 của bệnh, ưu tiên 5 ngày đầu; IgM, IgG chỉ khi NS1 âm và từ ngày thứ 5 (mục III.1.1). Bé ở ngày bệnh 2 nên NS1 là xét nghiệm phù hợp."
+    },
+    "crp": {
+     "v": "u",
+     "r": "CRP 3 mg/L",
+     "n": "Có ích, không quyết định: NICE NG143 mục 1.5.3 liệt kê CRP cho sơ sinh sốt. Ngưỡng CRP cho bé 4 ngày tuổi: không có trong tài liệu đã tải (AAP 2021 chỉ áp dụng 8–60 ngày). CRP thấp không đủ để cho về."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Nước tiểu hứng túi: bạch cầu esterase âm, nitrit âm, protein âm.",
+     "bang": {
+      "u_leu": 0,
+      "u_nit": 0,
+      "u_pro": 0
+     },
+     "n": "Cần làm: sốt dưới 3 tháng phải thử nước tiểu (NICE NG143 mục 1.5.3). Mẫu hứng túi chỉ để tầm soát, không loại được nhiễm khuẩn tiết niệu; cấy nước tiểu lấy bằng thông tiểu hoặc chọc trên xương mu: không có trong tài liệu đã tải."
+    },
+    "cay": {
+     "v": "e",
+     "r": "Cấy máu lấy trước kháng sinh; kết quả sau 24–48 giờ.",
+     "n": "Cần làm: sốt dưới 1 tháng cần cấy máu (NICE NG143 mục 1.5.3); khi có thể cấy máu và chọc dò tủy trước khi dùng kháng sinh (WHO 2013 mục 3.8)."
+    },
+    "cho_dich_nao_tuy": {
+     "v": "a",
+     "r": "Làm tại khoa nếu bác sĩ nhi quyết định; chưa làm ở phòng khám.",
+     "n": "Chấp nhận, khoa quyết định: NICE NG143 mục 1.5.4 (mọi bé dưới 1 tháng sốt, trừ chống chỉ định), WHO 2013 mục 3.8. Ngưỡng tiểu cầu an toàn để chọc dò tủy: không có trong tài liệu đã tải."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 62 U/L · ALT 28 U/L",
+     "n": "Có ích: AST, ALT thường tăng khi vào giai đoạn nguy hiểm (QĐ 2760/2023 mục II.2.2); lấy làm mốc, ngưỡng cảnh báo AST, ALT ≥ 400 U/L (Phụ lục 2). Khoảng bình thường ở sơ sinh: không có trong tài liệu đã tải."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch 3,9 mmol/L",
+     "n": "Chấp nhận: bé bú kém; ngưỡng can thiệp ở sơ sinh li bì hay co giật là dưới 2,2 mmol/L (WHO 2013 mục 3.6), bé chưa đến."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không cần: chỉ chụp ngực khi có dấu hiệu hô hấp (NICE NG143 mục 1.5.3); bé không ho, thở 50 l/p, không rút lõm, phổi không ran."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Chưa cần: tràn dịch màng bụng, màng phổi là dấu hiệu của giai đoạn nguy hiểm (QĐ 2760/2023 Phụ lục 2); bé ngày bệnh 2, chưa có dấu hiệu cảnh báo."
+    },
+    "igm_soi": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không cần: không ho, sổ mũi, đỏ kết mạc, hạt Koplik (QĐ 1019/2025 mục 2.4.2). Cũng không X-quang ngực, procalcitonin vì chưa có chỉ định (NICE NG143 mục 1.5.3; ngưỡng procalcitonin ở 4 ngày tuổi: không có trong tài liệu đã tải)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt xuất huyết Dengue (nghĩ nhiều; ngày bệnh 2, giai đoạn sốt, chưa dấu hiệu cảnh báo) ở trẻ sơ sinh 4 ngày tuổi, lây từ mẹ quanh ngày sinh",
+     "ok": 1,
+     "n": "Mẹ sốt xuất huyết (NS1 dương tính, tiểu cầu 82 G/L) 2 ngày trước sinh; trẻ sinh từ mẹ bệnh có thể mắc (khoảng 6%), sốt thường từ ngày 1 đến 6 sau sinh (QĐ 2760/2023 mục IV.C.2.6 mục 4). Bé sốt, da xung huyết, chấm xuất huyết, bạch cầu giảm, tiểu cầu 118 G/L còn trên 100 G/L, Hct chưa cao, NS1 dương tính (mục II.1.1–1.2, III.1.1)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết, viêm màng não sơ sinh",
+     "n": "Chưa loại trừ khi chưa có cấy máu, dịch não tủy: sốt trên 38 °C và bú kém là dấu hiệu nguy hiểm ở sơ sinh (WHO 2013 mục 3.6); nhiễm khuẩn huyết nằm trong chẩn đoán phân biệt (QĐ 2760/2023 mục III.2) và là chỉ định hội chẩn (Phụ lục 13 mục 1). NS1 dương tính, bạch cầu và tiểu cầu giảm nghiêng về dengue; tài liệu đã tải không nói NS1 dương tính đủ để loại nhiễm khuẩn kèm. CRP 3 mg/L không quyết định (ngưỡng ở 4 ngày tuổi: không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Sốt phát ban virus",
+     "n": "Chưa có ban dát; chấm đỏ ấn không mất là chấm xuất huyết (NICE NG143 Bảng 2: ban không mất khi ấn thuộc nhóm nguy cơ cao). QĐ 2760/2023 mục III.2 xếp sốt phát ban virus vào chẩn đoán phân biệt; ở giai đoạn sốt khó phân biệt bằng lâm sàng, nên dựa NS1 dương tính và tiểu cầu giảm."
+    },
+    {
+     "t": "Sởi",
+     "n": "Bé không ho, sổ mũi, đỏ kết mạc, không hạt Koplik (QĐ 1019/2025 mục 2.4.2); mới 4 ngày tuổi."
+    },
+    {
+     "t": "Dị ứng hải sản qua sữa mẹ",
+     "n": "Chỉ trùng hợp thời gian (mẹ ăn trưa, bé sốt tối). Tài liệu đã tải không có bài về dị ứng thức ăn qua sữa mẹ. Sốt, chấm xuất huyết, giảm tiểu cầu đã được NS1 dương tính và bệnh sử của mẹ giải thích (QĐ 2760/2023 mục II.1.1). Diagnostic timeout: trước khi gán 'dị ứng', hỏi lại sốt 38,6 °C ở bé 4 ngày tuổi có hợp với dị ứng không."
+    },
+    {
+     "t": "Bệnh máu ác tính (ung thư máu)",
+     "n": "Chấm xuất huyết kèm giảm tiểu cầu gợi bệnh máu; QĐ 2760/2023 mục III.2 liệt kê 'các bệnh máu' trong chẩn đoán phân biệt. Ít nghĩ: sốt cấp 2 ngày, NS1 dương tính, mẹ sốt xuất huyết, Hb 160 g/L không thiếu máu, gan lách không to. Theo dõi tiểu cầu hồi phục sau sốt sẽ giúp trả lời mẹ (mục II.3.2). Tiêu chuẩn chẩn đoán bệnh máu ác tính ở sơ sinh: không có trong tài liệu đã tải."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhập viện khoa Nhi – Sơ sinh của bệnh viện (có hồi sức sơ sinh), không cho về; hội chẩn tại khoa",
+     "v": "c",
+     "n": "Sốt từ 38 °C dưới 3 tháng là nhóm nguy cơ cao (NICE NG143 mục 1.2.12), chuyển bác sĩ nhi (mục 1.4.3); sốt trên 38 °C, bú kém là dấu hiệu nguy hiểm sơ sinh (WHO 2013 mục 3.6); nhũ nhi nên xem xét nhập viện (QĐ 2760/2023 mục IV.A; WHO 2025 mục 2.7); nhũ nhi dưới 1 tuổi và chẩn đoán phân biệt nhiễm khuẩn huyết có chỉ định hội chẩn tại khoa (Phụ lục 13 mục 1)."
+    },
+    {
+     "t": "Hỏi và ghi bệnh của mẹ quanh ngày sinh, mang giấy ra viện của mẹ; báo khoa 'trẻ sinh từ mẹ sốt xuất huyết'",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.C.2.6 mục 4 (trẻ sinh từ mẹ sốt xuất huyết cần xét nghiệm công thức máu và huyết thanh, theo dõi sát những ngày đầu); Phụ lục 22 mục 2.1 (hỏi dịch tễ trong gia đình)."
+    },
+    {
+     "t": "Theo dõi mạch, huyết áp, nhiệt độ, nhịp thở, mao mạch, nước tiểu, lượng bú; công thức máu và Hct mỗi ngày, mỗi 4–6 giờ khi xuất hiện dấu hiệu cảnh báo; lấy Hct 0,49 làm mốc",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.A.3a, IV.B1.3, II.2.2 (Hct tăng trên 20% là cô đặc máu); nhũ nhi khó đo huyết áp nên phát hiện sốc trễ, Hct bình thường có thể thấp 30–35% (mục IV.C1.1.3); mạch, huyết áp tâm thu bình thường dưới 1 tuổi 110–160 l/p, 70–90 mmHg (Phụ lục 22 mục 1.4)."
+    },
+    {
+     "t": "Lấy cấy máu (kèm nước tiểu, dịch não tủy khi bác sĩ nhi quyết định) rồi kháng sinh tiêm kinh nghiệm cho đến khi cấy âm: cephalosporin thế hệ ba cộng ampicillin (NICE) hoặc ampicillin cộng gentamicin (WHO 2013); không kháng sinh uống",
+     "v": "c",
+     "n": "NICE NG143 mục 1.5.3–1.5.7 (dưới 1 tháng sốt: cấy máu, chọc dò tủy, kháng sinh tiêm) và mục 1.4.9 (không kháng sinh uống khi sốt chưa rõ ổ); WHO 2013 mục 3.8 (ampicillin và gentamicin, cấy trước khi có thể). AAP 2021 chỉ áp dụng 8–60 ngày nên không dùng cho bé 4 ngày tuổi. Liều chi tiết: theo sổ mâu thuẫn, khoa quyết định. Không nguồn nào nói cách kia gây hại."
+    },
+    {
+     "t": "Hạ sốt: paracetamol đơn chất 10–15 mg/kg/lần (3,25 kg: 33–49 mg), cách 4–6 giờ, tối đa 60 mg/kg/24 giờ khi sốt ≥ 38,5 °C; HOẶC không dùng thuốc hạ sốt, cởi bớt quần áo, không ủ; HOẶC chỉ khi bé khó chịu, không dùng chỉ để hạ số đo",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.A.1 và WHO 2025 mục 4.2.1, Bảng 4-2 (không nêu riêng sơ sinh); WHO 2013 mục 3.10.4 (trẻ nhỏ không dùng paracetamol để kiểm soát sốt, cởi bớt quần áo); NICE NG143 mục 1.6.3–1.6.5. Liều an toàn riêng cho sơ sinh: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đo nhiệt độ ở nách bằng nhiệt kế điện tử (dưới 4 tuần), có thể thêm hậu môn",
+     "v": "c",
+     "n": "NICE NG143 mục 1.1.2 (dưới 4 tuần đo nách bằng nhiệt kế điện tử); AAP 2021 (hậu môn từ 38,0 °C) chỉ áp dụng 8–60 ngày. Độ chênh nách – hậu môn: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiếp tục cho bú mẹ; hỏi mẹ lo nhất điều gì rồi giải thích sẽ làm gì và vì sao, nói rõ chấm đỏ và sốt do bệnh chứ không do hải sản",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.C.2.6 mục 4 (tiếp tục cho bú mẹ); Phụ lục 25 mục 2.1 (hỏi, khen, khuyên, kiểm tra). Ảnh hưởng của hải sản mẹ ăn lên sữa mẹ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiêm kháng sinh ngay trước khi lấy cấy máu, chọc dò tủy",
+     "v": "a",
+     "n": "Chấp nhận: khi có thể lấy bệnh phẩm trước kháng sinh (WHO 2013 mục 3.8; NICE NG143 mục 1.5.5); bệnh viện đủ nguồn lực nên lấy cấy rồi mới tiêm là cách chính, tiêm trước chấp nhận khi bé xấu đi."
+    },
+    {
+     "t": "Cho về với paracetamol, hẹn khám lại ngày mai; hoặc giữ vài giờ chờ công thức máu rồi quyết",
+     "v": "w",
+     "n": "Quyết định nhập viện dựa vào tuổi và sốt (NICE NG143 mục 1.2.12, 1.5.2–1.5.4; WHO 2013 mục 3.6, 3.8); nhũ nhi nên nhập viện (QĐ 2760/2023 mục IV.A); thuốc hạ sốt làm khó đọc diễn tiến (NICE NG143 mục 1.4.8)."
+    },
+    {
+     "t": "Cho ibuprofen, aspirin hoặc analgin để hạ sốt",
+     "v": "w",
+     "n": "Không dùng aspirin, analgin, ibuprofen vì có thể gây xuất huyết, toan máu (QĐ 2760/2023 mục IV.A.1); WHO 2025 mục 4.2.3 khuyến cáo mạnh không dùng NSAID. Theo mục 'ibuprofen khi chưa loại trừ sốt xuất huyết' trong sổ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt xuất huyết Dengue nghĩ nhiều, ngày bệnh 2 (giai đoạn sốt), chưa dấu hiệu cảnh báo, ở trẻ sơ sinh 4 ngày tuổi sinh từ mẹ bị sốt xuất huyết quanh ngày sinh",
+     "Sơ sinh sốt ≥ 38 °C, bú kém: nhóm nguy cơ cao, chưa loại trừ nhiễm khuẩn huyết, viêm màng não",
+     "Chấm xuất huyết da rải rác, bạch cầu 4,6 G/L, tiểu cầu 118 G/L; Hct 0,49 làm mốc theo dõi",
+     "Hải sản mẹ ăn chỉ là trùng hợp thời gian, không giải thích được sốt, chấm xuất huyết, giảm tiểu cầu",
+     "Mẹ lo ung thư máu: cần trả lời bằng giải thích và theo dõi tiểu cầu"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi bệnh (sốt, bú, tiểu, dấu nguy hiểm, bệnh của mẹ quanh ngày sinh, dịch tễ, thuốc) → khám (tổng trạng, thóp, da, bụng, quan sát bú) → công thức máu, NS1, nước tiểu, cấy máu → chẩn đoán → xử trí.",
+     "Vì sao nghĩ sốt xuất huyết: mẹ sốt cao, nhức hố mắt, nổi ban, tiểu cầu 82 G/L, NS1 dương tính ngay trước sinh. Trẻ sinh từ mẹ sốt xuất huyết có thể mắc do lây trước hoặc khi sinh (khoảng 6%), sốt thường xuất hiện ngày 1 đến 6 sau sinh (QĐ 2760/2023 mục IV.C.2.6 mục 4). Bé sốt từ ngày 4 sau sinh, da xung huyết, có chấm xuất huyết, bạch cầu 4,6 G/L, tiểu cầu 118 G/L, NS1 dương tính (mục II.1.1–1.2, III.1.1).",
+     "Vì sao chưa thể yên tâm: sốt từ 38 °C dưới 3 tháng là nhóm nguy cơ cao (NICE NG143 mục 1.2.12); sốt trên 38 °C và bú kém là dấu hiệu nguy hiểm ở sơ sinh (WHO 2013 mục 3.6). Nhiễm khuẩn huyết nằm trong chẩn đoán phân biệt (QĐ 2760/2023 mục III.2). Vì vậy dù đã có NS1 dương tính vẫn cấy máu và theo dõi.",
+     "Diagnostic timeout về hải sản: mẹ ăn ghẹ, tôm trưa, bé sốt tối nên mẹ nối với nhau. Nhưng sốt 38,6 °C ở bé 4 ngày tuổi, chấm xuất huyết ấn không mất, bạch cầu và tiểu cầu giảm, NS1 dương tính, mẹ sốt xuất huyết ngay trước sinh đã đủ giải thích. Dị ứng thức ăn qua sữa mẹ: không có trong tài liệu đã tải.",
+     "Vì sao chưa nghĩ ung thư máu: sốt cấp 2 ngày, NS1 dương tính, Hb 160 g/L không thiếu máu, gan lách không to. 'Các bệnh máu' chỉ là chẩn đoán phân biệt cần nhớ (QĐ 2760/2023 mục III.2); tiểu cầu hồi phục sau sốt (mục II.3.2) sẽ là câu trả lời cho mẹ. Nỗi sợ này chỉ lộ khi hỏi 'chị lo nhất điều gì' (Phụ lục 25 mục 2.1).",
+     "Vì sao nhập viện dù bé còn tỉnh và bú: nhũ nhi thuộc nhóm xem xét nhập viện (QĐ 2760/2023 mục IV.A); sốc thường xảy ra ngày bệnh 4–5 (khoảng 20–25%, Phụ lục 22 mục 1.1), nhũ nhi dễ phát hiện sốc trễ vì khó đo huyết áp (mục IV.C1.1.3). Không X-quang, siêu âm, procalcitonin, IgM sởi vì chưa có chỉ định (NICE NG143 mục 1.5.3)."
+    ],
+    "phan_tich_xu_tri": [
+     "Nhập viện khoa Nhi – Sơ sinh tại bệnh viện: đáp ứng nhóm nguy cơ cao của NICE NG143 (mục 1.2.12, 1.4.3), nhóm nhũ nhi của QĐ 2760/2023 (mục IV.A), hội chẩn khoa (Phụ lục 13 mục 1) và theo dõi Hct (mục IV.B1.3). Không cần chuyển lên tuyến trên khi bé tỉnh, chưa dấu hiệu cảnh báo và bệnh viện đã có hồi sức sơ sinh.",
+     "Kháng sinh, ghi cả hai cách: NICE NG143 (mục 1.5.3–1.5.7) cho mọi bé dưới 1 tháng sốt: cấy máu, chọc dò tủy, cephalosporin thế hệ ba cộng ampicillin; WHO 2013 (mục 3.8) ampicillin cộng gentamicin. Không kháng sinh uống (NICE NG143 mục 1.4.9). Liều do khoa nhi quyết định.",
+     "Hạ sốt, ghi cả ba cách: paracetamol đơn chất 10–15 mg/kg mỗi 4–6 giờ, tối đa 60 mg/kg/24 giờ khi ≥ 38,5 °C (QĐ 2760/2023 mục IV.A.1; WHO 2025 Bảng 4-2); không dùng thuốc hạ sốt ở trẻ nhỏ, cởi bớt quần áo (WHO 2013 mục 3.10.4); chỉ khi bé khó chịu (NICE NG143 mục 1.6.3–1.6.5). Không NSAID, aspirin, analgin (QĐ 2760/2023 mục IV.A.1; WHO 2025 mục 4.2.3).",
+     "Chưa truyền dịch: bé còn bú, chưa lừ đừ, không nôn nhiều, không đau bụng, không mất nước, Hct chưa tăng (QĐ 2760/2023 mục IV.B1.4a); sơ sinh dễ quá tải dịch, không quá 100 ml/kg/ngày tĩnh mạch trừ khi mất nước (WHO 2013 mục 3.10.2).",
+     "Trấn an mẹ: hỏi nỗi lo, nói rõ sẽ làm gì và vì sao, khen việc mẹ mang đủ giấy tờ và đo nhiệt độ đúng (Phụ lục 25 mục 2.1); tiếp tục bú mẹ (QĐ 2760/2023 mục IV.C.2.6 mục 4)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (gói hoặc siro cho trẻ), chỉ khi cần theo y lệnh khoa",
+      "ham_luong": "Theo dạng sẵn có tại khoa",
+      "lieu": "10–15 mg/kg/lần (3,25 kg: 33–49 mg); tối đa 60 mg/kg/24 giờ (≈ 195 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt ≥ 38,5 °C hoặc bé khó chịu, cách nhau 4–6 giờ",
+      "so_ngay": "Những ngày còn sốt, theo y lệnh khoa",
+      "ghi_chu": "QĐ 2760/2023 mục IV.A.1; WHO 2025 Bảng 4-2. Liều riêng cho sơ sinh: không có trong tài liệu đã tải. WHO 2013 mục 3.10.4 khuyên không dùng paracetamol hạ sốt ở trẻ nhỏ (xem sổ mâu thuẫn)."
+     },
+     {
+      "thuoc": "Kháng sinh tiêm kinh nghiệm cho sơ sinh sốt (theo y lệnh khoa Nhi – Sơ sinh)",
+      "ham_luong": "Theo phác đồ khoa",
+      "lieu": "Không ghi trong ca: NICE (cephalosporin thế hệ ba cộng ampicillin) và WHO 2013 (ampicillin cộng gentamicin) khác nhau về thuốc và liều",
+      "duong": "Tiêm",
+      "thoi_diem": "Sau khi lấy máu cấy, chọc dò tủy khi có thể",
+      "so_ngay": "Theo kết quả cấy, khoa quyết định",
+      "ghi_chu": "NICE NG143 mục 1.5.3–1.5.7; WHO 2013 mục 3.8. Liều chi tiết: không trích trong ca này."
+     }
+    ],
+    "dan_do": [
+     "Bé nghi sốt xuất huyết Dengue; mẹ cũng bị bệnh này ngay trước ngày sinh nên bé có thể mắc từ lúc sinh. Bé còn rất nhỏ nên phải nằm viện theo dõi; thời điểm nguy hiểm thường vào ngày bệnh 3–7 (QĐ 2760/2023 mục II.2, IV.C.2.6 mục 4).",
+     "Chấm đỏ và sốt của bé do sốt xuất huyết, không do hải sản chị ăn (NS1 dương tính, tiểu cầu giảm). Việc ăn hải sản khi cho con bú: không có trong tài liệu đã tải, chị hỏi thêm bác sĩ dinh dưỡng.",
+     "Tiếp tục cho bé bú mẹ (QĐ 2760/2023 mục IV.C.2.6 mục 4); mang giấy ra viện của chị và của bé cho bác sĩ khoa xem.",
+     "Không tự cho thuốc hạ sốt khác, không ibuprofen, aspirin, analgin (QĐ 2760/2023 mục IV.A.1); không quấn nhiều quần áo khi sốt (Phụ lục 25 mục 3.2; NICE NG143 mục 1.6.3).",
+     "Báo ngay điều dưỡng khi bé hết sốt mà li bì, bứt rứt, tay chân lạnh, bú bỏ, nôn nhiều, tã khô trên 6 giờ, chảy máu mũi, miệng hoặc phân đen (QĐ 2760/2023 mục IV.A.3b; Phụ lục 25 mục 3.2).",
+     "Chị lo bệnh máu: tiểu cầu thấp trong sốt xuất huyết sẽ được xét nghiệm lại hằng ngày và thường hồi phục dần sau giai đoạn hết sốt (QĐ 2760/2023 mục II.3.2, IV.A.3a). Phòng muỗi cho cả nhà: ngủ màn cả ban ngày, đậy lu nước, đổ nước đọng quanh nhà (Phụ lục 25 mục 3.3–3.4)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau ra viện 3 ngày (bé 15 ngày tuổi, ngày bệnh 13)",
+   "tiep_don": "Bé trai 15 ngày tuổi, mẹ bế đến tái khám theo hẹn, sau ra viện 3 ngày, mang giấy ra viện. Cân 3,52 kg. Sinh hiệu: nhiệt nách 36,9 °C, mạch 142 l/p, nhịp thở 44 l/p, SpO₂ 99%. Bé tỉnh, hồng hào; mẹ có vẻ mất ngủ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện lại để 'làm cho chắc' vì mẹ sợ bệnh máu là không có chỉ định: bé 15 ngày tuổi, hết sốt, bú tốt, mạch 142 l/p nằm trong khoảng 110–160 l/p của trẻ dưới 1 tuổi (QĐ 2760/2023 Phụ lục 22 mục 1.4), đã đủ tiêu chuẩn ra viện (mục IV.D.3), tiểu cầu hồi phục muộn hơn bạch cầu là diễn tiến bình thường (mục II.3.2). Bé nằm lại chỉ thêm những lần lấy máu, mẹ càng tin con bệnh nặng, trong khi nỗi sợ thật của mẹ chưa được hỏi đến.",
+    "chuyen_tuyen": "Chuyển đi huyết học để chọc tủy xương là quá tay: công thức máu đã bình thường (tiểu cầu 286 G/L, Hb 144 g/L), phết máu không thấy tế bào non, gan lách không to, và diễn tiến sốt – tụt tiểu cầu – hồi phục khớp với sốt xuất huyết có NS1 dương tính (QĐ 2760/2023 mục II.3.2). Tiêu chuẩn chỉ định chọc tủy xương ở sơ sinh: không có trong tài liệu đã tải; đưa trẻ 15 ngày tuổi đi thủ thuật xâm lấn chỉ làm nỗi sợ của mẹ nặng thêm."
+   },
+   "loi_mo": "Bác sĩ ơi, bé về nhà mấy hôm nay ăn ngủ được rồi, chỉ hôm qua thấy chân bé nổi ban nhạt. Bác sĩ khám lại xem bé đã khỏi hẳn chưa giúp em.",
+   "sinh_hieu": {
+    "mach": 142,
+    "ha": "Không đo",
+    "nhiet": "36,9 (nách)",
+    "nhip_tho": 44,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "giay_ra_vien",
+     "noi_dung": "Giấy ra viện: sốt xuất huyết Dengue (NS1 dương tính ngày bệnh 2) ở trẻ sơ sinh, lây từ mẹ quanh sinh; nằm 8 ngày. Cấy máu, nước tiểu, dịch não tủy không mọc; kháng sinh tiêm 48 giờ rồi ngưng. Hết sốt từ ngày bệnh 4. Ngày bệnh 5 bé li bì, tiểu ít, tay chân mát, Hct tăng từ 0,49 lên 0,60, tiểu cầu thấp nhất 24 G/L, huyết áp kẹt: sốc sốt xuất huyết; tràn dịch màng phổi phải ít. Được truyền Ringer lactate, thở oxy 1 ngày, nằm hồi sức 2 ngày, không phải truyền máu hay tiểu cầu. Ra viện ngày bệnh 10: hết sốt trên 2 ngày, tỉnh, bú tốt, mạch huyết áp bình thường, không xuất huyết, AST và ALT dưới 400 U/L, tiểu cầu 148 G/L, Hct 0,44.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến nội trú và tiêu chuẩn ra viện (QĐ 2760/2023 mục IV.D.3)"
+    },
+    {
+     "id": "tai_nha",
+     "noi_dung": "Từ khi về nhà bé không sốt (mẹ đo nách 3 lần/ngày, cao nhất 37,2 °C). Bú 8 cữ/ngày, mỗi cữ 10–15 phút rồi tự nhả vú no; thay 7 tã ướt/ngày, phân vàng. Không nôn, không chảy máu rốn, mũi, không phân đen. Hôm qua có ban hồng nhạt ở mu hai bàn chân, bé hơi quấy, mờ dần sau nửa ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến sau ra viện, ban hồi phục (QĐ 2760/2023 mục II.3.1)"
+    },
+    {
+     "id": "me_khoe",
+     "noi_dung": "Mẹ đã khỏe, khám lại ở bệnh viện sản, tiểu cầu bình thường. Cả nhà ngủ màn cả ban ngày, đã đổ nước chậu cây, đậy lu nước.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Sức khỏe mẹ, phòng muỗi"
+    },
+    {
+     "id": "hai_san2",
+     "noi_dung": "Mẹ vẫn kiêng hải sản từ hôm bé sốt vì sợ bé dị ứng; hỏi bây giờ ăn lại được chưa.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Nhiễu còn lại: ngộ nhận hải sản"
+    },
+    {
+     "id": "ly_do_that2",
+     "noi_dung": "Ở viện nghe bác sĩ nói 'tiểu cầu xuống 24', bà nội và dì họ nhắc lại chuyện con dì họ mất vì ung thư máu. Mẹ không ngủ được, chỉ muốn hỏi 'con có bị ung thư máu không, có phải chọc tủy làm lại không' nhưng ngại hỏi vì sợ nghe câu trả lời.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể. Chỉ nói khi bác sĩ hỏi 'chị lo nhất điều gì' hoặc khi giải thích về tiểu cầu thấp.",
+     "k": 0,
+     "y": "Lý do thật đến khám: sợ mắc ung thư (QĐ 2760/2023 Phụ lục 25 mục 2.1)"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 3,52 kg. Nhiệt nách 36,9 °C. Tỉnh, hồng hào, khóc to, môi hồng, niêm mạc ẩm, tay chân ấm, mao mạch hồi sắc dưới 2 giây. Không phù mi, không vàng da.",
+     "k": 1,
+     "hien": "Cân 3,52 kg. Tỉnh, hồng hào, tay chân ấm."
+    },
+    "dau_mat_co": {
+     "a": "Thóp phẳng, mềm. Cổ mềm. Không hạch. Không phù mi.",
+     "k": 0,
+     "hien": "Thóp phẳng, mềm. Cổ mềm."
+    },
+    "tim": {
+     "a": "Tim đều 142 l/p, T1 T2 rõ, không âm thổi. Mạch bẹn rõ hai bên.",
+     "k": 0,
+     "hien": "Tim đều, tần số 142 l/p."
+    },
+    "phoi": {
+     "a": "Nhịp thở 44 l/p. Rì rào phế nang rõ đều hai bên, không giảm rì rào ở đáy phổi, không ran. Không rút lõm.",
+     "k": 1,
+     "hien": "Nhịp thở 44 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không báng. Gan bờ dưới sườn 1 cm, không đau, không sờ thấy lách. Rốn khô.",
+     "k": 1,
+     "hien": "Bụng mềm, không chướng. Rốn khô."
+    },
+    "da": {
+     "a": "Da hồng, ấm. Không còn chấm xuất huyết, không bầm. Ban hồng nhạt mờ ở mu hai bàn chân, ấn mất, không bọng nước. Không vàng da.",
+     "k": 1,
+     "hien": "Da hồng, ấm. Ban hồng nhạt ở mu hai bàn chân."
+    },
+    "than_kinh": {
+     "a": "Phản xạ bú, nắm, Moro tốt, trương lực cơ bình thường, không co giật.",
+     "k": 0,
+     "hien": "Phản xạ bú, nắm tốt, trương lực bình thường."
+    },
+    "quan_sat_bu_me": {
+     "a": "Mẹ cho bú: ngậm bắt vú tốt, mút – nuốt nhịp nhàng khoảng 12 phút rồi tự nhả vú, có tiếng nuốt, không sặc.",
+     "k": 1,
+     "hien": "Mẹ cho bú: ngậm bắt vú tốt, mút – nuốt nhịp nhàng khoảng 12 phút rồi tự nhả vú."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "BC 9,4 G/L (neu 46%, lym 42%) · Hb 144 g/L · Hct 0,43 · TC 286 G/L",
+     "bang": {
+      "wbc": 9.4,
+      "neu_pct": 46,
+      "neu": 4.32,
+      "lym_pct": 42,
+      "lym": 3.95,
+      "mono_pct": 9,
+      "mono": 0.85,
+      "eos_pct": 2.5,
+      "eos": 0.24,
+      "baso_pct": 0.5,
+      "baso": 0.05,
+      "rbc": 4.5,
+      "hgb": 144,
+      "hct": 0.43,
+      "mcv": 95.6,
+      "mch": 32.0,
+      "mchc": 335,
+      "rdw": 14.0,
+      "plt": 286
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn; khoảng sơ sinh: không có trong tài liệu đã tải. So với lượt 1: tiểu cầu 118 lên 286 G/L, bạch cầu 4,6 lên 9,4 G/L.",
+     "n": "Có ích, không bắt buộc: QĐ 2760/2023 không quy định xét nghiệm sau xuất viện; bé đã đạt tiêu chuẩn ra viện (mục IV.D.3). Tiểu cầu hồi phục muộn hơn bạch cầu (mục II.3.2); kết quả giúp trả lời nỗi sợ của mẹ."
+    },
+    "phet_mau": {
+     "v": "a",
+     "r": "Hồng cầu hình thái bình thường; không thấy tế bào non; tiểu cầu nhiều, rải đều.",
+     "n": "Chấp nhận, không bắt buộc: công thức máu đã bình thường nên đủ để loại trừ; phết máu dùng để trấn an mẹ. Tiêu chuẩn phát hiện bệnh máu ác tính ở sơ sinh: không có trong tài liệu đã tải."
+    },
+    "ns1": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không cần: NS1 đã dương tính lúc nhập viện; NS1 chỉ có ý nghĩa từ ngày 1 đến ngày 7 của bệnh (QĐ 2760/2023 mục III.1.1), nay ngày bệnh 13."
+    },
+    "sa_phoi": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không cần: không khó thở, SpO₂ 99%, phổi không giảm rì rào ở đáy. Tài liệu đã tải không nêu siêu âm kiểm tra sau ra viện."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt xuất huyết Dengue ở trẻ sơ sinh (lây từ mẹ quanh sinh), ngày bệnh 13, đã qua giai đoạn nguy hiểm (có sốc ngày bệnh 5, đã điều trị khỏi), hồi phục hoàn toàn; ban hồi phục nhẹ",
+     "ok": 1,
+     "n": "Hết sốt trên 2 ngày, tỉnh, bú tốt, mạch huyết áp bình thường, không khó thở, không xuất huyết, AST ALT dưới 400, Hct bình thường, tiểu cầu hồi phục (QĐ 2760/2023 mục IV.D.3); ban hồi phục là biểu hiện giai đoạn hồi phục (mục II.3.1)."
+    },
+    {
+     "t": "Bệnh máu ác tính (ung thư máu)",
+     "n": "Tiểu cầu rơi xuống 24 G/L rồi tự hồi phục lên 286 G/L sau sốt (mục II.3.2), Hb 144 g/L không thiếu máu, phết máu không thấy tế bào non, gan lách không to, NS1 dương tính. 'Các bệnh máu' chỉ là chẩn đoán phân biệt ở giai đoạn sốt (mục III.2). Tiêu chuẩn chẩn đoán bệnh máu ác tính ở sơ sinh: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết, viêm màng não sơ sinh",
+     "n": "Cấy máu, dịch não tủy âm, kháng sinh đã ngưng; bé không sốt, bú tốt, tỉnh táo, bạch cầu 9,4 G/L (WHO 2013 mục 3.8; QĐ 2760/2023 mục III.2)."
+    },
+    {
+     "t": "Sốt phát ban virus; sởi (ban ở bàn chân)",
+     "n": "Ban xuất hiện ngày bệnh 12, sau khi hết sốt 8 ngày và đã có NS1 dương tính: phù hợp ban hồi phục của sốt xuất huyết (mục II.3.1). Không ho, sổ mũi, đỏ kết mạc, không hạt Koplik (QĐ 1019/2025 mục 2.4.2)."
+    },
+    {
+     "t": "Dị ứng hải sản qua sữa mẹ (ban ở chân)",
+     "n": "Ban chỉ ở mu bàn chân, mờ sau nửa ngày, không ngứa dữ, không nôn, tiêu chảy; mẹ đã kiêng hải sản mà ban vẫn xuất hiện. Tài liệu đã tải không có bài dị ứng thức ăn qua sữa mẹ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về, tiếp tục bú mẹ hoàn toàn; hẹn tái khám theo lịch (1–2 tuần, lựa chọn của người soạn)",
+     "v": "c",
+     "n": "Bé đạt mọi tiêu chuẩn ra viện (QĐ 2760/2023 mục IV.D.3); tiếp tục bú mẹ (mục IV.C.2.6 mục 4). Mốc tái khám sau ra viện: không có trong tài liệu đã tải; QĐ chỉ nêu khám lại ngay khi có dấu hiệu nặng (mục IV.A.3b)."
+    },
+    {
+     "t": "Xác nhận khỏi theo tiêu chuẩn: hết sốt ít nhất 2 ngày, tỉnh, ăn bú được, mạch huyết áp bình thường theo tuổi (dưới 1 tuổi: 110–160 l/p), không khó thở, không xuất huyết, AST ALT dưới 400 U/L, Hct bình thường, tiểu cầu hồi phục trên 50 G/L",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.D.3; Phụ lục 22 mục 1.4 (mạch, huyết áp tâm thu bình thường dưới 1 tuổi)."
+    },
+    {
+     "t": "Hỏi mẹ lo nhất điều gì rồi giải thích: sốt, chấm đỏ, tiểu cầu thấp do sốt xuất huyết, không phải ung thư; tiểu cầu hồi phục muộn hơn bạch cầu, ban nhạt ở chân là ban hồi phục",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục II.3.1–3.2; Phụ lục 25 mục 1.1 (giải thích, động viên, tạo niềm tin), 2.1 (hỏi, khen, khuyên, kiểm tra). Ảnh hưởng hải sản mẹ ăn lên sữa mẹ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn quay lại ngay: bé khó chịu hơn, bú bỏ, nôn nhiều, sốt trở lại, tay chân lạnh, li bì, chảy máu mũi, miệng hoặc phân đen, không tiểu trên 6 giờ",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.A.3b (áp dụng suy rộng cho sơ sinh sau ra viện); sốt từ 38 °C dưới 3 tháng là nhóm nguy cơ cao (NICE NG143 mục 1.2.12)."
+    },
+    {
+     "t": "Phòng muỗi cho cả nhà: ngủ màn cả ban ngày, đậy lu nước, đổ nước đọng quanh nhà",
+     "v": "c",
+     "n": "QĐ 2760/2023 Phụ lục 25 mục 3.3–3.4."
+    },
+    {
+     "t": "Nhập viện lại để theo dõi, hoặc chuyển bệnh viện huyết học chọc tủy xương",
+     "v": "w",
+     "n": "Không có chỉ định: bé đạt tiêu chuẩn ra viện (QĐ 2760/2023 mục IV.D.3), công thức máu bình thường, phết máu không tế bào non. Tiêu chuẩn chọc tủy xương ở sơ sinh: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê kháng sinh, thuốc 'bổ máu' hoặc truyền dịch 'cho chắc'",
+     "v": "w",
+     "n": "Không có chỉ định: bé hết sốt, bú tốt; điều trị sốt xuất huyết chủ yếu là điều trị triệu chứng (QĐ 2760/2023 mục IV.A); cấy máu, dịch não tủy đã âm; sơ sinh dễ quá tải dịch (WHO 2013 mục 3.10.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt xuất huyết Dengue ở trẻ sơ sinh (lây từ mẹ quanh sinh), ngày bệnh 13, đã qua giai đoạn nguy hiểm, hồi phục hoàn toàn",
+     "Ban hồi phục nhẹ ở mu bàn chân",
+     "Đạt tiêu chuẩn ra viện; công thức máu về bình thường, tiểu cầu 286 G/L",
+     "Không có bằng chứng bệnh máu ác tính; nỗi sợ ung thư của mẹ cần được trả lời",
+     "Bú mẹ tốt, tăng cân"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi bệnh (diễn tiến sau ra viện, bú, tiểu, ban, thuốc, giấy ra viện) → khám (tổng trạng, phổi, bụng, da) → công thức máu → chẩn đoán → xử trí. Hỏi 'chị lo nhất điều gì' để tìm lý do thật (Phụ lục 25 mục 2.1).",
+     "Vì sao nói đã khỏi: hết sốt từ ngày bệnh 4, tỉnh, bú tốt, tay chân ấm, mạch 142 l/p trong khoảng 110–160 (Phụ lục 22 mục 1.4), không khó thở, không xuất huyết, gan 1 cm, AST ALT dưới 400 U/L, Hct và tiểu cầu hồi phục (QĐ 2760/2023 mục IV.D.3). Tiểu cầu hồi phục muộn hơn bạch cầu (mục II.3.2).",
+     "Ban nhạt ở mu bàn chân ngày bệnh 12: ban hồi phục hoặc ngứa ngoài da là biểu hiện của giai đoạn hồi phục (QĐ 2760/2023 mục II.3.1). Không ho, sổ mũi, đỏ kết mạc, hạt Koplik nên không nghĩ sởi (QĐ 1019/2025 mục 2.4.2).",
+     "Vì sao không phải ung thư máu: tiểu cầu rơi xuống 24 G/L rồi tự hồi phục lên 286 G/L sau sốt, Hb 144 g/L, phết máu không tế bào non, gan lách không to. 'Các bệnh máu' chỉ là chẩn đoán phân biệt (QĐ 2760/2023 mục III.2); tiêu chuẩn chẩn đoán bệnh máu ác tính ở sơ sinh: không có trong tài liệu đã tải. Nỗi sợ này mẹ chỉ nói khi được hỏi.",
+     "Chống thiên kiến kết cục (outcome bias): bé bị sốc ngày bệnh 5 dù đã nhập viện đúng lúc. Diễn tiến xấu không làm quyết định nhập viện ở lượt 1 thành sai: nhũ nhi nên nhập viện (QĐ 2760/2023 mục IV.A), sốc thường vào ngày bệnh 4–5 (Phụ lục 22 mục 1.1), nhũ nhi khó đo huyết áp nên phát hiện sốc trễ (mục IV.C1.1.3). Nếu bé không sốc, nhập viện vẫn đúng."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, hẹn tái khám: bé đạt mọi tiêu chuẩn ra viện (QĐ 2760/2023 mục IV.D.3) và không có dấu hiệu cảnh báo. Mốc tái khám sau ra viện: không có trong tài liệu đã tải (người soạn chọn 1–2 tuần); QĐ chỉ nêu khám lại ngay khi có dấu hiệu nặng (mục IV.A.3b).",
+     "Công thức máu kiểm tra không bắt buộc (QĐ không quy định xét nghiệm sau xuất viện) nhưng có ích để trả lời mẹ; phết máu chỉ để trấn an. Không NS1 (chỉ có giá trị 7 ngày đầu, mục III.1.1), CRP, siêu âm phổi vì bé hết sốt, không khó thở.",
+     "Không cần thuốc: hết sốt, điều trị sốt xuất huyết chủ yếu là điều trị triệu chứng (QĐ 2760/2023 mục IV.A). Không kháng sinh, thuốc bổ, truyền dịch (sơ sinh dễ quá tải dịch, WHO 2013 mục 3.10.2).",
+     "Trấn an mẹ theo HKKK: hỏi, khen việc theo dõi nhiệt độ và bú đúng, khuyên, kiểm tra mẹ đã hiểu (Phụ lục 25 mục 2.1); tiếp tục bú mẹ (mục IV.C.2.6 mục 4); phòng muỗi (Phụ lục 25 mục 3.4).",
+     "Không nhập viện lại, không chuyển huyết học: công thức máu và phết máu bình thường, bé đạt tiêu chuẩn ra viện; tiêu chuẩn chọc tủy xương ở sơ sinh không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc",
+      "ham_luong": "—",
+      "lieu": "—",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "Bé hết sốt, không có chỉ định thuốc (QĐ 2760/2023 mục IV.A: điều trị chủ yếu là triệu chứng). Tiếp tục bú mẹ hoàn toàn."
+     }
+    ],
+    "dan_do": [
+     "Bé đã qua giai đoạn nguy hiểm: hết sốt, bú tốt, tiểu cầu hồi phục. Ban nhạt ở chân là ban hồi phục, sẽ tự hết (QĐ 2760/2023 mục II.3.1).",
+     "Chấm đỏ, sốt và tiểu cầu thấp là do sốt xuất huyết, không phải ung thư máu; công thức máu hôm nay đã bình thường.",
+     "Tiếp tục cho bé bú mẹ, cân bé theo hẹn. Việc kiêng hải sản của mẹ: không có trong tài liệu đã tải.",
+     "Đưa bé đến ngay khi: khó chịu hơn, bú bỏ, nôn nhiều, sốt trở lại từ 38 °C, tay chân lạnh, li bì, chảy máu mũi, miệng hoặc phân đen, không tiểu trên 6 giờ (QĐ 2760/2023 mục IV.A.3b; NICE NG143 mục 1.2.12).",
+     "Phòng muỗi: ngủ màn cả ban ngày, đậy lu nước, đổ nước đọng quanh nhà (QĐ 2760/2023 Phụ lục 25 mục 3.3–3.4).",
+     "Tái khám theo hẹn. Lịch tiêm chủng sau đợt bệnh: không có trong tài liệu đã tải, hỏi thêm cơ sở tiêm chủng."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Lượt 1: bé Huy nhập khoa Nhi – Sơ sinh ngay ngày bệnh 2; cấy máu, nước tiểu, dịch não tủy không mọc, kháng sinh tiêm 48 giờ rồi ngưng. Ngày bệnh 4 hết sốt, ngày bệnh 5 li bì, tiểu ít, Hct 0,49 lên 0,60, tiểu cầu 24 G/L, huyết áp kẹt: sốc sốt xuất huyết, được truyền Ringer lactate, thở oxy, nằm hồi sức 2 ngày, không truyền máu; ra viện ngày bệnh 10 sau 8 ngày. Lượt 2 (15 ngày tuổi): khỏi hoàn toàn, tiểu cầu 286 G/L, ban hồi phục nhẹ; mẹ được trả lời nỗi sợ ung thư. Xử trí lượt 1 đúng nhưng diễn tiến vẫn xấu: kết cục xấu không làm quyết định nhập viện thành sai, và nếu bé không sốc thì quyết định vẫn đúng. Số liệu theo ngày là thiết kế của ca.",
+ "nhieu": [
+  "Bệnh nhân hợp tác tốt: mẹ kể rõ, mang giấy tờ, đồng ý xét nghiệm. Nhưng mẹ không tự nối bệnh của mình quanh ngày sinh với bệnh của con; bác sĩ phải hỏi 'sức khỏe của chị lúc sinh thế nào'.",
+  "Sau ăn hải sản: mẹ ăn ghẹ, tôm trưa, bé sốt tối, mẹ ngộ nhận dị ứng qua sữa mẹ (diagnostic timeout: sốt 38,6 °C ở bé 4 ngày tuổi cùng chấm xuất huyết và giảm tiểu cầu không hợp với dị ứng).",
+  "Lý do thật đến khám là sợ ung thư máu (con dì họ mất vì bạch cầu cấp), chỉ nói khi được hỏi 'chị lo nhất điều gì' (QĐ 2760/2023 Phụ lục 25 mục 2.1).",
+  "Nguồn lực đầy đủ: không có ràng buộc; vẫn phải biện luận vì sao không X-quang, siêu âm, procalcitonin, IgM sởi, chọc tủy xương."
+ ],
+ "bai_hoc_bien": [
+  "Sơ sinh sốt từ 38 °C là nhóm nguy cơ cao dù bé còn tỉnh và mẹ có lời giải thích 'dị ứng hải sản': đo nhiệt độ, tìm dấu hiệu nguy hiểm (bú kém), nhập viện (NICE NG143 mục 1.2.12; WHO 2013 mục 3.6).",
+  "Hỏi bệnh của mẹ quanh ngày sinh: trẻ sinh từ mẹ sốt xuất huyết có thể mắc ngay, sốt ngày 1–6 sau sinh, cần công thức máu và huyết thanh (QĐ 2760/2023 mục IV.C.2.6 mục 4).",
+  "Diagnostic timeout: trước khi nhận lời giải thích của người nhà (hải sản), hỏi lại có hợp thời gian, tuổi, triệu chứng, xét nghiệm không.",
+  "Quyết định đúng vẫn có thể có diễn tiến xấu và ngược lại: không đánh giá quyết định theo kết cục (chống outcome bias).",
+  "Hỏi 'chị lo nhất điều gì' để tìm lý do thật; trả lời nỗi sợ ung thư bằng số liệu (tiểu cầu hồi phục), không chỉ nói 'không sao' (Phụ lục 25 mục 2.1)."
+ ],
+ "diem_nho": [
+  "Sốt xuất huyết: 3 giai đoạn (sốt, nguy hiểm ngày 3–7, hồi phục ngày 7–10); Hct tăng trên 20% so với ban đầu và tiểu cầu dưới 100 G/L báo hiệu thoát huyết tương (QĐ 2760/2023 mục II).",
+  "Dấu hiệu cảnh báo: vật vã/lừ đừ, đau bụng nhiều, nôn nhiều (≥ 3 lần/giờ hoặc ≥ 4 lần/6 giờ), xuất huyết niêm mạc, gan to > 2 cm, tiểu ít, Hct tăng kèm tiểu cầu giảm nhanh, AST/ALT ≥ 400 U/L, tràn dịch (QĐ 2760/2023 Phụ lục 2, 3).",
+  "Trẻ sinh từ mẹ sốt xuất huyết có thể mắc (khoảng 6%), sốt ngày 1–6 sau sinh, đa số thể nhẹ; tiếp tục bú mẹ; chuyển khoa sơ sinh khi có dấu hiệu nặng (QĐ 2760/2023 mục IV.C.2.6 mục 4).",
+  "Hạ sốt trong sốt xuất huyết: chỉ paracetamol đơn chất 10–15 mg/kg mỗi 4–6 giờ, tối đa 60 mg/kg/24 giờ; không aspirin, analgin, ibuprofen (QĐ 2760/2023 mục IV.A.1; WHO 2025 mục 4.2.1, 4.2.3). Với sơ sinh còn WHO 2013 mục 3.10.4 (xem sổ mâu thuẫn).",
+  "Mạch, huyết áp tâm thu bình thường dưới 1 tuổi: 110–160 l/p, 70–90 mmHg (QĐ 2760/2023 Phụ lục 22 mục 1.4); nhũ nhi: Hct bình thường có thể 30–35%, sốc phát hiện trễ (mục IV.C1.1.3).",
+  "Tiêu chuẩn ra viện: hết sốt ≥ 2 ngày, tỉnh, ăn uống được, mạch huyết áp bình thường, không khó thở, không xuất huyết, AST ALT < 400 U/L, Hct bình thường, tiểu cầu hồi phục > 50 G/L (QĐ 2760/2023 mục IV.D.3)."
+ ],
+ "nguon": [
+  "QĐ 2760/2023 – Bộ Y tế, QĐ 2760/QĐ-BYT ngày 04/07/2023, Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue – TL-0029 – ĐÃ ĐỌC: mục II (1.1–1.2, 2.1–2.2, 3.1–3.2), III (1.1, 2), IV.A (1–3), IV.B1 (1.2–1.5), IV.C1.1.3, IV.C.2.6 mục 4, IV.D.3, Phụ lục 2, 3, 13, 22 (mục 1.1, 1.2, 1.4, 2.1–2.2), Phụ lục 25 (mục 1, 2.1, 3.1–3.4)",
+  "WHO 2025 – WHO guidelines for clinical management of arboviral diseases – TL-0042 – ĐÃ ĐỌC: mục 2.7, 4.2.1 và Bảng 4-2, 4.2.3",
+  "NICE NG143 – Fever in under 5s (2021, bản 2025) – TL-0262 – ĐÃ ĐỌC: mục 1.1.2, 1.2.12, 1.4.3, 1.4.8, 1.4.9, 1.5.2–1.5.7, 1.6.3–1.6.5, Bảng 2",
+  "AAP 2021 – Evaluation and management of well-appearing febrile infants 8 to 60 days old (Pediatrics 148(2):e2021052228) – TL-0261 – ĐÃ ĐỌC: phạm vi (8–60 ngày; không áp dụng cho bé 4 ngày tuổi)",
+  "WHO 2013 – Pocket book of hospital care for children, ấn bản 2 – TL-0250 – ĐÃ ĐỌC: mục 3.6 (dấu hiệu nguy hiểm sơ sinh), 3.8 (nhiễm khuẩn nặng sơ sinh), 3.10.2 (dịch), 3.10.4 (sốt cao ở trẻ nhỏ)",
+  "QĐ 1019/2025 – Bộ Y tế, Hướng dẫn chẩn đoán và điều trị bệnh sởi – TL-0238 – ĐÃ ĐỌC: mục 2.4.2",
+  "Không có trong tài liệu đã tải: khoảng tham chiếu công thức máu, AST/ALT, CRP, procalcitonin ở sơ sinh; liều paracetamol riêng cho sơ sinh; liều kháng sinh sơ sinh (chỉ nêu trong sổ mâu thuẫn); ngưỡng tiểu cầu cho chọc dò tủy; tiêu chuẩn chẩn đoán bệnh máu ác tính và chỉ định chọc tủy xương ở sơ sinh; dị ứng thức ăn qua sữa mẹ, việc ăn hải sản khi cho con bú; mốc tái khám và xét nghiệm kiểm tra sau ra viện; lịch tiêm chủng sau đợt bệnh."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-11-29: viết mới theo đặc tả sổ cái NH-0725 (sơ sinh nam, 2 lượt, điển hình, đỡ hoàn toàn khi tái khám, hợp tác tốt, nguồn lực đầy đủ, sau ăn hải sản, sợ ung thư, xử trí đúng nhưng diễn tiến xấu).",
+  "Thiết kế: mẹ sốt xuất huyết ngay trước sinh, bé sốt ngày 4 sau sinh (lây dọc, QĐ 2760/2023 mục IV.C.2.6 mục 4); bệnh viện có khoa Nhi – Sơ sinh và hồi sức sơ sinh nên lượt 1 nhập viện tại chỗ (khoa_cls = null). Lượt 2 là tái khám sau ra viện, diễn tiến nội trú (sốc ngày bệnh 5, Hct 0,49 lên 0,60 = +22%, tiểu cầu 24 G/L) là thiết kế của ca, trình bày qua giấy ra viện.",
+  "Mâu thuẫn dùng mục có sẵn trong sổ: đo nhiệt độ dưới 4 tuần (NH-0217 mục 1), kháng sinh kinh nghiệm sơ sinh sốt (NH-1378 mục 1), liều đầu kháng sinh trước cấy (NH-1378 mục 2, không áp dụng vì đủ nguồn lực, như NH-0846), hạ sốt sơ sinh khi nghi/xác nhận dengue (NH-0753 mục 1), ibuprofen khi chưa loại trừ dengue (HH-0737 mục 2). AAP 2021 không áp dụng cho bé dưới 8 ngày tuổi nên NH-0217 mục 2 không dùng.",
+  "Hct 0,49 làm mốc ở lượt 1 (nhũ nhi: QĐ 2760/2023 mục IV.C1.1.3). Phần tim không kèm âm thanh vì mạch 142–154 l/p không khớp tệp AT-TIM-NHANH-01 (khoảng 115 l/p). Không dùng ảnh da: SCIN chỉ có ảnh người lớn, không hợp bé 4 ngày tuổi; chấm xuất huyết mô tả bằng chữ.",
+  "Lựa chọn của người soạn (không có nguồn): mọi số liệu xét nghiệm và sinh hiệu, mốc tái khám 1–2 tuần, tên nhân vật, nơi điều trị, diễn tiến nội trú."
+ ]
+}
