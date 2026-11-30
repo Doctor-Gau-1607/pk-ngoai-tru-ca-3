@@ -1,0 +1,650 @@
+{
+ "ma_ca": "NH-1002",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_viem_da_co_dia",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Viêm da cơ địa / chàm (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Ghẻ",
+   "Viêm da tiếp xúc"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Mở lại chẩn đoán",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Sau quan hệ tình dục (của bố mẹ): bố ngứa kẽ ngón tay và bìu sau lần gần gũi vợ chồng, mẹ lo bệnh lây sang con; ban của bé khởi phát một ngày sau khi bà nội đổi sang tắm nước lá và xà phòng bánh",
+  "thuoc_dang_dung": "Paracetamol liều cao kéo dài (bà nội cho 1/3 gói 150 mg, 5 lần/ngày, 4 ngày, khoảng 70 mg/kg/ngày; đã ngưng khoảng 66 giờ trước lượt 1)",
+  "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân (chị gái 3 tuổi và bà nội); chuyện bố ngứa và lần gần gũi vợ chồng làm chị lo ghẻ hoặc bệnh lây qua đường tình dục",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Lê Minh Khôi",
+  "tuoi": 0.05,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 3.6,
+  "chieu_cao": 52,
+  "xung_ho": "Bé trai 17 ngày tuổi, chỉ khóc, ngủ, bú. Mẹ (chị Hạnh, 29 tuổi) bế bé và kể bệnh: bác sĩ gọi mẹ là 'chị', chị xưng 'em', gọi bé là 'cháu' hoặc 'bé Khôi'. Bà nội (62 tuổi) đi cùng ở lượt 1, ngồi cạnh và hay xen vào; chị gọi bà là 'bà' hoặc 'mẹ chồng em'.",
+  "tinh_cach": "Chị Hạnh 29 tuổi, con thứ hai, kế toán đang nghỉ thai sản, nói nhanh, lo xa, hay tra mạng, sợ bệnh lây sang chị Su (3 tuổi) và bà nên cho bé nằm riêng, ngủ ít. Không dám cãi mẹ chồng. Bà nội tin kinh nghiệm dân gian (nước lá, paracetamol cho 'ngủ ngoan'). Bé tỉnh, quấy, cọ má vào vai mẹ.",
+  "kieu_nhieu": "Thân nhân trả lời thay: bé không tự nói, mẹ trả lời mọi câu hỏi và hay tóm gọn ('bé chỉ nổi mẩn thôi, không dùng thuốc gì'). Chuyện bà nội cho paracetamol chỉ lộ khi hỏi từng loại thuốc, liều, giờ (nhất là khi bà không ngồi cạnh). Chuyện bố ngứa và lần gần gũi vợ chồng chỉ lộ khi bác sĩ hỏi người trong nhà có ai ngứa, hoặc hỏi riêng chị, kín đáo. Nỗi sợ lây chỉ nói thẳng khi được hỏi 'chị lo điều gì nhất'.",
+  "nguoi_nha": "Mẹ bé, chị Hạnh, 29 tuổi, trả lời hầu hết câu hỏi (nguoi_noi = nguoi_nha). Lượt 1 có bà nội đi cùng. Bố bé (anh Tuấn, thợ sửa xe máy) ở nhà; chị gái Su 3 tuổi.",
+  "ten_nguoi_nha": "Mẹ bé (chị Hạnh)",
+  "ngoai_hinh": {
+   "da": "#f0c9a6",
+   "toc": "#1d1512",
+   "kieuToc": "tre",
+   "ao": "#fbe3b5",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e7bf9c",
+    "toc": "#1a1411",
+    "kieuToc": "dai",
+    "ao": "#a9c4d9",
+    "aoKieu": "phong",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 17 ngày tuổi nổi mẩn đỏ ở má và cổ; mẹ sợ lây sang chị gái 3 tuổi",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám nhi tư nhân chỉ làm xét nghiệm cơ bản (công thức máu, CRP, AST/ALT, creatinin, nước tiểu) và soi tươi bằng kính hiển vi thường. Không làm IgE, test lẩy hay test áp, soi da (dermoscopy), cấy vi sinh tại chỗ (gửi ngoài 48–72 giờ), định lượng paracetamol máu, X-quang, siêu âm, CT, nội soi. Bệnh viện Nhi tỉnh cách khoảng 25 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai 17 ngày tuổi, 3,6 kg, mẹ (chị Hạnh) và bà nội đưa đến phòng khám nhi tư nhân lúc 8 giờ 40 vì nổi mẩn đỏ ở má và cổ 5 ngày nay. Điều dưỡng Linh đo sau khi cởi bớt áo, bé đang yên: nhiệt độ nách 36,9 °C, mạch 138 l/p, nhịp thở 44 l/p, SpO₂ 99%. Bé tỉnh, khóc to.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện nhi theo dõi men gan cho bé Khôi là thừa: bé tỉnh, bú khỏe, không sốt, AST 41 và ALT 26 U/L sau 66 giờ kể từ liều cuối (QĐ 3610/2015 mục 3.2: đỉnh 48–72 giờ; AST/ALT < 50 tiên lượng tốt; WHO 2013 mục 3.6: không có dấu hiệu nguy hiểm). Không sai về an toàn (QĐ 3610 cho NAC khi chờ kết quả) nhưng mẹ phải xa chị Su, tốn kém, và việc cần làm vẫn là bỏ chất kích ứng và dưỡng ẩm, nên da không đỡ nhanh hơn. Chị Hạnh càng tin bé mắc bệnh nặng, bệnh lạ.",
+    "chuyen_tuyen": "Chuyển bé lên tuyến trên vì nghi ghẻ (do bố ngứa) là quá tay: không luống ghẻ, lòng bàn tay, bàn chân, bìu, nách sạch, chỉ có ban ở má và cổ (QĐ 4416/2023, Ghẻ mục 2.1). Mẹ mất một ngày đi đường 25 km với bé 17 ngày tuổi, nhận kết quả 'chưa kết luận' vì soi âm không loại trừ ghẻ (IUSTI 2017, Diagnosis), và rất dễ bị điều trị thử cả nhà trong khi permethrin chưa được phép cho bé dưới 2 tháng (QĐ 4416, Ghẻ mục 3.2.1). Nỗi sợ lây của chị Hạnh tăng lên, chị càng cách ly bé khỏi chị Su."
+   },
+   "loi_mo": "Dạ chào bác sĩ. Bé nhà em nổi mẩn đỏ hai má với cả cổ mấy hôm nay, có chỗ rỉ nước. Em sợ nó lây sang bé lớn ở nhà với bà. Bác sĩ coi giúp em bé bị gì ạ.",
+   "sinh_hieu": {
+    "mach": 138,
+    "ha": "Không đo",
+    "nhiet": "36,9 (nách)",
+    "nhip_tho": 44,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai má bé đỏ từ ngày tuổi 12 (5 ngày nay), rồi lan lên trán, cằm, xuống cổ và ngực trên; sáng nay vài chỗ rỉ nước trong. Bé quấy, cọ má vào vai mẹ, ngủ chập chờn. Mẹ sợ 'bệnh lây' sang chị Su (3 tuổi) và bà nên cho bé nằm riêng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, diễn tiến"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Bú mẹ hoàn toàn, bú khỏe 8–10 cữ/ngày, tiểu 6–7 lần, phân vàng. Không sốt (mẹ đo nách 36,8–37,2 °C), không li bì, không nôn, không co giật, không thở nhanh. Rốn rụng ngày 8, khô.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm ở sơ sinh (WHO 2013 mục 3.6; QĐ 2341/2024 mục 2.2.2)"
+    },
+    {
+     "id": "tiep_xuc",
+     "noi_dung": "Ngày tuổi 11 bà nội bắt đầu tắm bé bằng nước nấu lá kinh giới, chè vằng 'cho khỏi rôm sảy', hôm đầu dùng cả xà phòng bánh của gia đình; lau mặt bằng khăn ướt có hương; mặc áo len mỏng của chị Su. Má đỏ từ hôm sau. Mẹ không đổi gì khác ở bé và ở mẹ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chất tiếp xúc mới (viêm da kích ứng)"
+    },
+    {
+     "id": "paracetamol",
+     "noi_dung": "Từ tối ngày tuổi 10 đến chiều ngày tuổi 14 (4 ngày), vì bé quấy khóc về đêm, bà nội cho uống paracetamol gói 150 mg, mỗi lần 1/3 gói (khoảng 50 mg, 14 mg/kg), 5 lần/ngày kể cả đêm (khoảng 70 mg/kg/ngày), theo lời bà bán thuốc quen. Dừng từ chiều ngày tuổi 14 (khoảng 66 giờ trước) vì hết gói. Lúc đó bé không sốt.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ nói 'bé không dùng thuốc gì'. Chỉ lộ khi bác sĩ hỏi từng loại thuốc, liều, giờ cho bé, nhất là khi bà nội không ngồi cạnh.",
+     "k": 1,
+     "y": "Thuốc tự cho: paracetamol liều cao kéo dài"
+    },
+    {
+     "id": "bo_ngua",
+     "noi_dung": "Anh Tuấn (chồng, thợ sửa xe máy) một tuần nay ngứa kẽ ngón tay và bìu, có vài sẩn đỏ; anh nghĩ do nhớt xăng và nóng. Hai vợ chồng gần gũi trở lại hơn một tuần trước. Chị chưa ngứa chỗ nào; chị Su và bà nội không ngứa. Chị lo bệnh lây qua đường tình dục hoặc ghẻ sang con, ngại hỏi vì xấu hổ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể. Chỉ nói khi bác sĩ hỏi người trong nhà có ai ngứa, nổi mẩn; chuyện gần gũi vợ chồng chỉ lộ khi hỏi riêng chị, kín đáo, không có bà nội.",
+     "k": 1,
+     "y": "Người nhà ngứa, tiếp xúc gần (ghẻ: QĐ 4416 Ghẻ mục 2.1)"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ hồi nhỏ bị chàm ở má và nếp khuỷu đến 2 tuổi, nay hay hắt hơi, ngạt mũi (viêm mũi dị ứng). Chị Su lúc 3 tháng bị chàm ở má, nay da hay khô, bôi kem dưỡng. Bố khỏe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử dị ứng gia đình"
+    },
+    {
+     "id": "da_kho",
+     "noi_dung": "Da bé khô từ khi sinh, bụng và cẳng chân bong vảy mịn. Sinh thường đủ tháng 3,3 kg, tiêm lao và viêm gan B ngày đầu, vàng da nhẹ hết ngày 10; chưa dùng kem bôi nào; không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "lo_lay",
+     "noi_dung": "Mẹ và bà nội nấu nước lá vì tin 'cho sạch'; mẹ không dám cãi. Mẹ ngủ ít, ăn kém vì lo; muốn nghe bác sĩ nói 'không lây' để cho chị Su lại gần bé. Chị hỏi nhiều lần 'có phải ghẻ không bác sĩ'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Lý do thật: sợ lây bệnh cho người thân"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bé tỉnh, khóc to có âm sắc, cử động đủ bốn chi, nín khi mẹ bế. Môi hồng, niêm mạc ẩm, mao mạch hồi sắc dưới 2 giây, đầu chi ấm; không vàng da, không tím. Nhiệt độ nách 36,9 °C. Thóp trước phẳng, mềm. Da toàn thân khô.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân cởi trần 3,60 kg (sinh 3,30 kg; ra viện ngày 3: 3,15 kg), dài 52 cm, vòng đầu 35,5 cm.",
+     "k": 1
+    },
+    "da": {
+     "a": "Hai má: đám đỏ, hơi phù, ráp, vài điểm rỉ dịch trong, vảy mỏng. Trán, cằm: đỏ nhẹ, ranh giới không rõ. Cổ (kể cả trong nếp cổ) và ngực trên: đỏ, sần, rõ nhất chỗ khăn và cổ áo len cọ. Da đầu: hồng, không vảy mỡ vàng. Bụng, cẳng chân: da khô, vảy mịn, không đỏ. Vùng tã (mông, bẹn, bìu, quy đầu), nách, nếp khuỷu, nếp khoeo: sạch. Lòng bàn tay, bàn chân, kẽ ngón: không mụn nước, không luống ghẻ; bìu, nách, bẹn: không sẩn cục. Không mụn mủ, không vảy tiết vàng dày, không bọng nước. Ước lượng tổn thương khoảng 10% diện tích da (thang phân độ cho sơ sinh: không có trong tài liệu đã tải).",
+     "k": 1,
+     "hien": "Hai má, trán, cằm, cổ và ngực trên đỏ, vài điểm rỉ dịch trong; da bụng và cẳng chân khô. Vùng tã, nách, lòng bàn tay, bàn chân không có tổn thương."
+    },
+    "quan_sat_bu_me": {
+     "a": "Ngậm bắt vú tốt, mút sâu, nuốt rõ, bú trọn một bên khoảng 10 phút rồi đổi bên; vặn người, quấy khi mặc áo dài, dịu lại khi cởi bớt. Không có dấu hiệu bú kém.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Đầu cân đối, cổ mềm. Không sờ thấy hạch dưới hàm, trước tai, cổ.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều, khoảng 138 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 138 l/p."
+    },
+    "phoi": {
+     "a": "Nhịp thở 44 l/p, đều; không rút lõm lồng ngực, không rên. Rì rào phế nang rõ hai bên, không ran. SpO₂ 99%.",
+     "k": 0,
+     "hien": "Nhịp thở 44 l/p. Không rút lõm lồng ngực, không rên."
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, gan lách không to. Rốn khô, không đỏ, không chảy dịch.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "AST 41 · ALT 26 U/L",
+     "n": "Cần làm: bé dùng khoảng 70 mg/kg/ngày × 4 ngày, vượt trần 60 mg/kg/ngày của trẻ em (QĐ 3610/2015, Ngộ độc paracetamol, đoạn 'Dùng paracetamol quá liều điều trị nhiều lần'). AST/ALT < 50 IU/L tiên lượng tốt (cùng đoạn); đỉnh men gan 48–72 giờ sau uống (mục 3.2), bé đã 66 giờ nên số này đáng tin; viêm gan nhiễm độc khi > 1000 (mục 3.2). Tham chiếu AST/ALT ở sơ sinh: không có trong tài liệu đã tải."
+    },
+    "paracetamol_mau": {
+     "v": "u",
+     "r": "Phòng khám không định lượng được paracetamol máu.",
+     "thay_the": "liver",
+     "n": "Đồ thị Rumack–Matthew không áp dụng cho dùng nhiều lần, điều trị dựa vào lượng đã uống, AST/ALT và nồng độ máu (QĐ 3610/2015, cùng đoạn). Ở phòng khám này dùng AST/ALT thay thế; gửi bệnh viện chỉ khi AST/ALT > 50."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "BC 10,4 G/L · Neutrophil 40% · Lymphocyte 50% · Hb 168 g/L · TC 330 G/L",
+     "bang": {
+      "wbc": 10.4,
+      "neu_pct": 40,
+      "lym_pct": 50,
+      "mono_pct": 8,
+      "eos_pct": 2,
+      "baso_pct": 0,
+      "hgb": 168,
+      "plt": 330
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn; tham chiếu sơ sinh: không có trong tài liệu đã tải.",
+     "n": "Không cần: bé không sốt, không mủ, không dấu hiệu nguy hiểm (WHO 2013 mục 3.6); QĐ 4416/2023 (Viêm da cơ địa mục 2.2): chỉ khi đánh giá biến chứng, chẩn đoán phân biệt."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 2 mg/L",
+     "n": "Không cần, cùng lý do công thức máu."
+    },
+    "soi_ghe": {
+     "v": "a",
+     "r": "Cạo vảy ở má, cổ và kẽ ngón tay: không thấy cái ghẻ, trứng hay phân ghẻ.",
+     "n": "Chấp nhận, không bắt buộc: soi âm không loại trừ ghẻ (IUSTI 2017, Diagnosis); lâm sàng đã đủ không nghĩ ghẻ (QĐ 4416/2023, Ghẻ mục 2.1, 2.2)."
+    },
+    "ige_tong": {
+     "v": "n",
+     "r": "Phòng khám không làm IgE.",
+     "n": "Không cần: chẩn đoán dựa vào lâm sàng (QĐ 4416/2023, Viêm da cơ địa mục 2.2, 2.3). Giá trị IgE ở sơ sinh: không có trong tài liệu đã tải."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm da tiếp xúc kích ứng (nghi do nước tắm lá, xà phòng bánh người lớn, khăn ướt có hương, áo len) ở bé 17 ngày tuổi trên nền da khô; chưa bội nhiễm",
+     "ok": 1,
+     "n": "Đỏ ở má, cổ, ngực trên đúng chỗ khăn và áo cọ, khởi phát ngày sau khi đổi chất tiếp xúc; kích ứng mạn do tiếp xúc nhiều lần chất nồng độ thấp như xà phòng (QĐ 4416/2023, Viêm da tiếp xúc mục 2.2.1; chẩn đoán dựa vào lâm sàng, yếu tố tiếp xúc, mục 2.2.3). Tên nước lá cụ thể gây kích ứng: không có trong tài liệu đã tải. Nền da khô, mẹ và chị ruột có chàm: phải theo dõi."
+    },
+    {
+     "t": "Quá liều paracetamol dùng nhiều lần (khoảng 70 mg/kg/ngày × 4 ngày), AST/ALT chưa tăng",
+     "ok": 1,
+     "n": "Vượt trần 60 mg/kg/ngày (QĐ 3610/2015, đoạn 'Dùng paracetamol quá liều điều trị nhiều lần'); AST 41, ALT 26 U/L (< 50), liều cuối cách 66 giờ. Ngưỡng liều mạn gây độc gan riêng cho sơ sinh: không có trong tài liệu đã tải (sổ mâu thuẫn, mục ghi nhận của DL-0125)."
+    },
+    {
+     "t": "Viêm da cơ địa",
+     "n": "Chưa chốt hôm nay: bé mới có ban 5 ngày, khởi phát sau khi đổi chất tiếp xúc, Hanifin–Rajka cần tổn thương mạn tính hoặc tái phát (QĐ 4416/2023, Viêm da cơ địa mục 2.3.1). Nhưng không loại: QĐ 75/2015 (Viêm da cơ địa mục 3a) nói thể nhũ nhi có thể phát sớm khoảng 3 tuần sau sinh (QĐ 4416 mục 2.1: 2–3 tháng), tiền sử gia đình dị ứng, da khô. Hẹn tái khám, bỏ chất kích ứng rồi đánh giá lại."
+    },
+    {
+     "t": "Ghẻ",
+     "n": "Ít nghĩ: không luống ghẻ, lòng bàn tay, bàn chân, kẽ ngón, bìu, nách sạch, ban ở má và cổ (QĐ 4416/2023, Ghẻ mục 2.1: sơ sinh mụn nước ở lòng bàn tay, bàn chân, quy đầu); mẹ, chị Su, bà không ngứa. Bố ngứa nên chưa loại hẳn: soi âm không loại trừ (IUSTI 2017, Diagnosis). Ghẻ lây qua tiếp xúc da, kể cả quan hệ tình dục (IUSTI 2017, Epidemiology); BASHH 2025 (Clinical features – Clinical history): ngứa về đêm kèm người sống chung ngứa gợi ý ghẻ."
+    },
+    {
+     "t": "Chốc, nhiễm khuẩn da",
+     "n": "Không mụn mủ, không vảy tiết vàng dày, không sốt (QĐ 2341/2024, Phụ lục Bảng kiểm 3: tìm mụn mủ ở da)."
+    },
+    {
+     "t": "Viêm da tã, rôm sảy, viêm da dầu",
+     "n": "Vùng tã sạch (viêm da tã là viêm da kích ứng phổ biến nhất năm đầu: DDG 2022 mục 1.2); da đầu không vảy mỡ vàng; rôm sảy và viêm da dầu nằm trong chẩn đoán phân biệt (QĐ 4416/2023, Viêm da cơ địa mục 2.4)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng hẳn paracetamol và mọi thuốc tự cho; không cho thuốc để 'bé ngủ ngoan'; giải thích nhẹ nhàng cho mẹ và bà nội",
+     "v": "c",
+     "n": "Quá trần 60 mg/kg/ngày (QĐ 3610/2015, đoạn 'Dùng paracetamol quá liều điều trị nhiều lần'). WHO 2013 mục 3.10.4: không dùng paracetamol hạ sốt ở young infants; NICE NG143 mục 1.6.4–1.6.5 chỉ cho trẻ sốt khó chịu. WHO 2013 mục 8.7.1: dưới 3 tháng đau nhẹ chỉ dùng paracetamol 10–15 mg/kg mỗi 4–6 giờ; mỗi lần của bé (14 mg/kg) nằm trong khoảng đó nhưng 5 lần/ngày vượt trần 60 mg/kg/ngày. Chỉ định cho bé quấy khóc không đau: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Làm AST/ALT ngay hôm nay, chờ kết quả rồi quyết; < 50 U/L thì không cần chuyển viện, dặn dấu hiệu vàng da, bú kém, li bì, nôn",
+     "v": "c",
+     "n": "Sổ mâu thuẫn 'Paracetamol dùng nhiều lần vượt liều điều trị, AST/ALT tại chỗ bình thường': QĐ 3610/2015 AST/ALT < 50 IU/L tiên lượng tốt, > 50 cần NAC; đỉnh 48–72 giờ (mục 3.2). Mốc 150 mg/kg của WHO 2013 mục 1.6.4 là liều cấp, không dùng cho dùng kéo dài."
+    },
+    {
+     "t": "Chuyển bệnh viện để dùng N-acetylcystein và định lượng paracetamol trong lúc chờ kết quả",
+     "v": "a",
+     "n": "QĐ 3610/2015, đoạn 'Dùng paracetamol quá liều điều trị nhiều lần': bệnh nhân quá liều kéo dài đến viện thì làm xét nghiệm nền và dùng ngay NAC khi chờ. Thận trọng quá mức khi phòng khám làm được AST/ALT ngay (sổ mâu thuẫn, mục HH-0484)."
+    },
+    {
+     "t": "Bỏ nước tắm lá, xà phòng bánh người lớn, khăn ướt có hương, áo len; tắm nước ấm (dưới 36 °C) bằng sản phẩm làm sạch dịu nhẹ không hương, tắm nhanh rồi thấm khô",
+     "v": "c",
+     "n": "QĐ 4416/2023: Viêm da tiếp xúc mục 3.1 (tìm và loại bỏ căn nguyên, hồi phục hàng rào da); Viêm da cơ địa mục 3.2.3, 4 (nước ấm, dưới 36 °C, sản phẩm dịu nhẹ). DDG 2022 mục 3.3.4.1: không dùng xà phòng kiềm cho trẻ. Hại cụ thể của nước tắm lá: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dưỡng ẩm không hương liệu cho cả người bé, bôi ngay sau tắm và 2–3 lần/ngày, duy trì kể cả khi da lành; chọn loại thường, rẻ",
+     "v": "c",
+     "n": "QĐ 4416/2023 (Viêm da tiếp xúc mục 3.2.2: dưỡng ẩm là liệu pháp đầu tay; Viêm da cơ địa mục 4: 2–3 lần/ngày); JTF 2023 Khuyến cáo 1–2 (dưỡng ẩm đơn giản không hương liệu, không cần loại đắt)."
+    },
+    {
+     "t": "Chưa kê corticoid bôi hôm nay; nếu ngứa nhiều thì hydrocortison 1% mỏng 1 lần/ngày, má không quá 10 ngày",
+     "v": "a",
+     "n": "Dưỡng ẩm là đầu tay (QĐ 4416/2023, Viêm da tiếp xúc mục 3.2.2); mặt: corticoid trung bình tới nhẹ 1–2 lần/ngày 1–2 tuần (cùng mục); dưới 3 tháng chỉ loại yếu, mặt không quá 10 ngày liên tục (Viêm da cơ địa mục 3.2.1); hydrocortison 1–2,5% (QĐ 75/2015, mục 4b)."
+    },
+    {
+     "t": "Hỏi riêng người nhà về ngứa; không điều trị thử ghẻ cho bé; bố đi khám da liễu; chưa điều trị cả nhà khi chưa có chẩn đoán ghẻ",
+     "v": "c",
+     "n": "Điều trị người tiếp xúc đồng thời khi đã chẩn đoán ghẻ (QĐ 4416/2023, Ghẻ mục 3.1); permethrin chỉ được dùng từ 2 tháng tuổi (Ghẻ mục 3.2.1; IUSTI 2017, Special situations); STI cần xét ở người lớn có quan hệ tình dục khi mắc ghẻ (IUSTI 2017, Diagnosis). Xử trí cho bố nếu không phải ghẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Trả lời nỗi lo lây: hiện không đủ dấu hiệu ghẻ; ban của bé là phản ứng da, không phải nhiễm trùng từ bố; vẫn bế, cho bú, cho chị Su lại gần, rửa tay",
+     "v": "c",
+     "n": "Viêm da tiếp xúc kích ứng là phản ứng của da với tác nhân bên ngoài (QĐ 4416/2023, Viêm da tiếp xúc mục 1.1); ghẻ mới lây qua tiếp xúc (Ghẻ mục 1.2). Câu 'không lây' viết thẳng: không có trong tài liệu đã tải, suy từ định nghĩa."
+    },
+    {
+     "t": "Hẹn tái khám trong 7 ngày, sớm hơn nếu ban lan hoặc không đỡ; đến ngay nếu sốt ≥ 38 °C hoặc < 35,5 °C, bú kém, li bì, thở nhanh, co giật, vàng da, mụn mủ, vảy tiết vàng, chảy dịch",
+     "v": "c",
+     "n": "Dấu hiệu nguy hiểm: WHO 2013 mục 3.6; sốt ≥ 38 °C dưới 3 tháng là nguy cơ cao (NICE NG143 mục 1.2.12); viêm da kích ứng lành sau vài ngày đến vài tuần khi ngừng tiếp xúc (QĐ 4416/2023, Viêm da tiếp xúc mục 2.2.1). Mốc tái khám cho viêm da sơ sinh: không có trong tài liệu đã tải; mốc 2 ngày của IMCI (QĐ 2341/2024, Bảng kiểm 3) là cho nhiễm khuẩn tại chỗ; ca chọn 7 ngày."
+    },
+    {
+     "t": "Điều trị thử ghẻ (permethrin 5%) cho bé và cả nhà vì bố ngứa",
+     "v": "w",
+     "n": "Permethrin chỉ cho trẻ từ 2 tháng (QĐ 4416/2023, Ghẻ mục 3.2.1); không luống ghẻ, lòng bàn tay chân sạch (Ghẻ mục 2.1). Không nguồn nào nêu tai biến ở sơ sinh nên không chấm h."
+    },
+    {
+     "t": "Tiếp tục hoặc cho thêm paracetamol, hoặc ibuprofen, để bé hết quấy",
+     "v": "w",
+     "n": "Vượt trần 60 mg/kg/ngày (QĐ 3610/2015); WHO 2013 mục 8.7.1: dưới 3 tháng chỉ dùng paracetamol cho giảm đau. Ibuprofen cho sơ sinh: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kháng sinh uống hoặc bôi khi chưa có dấu hiệu bội nhiễm",
+     "v": "w",
+     "n": "JTF 2023 Khuyến cáo 9: không thêm kháng khuẩn bôi khi chưa nhiễm khuẩn da nặng; QĐ 4416/2023 (Viêm da cơ địa mục 3.2.2): kháng sinh khi có nhiễm khuẩn. Bé chưa mủ, chưa vảy tiết vàng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm da tiếp xúc kích ứng ở má, trán, cằm, cổ, ngực trên, nghi do nước tắm lá, xà phòng bánh, khăn ướt có hương, áo len; bé 17 ngày tuổi, da khô, chưa bội nhiễm, khoảng 10% da (ước lượng)",
+     "Nền da khô, mẹ và chị ruột có chàm: viêm da cơ địa chưa đủ tiêu chuẩn hôm nay, phải theo dõi sau khi bỏ chất kích ứng",
+     "Quá liều paracetamol dùng nhiều lần (khoảng 70 mg/kg/ngày × 4 ngày, đã ngưng 66 giờ), AST 41, ALT 26 U/L, không triệu chứng",
+     "Không có dấu hiệu nguy hiểm ở sơ sinh; đã nghĩ tới và chưa thấy bằng chứng của ghẻ, viêm da tã, chốc",
+     "Nỗi lo lây bệnh cho chị Su và bà nội, lo chuyện bố ngứa sau lần gần gũi vợ chồng: cần trả lời cụ thể"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: hỏi bệnh (diễn tiến, dấu hiệu nguy hiểm, chất tiếp xúc mới, từng loại thuốc đã cho kèm liều và giờ, người nhà ngứa, tiền sử dị ứng gia đình; rồi hỏi riêng mẹ) → khám (cân đo, toàn thân, cởi hết xem da kể cả vùng tã, lòng bàn tay chân, nách bẹn bìu; quan sát cữ bú) → cận lâm sàng (AST/ALT; soi ghẻ không bắt buộc) → chẩn đoán → xử trí.",
+     "Vì sao nghĩ viêm da kích ứng: ban khởi phát ngày sau khi bà nội đổi sang nước lá, xà phòng bánh, khăn ướt có hương, rõ nhất chỗ khăn và cổ áo len cọ. Kích ứng mạn do tiếp xúc nhiều lần chất nồng độ thấp như xà phòng, chẩn đoán dựa vào lâm sàng và yếu tố tiếp xúc, lành sau vài ngày đến vài tuần khi ngừng tiếp xúc (QĐ 4416/2023, Viêm da tiếp xúc mục 2.2.1, 2.2.3).",
+     "Vì sao chưa chốt viêm da cơ địa dù mẹ và chị ruột có chàm, bé da khô, ngứa: bé mới có ban 5 ngày, khởi phát ngay sau chất kích ứng; Hanifin–Rajka cần đủ 4 tiêu chuẩn chính gồm tổn thương mạn tính hoặc tái phát (QĐ 4416/2023, Viêm da cơ địa mục 2.3.1). Nhớ rằng QĐ 75/2015 (mục 3a) cho thể nhũ nhi phát sớm khoảng 3 tuần sau sinh. Dễ sai theo hai hướng: gán hết cho 'cơ địa' mà bỏ qua chất kích ứng, hoặc dừng ở 'kích ứng' mà quên theo dõi. Đây là điểm sẽ phải mở lại hồ sơ nếu bỏ chất kích ứng rồi mà ban không đỡ.",
+     "Vì sao không nghĩ ghẻ dù bố ngứa kẽ tay, bìu: ngứa về đêm kèm người sống chung ngứa gợi ý ghẻ (BASHH 2025, Clinical features); nhưng sơ sinh ghẻ thường có mụn nước ở lòng bàn tay, bàn chân, quy đầu, luống ghẻ (QĐ 4416/2023, Ghẻ mục 2.1; BASHH 2025: lòng bàn chân tổn thương ở trẻ nhỏ), bé không có; mẹ, chị Su, bà không ngứa. Soi âm không loại trừ (IUSTI 2017, Diagnosis) nên vẫn dặn tái khám và đưa bố đi khám da liễu.",
+     "Vì sao phải hỏi riêng mẹ về thuốc và bố: bà nội cho paracetamol 5 lần/ngày, mẹ ngại nói trước bà. Liều khoảng 70 mg/kg/ngày vượt trần 60 mg/kg/ngày (QĐ 3610/2015, đoạn 'Dùng paracetamol quá liều điều trị nhiều lần'); AST/ALT < 50 và đã qua mốc 48–72 giờ nên không cần NAC. Lần gần gũi vợ chồng: ghẻ lây cả qua quan hệ tình dục (IUSTI 2017, Epidemiology), người lớn mắc ghẻ nên sàng lọc STI (IUSTI 2017, Diagnosis)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng xử trí: cho về, tái khám trong 7 ngày. Không nhập viện, không chuyển tuyến vì bé không có dấu hiệu nguy hiểm, bú tốt, không sốt, men gan bình thường (WHO 2013 mục 3.6).",
+     "Việc chính: ngưng paracetamol, bỏ chất kích ứng, tắm dịu nhẹ, dưỡng ẩm 2–3 lần/ngày (QĐ 4416/2023, Viêm da tiếp xúc mục 3.1, 3.2.2; Viêm da cơ địa mục 4). Corticoid bôi chưa cần hôm nay; nếu dùng thì loại yếu (hydrocortison 1–2,5%), mặt không quá 10 ngày (QĐ 4416, Viêm da cơ địa mục 3.2.1; QĐ 75/2015 mục 4b).",
+     "Không điều trị thử ghẻ, không điều trị cả nhà khi chưa có chẩn đoán; permethrin chỉ từ 2 tháng (QĐ 4416, Ghẻ mục 3.1, 3.2.1). Trả lời cụ thể nỗi lo lây thì mẹ mới đồng ý cho bé và chị Su ở gần nhau."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Kem hoặc mỡ dưỡng ẩm không hương liệu (loại thường, rẻ)",
+      "ham_luong": "Tên, hàm lượng: không có trong tài liệu đã tải",
+      "lieu": "Bôi mỏng toàn thân; lượng mỗi lần cho sơ sinh: không có trong tài liệu đã tải",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Ngay sau tắm, thêm 2–3 lần/ngày",
+      "so_ngay": "Hằng ngày, kể cả khi da lành",
+      "ghi_chu": "QĐ 4416/2023 (Viêm da tiếp xúc mục 3.2.2; Viêm da cơ địa mục 4); JTF 2023 Khuyến cáo 1–2."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Không kê",
+      "lieu": "Ngưng hẳn",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "Trần 60 mg/kg/ngày (QĐ 3610/2015). WHO 2013 mục 8.7.1: dưới 3 tháng đau nhẹ 10–15 mg/kg mỗi 4–6 giờ; chỉ định cho quấy khóc không đau: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Giải thích cho chị Hạnh và bà: ban này do da non bị kích ứng bởi xà phòng, nước lá, khăn ướt có hương, áo len; da bé còn khô nên dễ bị. Tắm nước ấm sản phẩm dịu nhẹ, không tắm lá, không khăn thơm, mặc cotton (QĐ 4416/2023, Viêm da cơ địa mục 4).",
+     "Không tự cho paracetamol hay thuốc nào khác khi bé quấy; bé quấy kèm sốt, bú kém, vàng da thì đến ngay. Nói nhẹ để chị không bị bà trách.",
+     "Chuyện bố: anh Tuấn nên đi khám da liễu; chưa ai trong nhà cần dùng thuốc ghẻ khi chưa có chẩn đoán. Trả lời trung thực: tài liệu đã tải không nêu cách xử trí nếu bố không phải ghẻ.",
+     "Tái khám sau 7 ngày, mang theo thuốc và sản phẩm đã dùng. Quay lại ngay nếu sốt ≥ 38 °C hoặc < 35,5 °C, bú kém, li bì, thở nhanh, co giật, vàng da, mụn mủ, vảy vàng, chảy dịch (WHO 2013 mục 3.6; NICE NG143 mục 1.2.12)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 (sau 7 ngày)",
+   "tiep_don": "Bé Khôi 24 ngày tuổi, 3,85 kg, chị Hạnh đi một mình bế bé quay lại đúng hẹn sau 7 ngày vì 'không đỡ, còn nặng hơn'. Điều dưỡng Linh đo sau khi cởi bớt áo, bé đang quấy: nhiệt độ nách 36,8 °C, mạch 140 l/p, nhịp thở 46 l/p, SpO₂ 99%. Bé tỉnh, hay cọ mặt.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện nhi vì 'không đỡ, rỉ dịch' khi bé tỉnh, bú khỏe, tăng 250 g/tuần, không sốt, không mủ (WHO 2013 mục 3.6; JTF 2023 Khuyến cáo 9: chưa có dấu hiệu nhiễm khuẩn nặng) là thừa. Bé vẫn chỉ cần corticoid bôi yếu, dưỡng ẩm và hết chất kích ứng như ở nhà, nhưng chị Hạnh xa chị Su, thêm một ngày nằm viện, và tin rằng bé mắc bệnh 'nặng, lạ, có thể lây'. Chị có thể bỏ thuốc bôi vì sợ lúc ở nhà tự làm sai.",
+    "chuyen_tuyen": "Chuyển bé lên tuyến trên khám miễn dịch hoặc da liễu vì 'ban không đỡ ở trẻ sơ sinh' là quá tay: JTF 2023 (Khuyến cáo 1) chỉ gợi ý nghĩ tới suy giảm miễn dịch bẩm sinh khi có nhiều cơ quan bị và nhiễm khuẩn nặng, tái diễn; bé không có. Mẹ mất ngày đi 25 km, bé chờ lâu nơi đông người, trong khi phác đồ vẫn là corticoid yếu và dưỡng ẩm (QĐ 4416/2023, Viêm da cơ địa mục 3.2.1); chị cho rằng bệnh quá lạ nên đổi ý, không bôi thuốc đúng dặn."
+   },
+   "loi_mo": "Bác sĩ ơi, em làm đúng hết như bác sĩ dặn mà bé không đỡ, còn nổi ra cả tay chân. Em lo bé bị nặng hơn, sợ lây cho bé lớn lắm bác sĩ.",
+   "sinh_hieu": {
+    "mach": 140,
+    "ha": "Không đo",
+    "nhiet": "36,8 (nách)",
+    "nhip_tho": 46,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sau lượt trước má dịu nhẹ 2–3 ngày, nhưng từ ngày thứ 4 đỏ trở lại, rỉ dịch trong rồi đóng vảy mỏng, và lan ra mặt ngoài hai cẳng tay, hai cẳng chân, hai đầu gối. Bé cọ, cào mặt đến trợt, thức giấc nhiều lần, khóc thét khi nóng. Mẹ lo bệnh 'nặng thêm vì lây' và sợ bội nhiễm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, diễn tiến"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Từ lượt trước cả nhà làm đúng: không nước lá, xà phòng bánh, khăn ướt hương, áo len; tắm nước ấm bằng sữa tắm dịu không hương 1 lần/ngày, bôi dưỡng ẩm 3 lần/ngày; bà nội không lén cho thêm gì; không cho paracetamol hay thuốc nào; chưa bôi corticoid.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ điều trị; chất kích ứng còn hay không"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Bú mẹ hoàn toàn, bú khỏe, tăng cân; không sốt, không li bì, không nôn, không co giật, không vàng da, tiểu và phân bình thường. Không mụn mủ, không chảy mủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm ở sơ sinh (WHO 2013 mục 3.6)"
+    },
+    {
+     "id": "ngua",
+     "noi_dung": "Bé cọ mặt vào vai, gối, cào bằng tay khi không bọc găng; khóc thét, đỏ hơn khi nóng hoặc ra mồ hôi, dịu khi bế chỗ mát và sau khi bôi dưỡng ẩm; thức nhiều cả ngày lẫn đêm, không chỉ về đêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngứa; ngứa khi ra mồ hôi"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ hồi nhỏ bị chàm ở má và nếp khuỷu đến 2 tuổi, nay viêm mũi dị ứng. Chị Su lúc 3 tháng bị chàm ở má, nay da hay khô; mẹ nói 'da con giống hệt chị Su hồi nhỏ'. Da bé khô từ khi sinh, bụng và cẳng chân bong vảy mịn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử dị ứng gia đình; khô da"
+    },
+    {
+     "id": "bo_da_kham",
+     "noi_dung": "Anh Tuấn đi khám da liễu 3 ngày sau lượt trước: không thấy luống ghẻ, cạo da soi âm tính; bác sĩ chẩn đoán viêm da tiếp xúc kích ứng ở tay (nhớt, xăng, xà phòng rửa tay) và hăm ở bẹn bìu do mồ hôi; anh bôi thuốc 1 tuần, đeo găng khi làm, ngứa giảm rõ. Chị Hạnh, chị Su và bà nội không ai ngứa.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể kết quả. Chỉ nói khi bác sĩ hỏi anh Tuấn đã đi khám chưa hoặc trong nhà còn ai ngứa.",
+     "k": 1,
+     "y": "Người nhà ngứa: đã khám, không phải ghẻ"
+    },
+    {
+     "id": "lo_lay",
+     "noi_dung": "Dù chồng đã được khám, chị vẫn cho bé nằm riêng, không cho chị Su lại gần, bà nội không bế bé. Chị không ngủ được: 'em sợ lây cho con lớn, ở nhà ai cũng nhìn em'. Chị muốn có giấy hoặc lời bác sĩ nói 'không lây'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Lý do thật: sợ lây bệnh cho người thân"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bé tỉnh, quấy, nín khi bế; môi hồng, niêm mạc ẩm, mao mạch hồi sắc dưới 2 giây; không vàng da. Nhiệt độ nách 36,8 °C. Thóp phẳng.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân cởi trần 3,85 kg (tăng khoảng 250 g trong 7 ngày), dài 53 cm.",
+     "k": 1
+    },
+    "da": {
+     "a": "Hai má, trán, cằm: mảng đỏ, ráp, phù nhẹ, nhiều vết xước, rỉ dịch trong khô thành vảy tiết mỏng màu vàng nhạt, không mủ. Da đầu: đỏ nhẹ, vảy mịn, không vảy mỡ vàng dày. Cổ, nếp cổ, ngực, bụng: sẩn đỏ li ti hợp thành đám, da khô. Mặt ngoài hai cẳng tay, hai cẳng chân, hai đầu gối: đám đỏ khô, ranh giới không rõ, vài vết xước. Nếp khuỷu, nếp khoeo: đỏ nhẹ. Vùng tã (mông, bẹn, bìu, quy đầu): sạch. Lòng bàn tay, bàn chân, kẽ ngón, nách, bìu: không mụn nước, không luống ghẻ, không sẩn cục. Không mụn mủ, không bọng nước, không vảy tiết vàng dày, không chấm xuất huyết. Ước lượng khoảng 25% diện tích da (thang phân độ cho sơ sinh: không có trong tài liệu đã tải).",
+     "k": 1,
+     "hien": "Hai má, trán, cằm đỏ, trợt xước, vảy mỏng; cổ, ngực, bụng, mặt ngoài hai tay, hai chân và đầu gối có đám đỏ, da khô. Vùng tã, lòng bàn tay, bàn chân không có tổn thương."
+    },
+    "dau_mat_co": {
+     "a": "Vài hạch dưới hàm hai bên, nhỏ (≤ 5 mm), di động, không đau; cổ mềm.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều, khoảng 140 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 140 l/p."
+    },
+    "phoi": {
+     "a": "Nhịp thở 46 l/p, không rút lõm lồng ngực, không rên; phổi không ran. SpO₂ 99%.",
+     "k": 0,
+     "hien": "Nhịp thở 46 l/p. Không rút lõm lồng ngực."
+    },
+    "bung": {
+     "a": "Bụng mềm, gan lách không to, rốn khô.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "soi_ghe": {
+     "v": "a",
+     "r": "Cạo vảy ở cẳng tay và kẽ ngón tay: không thấy cái ghẻ, trứng hay phân ghẻ.",
+     "n": "Chấp nhận, không bắt buộc; soi âm không loại trừ ghẻ (IUSTI 2017, Diagnosis). Ghẻ đã bị loại bằng lâm sàng: không luống, lòng bàn tay chân sạch, người nhà không ngứa, bố khám da liễu không phải ghẻ (QĐ 4416/2023, Ghẻ mục 2.1)."
+    },
+    "cay_dich_da": {
+     "v": "n",
+     "r": "Phòng khám không cấy tại chỗ; gửi ngoài có kết quả sau 48–72 giờ.",
+     "n": "Không cần: không mủ, không vảy tiết vàng dày, không sốt (JTF 2023 Khuyến cáo 9: chỉ coi là nhiễm khuẩn khi chảy dịch nhiều, đóng vảy, mụn mủ, đau, hoặc toàn thân)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm da cơ địa thể nhũ nhi khởi phát sớm (24 ngày tuổi), mức nhẹ đến vừa (khoảng 25% da, ước lượng), chưa bội nhiễm",
+     "ok": 1,
+     "n": "Hanifin–Rajka (QĐ 4416/2023, Viêm da cơ địa mục 2.3.1; QĐ 75/2015 mục 3c): đủ 4/4 tiêu chuẩn chính (ngứa; tổn thương ở má và mặt duỗi chi, không ở vùng tã; tái phát dù đã bỏ chất kích ứng 7 ngày; tiền sử dị ứng gia đình ở mẹ và chị ruột) và ≥ 3 phụ (khô da, khởi phát sớm, ngứa khi ra mồ hôi, nặng lên theo môi trường). Vị trí điển hình (QĐ 4416 mục 2.1). Tuổi khởi phát: QĐ 75 khoảng 3 tuần, QĐ 4416 2–3 tháng (sổ mâu thuẫn): bé 24 ngày khớp bản 2015. Bộ tiêu chuẩn của Anh (mục 2.3.2) không dùng cho bé dưới 4 tuổi ở mục tuổi khởi phát và cần ≥ 3/5 mục, bé chưa có tiền sử chàm cũ."
+    },
+    {
+     "t": "Viêm da tiếp xúc (kích ứng hoặc dị ứng)",
+     "n": "Đã bỏ nước lá, xà phòng, khăn thơm, áo len 7 ngày mà ban lan ra tay, chân, đầu gối, những nơi không tiếp xúc với chúng; viêm da kích ứng lành sau vài ngày đến vài tuần ngừng tiếp xúc (QĐ 4416/2023, Viêm da tiếp xúc mục 2.2.1), viêm da tiếp xúc nằm trong chẩn đoán phân biệt (Viêm da cơ địa mục 2.4). Chất kích ứng vẫn là một yếu tố làm nặng ở lượt 1. Test áp cho sơ sinh: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ghẻ",
+     "n": "Không luống ghẻ, lòng bàn tay, bàn chân, kẽ ngón, bìu, nách sạch; ngứa không riêng về đêm; mẹ, chị Su, bà không ngứa; bố khám da liễu không phải ghẻ (QĐ 4416/2023, Ghẻ mục 2.1, 2.4). Tiêu chuẩn ghẻ (BASHH 2025, Clinical features) không đủ."
+    },
+    {
+     "t": "Chốc, nhiễm khuẩn da thứ phát",
+     "n": "Không mụn mủ, vảy mỏng không dày, không sốt, bú tốt (QĐ 2341/2024, Bảng kiểm 3; JTF 2023 Khuyến cáo 9)."
+    },
+    {
+     "t": "Viêm da dầu, viêm da tã, rôm sảy",
+     "n": "Da đầu không vảy mỡ vàng dày; vùng tã sạch; tổn thương ngứa nhiều, ở mặt duỗi chi (QĐ 4416/2023, Viêm da cơ địa mục 2.4)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Corticoid bôi loại yếu cho chỗ đang viêm: hydrocortison 1% (hoặc 1–2,5%), 1 lần/ngày, mặt không quá 10 ngày liên tục rồi giảm dần; không bôi vùng tã",
+     "v": "c",
+     "n": "QĐ 4416/2023 (Viêm da cơ địa mục 3.2.1): dưới 3 tháng loại yếu, bôi 1 lần/ngày, mặt và nếp không quá 10 ngày liên tục, giảm dần; QĐ 75/2015 (mục 4b): hydrocortison 1–2,5%; JTF 2023 Khuyến cáo 3 (corticoid bôi khi dưỡng ẩm đơn thuần không đủ, mạnh, bằng chứng cao). Sổ mâu thuẫn 'độ mạnh corticoid bôi khởi đầu ở trẻ nhỏ'. Lượng thuốc mỗi lần và lịch giảm cụ thể cho sơ sinh: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Corticoid bôi hoạt tính trung bình (nhóm 3–5), 1 lần/ngày, ngắn ngày",
+     "v": "a",
+     "n": "JTF 2023 Khuyến cáo 3, 6, Bảng 4 dùng nhóm 3–5 không giới hạn tuổi, nhưng QĐ 4416 giới hạn dưới 3 tháng ở loại yếu (sổ mâu thuẫn, mục NH-0998). Không nguồn nào nói gây hại nên a."
+    },
+    {
+     "t": "Dưỡng ẩm không hương liệu ít nhất 2–3 lần/ngày, bôi ngay sau tắm, duy trì kể cả khi da lành; tắm nước ấm dưới 36 °C bằng sản phẩm dịu nhẹ",
+     "v": "c",
+     "n": "QĐ 4416/2023 (Viêm da cơ địa mục 3.2.3, 4); JTF 2023 Khuyến cáo 1–2; QĐ 75/2015 (mục 6: 2–3 lần/ngày)."
+    },
+    {
+     "t": "Giảm yếu tố làm nặng: giữ bé mát, mặc cotton rộng, không ủ nhiều lớp, lau mồ hôi, bọc găng mỏng hoặc cắt móng để đỡ cào",
+     "v": "c",
+     "n": "QĐ 4416/2023 (Viêm da cơ địa mục 4: phòng ngủ thoáng mát, vải cotton); ngứa khi ra mồ hôi là tiêu chuẩn phụ (mục 2.3.1). Găng và móng tay: không có trong tài liệu đã tải, là quyết định của ca."
+    },
+    {
+     "t": "Giải thích bệnh không phải bệnh nhiễm trùng lây; cho bé và chị Su ở gần nhau như bình thường, rửa tay; nói rõ bố không bị ghẻ",
+     "v": "c",
+     "n": "Viêm da cơ địa là bệnh viêm da mạn tính, ngứa, hay tái phát, có tăng IgE, liên quan di truyền (QĐ 4416/2023, mục 1.1, 1.3); ghẻ mới lây qua tiếp xúc (Ghẻ mục 1.2). Câu 'không lây' viết thẳng: không có trong tài liệu đã tải, suy từ định nghĩa. Chị Su da khô cũng nên dưỡng ẩm."
+    },
+    {
+     "t": "Hẹn tái khám sau 5–7 ngày, sớm hơn nếu rỉ dịch nhiều, mụn mủ, vảy vàng dày, sốt, bú kém; đến ngay khi sốt ≥ 38 °C hoặc < 35,5 °C, bú kém, li bì, co giật",
+     "v": "c",
+     "n": "Dấu hiệu nhiễm khuẩn da nặng và toàn thân: JTF 2023 Khuyến cáo 9; WHO 2013 mục 3.6; NICE NG143 mục 1.2.12. Mốc tái khám viêm da cơ địa sơ sinh: không có trong tài liệu đã tải; ca chọn 5–7 ngày (mốc 2 ngày của IMCI là cho nhiễm khuẩn tại chỗ)."
+    },
+    {
+     "t": "Không kiêng khem, không bỏ sữa mẹ, không đổi sữa công thức cho bé; mẹ không cần kiêng ăn",
+     "v": "c",
+     "n": "JTF 2023 Khuyến cáo 13: gợi ý không dùng chế độ loại trừ, nhất là ở trẻ nhỏ; QĐ 4416/2023 (mục 4): ăn kiêng chỉ khi bệnh nặng và đã xác định rõ thức ăn gây bệnh (sổ mâu thuẫn, mục 'Chế độ ăn trong viêm da cơ địa nhũ nhi')."
+    },
+    {
+     "t": "Điều trị thử ghẻ (permethrin 5%) cho bé hoặc cả nhà vì 'không đỡ'",
+     "v": "w",
+     "n": "Permethrin chỉ từ 2 tháng tuổi (QĐ 4416/2023, Ghẻ mục 3.2.1); bé không có dấu hiệu ghẻ, bố đã khám da liễu."
+    },
+    {
+     "t": "Corticoid uống hoặc tiêm; hoặc tacrolimus, pimecrolimus bôi cho bé 24 ngày tuổi",
+     "v": "w",
+     "n": "Corticoid toàn thân chỉ cho bùng phát nặng, ngắn ngày (QĐ 4416/2023, mục 3.2.2); JTF 2023 Khuyến cáo 25: không dùng. Chẹn calcineurin từ 3 tháng (JTF 2023 Khuyến cáo 4); tacrolimus 0,03% từ 2 tuổi (QĐ 4416, mục 3.2.1)."
+    },
+    {
+     "t": "Kháng sinh uống, bôi, hoặc kem corticoid phối hợp kháng sinh khi chưa có dấu hiệu nhiễm khuẩn",
+     "v": "w",
+     "n": "JTF 2023 Khuyến cáo 9; QĐ 4416/2023 (mục 3.2.2: khi có nhiễm khuẩn); QĐ 75/2015 mục 4b cho 'có thể dùng': sổ mâu thuẫn, chấm w khi chưa bội nhiễm."
+    },
+    {
+     "t": "Corticoid bôi mạnh hoặc rất mạnh (clobetasol) lên mặt và thân bé để mau hết",
+     "v": "h",
+     "n": "QĐ 4416/2023 (mục 3.2.1): dưới 3 tháng loại yếu, mặt dùng loại nhẹ, mạnh hơn chỉ từ trên 2 tuổi; JTF 2023 Khuyến cáo 3: tránh loại mạnh kéo dài, hạn chế ở mặt, nếp."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm da cơ địa thể nhũ nhi khởi phát sớm (24 ngày tuổi), nhẹ đến vừa (khoảng 25% da, ước lượng), chưa bội nhiễm",
+     "Hanifin–Rajka: đủ 4 tiêu chuẩn chính và ≥ 3 phụ; chẩn đoán được mở lại từ 'viêm da kích ứng' của lượt 1",
+     "Đã loại trừ: viêm da tiếp xúc (bỏ chất kích ứng 7 ngày vẫn lan ra chi), ghẻ (không luống, bố khám da liễu âm tính, không ai ngứa), chốc, viêm da dầu, viêm da tã",
+     "Quá liều paracetamol dùng nhiều lần đã ngưng, men gan lượt 1 bình thường; không còn dùng",
+     "Nỗi sợ lây của mẹ: bệnh không lây, cần nói rõ để mẹ cho bé và chị Su ở gần nhau"
+    ],
+    "phan_tich_chan_doan": [
+     "Điều gì buộc mở lại hồ sơ: (1) mẹ làm đúng, bỏ chất kích ứng và dưỡng ẩm 7 ngày mà ban không đỡ, lại đỏ trở lại sau 2–3 ngày dịu (viêm da kích ứng lành sau vài ngày đến vài tuần ngừng tiếp xúc: QĐ 4416/2023, Viêm da tiếp xúc mục 2.2.1); (2) ban lan ra mặt ngoài tay, chân, đầu gối, nơi không tiếp xúc với xà phòng, khăn, áo len; (3) ngứa rõ, nặng khi nóng, ra mồ hôi; (4) da khô từ khi sinh, mẹ và chị ruột có chàm. Ba mốc đầu là diễn tiến, mốc cuối là tiền sử mà lượt 1 đã hỏi nhưng chưa đủ để chốt.",
+     "Vì sao là viêm da cơ địa: Hanifin–Rajka cần ≥ 3 chính và ≥ 3 phụ (QĐ 4416/2023, Viêm da cơ địa mục 2.3.1; QĐ 75/2015 mục 3c); bé đủ cả 4 chính (ngứa; má và mặt duỗi chi, không vùng tã; tái phát hoặc mạn; tiền sử gia đình) và các phụ khô da, khởi phát sớm, ngứa khi ra mồ hôi, nặng lên theo môi trường. Thể nhũ nhi: má, da đầu, trán, cổ, thân, mặt dưới các chi, không vùng tã lót (mục 2.1). Bé khởi phát khoảng 3 tuần sau sinh khớp QĐ 75/2015; QĐ 4416/2023 ghi 2–3 tháng (sổ mâu thuẫn): bản mới mô tả thể điển hình, không loại trừ khởi phát sớm.",
+     "Vì sao không ghẻ: không luống ghẻ, lòng bàn tay, bàn chân, quy đầu, bìu, nách không tổn thương (QĐ 4416/2023, Ghẻ mục 2.1); không ai trong nhà ngứa; bố đã khám da liễu, soi âm và chẩn đoán khác. Soi âm không loại trừ (IUSTI 2017, Diagnosis), nên kết luận dựa vào cả bệnh cảnh. Mẹ lo bệnh tình dục: STI chỉ cần sàng lọc ở người lớn mắc ghẻ có quan hệ tình dục (IUSTI 2017, Diagnosis).",
+     "Vì sao không là viêm da tiếp xúc: tác nhân đã bỏ, vị trí lan ra ngoài vùng tiếp xúc (Viêm da tiếp xúc mục 2.2.1, 2.2.3). Chất kích ứng ở lượt 1 vẫn là yếu tố làm nặng: da cơ địa dễ kích ứng."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng xử trí: cho về, tái khám 5–7 ngày; không nhập viện, không chuyển tuyến vì bé bú tốt, tăng cân, không sốt, không mủ (WHO 2013 mục 3.6; JTF 2023 Khuyến cáo 9).",
+     "Nền tảng là dưỡng ẩm (QĐ 4416/2023, mục 3.2.3, 4; JTF 2023 Khuyến cáo 1–2); thêm corticoid bôi yếu khi dưỡng ẩm đơn thuần không đủ (JTF 2023 Khuyến cáo 3). Dưới 3 tháng loại yếu, 1 lần/ngày, mặt không quá 10 ngày liên tục rồi giảm dần (QĐ 4416, mục 3.2.1); hydrocortison 1–2,5% (QĐ 75/2015, mục 4b). Nhóm 3–5 chấm a (sổ mâu thuẫn)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Hydrocortison kem",
+      "ham_luong": "1% (hoặc 1–2,5%)",
+      "lieu": "Bôi mỏng một lớp lên chỗ đang viêm; lượng mỗi lần cho sơ sinh: không có trong tài liệu đã tải",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "1 lần/ngày, buổi tối sau tắm",
+      "so_ngay": "Mặt không quá 10 ngày liên tục, rồi giảm dần theo hẹn tái khám",
+      "ghi_chu": "QĐ 4416/2023 (mục 3.2.1); QĐ 75/2015 (mục 4b); JTF 2023 Khuyến cáo 3. Không bôi vùng tã. Nhóm 3–5 (JTF Khuyến cáo 3, 6): a."
+     },
+     {
+      "thuoc": "Kem hoặc mỡ dưỡng ẩm không hương liệu",
+      "ham_luong": "Tên, hàm lượng: không có trong tài liệu đã tải",
+      "lieu": "Bôi toàn thân",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Ngay sau tắm, thêm ít nhất 2–3 lần/ngày",
+      "so_ngay": "Hằng ngày, kể cả khi da lành",
+      "ghi_chu": "QĐ 4416/2023 (mục 3.2.3, 4); JTF 2023 Khuyến cáo 1–2. Bôi dưỡng ẩm trước hoặc sau corticoid: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Giải thích: viêm da cơ địa là bệnh da viêm mạn tính, ngứa, hay tái phát, có yếu tố gia đình (mẹ và chị Su cũng có chàm); không phải bệnh lây từ bố hay từ chị Su. Cho bé và chị Su ở gần nhau, bà nội bế bé, chỉ cần rửa tay. Nói rõ kết quả khám da liễu của bố: không phải ghẻ.",
+     "Không ngưng dưỡng ẩm khi da đẹp; bôi corticoid đủ ngày rồi giảm dần theo hẹn, không tự ngưng sớm hay tự bôi kéo dài; ngưng đột ngột dễ tái phát (QĐ 4416/2023, mục 3.2.1). Bệnh hay tái phát; vùng hay bùng phát có thể cần bôi duy trì theo hướng dẫn (JTF 2023 Khuyến cáo 10).",
+     "Tắm nước ấm dưới 36 °C, sản phẩm dịu nhẹ, mặc cotton, giữ bé mát (QĐ 4416/2023, mục 4). Chuyện kiêng ăn: mẹ không cần kiêng, không đổi sữa (JTF 2023 Khuyến cáo 13).",
+     "Quay lại ngay nếu rỉ dịch nhiều, mụn mủ, vảy vàng dày, đau, sốt ≥ 38 °C hoặc < 35,5 °C, bú kém, li bì, thở nhanh (JTF 2023 Khuyến cáo 9; WHO 2013 mục 3.6). Tái khám sau 5–7 ngày. Chị Hạnh nên có người chia sẻ, ngủ đủ; nếu buồn lo kéo dài thì nói riêng với bác sĩ (cách sàng lọc: không có trong tài liệu đã tải)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Lượt 2 xử trí đúng: bỏ chất kích ứng đã đủ, thêm hydrocortison 1% 1 lần/ngày và dưỡng ẩm; sau 5 ngày má và thân dịu rõ, hết rỉ dịch, bé ngủ lâu hơn; chị Hạnh bớt lo vì bố đã khám không phải ghẻ, cho bé và chị Su ở gần nhau. Đến ngày thứ 12 chị tự ngưng hydrocortison và giảm dưỡng ẩm còn 1 lần/ngày vì 'da đẹp rồi, sợ thuốc'. Mười ngày sau (bé 5 tuần tuổi) má, cổ và hai cẳng chân đỏ ngứa trở lại, vảy mỏng, không mủ, không sốt, bú tốt; chị đưa bé khám lại: bệnh tái phát vì nền chưa xử lý (da khô, bỏ dưỡng ẩm, ngưng thuốc sớm), không do nhiễm khuẩn hay lây từ người nhà. Bác sĩ dùng lại đợt thuốc ngắn, nhấn mạnh duy trì dưỡng ẩm hằng ngày và hẹn theo dõi lâu dài (JTF 2023 Khuyến cáo 10; QĐ 4416/2023, Viêm da cơ địa mục 3.2.1).",
+ "nhieu": [
+  "Thân nhân trả lời thay: bé không nói được, mẹ tóm gọn 'chỉ nổi mẩn, không dùng thuốc gì'; paracetamol của bà nội chỉ lộ khi hỏi từng loại thuốc, liều, giờ, tốt nhất khi mời bà ra ngoài; chuyện bố ngứa và lần gần gũi vợ chồng chỉ lộ khi hỏi riêng mẹ.",
+  "Paracetamol liều cao kéo dài (≈ 70 mg/kg/ngày × 4 ngày): người nhà cho vì 'bé quấy', mẹ ngại nói; phải hỏi liều theo mg/kg, AST/ALT thay cho định lượng máu (phòng khám không làm).",
+  "Yếu tố khởi phát 'sau quan hệ tình dục' đặt ở bố mẹ: bố ngứa kẽ tay, bìu sau lần gần gũi làm mẹ và cả bác sĩ dễ nghĩ ghẻ, trong khi ban của bé có chất kích ứng và nền cơ địa.",
+  "Lý do thật là sợ lây bệnh cho chị Su và bà: mẹ hỏi 'có phải ghẻ không' nhiều lần, cho bé nằm riêng, muốn 'giấy không lây'; nếu chỉ kê thuốc mà không trả lời nỗi lo này thì mẹ không an tâm, không tuân thủ.",
+  "Bẫy mở lại chẩn đoán: lượt 1 'viêm da kích ứng' có bằng chứng (đổi nước lá, xà phòng) nên dễ neo; lượt 2 mẹ làm đúng mà không đỡ, lan ra mặt duỗi, chỉ khi hỏi lại gia đình và da khô mới thấy cơ địa. Lượt 2 'không đỡ' dễ bị coi là thất bại thuốc hoặc ghẻ."
+ ],
+ "bai_hoc_bien": [
+  "Chẩn đoán đầu hợp lý (kích ứng sau đổi xà phòng, nước lá) vẫn phải ghi nhận dữ kiện chưa khớp (da khô, mẹ và chị ruột có chàm, ngứa) và hẹn đánh giá lại; ban không đỡ dù đã bỏ tác nhân, lan ra chi, là lúc mở lại hồ sơ (QĐ 4416/2023, Viêm da tiếp xúc mục 2.2.1; Viêm da cơ địa mục 2.3.1).",
+  "Viêm da cơ địa có thể khởi phát rất sớm ở sơ sinh (QĐ 75/2015: khoảng 3 tuần; QĐ 4416/2023: 2–3 tháng, ghi cả hai): đừng loại vì tuổi.",
+  "Người nhà ngứa chưa phải ghẻ: cần luống ghẻ, vị trí điển hình, nhiều người cùng ngứa (QĐ 4416/2023, Ghẻ mục 2.1; BASHH 2025, Clinical features). Không điều trị thử khi chưa chẩn đoán, permethrin chỉ từ 2 tháng (Ghẻ mục 3.2.1).",
+  "Hỏi từng loại thuốc, liều, giờ kể cả thuốc người nhà tự cho; paracetamol quá 60 mg/kg/ngày nhiều ngày thì làm AST/ALT, < 50 U/L và qua mốc 48–72 giờ thì theo dõi ngoại trú (QĐ 3610/2015; sổ mâu thuẫn).",
+  "Hỏi 'chị lo điều gì nhất' và trả lời nỗi sợ lây bằng dữ kiện; một giải thích tốt là điều trị tốt nhất cho tuân thủ, nhất là chuyện ngưng thuốc sớm làm tái phát (JTF 2023 Khuyến cáo 10)."
+ ],
+ "diem_nho": [
+  "Hanifin–Rajka: ≥ 3 chính + ≥ 3 phụ (QĐ 4416/2023, Viêm da cơ địa mục 2.3.1). Thể nhũ nhi: má, trán, da đầu, cổ, thân, mặt dưới các chi; không vùng tã (mục 2.1).",
+  "Viêm da tiếp xúc kích ứng mạn: tiếp xúc nhiều lần chất nồng độ thấp như xà phòng; điều trị gồm loại tác nhân, dưỡng ẩm đầu tay (QĐ 4416/2023, Viêm da tiếp xúc mục 2.2.1, 3.1, 3.2.2).",
+  "Dưới 3 tháng: corticoid bôi loại yếu, 1 lần/ngày, mặt không quá 10 ngày liên tục, giảm từ từ (QĐ 4416/2023, mục 3.2.1); hydrocortison 1–2,5% (QĐ 75/2015, mục 4b). Chẹn calcineurin từ 3 tháng (JTF 2023 Khuyến cáo 4).",
+  "Ghẻ ở sơ sinh: mụn nước ở lòng bàn tay, bàn chân, quy đầu (QĐ 4416/2023, Ghẻ mục 2.1); lòng bàn chân tổn thương ở trẻ nhỏ (BASHH 2025); soi âm không loại trừ (IUSTI 2017); permethrin từ 2 tháng.",
+  "Paracetamol: trần 60 mg/kg/ngày ở trẻ em; quá liều nhiều lần AST/ALT < 50 tiên lượng tốt, > 50 cần NAC (QĐ 3610/2015). Dưới 3 tháng sốt ≥ 38 °C là nguy cơ cao (NICE NG143 mục 1.2.12)."
+ ],
+ "nguon": [
+  "QĐ 4416/2023 (Bộ Y tế, Hướng dẫn chẩn đoán và điều trị bệnh da liễu; kho cũ tltk-10000-ca, 06 Da liễu/BYT) – ĐÃ ĐỌC: Viêm da cơ địa mục 1.1, 1.3, 2.1, 2.2, 2.3.1, 2.3.2, 2.4, 3.1, 3.2.1–3.2.3, 4; Viêm da tiếp xúc mục 1.1, 2.2.1–2.2.4, 3.1, 3.2.2; Bệnh ghẻ mục 1.2, 2.1–2.4, 3.1, 3.2.1.",
+  "QĐ 75/2015 (Bộ Y tế, kho cũ tltk-10000-ca) – ĐÃ ĐỌC: Viêm da cơ địa mục 3a, 3c, 4b, 6.",
+  "JTF 2023 – AAAAI/ACAAI, Chu DK, et al. Ann Allergy Asthma Immunol 2024;132(3):274-312 – TL-0256 – ĐÃ ĐỌC: Khuyến cáo 1–4, 6, 9, 10, 13, 25.",
+  "IUSTI 2017 – European guideline for the management of scabies – TL-0433 – ĐÃ ĐỌC: Epidemiology, Clinical features, Diagnosis, Special situations.",
+  "BASHH 2025 – National guideline on the management of scabies in adults and children – TL-0407 – ĐÃ ĐỌC: Clinical features (Clinical history; Symptoms and signs).",
+  "DDG 2022 – German S1 guideline: Contact dermatitis – TL-0422 – ĐÃ ĐỌC: mục 1.2 (viêm da tã), mục 3.3.4.1 (xà phòng kiềm ở trẻ).",
+  "QĐ 3610/2015 – Hướng dẫn chẩn đoán và xử trí ngộ độc – TL-0035 – ĐÃ ĐỌC: Ngộ độc paracetamol mục 3, 3.2, 3.3, 4.3, đoạn 'Dùng paracetamol quá liều điều trị nhiều lần'.",
+  "WHO 2013 – Pocket book of hospital care for children – TL-0250 – ĐÃ ĐỌC: mục 3.6, 3.10.4, 1.6.4 (Paracetamol), 8.7.1 (Pain control).",
+  "NICE NG143 2021 – Fever in under 5s – TL-0262 – ĐÃ ĐỌC: mục 1.2.12, 1.6.4–1.6.5. QĐ 2341/2024 (IMCI, kho cũ tltk-10000-ca) – ĐÃ ĐỌC: mục 2.2.2, Phụ lục Bảng kiểm 3 (bản chữ OCR chất lượng thấp).",
+  "Ảnh da: không dùng (SCIN không có ảnh sơ sinh má–cổ; mô tả bằng chữ như NH-1030).",
+  "KHÔNG CÓ TRONG TÀI LIỆU ĐÃ TẢI: ngưỡng liều mạn gây độc gan và chỉ định paracetamol cho sơ sinh quấy khóc không đau; tham chiếu AST/ALT, công thức máu, IgE ở sơ sinh; thang phân độ nặng viêm da cơ địa sơ sinh; lượng thuốc bôi và dưỡng ẩm mỗi lần cho sơ sinh; lịch giảm corticoid cụ thể; mốc tái khám viêm da sơ sinh (ca chọn 7 ngày và 5–7 ngày; IMCI 2 ngày là cho nhiễm khuẩn tại chỗ); hại cụ thể của nước tắm lá; câu 'không lây' viết thẳng cho viêm da kích ứng và viêm da cơ địa; xử trí người lớn khi bố không phải ghẻ; test áp và test lẩy ở sơ sinh; cách sàng lọc lo âu, trầm cảm sau sinh."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-11-30, viết: Sonnet). Tài liệu đã đọc: xem mục nguon (mã TL + mục). Sổ mâu thuẫn đã tra (rg: viêm da cơ địa, corticoid, hydrocortison, tuổi khởi phát, ghẻ, permethrin, paracetamol, sơ sinh, AST/ALT, kiêng ăn) và dùng đúng mục có sẵn: độ mạnh corticoid bôi ở trẻ nhỏ (hydrocortison c, nhóm 3–5 a, clobetasol h, corticoid uống và chẹn calcineurin w); tuổi khởi phát; hai bộ tiêu chuẩn; kháng sinh khi chưa nhiễm khuẩn (w); kiêng ăn (w); paracetamol quá liều nhiều lần với AST/ALT tại chỗ bình thường (c; NAC a); permethrin từ 2 tháng (điều trị thử w).",
+  "Thiết kế: 'sau quan hệ tình dục' đặt ở bố mẹ (bố ngứa sau lần gần gũi, như DL-0436), không áp dụng cho bé. Bố ngứa do kích ứng tay và hăm (kết quả khám da liễu ở lượt 2) là chi tiết của ca, không có trong tài liệu. Bẫy mở lại chẩn đoán: lượt 1 ok = viêm da kích ứng (có yếu tố đổi chất tiếp xúc, bé 17 ngày, chưa 'mạn tính hoặc tái phát'); VDCĐ chỉ ok ở lượt 2.",
+  "Mạch 138–140 l/p ở sơ sinh: không dùng âm thanh tim vì AT-TIM-NHANH-01 khoảng 115 l/p không khớp chữ; tim, phổi chỉ có chữ. Cân 3,6 kg lượt 1 (3,85 kg lượt 2) chỉ là số liệu ca."
+ ]
+}
