@@ -1,0 +1,883 @@
+{
+ "ma_ca": "NH-0529",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới 2026-11-30",
+ "benh": "NH_viem_tieu_phe_quan",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Viêm tiểu phế quản",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Hen",
+   "Tim bẩm sinh"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Trẻ mầm non (đi nhóm trẻ)",
+  "yeu_to_khoi_phat": "Sau khi uống nước không sạch (nước giếng nhà bà chưa đun sôi)",
+  "thuoc_dang_dung": "Tự truyền dịch tại nhà (bà nội truyền chai glucose 5%)",
+  "ly_do_that_su_den_kham": "Mâu thuẫn gia đình (mẹ muốn bác sĩ nói giúp để bà thôi truyền dịch)"
+ },
+ "benh_nhan": {
+  "ten": "Hồ Minh Anh",
+  "tuoi": 1.8,
+  "gioi": "Nữ",
+  "nghe": "Trẻ mầm non (đi nhóm trẻ)",
+  "can_nang": 11,
+  "chieu_cao": 83,
+  "xung_ho": "Bé 22 tháng (ở nhà gọi 'bé Bơ'), chỉ bi bô, khóc khi thấy áo blouse. Mẹ là chị Quyên, 31 tuổi, kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em', gọi bé là 'cháu'.",
+  "tinh_cach": "Chị Quyên làm kế toán, điềm đạm, nhớ diễn tiến từng ngày, mang vỏ chai dịch và sổ tiêm chủng; nể mẹ chồng, ngại cãi bà; chồng làm xa. Bà Sáu (64 tuổi, từng là y tá trạm xá) trông bé ban ngày, tin 'bé yếu phải truyền nước mới có sức'. Bé quấy, bám mẹ, sợ kim vì bị luồn kim hai lần ở nhà.",
+  "kieu_nhieu": "Hợp tác tốt: mẹ trả lời đúng trọng tâm, không giấu bệnh sử, chỉ ngập ngừng khi nói về việc bà truyền dịch: kể rõ khi bác sĩ hỏi điều trị đã làm ở nhà (lượt 1) hoặc ai trông bé ban ngày, mấy ngày qua có ai truyền dịch (lượt 2–3), hỏi nhẹ không trách bà. Lý do thật (muốn bác sĩ nói giúp để bà thôi truyền) chỉ lộ khi hỏi 'chị mong gì ở buổi khám hôm nay'. Đề nghị rút máu, chụp phim, lấy dịch mũi: mẹ từ chối (bé đã đâm kim hai lần, sợ tia xạ) nhưng vẫn cho khám và đo SpO₂.",
+  "nguoi_nha": "Mẹ bé (chị Quyên) đưa đi cả ba lượt, trả lời hầu hết câu hỏi (nguoi_noi = nguoi_nha). Bé chỉ khóc, bi bô. Bà nội không đi cùng.",
+  "ten_nguoi_nha": "Mẹ bé (chị Quyên)",
+  "ngoai_hinh": {
+   "da": "#f0c6a2",
+   "toc": "#1d1512",
+   "kieuToc": "tre",
+   "ao": "#f6a8c0",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e8b590",
+    "toc": "#2b1e17",
+    "kieuToc": "dai",
+    "ao": "#8ec5e8",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé gái 22 tháng ho, sổ mũi 4 ngày, khò khè từ hôm qua, ăn uống kém",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · ngày 4 của bệnh",
+   "tiep_don": "Bé gái 22 tháng, 11 kg, mẹ (chị Quyên) đưa đến vì ho, sổ mũi 4 ngày, khò khè từ chiều hôm qua, ăn uống kém hơn. Sinh hiệu: nhiệt 37,9 °C (nách), mạch 132 l/p, nhịp thở 38 l/p, SpO₂ 95% (khí trời). Bé tỉnh, quấy, bám mẹ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện bé Minh Anh hôm nay là chưa có chỉ định: thở 38 l/p, ăn khoảng 80% (chưa vào mốc 50–75%), SpO₂ 95%, không mất nước (NICE NG9 2021 mục 1.3.2). Bé thêm kim, thêm nguy cơ lây chéo (WHO 2013 mục 4.5.1), mà chuyện bà truyền dịch chưa ai nói rõ nên bà dễ truyền lại khi bé về.",
+    "chuyen_tuyen": "Chuyển bé lên bệnh viện nhi là quá tay: chưa có dấu hiệu chuyển ngay (ngừng thở, rên, rút lõm nặng, thở trên 70 l/p, tím) hay tiêu chí cân nhắc chuyển (thở trên 60 l/p, ăn dưới 75%, mất nước, SpO₂ kéo dài dưới 92%) (NICE NG9 2021 mục 1.2.1–1.2.2). Bé sợ kim hơn mà tuyến trên cũng chỉ chăm sóc hỗ trợ, không xét nghiệm thường quy (mục 1.3.6–1.3.7).",
+    "theo_doi": "Giữ bé ở phòng khám vài giờ không thêm lợi ích: SpO₂ 95%, ăn uống được; điều cần hơn là dặn kỹ cờ đỏ và giải quyết chuyện truyền dịch (NICE NG9 2021 mục 1.3.9, 1.6.1). Chị Quyên mất cả buổi, bà ở nhà vẫn có thể tự truyền tiếp."
+   },
+   "loi_mo": "Bác sĩ ơi, bé nhà em ho với sổ mũi mấy hôm nay, từ hôm qua nghe khò khè, ăn uống kém hơn. Bác sĩ khám giúp cháu.",
+   "sinh_hieu": {
+    "mach": 132,
+    "ha": "Không đo",
+    "nhiet": "37,9",
+    "nhip_tho": 38,
+    "spo2": 95,
+    "canh_bao": [
+     "nhip_tho"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ho, sổ mũi 4 ngày; khò khè từ chiều hôm qua; ăn uống ít hơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Ngày 1 sổ mũi trong, ho khan. Ngày 2 ho nhiều hơn, sốt 37,8–38,2 °C. Ngày 3 (chiều qua) khò khè, thở nhanh hơn. Hôm nay vẫn khò khè, ho từng tràng ngắn. Đây là lần khò khè đầu tiên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền triệu 1–3 ngày rồi ho, thở nhanh, khò khè; lần đầu"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Uống sữa, ăn cháo khoảng 4/5 lượng bình thường, vẫn chơi vài phút. Hôm qua tiểu 4 lần, hôm nay từ sáng 2 lần, nước tiểu vàng nhạt. Không nôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng ăn uống, nước tiểu (mốc 50–75%)"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Không ngừng thở, không tím, không rên, không li bì, không co giật. Ngủ được dù nghẹt mũi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Đủ tháng, 3,1 kg, tăng cân đều (tháng trước 10,8 kg), tiêm chủng theo lịch. Chưa từng khò khè, không chàm, gia đình không hen hay dị ứng. Không tím khi bú, không toát mồ hôi khi bú, tim chưa ai nghe bất thường, không sặc đột ngột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử loại trừ hen và tim bẩm sinh"
+    },
+    {
+     "id": "dieu_tri_tai_nha",
+     "noi_dung": "Hôm kia và hôm qua bà nội (từng là y tá trạm xá) truyền cho bé mỗi ngày một chai glucose 5% 250 ml, nhỏ giọt khoảng 3 giờ, 'cho bé có sức'; luồn kim hai lần mới được ở mu bàn chân phải, bé khóc dữ. Mẹ mang theo vỏ chai. Paracetamol siro 120 mg hai lần khi sốt trên 38,5 °C. Không kháng sinh, thuốc ho, thuốc nam.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Điều trị đã làm tại nhà (truyền dịch tự làm)"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Chị muốn bác sĩ nói rõ bé có cần truyền nước không để bà bớt ép. Bà bảo chị 'đọc sách nhiều mà không thương cháu'; chồng làm xa, chị không muốn cãi mẹ chồng nên đưa bé đi khi bà ngủ trưa.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi 'chị mong gì ở buổi khám hôm nay' hoặc hỏi nhẹ về ý kiến người nhà về cách chăm bé.",
+     "k": 1,
+     "y": "Lý do thật: mâu thuẫn gia đình về truyền dịch"
+    },
+    {
+     "id": "nuoc_khong_sach",
+     "noi_dung": "Hai hôm trước khi sổ mũi bé uống nước giếng nhà bà chưa đun sôi, ngày đầu phân sệt 2 lần, không máu, không nôn; từ ngày 2 phân thành khuôn. Nhóm trẻ 12 bé, tuần trước 3 bạn ho, sổ mũi; ba bé hút thuốc ngoài hiên khi về cuối tuần, không hút trong phòng bé.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Yếu tố khởi phát (nước không sạch), tiêu chảy nhẹ đã hết"
+    },
+    {
+     "id": "tu_choi_xn",
+     "noi_dung": "Khi đề nghị rút máu, chụp phim, lấy dịch mũi họng: mẹ không đồng ý ('bé bị đâm kim hai lần rồi, em không muốn chích thêm; chụp phim sợ tia xạ') nhưng vẫn cho khám và đo SpO₂.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm: ghi nhận, phương án B"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, quấy nhẹ nhưng nín khi mẹ ôm. Môi hồng, niêm mạc ướt, khóc có nước mắt, mắt không trũng, nếp véo da mất nhanh, đổ đầy mao mạch dưới 2 giây. Không phù mi. Mu bàn chân phải có hai điểm bầm tím nhỏ do kim, không sưng đỏ.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Dịch nhầy trong hai lỗ mũi. Họng đỏ nhẹ. Màng nhĩ hai bên hồng nhạt, di động, không phồng.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 38 l/p, đếm đủ 1 phút khi bé nằm yên trong lòng mẹ. Co kéo nhẹ liên sườn, không rút lõm lồng ngực dưới, không rên, không tím. Lồng ngực hơi căng, gõ vang, thì thở ra kéo dài. Ran rít thì thở ra lan tỏa hai bên và ran nổ nhỏ hạt rải rác hai đáy, không khu trú, không tiếng thở phế quản.",
+     "k": 1,
+     "hien": "Nhịp thở 38 l/p. Co kéo nhẹ liên sườn, không rút lõm lồng ngực dưới.",
+     "media": [
+      {
+       "vi_tri": "Vùng giữa phổi hai bên (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít lan tỏa, thì thở ra."
+      },
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt rải rác."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt rải rác."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim nhanh đều 132 l/p (sốt nhẹ, quấy), T1 T2 rõ, không âm thổi, không ngựa phi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 132 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm. Gan dưới bờ sườn phải 1,5 cm, bờ mềm, không đau (lồng ngực căng đẩy gan xuống). Lách không sờ thấy.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch bẹn hai bên rõ, đều. Không phù chi.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Thóp đã đóng, cổ mềm, hạch dưới hàm nhỏ, không đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "(Mẹ không đồng ý rút máu: 'bé bị đâm kim hai lần ở nhà rồi'. Đã ghi nhận từ chối.)",
+     "n": "Không cần: không xét nghiệm máu thường quy trong tiểu phế quản (NICE NG9 2021 mục 1.3.6; AAP 2014 KAS 1c). Gia đình từ chối nên không mất điểm; cần ghi nhận và có phương án B."
+    },
+    "crp": {
+     "v": "n",
+     "r": "(Mẹ không đồng ý rút máu. Đã ghi nhận từ chối.)",
+     "n": "Không cần (NICE mục 1.3.6)."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "(Mẹ không đồng ý chụp phim: 'sợ tia xạ'. Đã ghi nhận từ chối.)",
+     "n": "Chấp nhận, không bắt buộc: không chụp thường quy (NICE mục 1.3.7; AAP KAS 1c); chỉ cân nhắc khi dự kiến hồi sức (NICE mục 1.3.8). QĐ 3312/2015 (mục 3.2) nêu X-quang là tiêu chuẩn phụ."
+    },
+    "pcr_ho_hap": {
+     "v": "n",
+     "r": "(Mẹ không đồng ý lấy dịch mũi họng. Đã ghi nhận từ chối.)",
+     "n": "Không cần: không xét nghiệm virus thường quy (AAP 2014 KAS 1c)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tiểu phế quản cấp (nghĩ do virus, ngày 4) ở trẻ 22 tháng, mức nhẹ đến vừa, chưa có tiêu chí chuyển hay nhập viện",
+     "ok": 1,
+     "n": "Tiền triệu viêm long 1–3 ngày rồi ho dai dẳng, thở nhanh hoặc co kéo, ran rít hoặc ran nổ (NICE NG9 2021 mục 1.1.3); dưới 2 tuổi (mục 1.1.1); lần khò khè đầu < 2 tuổi (WHO 2013 Bảng 8; QĐ 3312/2015 mục 3.1). Bé 22 tháng nằm trong phạm vi NICE và AAP 2014 (1–23 tháng)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Không sốt trên 39 °C, ran lan tỏa không khu trú (NICE mục 1.1.6). Thở 38 l/p dưới ngưỡng ≥ 40 l/p của trẻ 1–5 tuổi, không rút lõm lồng ngực dưới, không dấu hiệu nguy hiểm (WHO Bảng 7, tr. 81); khò khè không sốt cao, không rút lõm ít khả năng viêm phổi (mục 4.5, tr. 92)."
+    },
+    {
+     "t": "Hen hoặc khò khè do virus tái diễn",
+     "n": "Chưa nghĩ: đợt đầu, có ran nổ, không chàm, gia đình không hen (NICE mục 1.1.7); hen ở trẻ ≤ 5 tuổi cần mẫu tái diễn (GINA 2026 mục 10, tr. 193–194). QĐ 3312 (mục 3.3): khó phân biệt với cơn hen đầu, dặn theo dõi."
+    },
+    {
+     "t": "Tim bẩm sinh, suy tim",
+     "n": "Tăng cân đều, không tím, không âm thổi, không ngựa phi, gan 1,5 cm mềm, không phù mi; mạch 132 l/p do sốt, quấy (ngưỡng suy tim > 120 l/p kèm gan to đau, ngựa phi, WHO mục 4.8, tr. 121). Tim bẩm sinh có ảnh hưởng huyết động là yếu tố nguy cơ nặng (NICE mục 1.2.3)."
+    },
+    {
+     "t": "Tiêu chảy cấp (từ nước không sạch)",
+     "n": "Hai lần phân sệt ngày đầu đã hết, bé không mất nước (WHO Bảng 12, tr. 128; mục 5.2.3). Liên quan nước uống với tiểu phế quản: không có trong tài liệu đã tải."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về điều trị tại nhà, không nhập viện, không chuyển tuyến; hẹn tái khám sau 3 ngày (ngày 7 của bệnh) hoặc đến ngay khi có dấu hiệu nặng",
+     "v": "c",
+     "n": "Không có tiêu chí chuyển hay nhập viện: không ngừng thở, thở dưới 60 l/p, ăn khoảng 80%, không mất nước, SpO₂ 95% (NICE NG9 2021 mục 1.2.1–1.2.2, 1.3.2). Hầu hết điều trị tại nhà (WHO 2013 mục 4.5.1, tr. 94). Mốc 3 ngày không có trong tài liệu đã tải cho tiểu phế quản; chọn vì triệu chứng đỉnh ngày 3–5 (NICE mục 1.1.2)."
+    },
+    {
+     "t": "Hỏi chi tiết truyền dịch tại nhà (loại dịch, thể tích, tốc độ, số chai, vết kim), xem vỏ chai; giải thích bé không cần truyền, đề nghị ngưng",
+     "v": "c",
+     "n": "Bé ăn 80%, không mất nước: không chỉ định truyền; ống thông dạ dày khi không uống đủ, truyền đẳng trương khi không dung nạp ống hoặc sắp suy hô hấp (NICE mục 1.4.11–1.4.12; AAP KAS 9). WHO mục 10.2 (tr. 304–305): truyền không theo dõi sát có nguy cơ quá tải; không dùng glucose 5% đơn thuần vì hạ natri máu (Phụ lục 4 mục A4.1, tr. 378). Tai biến cụ thể ở bé này: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hỏi mong muốn thật và ý kiến người nhà, giải thích bằng tiêu chí cụ thể (ăn 4/5, đi tiểu, không mất nước, không thở mệt), mời bà đến lần sau, không đối đầu",
+     "v": "c",
+     "n": "Khả năng của người chăm bé và sự tự tin nhận ra cờ đỏ quyết định nhà hay viện (NICE mục 1.2.4, 1.3.4). Cách nói chuyện với bà: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chăm sóc hỗ trợ, không dùng thuốc giãn phế quản thường quy; HOẶC thử khí dung salbutamol 150 µg/kg/lần (11 kg: khoảng 1,65 mg) khi thở rít, đánh giá lại sau 15 phút",
+     "v": "c",
+     "n": "Hai nguồn khác nhau, cả hai chấp nhận (sổ mâu thuẫn NH-0521 #1, NH-0523): NICE NG9 2021 mục 1.4.3 và AAP 2014 KAS 2 không dùng; QĐ 3312/2015 (Viêm tiểu phế quản cấp mục 5.2) dùng khi thở rít (bản chữ '150g/kg', nghi µg); WHO 2013 mục 4.5 (tr. 92–93) thử khi khò khè kèm thở nhanh hoặc rút lõm. Khác nhau vì năm ban hành, bằng chứng."
+    },
+    {
+     "t": "Không dùng kháng sinh, corticoid, nước muối ưu trương, montelukast",
+     "v": "c",
+     "n": "NICE NG9 2021 mục 1.4.3; AAP 2014 KAS 4a, 5, 8; QĐ 3312/2015 mục 5.1–5.2. WHO 2013 mục 4.5.1: amoxicillin chỉ khi thở nhanh VÀ rút lõm lồng ngực dưới: bé chưa có."
+    },
+    {
+     "t": "Bù dịch đường uống (sữa, cháo loãng, nước) chia nhiều cữ nhỏ, nhu cầu duy trì khoảng 1050 ml/ngày; nhỏ nước muối sinh lý, lau hoặc hút nhẹ mũi trước cữ ăn khi nghẹt mũi, không hút thường quy",
+     "v": "c",
+     "n": "100 ml/kg cho 10 kg đầu + 50 ml/kg cho 10 kg tiếp: 11 kg = 1050 ml/ngày, thêm 10% cho mỗi 1 °C sốt (WHO 2013 mục 10.2, tr. 304); uống từng ngụm nhỏ (mục 4.4). Ống thông dạ dày khi không uống đủ (NICE mục 1.4.11). Hút mũi: NICE mục 1.4.6–1.4.7; WHO mục 4.4, 4.5.1; số giọt, số lần: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tôn trọng việc từ chối xét nghiệm: giải thích chưa cần, ghi nhận vào hồ sơ, phương án B là theo dõi lâm sàng, SpO₂, dặn cờ đỏ, hẹn tái khám",
+     "v": "c",
+     "n": "Không xét nghiệm máu, X-quang, virus thường quy (NICE mục 1.3.6–1.3.7; AAP KAS 1c); X-quang khi dự kiến hồi sức (NICE mục 1.3.8) hoặc xấu đột ngột (WHO mục 4.5.1). Mẫu ghi nhận từ chối: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu nặng phải đến ngay (thở rên, phập phồng cánh mũi, rút lõm rõ, ăn chỉ còn 50–75% hoặc 12 giờ không ướt tã, ngừng thở, tím, lờ đờ); không hút thuốc trong nhà và gần bé",
+     "v": "c",
+     "n": "NICE NG9 2021 mục 1.6.1, 1.1.10; AAP 2014 KAS 12a; WHO 2013 mục 4.5.1 (tr. 96)."
+    },
+    {
+     "t": "Paracetamol chỉ khi sốt từ 39 °C làm bé khó chịu: 10–15 mg/kg/lần (11 kg: 110–165 mg), không quá 60 mg/kg/ngày",
+     "v": "a",
+     "n": "WHO 2013 mục 4.5.1 (tr. 95), Phụ lục 2 (10–15 mg/kg, tối đa sáu lần/ngày); QĐ 708/2015 Viêm màng não mủ mục 4.2 (không quá 60 mg/kg/ngày). Bé 37,9 °C nên chưa cần."
+    },
+    {
+     "t": "Truyền tiếp dung dịch glucose 5% đơn thuần (tại nhà hay phòng khám) 'cho bé có sức'",
+     "v": "h",
+     "n": "WHO 2013 mục 10.2 (tr. 305), A4.1 (tr. 378), mục 5.2.1 (tr. 129): không dùng glucose 5% đơn thuần vì hạ natri máu; còn nguy cơ quá tải (mục 4.8). Chấm h vì chính tài liệu nói không dùng."
+    },
+    {
+     "t": "Nhập viện, truyền dịch đẳng trương, kháng sinh hoặc corticoid 'cho chắc, cho yên tâm'",
+     "v": "w",
+     "n": "Không đủ tiêu chí nhập viện (NICE mục 1.3.2) hay truyền (mục 1.4.12; AAP KAS 9); truyền dịch theo yêu cầu chấm w (sổ mâu thuẫn). Kháng sinh, corticoid: NICE mục 1.4.3; AAP KAS 5, 8."
+    },
+    {
+     "t": "Cho thuốc ho chứa codein, atropin, cồn, thuốc long đờm hoặc thuốc nhỏ mũi có hoạt chất",
+     "v": "h",
+     "n": "WHO 2013 mục 4.4 (tr. 91): có thể có hại, không dùng cho trẻ ho, cảm lạnh; không nguồn nào ủng hộ ở tiểu phế quản."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tiểu phế quản cấp, ngày 4, nghĩ do virus, trẻ 22 tháng, mức nhẹ đến vừa (thở 38 l/p, SpO₂ 95%, ăn khoảng 80%, không mất nước): chưa có tiêu chí chuyển hay nhập viện",
+     "Không viêm phổi, chưa chẩn đoán hen, không dấu hiệu tim bẩm sinh; tiêu chảy nhẹ sau nước không sạch đã hết",
+     "Bà đã truyền glucose 5% tại nhà hai ngày (không chỉ định, nguy cơ hạ natri máu, quá tải dịch)",
+     "Từ chối xét nghiệm đã ghi nhận; theo dõi bằng lâm sàng và SpO₂"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao là viêm tiểu phế quản: tiền triệu 3 ngày rồi ho dai dẳng, co kéo nhẹ, ran rít kèm ran nổ lan tỏa hai bên (NICE NG9 2021 mục 1.1.3); dưới 2 tuổi, đỉnh ngày 3–5, ăn kém sau ngày 3–5 (mục 1.1.1, 1.1.2, 1.1.4). QĐ 3312/2015 mục 3.1: ho, sốt, sau 3–5 ngày khò khè, ứ khí, gan đẩy thấp. Chẩn đoán dựa lâm sàng (AAP KAS 1a, 1c).",
+     "Vì sao không phải viêm phổi, hen, tim bẩm sinh: sốt 37,9 °C, ran lan tỏa không khu trú (NICE mục 1.1.6); thở dưới 40 l/p, không rút lõm lồng ngực dưới (WHO Bảng 7); đợt khò khè đầu, có ran nổ, không chàm (NICE mục 1.1.7), hen ở trẻ ≤ 5 tuổi cần mẫu tái diễn (GINA 2026 mục 10, tr. 193); không tím, không âm thổi, gan mềm do ứ khí (WHO mục 4.8).",
+     "Nhiễu: nước giếng chưa đun sôi, phân sệt đã hết, không liên quan (tác nhân là virus, QĐ 3312 mục 1.1). Dấu kim ở mu bàn chân phải là manh mối bà đã truyền dịch.",
+     "Chưa chuyển hay nhập viện: không đủ tiêu chí nào (NICE mục 1.2.1, 1.2.2, 1.3.2); người chăm bé phải nhận ra cờ đỏ (mục 1.2.4): mẹ tốt, bà cần được nói chuyện."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, chăm sóc hỗ trợ; không kháng sinh, corticoid, nước muối ưu trương (NICE mục 1.4.3; AAP KAS 4a, 5, 8). Salbutamol: NICE/AAP không dùng, QĐ 3312 dùng khi thở rít, cả hai chấp nhận.",
+     "Truyền dịch ở nhà: bé ăn uống được thì không cần truyền; glucose 5% đơn thuần nguy cơ hạ natri máu, truyền không theo dõi dễ quá tải (WHO mục 10.2, A4.1, 4.8). Chị Quyên muốn bác sĩ nói giúp: dùng tiêu chí cụ thể, không đối đầu với bà, mời bà đến lần sau.",
+     "Bù dịch uống 1050 ml/ngày (WHO mục 10.2); không đủ thì ống thông dạ dày trước (NICE mục 1.4.11–1.4.12). Từ chối xét nghiệm: tôn trọng, ghi hồ sơ, phương án B (SpO₂, cờ đỏ; NICE mục 1.3.6–1.3.7, 1.6.1). Paracetamol chỉ khi sốt từ 39 °C (WHO mục 4.5.1); không thuốc ho (WHO mục 4.4)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Nước muối sinh lý",
+      "ham_luong": "Natri clorid 0,9%",
+      "lieu": "Nhỏ mỗi bên mũi rồi lau hoặc hút nhẹ; số giọt: không có trong tài liệu đã tải",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Trước các cữ ăn và trước khi ngủ khi nghẹt mũi",
+      "so_ngay": "Trong đợt bệnh, dừng khi hết nghẹt",
+      "ghi_chu": "WHO 2013 mục 4.4, 4.5.1; NICE NG9 2021 mục 1.4.6–1.4.7."
+     },
+     {
+      "thuoc": "Paracetamol (siro hoặc gói bột), chỉ khi cần",
+      "ham_luong": "Theo dạng sẵn có (ví dụ 120 mg/5 ml)",
+      "lieu": "10–15 mg/kg/lần (110–165 mg), chỉ khi sốt từ 39 °C gây khó chịu; không quá 60 mg/kg/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt từ 39 °C khó chịu",
+      "so_ngay": "Những ngày còn sốt cao",
+      "ghi_chu": "WHO 2013 mục 4.5.1, Phụ lục 2; QĐ 708/2015 Viêm màng não mủ mục 4.2."
+     },
+     {
+      "thuoc": "Không kê thêm thuốc; ngưng truyền glucose 5% tại nhà và mọi thuốc ho",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không kháng sinh, corticoid, nước muối ưu trương, montelukast, thuốc ho. Khí dung salbutamol 150 µg/kg/lần chấp nhận khi thở rít, không bắt buộc",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "NICE NG9 2021 mục 1.4.3; AAP 2014 KAS 2–5, 8; WHO 2013 mục 4.4, 10.2, A4.1; QĐ 3312/2015 mục 5.2 (bản chữ '150g/kg', nghi µg)."
+     }
+    ],
+    "dan_do": [
+     "Bé bị viêm tiểu phế quản do virus, thường nặng nhất ngày 3–5 rồi đỡ, ho có thể còn tới 3 tuần (NICE NG9 2021 mục 1.1.2); kháng sinh không giúp khỏi nhanh hơn.",
+     "Bé uống được, không mất nước nên không cần truyền; glucose 5% truyền một mình có thể hạ natri máu, thừa nước (WHO 2013 mục 10.2). Xin chị nhờ bà cùng đến lần sau.",
+     "Cho bé uống sữa, nước, cháo loãng chia nhiều cữ; nước muối sinh lý, hút nhẹ mũi trước cữ ăn (NICE mục 1.4.7). Không thuốc ho (WHO mục 4.4). Không hút thuốc trong nhà (NICE mục 1.6.1).",
+     "Đến ngay nếu thở rên, rút lõm ngực rõ, ăn chỉ còn nửa lượng hoặc 12 giờ không ướt tã, ngừng thở, tím, lờ đờ (NICE mục 1.6.1). Tái khám sau 3 ngày; việc từ chối xét nghiệm đã ghi hồ sơ."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · ngày 7 của bệnh (sau 3 ngày)",
+   "tiep_don": "Tái khám theo hẹn. Mẹ kể bé không đỡ, ho nhiều hơn, thở mệt hơn, ăn uống giảm còn khoảng một nửa. Sinh hiệu: nhiệt 38,1 °C (nách), mạch 148 l/p, nhịp thở 56 l/p, SpO₂ 91% (khí trời; đo lại sau 10 phút vẫn 91%). Bé mệt, bứt rứt, bám mẹ.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho bé về khi ăn khoảng một nửa lượng, mất nước nhẹ, SpO₂ kéo dài 91% là bỏ qua ba tiêu chí cân nhắc chuyển bệnh viện (NICE NG9 2021 mục 1.2.2). Bà vẫn truyền glucose 5% thay bữa ăn (nguy cơ hạ natri máu, WHO 2013 mục 10.2 tr. 305), bé giảm ăn thêm, ban đêm SpO₂ dễ xuống dưới 90% và phải đưa đi cấp cứu lúc nửa đêm (NICE mục 1.3.2, 1.4.4); kiệt sức báo hiệu suy hô hấp (mục 1.1.10).",
+    "theo_doi": "Giữ bé ở phòng khám vài giờ cho uống rồi cho về chỉ làm chậm việc chuyển viện: bé cần đánh giá bù dịch, theo dõi SpO₂ liên tục mà phòng khám ngoại trú khó đảm bảo (NICE NG9 2021 mục 1.2.2, 1.4.11–1.4.12). Ba tiêu chí chuyển vẫn còn nguyên khi bé ra về.",
+    "cap_cuu": "Gọi 115 chở bé đi cấp cứu ngay là quá mức: bé không ngừng thở, không rên, không tím, không rút lõm nặng, thở 56 l/p (dưới 70), còn nín khi mẹ ôm nên chưa đủ tiêu chí chuyển cấp cứu (NICE NG9 2021 mục 1.2.1). Chuyển có kế hoạch trong ngày, mẹ đi cùng vẫn kịp; gọi 115 khi có thêm ngừng thở, tím, rên hoặc kiệt sức (mục 1.1.10)."
+   },
+   "loi_mo": "Bác sĩ ơi, bé không đỡ, ho nhiều hơn, thở khò khè mệt lắm, ăn uống chẳng được bao nhiêu.",
+   "sinh_hieu": {
+    "mach": 148,
+    "ha": "Không đo",
+    "nhiet": "38,1",
+    "nhip_tho": 56,
+    "spo2": 91,
+    "canh_bao": [
+     "mach",
+     "nhiet",
+     "nhip_tho",
+     "spo2"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Hai ngày nay ho nhiều hơn, thở nhanh, khò khè cả khi ngủ, sốt 38–38,2 °C. Ho nhiều làm nôn ra sữa 1–2 lần, không nôn hết mọi thứ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Ngày 7 vẫn xấu đi, trái với đỉnh ngày 3–5"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Từ hôm kia chỉ uống khoảng nửa lượng sữa thường ngày, ăn cháo vài thìa; lần tiểu gần nhất cách 9 giờ, hôm qua tiểu 3 lần, nước tiểu vàng đậm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống 50% và nước tiểu (NICE 1.2.2)"
+    },
+    {
+     "id": "truyen_tiep",
+     "noi_dung": "Sau buổi khám trước chị đã dặn bà, nhưng ban ngày chị đi làm, bà vẫn truyền thêm hai chai glucose 5% 250 ml (hôm kia, hôm qua), bảo 'có nước truyền rồi khỏi ép bé ăn', luồn kim thêm ở mu bàn tay trái; bà không cho hút mũi vì sợ bé khóc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ ngập ngừng, không tự kể. Chỉ nói khi bác sĩ hỏi ai trông bé ban ngày, mấy ngày qua có ai truyền dịch hay cho thuốc gì, hỏi nhẹ không trách bà.",
+     "k": 1,
+     "y": "Thất bại điều trị do không tuân thủ: truyền thay ăn uống"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Không ngừng thở, không tím, không rên, không co giật; lừ đừ hơn nhưng còn đáp lại mẹ, nín khi mẹ ôm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "tu_choi_xn",
+     "noi_dung": "Mẹ vẫn không đồng ý rút máu, chụp phim ở phòng khám ('để bệnh viện tính'); đồng ý chuyển viện sau khi được giải thích.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối lần hai: ghi nhận"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bứt rứt, quấy hơn lần trước, nhưng nín và nhìn mẹ khi được ôm, không li bì. Môi khô nhẹ, mắt hơi trũng, khóc ít nước mắt, nếp véo da mất chậm (dưới 2 giây), đổ đầy mao mạch 2–3 giây, tay chân ấm. Không phù mi. Mu bàn tay trái có điểm bầm tím mới.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 10,6 kg (lần trước 11,0 kg, giảm 0,4 kg trong 3 ngày), dài 83 cm.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 56 l/p, đếm đủ 1 phút. Co kéo liên sườn rõ, rút lõm lồng ngực dưới nhẹ (chưa nặng), phập phồng cánh mũi, không rên, không tím. Lồng ngực căng, gõ vang. Ran rít thì thở ra lan tỏa hai bên, ran nổ nhỏ hạt hai đáy, không khu trú.",
+     "k": 1,
+     "hien": "Nhịp thở 56 l/p. Co kéo liên sườn, rút lõm nhẹ lồng ngực dưới, phập phồng cánh mũi.",
+     "media": [
+      {
+       "vi_tri": "Vùng giữa phổi hai bên (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít lan tỏa, thì thở ra."
+      },
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt rải rác."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt rải rác."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim nhanh đều 148 l/p (sốt, thiếu dịch, quấy), T1 T2 rõ, không âm thổi, không ngựa phi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 148 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Gan dưới bờ sườn phải 2 cm, bờ mềm, không đau; tĩnh mạch cổ không nổi, không phù mi (lồng ngực căng đẩy gan xuống). Lách không sờ thấy.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Dịch nhầy đục hai lỗ mũi. Màng nhĩ hai bên hồng nhạt, di động, không phồng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "a",
+     "r": "(Mẹ vẫn không đồng ý chụp phim: 'để bệnh viện quyết'. Đã ghi nhận từ chối lần hai.)",
+     "n": "Chấp nhận, không bắt buộc: không chụp thường quy (NICE NG9 2021 mục 1.3.7; AAP KAS 1c); chỉ cân nhắc khi sắp hồi sức (mục 1.3.8) hoặc xấu đột ngột (WHO 2013 mục 4.5.1). Nghĩ viêm phổi khi sốt trên 39 °C hoặc ran khu trú dai dẳng (mục 1.1.6): bé chưa có."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "(Mẹ không đồng ý rút máu ở phòng khám: 'bệnh viện làm nếu cần'. Đã ghi nhận.)",
+     "n": "Không bắt buộc ở phòng khám; báo bệnh viện bé đã truyền glucose 5% đơn thuần để kiểm natri máu (WHO 2013 mục 10.2 tr. 305, A4.1). Giá trị natri bình thường: không có trong tài liệu đã tải."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tiểu phế quản cấp ngày 7, không đỡ, mức vừa đến nặng: ăn uống khoảng một nửa, mất nước nhẹ, SpO₂ kéo dài dưới 92%, thở 56 l/p có rút lõm; cần chuyển bệnh viện nhi",
+     "ok": 1,
+     "n": "Cùng bệnh cảnh lượt 1 nhưng xấu quá ngày 3–5 (NICE NG9 2021 mục 1.1.2); ran lan tỏa, không sốt trên 39 °C (mục 1.1.6). Đủ ba tiêu chí cân nhắc chuyển: ăn uống ≤ 75%, mất nước lâm sàng, SpO₂ kéo dài dưới 92% (mục 1.2.2) cùng yếu tố người chăm sóc (mục 1.2.4)."
+    },
+    {
+     "t": "Viêm phổi (bội nhiễm)",
+     "n": "Chưa nghĩ: sốt 38,1 °C, ran lan tỏa không khu trú (NICE mục 1.1.6). Thở nhanh ≥ 40 l/p kèm rút lõm xếp 'viêm phổi' theo WHO 2013 Bảng 7 – xem sổ mâu thuẫn; bệnh viện đánh giá."
+    },
+    {
+     "t": "Hen hoặc khò khè do virus tái diễn",
+     "n": "Vẫn chưa: đợt đầu, có ran nổ, không chàm (NICE mục 1.1.7); hen ở trẻ ≤ 5 tuổi cần mẫu tái diễn (GINA 2026 mục 10, tr. 193)."
+    },
+    {
+     "t": "Tim bẩm sinh, suy tim; quá tải dịch hoặc hạ natri máu do truyền glucose 5%",
+     "n": "Mạch 148 l/p vượt 120 l/p (WHO mục 4.8) nhưng có sốt, thiếu dịch; không ngựa phi, không phù mi, gan 2 cm mềm. Glucose 5% đơn thuần gây hạ natri (mục 10.2). Chưa có natri máu: chưa loại trừ, báo bệnh viện."
+    },
+    {
+     "t": "Viêm tai giữa cấp (biến chứng)",
+     "n": "Màng nhĩ hồng nhạt, di động, không phồng; viêm tai giữa gặp ở một phần trẻ tiểu phế quản (AAP 2014, thảo luận KAS 8)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển bệnh viện nhi trong ngày bằng phương tiện gia đình, mẹ đi cùng, kèm giấy chuyển; không cần gọi 115",
+     "v": "c",
+     "n": "Đủ ba tiêu chí cân nhắc chuyển (ăn uống 50–75% hoặc ít hơn, mất nước lâm sàng, SpO₂ kéo dài dưới 92%) (NICE NG9 2021 mục 1.2.2) và người chăm sóc hạn chế vì bà truyền dịch thay bữa (mục 1.2.4). Chưa có tiêu chí cấp cứu: không ngừng thở, không rên, thở dưới 70 l/p, không tím (mục 1.2.1)."
+    },
+    {
+     "t": "Trước khi chuyển: cho uống từng ngụm nhỏ, hút nhẹ mũi, kê đầu cao, theo dõi SpO₂; oxy nếu SpO₂ kéo dài dưới 90% hoặc kiệt sức; không truyền dịch tại phòng khám",
+     "v": "c",
+     "n": "Ống thông dạ dày khi không uống đủ, truyền đẳng trương chỉ khi không dung nạp ống hoặc sắp suy hô hấp (NICE mục 1.4.11–1.4.12; AAP KAS 9). Oxy khi SpO₂ kéo dài dưới 90% (NICE mục 1.4.4; WHO mục 4.5.1). Hút mũi nhẹ (NICE mục 1.4.7). Truyền không theo dõi sát có nguy cơ quá tải (WHO mục 10.2)."
+    },
+    {
+     "t": "Ghi vào giấy chuyển số chai glucose 5% bà đã truyền (4 chai), ăn uống một nửa, nước tiểu, cân giảm 0,4 kg; đề nghị bệnh viện kiểm natri máu; ngưng mọi truyền dịch tại nhà",
+     "v": "c",
+     "n": "Glucose 5% đơn thuần gây hạ natri, quá tải dịch gây suy tim, phù não (WHO 2013 mục 10.2 tr. 304–305, A4.1 tr. 378, mục 4.8). Giá trị natri bình thường: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Xem lại vì sao không đỡ: chẩn đoán (viêm phổi, hen, tim, dị vật), tuân thủ (truyền thay ăn uống, không hút mũi), biến chứng (mất nước, thiếu oxy)",
+     "v": "c",
+     "n": "Triệu chứng đỉnh ngày 3–5 nên ngày 7 xấu thêm là bất thường (NICE mục 1.1.2); xem lại viêm phổi (mục 1.1.6), hen (mục 1.1.7), tim (mục 1.2.3), dị vật (QĐ 3312 mục 3.3). Kết luận: vẫn tiểu phế quản, nặng thêm do giảm ăn uống và truyền dịch sai."
+    },
+    {
+     "t": "Không kháng sinh khi chưa có bằng chứng bội nhiễm (NICE/AAP/QĐ 3312) HOẶC amoxicillin 40 mg/kg × 2 lần/ngày × 5 ngày vì thở nhanh kèm rút lõm (WHO 2013); bệnh viện quyết khi nhận bệnh",
+     "v": "c",
+     "n": "Hai nguồn khác nhau, cả hai chấp nhận (sổ mâu thuẫn, mục kháng sinh khi tiểu phế quản có thở nhanh kèm rút lõm ở trẻ 12–23 tháng): NICE mục 1.4.3, AAP KAS 8, QĐ 3312/2015 mục 5.1–5.2 chỉ khi nhiễm khuẩn thứ phát; WHO mục 4.5.1 (tr. 95) amoxicillin 40 mg/kg × 2/ngày × 5 ngày khi thở nhanh và rút lõm. 10,6 kg: khoảng 420 mg/lần."
+    },
+    {
+     "t": "Tôn trọng từ chối xét nghiệm lần hai, ghi nhận vào hồ sơ; giải thích bệnh viện chủ yếu theo dõi và bù dịch, không xét nghiệm thường quy; nói chuyện với mẹ và bà, không đổ lỗi cho bà",
+     "v": "c",
+     "n": "NICE mục 1.3.6–1.3.7, 1.2.4. Mẫu ghi nhận từ chối và cách nói chuyện với bà: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thử khí dung salbutamol 150 µg/kg/lần (10,6 kg: khoảng 1,6 mg) trước chuyển nếu không làm chậm chuyển",
+     "v": "a",
+     "n": "QĐ 3312/2015 (mục 5.1–5.2; bản chữ '150g/kg', nghi µg); WHO 2013 mục 4.5 (tr. 92–93). NICE mục 1.4.3, AAP KAS 2 không dùng: không bắt buộc (sổ mâu thuẫn NH-0521 #1)."
+    },
+    {
+     "t": "Cho về, uống nhiều nước, hẹn tái khám sau 2–3 ngày",
+     "v": "w",
+     "n": "Bỏ qua ba tiêu chí chuyển (NICE mục 1.2.2) và nguy cơ bà tiếp tục truyền (mục 1.2.4)."
+    },
+    {
+     "t": "Truyền glucose 5% tại phòng khám 'cho đỡ khô' rồi cho về",
+     "v": "h",
+     "n": "WHO 2013 mục 10.2 (tr. 305), A4.1 (tr. 378): không dùng glucose 5% đơn thuần vì hạ natri máu; còn nguy cơ quá tải (mục 4.8). Chấm h vì chính tài liệu nói không dùng."
+    },
+    {
+     "t": "Giữ lại truyền dịch đẳng trương rồi cho về; hoặc kê corticoid, kháng sinh tiêm 'cho mau đỡ'",
+     "v": "w",
+     "n": "Truyền chỉ khi không dung nạp ống thông dạ dày hoặc sắp suy hô hấp (NICE mục 1.4.12; AAP KAS 9); WHO mục 10.2: không theo dõi sát thì truyền chỉ cho mất nước nặng, sốc. Corticoid, kháng sinh: AAP KAS 5, 8; NICE mục 1.4.3."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tiểu phế quản cấp ngày 7, không đỡ, vừa đến nặng: SpO₂ kéo dài 91%, thở 56 l/p, rút lõm lồng ngực dưới nhẹ",
+     "Ăn uống còn khoảng một nửa, mất nước nhẹ (khô môi, mắt hơi trũng, nếp véo chậm, cân giảm 0,4 kg)",
+     "Nguyên nhân không đỡ: bà truyền thêm hai chai glucose 5% thay bữa ăn, không hút mũi; không có bằng chứng viêm phổi, hen hay tim bẩm sinh; chưa loại trừ hạ natri máu, quá tải dịch",
+     "Chỉ định chuyển bệnh viện nhi trong ngày; từ chối xét nghiệm lần hai đã ghi nhận"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao không đổi chẩn đoán: ran rít, ran nổ lan tỏa hai bên, không sốt trên 39 °C, không ran khu trú (NICE NG9 2021 mục 1.1.6). Ngày 7 vẫn nặng thêm trái với đỉnh ngày 3–5 (mục 1.1.2): lúc dừng lại mở lại chẩn đoán (viêm phổi, hen, tim, dị vật) rồi xác nhận lại, không phải đổi thuốc.",
+     "Vì sao không đỡ: bà truyền thay bữa ăn, ăn uống còn một nửa, không hút mũi, mất nước nhẹ làm thở mệt hơn. Không phải sai chẩn đoán; chính là không tuân thủ do xung đột gia đình, hệ quả là mất nước và giảm oxy máu.",
+     "Mức nặng: SpO₂ kéo dài 91% (< 92%), ăn uống dưới 75%, mất nước lâm sàng là ba tiêu chí cân nhắc chuyển (NICE mục 1.2.2); dấu mất nước dùng WHO Bảng 12 (viết cho tiêu chảy) làm tham chiếu. Thở 56 l/p dưới 60 và 70 nên chưa cấp cứu (mục 1.2.1–1.2.2). Mạch 148 l/p vượt 120 l/p (WHO mục 4.8) do sốt, thiếu dịch, không gan to đau, ngựa phi, phù mi; quá tải dịch, hạ natri máu để bệnh viện loại trừ (WHO mục 10.2, A4.1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển bệnh viện nhi trong ngày vì đủ ba tiêu chí và người chăm sóc không đảm bảo (NICE mục 1.2.2, 1.2.4); không cần 115 (mục 1.2.1). Trước chuyển: uống từng ngụm, hút mũi nhẹ, đầu cao, đo SpO₂, oxy khi dưới 90% (mục 1.4.4); không truyền tại phòng khám (mục 1.4.11–1.4.12; WHO mục 10.2).",
+     "Giấy chuyển ghi (theo tiêu chí NICE mục 1.2.2): ngày 7 không đỡ, ăn uống một nửa, SpO₂ 91% hai lần, thở 56 l/p có rút lõm, cân giảm 0,4 kg, bốn chai glucose 5% đã truyền tại nhà, gia đình từ chối xét nghiệm; đề nghị kiểm natri máu.",
+     "Kháng sinh: không (NICE/AAP/QĐ 3312) HOẶC amoxicillin (WHO mục 4.5.1): bệnh viện quyết, giải thích hai nguồn theo sổ mâu thuẫn. Salbutamol trước chuyển chấp nhận (QĐ 3312; WHO mục 4.5), không bắt buộc (NICE mục 1.4.3). Với gia đình: nói mẹ trước, mời bà qua điện thoại, không đổ lỗi, nhờ bà ngưng truyền."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc uống trước chuyển",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không kháng sinh, corticoid, nước muối ưu trương. Nếu bệnh viện quyết theo WHO: amoxicillin 40 mg/kg × 2 lần/ngày × 5 ngày (10,6 kg: khoảng 420 mg/lần)",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "NICE NG9 2021 mục 1.4.3; AAP 2014 KAS 5, 8; QĐ 3312/2015 mục 5.1–5.2; WHO 2013 mục 4.5.1 (tr. 95)."
+     },
+     {
+      "thuoc": "Dịch uống (sữa, nước, cháo loãng)",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Duy trì khoảng 1030 ml/ngày cho 10,6 kg, thêm 10% cho mỗi 1 °C sốt; từng ngụm nhỏ",
+      "duong": "Uống",
+      "thoi_diem": "Từng ngụm nhỏ, nhiều lần, trước và trong khi chuyển",
+      "so_ngay": "Đến khi bệnh viện tiếp nhận",
+      "ghi_chu": "WHO 2013 mục 10.2 (tr. 304), mục 4.4; NICE NG9 mục 1.4.11."
+     }
+    ],
+    "dan_do": [
+     "Bé nặng hơn vì ăn uống giảm và thiếu oxy nhẹ, cần bệnh viện theo dõi và bù dịch bằng ống nếu uống không đủ (NICE NG9 2021 mục 1.2.2, 1.4.11). Đi ngay hôm nay, mẹ đi cùng, mang giấy chuyển và vỏ các chai dịch bà đã truyền; trên đường cho uống từng ngụm, kê đầu cao; dừng xe gọi 115 nếu ngừng thở, tím, thở rên (NICE mục 1.2.1).",
+     "Không truyền thêm glucose 5% ở nhà: truyền một mình có thể hạ natri máu, thừa nước (WHO 2013 mục 10.2). Mong bà hiểu bé cần nơi theo dõi; khi về bà giúp bé ăn lại.",
+     "Việc không rút máu, chụp phim đã ghi hồ sơ; bệnh viện tự quyết theo tình trạng bé (NICE mục 1.3.6–1.3.8)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · ngày 15 của bệnh (5 ngày sau ra viện)",
+   "tiep_don": "Tái khám sau ra viện 5 ngày theo hẹn. Mẹ cho biết bé nằm viện 3 ngày, nay ăn uống như trước, hết thở mệt, còn ho nhẹ về đêm. Phiếu ra viện: viêm tiểu phế quản; thở oxy 1 đêm vì SpO₂ lúc ngủ 88–89%, nuôi qua ống thông dạ dày 1 ngày rồi uống lại, không truyền dịch; natri máu 136 mmol/L; không chụp phim, không kháng sinh. Sinh hiệu: nhiệt 36,8 °C, mạch 112 l/p, nhịp thở 30 l/p, SpO₂ 98% (khí trời).",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện lại vì ho đêm là không có chỉ định: bé hết thở nhanh, SpO₂ 98%, ăn uống bình thường; 90% trẻ hết ho trong 3 tuần (NICE NG9 2021 mục 1.1.2; WHO 2013 mục 4.5.1, tr. 96: ho, khò khè tới 3 tuần). Bé nằm viện lần hai, tiếp xúc trẻ bệnh (lây chéo, WHO mục 4.5.1) và bà càng tin 'ho là phải vào viện, phải truyền'.",
+    "chuyen_tuyen": "Chuyển hô hấp nhi, chụp phim hay CT vì ho mới hai tuần là quá tay: bệnh ngày 15, không sốt, không thở nhanh, không khò khè (NICE NG9 2021 mục 1.1.2); X-quang không thường quy ở tiểu phế quản (mục 1.3.7). Bé chịu tia xạ không cần, gia đình tốn kém, bà thấy các bác sĩ nói khác nhau nên càng nghi.",
+    "theo_doi": "Giữ bé ở phòng khám vài giờ không thêm thông tin: bé khỏe, ăn tốt, SpO₂ 98%, đã đạt tiêu chí ra viện (NICE NG9 2021 mục 1.5.1). Việc cần làm là giải thích cho bà và dặn cờ đỏ (mục 1.6.1)."
+   },
+   "loi_mo": "Bác sĩ ơi, bé ra viện được 5 ngày rồi, ăn uống bình thường lại, chỉ còn ho đêm. Bà nhà em vẫn bảo ho thế phải truyền nước bồi bổ mới hết, em muốn bác sĩ khám lại rồi nói giúp.",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "Không đo",
+    "nhiet": "36,8",
+    "nhip_tho": 30,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "hien_nay",
+     "noi_dung": "Hết thở mệt, không khò khè, hết sốt từ ngày thứ 2 nằm viện, ngủ ngon. Còn ho khan vài tiếng về đêm và buổi sáng, không sặc, không ho thành cơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Hồi phục, ho còn nhẹ"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Uống sữa, ăn cháo như trước ốm, tiểu 5–6 lần/ngày, nước tiểu vàng nhạt. Cân nặng hôm nay 11,2 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống, nước tiểu, cân nặng"
+    },
+    {
+     "id": "ba_truyen",
+     "noi_dung": "Sau khi bác sĩ bệnh viện giải thích, bà tạm không truyền nhưng vẫn muốn 'truyền nước bồi bổ, thuốc bổ' khi bé ho; bà cất sẵn hai chai glucose 5% trong tủ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ chỉ nói khi bác sĩ hỏi gia đình có ý định truyền dịch, cho thuốc bổ, thuốc ho gì không, hoặc hỏi 'chị mong gì ở buổi khám hôm nay'.",
+     "k": 1,
+     "y": "Nguy cơ truyền dịch lại ở nhà"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Chị muốn bác sĩ nói giúp để bà thôi truyền hẳn; từ lần nằm viện bà 'dỗi', không bế cháu, chị lo hòa khí trong nhà.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi chị mong gì hôm nay hoặc hỏi nhẹ về ý kiến người nhà sau lần ra viện.",
+     "k": 1,
+     "y": "Lý do thật: mâu thuẫn gia đình"
+    },
+    {
+     "id": "ra_vien",
+     "noi_dung": "Nằm 3 ngày; thở oxy 1 đêm vì SpO₂ lúc ngủ 88–89%, nuôi qua ống thông dạ dày 1 ngày; không truyền dịch, kháng sinh, X-quang; natri máu 136 mmol/L; hẹn tái khám 5 ngày.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Tóm tắt điều trị nội trú"
+    },
+    {
+     "id": "lo_hen",
+     "noi_dung": "Mẹ lo bé 'bị hen' vì bà bảo 'đã khò khè là có cơ địa'; bé chưa khò khè lại từ khi ra viện. Bà thắc mắc vì sao bệnh viện không chụp phổi; mẹ hỏi có cần chụp lại không. Mẹ hỏi khi nào cho bé đi nhóm trẻ lại.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Câu hỏi của mẹ về hen, chụp phim, đi nhóm trẻ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, hoạt bát, cười với mẹ. Môi hồng, niêm mạc ướt, mắt không trũng, nếp véo da mất nhanh, không phù mi. Vết bầm ở mu bàn tay và mu chân đã nhạt.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 11,2 kg (lượt 2: 10,6 kg), dài 83 cm.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 30 l/p. Không co kéo, không rút lõm, không phập phồng cánh mũi. Gõ trong. Rì rào phế nang rõ hai bên, không ran rít, không ran nổ.",
+     "k": 1,
+     "hien": "Nhịp thở 30 l/p. Không co kéo, không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 112 l/p, T1 T2 rõ, không âm thổi, không ngựa phi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm. Gan không sờ thấy dưới bờ sườn, lách không sờ thấy.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Mũi còn ít dịch trong. Màng nhĩ hai bên hồng nhạt, di động, không phồng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "n",
+     "r": "(Mẹ hỏi có chụp lại không; bác sĩ giải thích chưa cần, mẹ đồng ý.)",
+     "n": "Không cần: bé khỏe, không sốt, không thở nhanh, phổi không ran; không chụp thường quy ở tiểu phế quản (NICE NG9 2021 mục 1.3.7). Chụp kiểm tra sau khi khỏi: không có trong tài liệu đã tải."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "(Mẹ không muốn rút máu; không có chỉ định.)",
+     "n": "Không cần (NICE mục 1.3.6)."
+    },
+    "lyte": {
+     "v": "n",
+     "r": "(Không làm; phiếu ra viện đã có natri máu 136 mmol/L.)",
+     "n": "Không cần: đã ngưng truyền dịch, natri máu bình thường theo phiếu ra viện (dữ kiện ca)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tiểu phế quản cấp đã qua giai đoạn nặng, đang hồi phục (ngày 15), còn ho nhẹ về đêm, không khò khè, không dấu hiệu nặng",
+     "ok": 1,
+     "n": "Ho hết ở 90% trẻ trong 3 tuần (NICE NG9 2021 mục 1.1.2); WHO 2013 mục 4.5.1 (tr. 96): ho, khò khè tới 3 tuần, bé khỏe thì không kháng sinh. Đạt tiêu chí ra viện (NICE mục 1.5.1); nay SpO₂ 98%."
+    },
+    {
+     "t": "Viêm phổi hoặc biến chứng kéo dài",
+     "n": "Không sốt, thở 30 l/p, không rút lõm, phổi không ran (NICE mục 1.1.6; WHO Bảng 7). Nghĩ lại nếu sốt trở lại trên 39 °C hoặc ran khu trú dai dẳng."
+    },
+    {
+     "t": "Hen hoặc khò khè tái diễn",
+     "n": "Chưa chẩn đoán sau một đợt đầu (GINA 2026 mục 10, tr. 193–194). Khò khè có thể tái diễn nhiều tháng (WHO mục 4.5.1); QĐ 3312 mục 4.2: cơn khó thở ra tái phát là biến chứng xa. Dặn theo dõi."
+    },
+    {
+     "t": "Ho kéo dài trên 14 ngày cần tìm lao, hen, ho gà, HIV",
+     "n": "Mốc 14 ngày (WHO 2013 mục 4.4 tr. 90; Bảng 7) dành cho ho, cảm lạnh; tiểu phế quản ho đến 3 tuần là bình thường (NICE mục 1.1.2; WHO mục 4.5.1). Xem lại nếu ho quá 3 tuần hoặc xấu đi."
+    },
+    {
+     "t": "Tim bẩm sinh, quá tải dịch hoặc hạ natri máu do glucose 5%",
+     "n": "Tim không âm thổi, gan không to, không phù mi, mạch 112 l/p (dưới 120, WHO mục 4.8); natri máu 136 mmol/L theo phiếu ra viện, đã ngưng truyền dịch."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về, không cần thuốc; tái khám khi ho quá 3 tuần từ lúc khởi bệnh (khoảng ngày 21) hoặc sớm khi khò khè lại, thở nhanh, ăn kém, sốt",
+     "v": "c",
+     "n": "Ho hết ở 90% trẻ trong 3 tuần (NICE NG9 2021 mục 1.1.2); WHO 2013 mục 4.5.1 (tr. 96); bé khỏe, hết thở mệt, hết sốt, ăn tốt thì không kháng sinh. Mốc tái khám cụ thể: không có trong tài liệu đã tải (NICE mục 1.6.1 chỉ 'hẹn theo dõi nếu cần'); ca chọn theo mốc 3 tuần."
+    },
+    {
+     "t": "Giải thích ho còn kéo dài là bình thường; không kháng sinh, thuốc ho, không chụp phim hay xét nghiệm lại",
+     "v": "c",
+     "n": "NICE mục 1.1.2, 1.3.6–1.3.7, 1.4.3; WHO 2013 mục 4.4 (tr. 91), 4.5.1 (tr. 96). Chụp kiểm tra sau khi khỏi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hỏi gia đình có ý định truyền dịch, thuốc bổ, thuốc ho không; mời bà, dùng hồ sơ ra viện (không truyền, natri bình thường, ăn lại bình thường) để giải thích bồi bổ bằng ăn uống",
+     "v": "c",
+     "n": "WHO 2013 mục 10.1 (tr. 304): khi hồi phục cho ăn thêm ít nhất một bữa/ngày; mục 10.2, A4.1: không truyền glucose 5% đơn thuần; NICE mục 1.4.11–1.4.12. Lời nói với bà: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn cờ đỏ quay lại ngay; không hút thuốc trong nhà và gần bé, ba hút xa nhà",
+     "v": "c",
+     "n": "NICE NG9 mục 1.5.3, 1.6.1; AAP 2014 KAS 12a–b; WHO mục 4.5.1 (tr. 96)."
+    },
+    {
+     "t": "Giải thích khò khè có thể tái diễn vài tháng, một đợt chưa là hen; mang phiếu ra viện khi khám lại",
+     "v": "c",
+     "n": "WHO 2013 mục 4.5.1 (tr. 94, 96); GINA 2026 mục 10 (tr. 193); NICE mục 1.1.7. Thời gian theo dõi khò khè: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Truyền dịch hoặc vitamin 'bồi bổ' theo yêu cầu của bà",
+     "v": "w",
+     "n": "Không tài liệu đã tải chỉ định truyền cho trẻ ăn uống tốt (sổ mâu thuẫn: truyền dịch theo yêu cầu chấm w); glucose 5% đơn thuần có nguy cơ hạ natri, quá tải (WHO mục 10.2, A4.1)."
+    },
+    {
+     "t": "Kê kháng sinh vì ho trên 14 ngày; hoặc chuyển hô hấp nhi, chụp phim, CT kiểm tra",
+     "v": "w",
+     "n": "WHO mục 4.5.1 (tr. 96): ho tới 3 tuần không cần kháng sinh; mốc 14 ngày (mục 4.4) dành cho ho, cảm lạnh. Không chụp thường quy (NICE mục 1.3.7). CT: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cho thuốc ho chứa codein, atropin, cồn hoặc thuốc long đờm",
+     "v": "h",
+     "n": "WHO 2013 mục 4.4 (tr. 91): có thể có hại; thuốc tiêu nhầy không dùng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tiểu phế quản cấp đã qua giai đoạn nặng, đang hồi phục (ngày 15)",
+     "Đạt tiêu chí ra viện: ổn định, ăn uống đủ, SpO₂ 98% (NICE mục 1.5.1); ho đêm còn nhẹ là bình thường trong 3 tuần đầu (mục 1.1.2)",
+     "Chưa chẩn đoán hen; có thể khò khè tái diễn vài tháng",
+     "Nguy cơ ở nhà: bà muốn truyền 'bồi bổ' lại, cần giải thích tiếp",
+     "Không cần xét nghiệm hay chụp phim kiểm tra"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao hồi phục: hết thở mệt, thở 30 l/p, phổi hết ran, SpO₂ 98%, ăn uống bình thường, lên 0,6 kg so với lượt 2. Đỉnh ngày 3–5 rồi đỡ, ho hết ở 90% trong 3 tuần (NICE NG9 2021 mục 1.1.2). Không sốt, không thở nhanh, không ran khu trú (mục 1.1.6; WHO Bảng 7); tim bình thường, natri máu 136 mmol/L, đã ngưng truyền dịch.",
+     "Ho trên 14 ngày không phải ho mạn: mốc 14 ngày (WHO mục 4.4) dành cho ho, cảm lạnh; tiểu phế quản ho tới 3 tuần (WHO mục 4.5.1; NICE mục 1.1.2). Cân nhắc lại khi ho quá 3 tuần, sốt lại hoặc khò khè tái diễn. Hen: một đợt đầu chưa đủ chẩn đoán (GINA 2026 mục 10, tr. 193–194)."
+    ],
+    "phan_tich_xu_tri": [
+     "Không thuốc, không chụp phim, không xét nghiệm lại (NICE mục 1.3.6–1.3.7, 1.4.3; WHO mục 4.4, 4.5.1).",
+     "Việc chính lượt này là gia đình: dùng hồ sơ ra viện (không truyền, bù bằng ống và uống) để chị Quyên và bà thấy không cần truyền; bồi bổ bằng ăn thêm bữa (WHO mục 10.1); không truyền glucose 5% (WHO mục 10.2, A4.1); ghi nhận bà đã hợp tác với bệnh viện.",
+     "Cờ đỏ, không hút thuốc, tái khám nếu ho quá 3 tuần (NICE mục 1.6.1, 1.1.2); mốc cụ thể và mốc đi nhóm trẻ lại không có trong tài liệu đã tải (suy luận từ tiêu chí ra viện)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không kháng sinh, corticoid, thuốc ho, thuốc long đờm, vitamin tiêm truyền",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "NICE NG9 2021 mục 1.4.3; WHO 2013 mục 4.4 (tr. 91), 4.5.1 (tr. 96); WHO mục 10.2, A4.1."
+     },
+     {
+      "thuoc": "Ăn uống bồi dưỡng khi hồi phục; nước muối sinh lý khi nghẹt mũi",
+      "ham_luong": "Natri clorid 0,9% (nhỏ mũi)",
+      "lieu": "Ăn nhiều bữa hơn bình thường, thêm ít nhất một bữa mỗi ngày; nước muối: số giọt không có trong tài liệu đã tải",
+      "duong": "Ăn uống; nhỏ mũi",
+      "thoi_diem": "Giai đoạn hồi phục; khi nghẹt mũi",
+      "so_ngay": "Đến khi lên cân như trước ốm; số ngày: không có trong tài liệu đã tải",
+      "ghi_chu": "WHO 2013 mục 10.1 (tr. 304), mục 4.4; NICE NG9 2021 mục 1.4.7."
+     }
+    ],
+    "dan_do": [
+     "Bé đang hồi phục tốt: hết thở mệt, SpO₂ 98%, ăn uống bình thường, lên 0,6 kg. Ho đêm có thể còn đến khoảng 3 tuần từ lúc bệnh bắt đầu, không cần kháng sinh hay thuốc ho (NICE NG9 2021 mục 1.1.2; WHO 2013 mục 4.5.1).",
+     "Xin bà và chị không truyền dịch, vitamin cho bé nữa: bệnh viện đã bù dịch bằng ống và đường uống, natri máu bình thường; bé cần ăn thêm một bữa mỗi ngày (WHO mục 10.1, 10.2). Không chụp phổi, không xét nghiệm lại khi bé khỏe (NICE mục 1.3.6–1.3.7).",
+     "Đến ngay nếu thở rên, rút lõm ngực, thở nhanh, ăn chỉ còn nửa lượng, tím, ngừng thở, lờ đờ (NICE mục 1.6.1); quay lại nếu ho quá 3 tuần, sốt lại hoặc khò khè tái diễn, mang phiếu ra viện. Không hút thuốc trong nhà. Đi nhóm trẻ lại khi không sốt, ăn uống bình thường, không thở nhanh."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé nằm viện nhi 3 ngày (ngày 7–10): thở oxy 1 đêm, nuôi qua ống thông dạ dày 1 ngày rồi uống lại, không truyền dịch, không kháng sinh, không chụp phim. Ngày 15 bé hết thở mệt, ăn uống bình thường, lên 0,6 kg. Ho hết hẳn khoảng ngày 21, không khò khè lại trong 3 tháng (mẹ báo qua tin nhắn). Bà Sáu nghe giải thích kèm hồ sơ ra viện, đồng ý cất hai chai glucose 5% còn lại và 'chỉ bồi bổ bằng cháo, sữa'; hòa khí trong nhà đỡ căng.",
+ "nhieu": [
+  "Bà truyền glucose 5% tại nhà (4 chai): điều trị tự làm, góp phần làm bé không đỡ ở lượt 2; vết kim là manh mối khám.",
+  "Nước giếng chưa đun sôi, phân sệt hai lần ngày đầu: nhiễu hướng tiêu hóa, đã hết.",
+  "Mẹ từ chối rút máu, chụp phim, lấy dịch mũi: không cần để chẩn đoán nhưng phải ghi nhận, có phương án B."
+ ],
+ "bai_hoc_bien": [
+  "Mẹ hợp tác tốt vẫn ngập ngừng khi nói về bà: hỏi cụ thể 'ở nhà đã làm gì, ai trông bé ban ngày', hỏi nhẹ không trách; đừng chờ tự kể.",
+  "Thất bại điều trị ngày 7: tiểu phế quản nặng nhất ngày 3–5 rồi đỡ (NICE mục 1.1.2); xấu thêm là lúc dừng lại (diagnostic timeout) rà ba hướng: sai chẩn đoán (viêm phổi, hen, tim, dị vật), không tuân thủ (truyền thay ăn uống), biến chứng (mất nước, thiếu oxy). Ca này: chẩn đoán đúng, do không tuân thủ và mất nước.",
+  "Truyền dịch tại nhà không vô hại: glucose 5% đơn thuần gây hạ natri máu, truyền không theo dõi dễ quá tải (WHO 2013 mục 10.2, A4.1, 4.8); giải thích bằng tiêu chí cụ thể, không đối đầu.",
+  "Ngưỡng SpO₂ theo mục đích: cân nhắc chuyển khi kéo dài dưới 92% (NICE mục 1.2.2), nhập viện và oxy khi dưới 90% (mục 1.3.2, 1.4.4). Từ chối xét nghiệm: tôn trọng, ghi nhận, nêu phương án B; NICE không xét nghiệm thường quy (mục 1.3.6–1.3.7) nên từ chối không làm mất gì."
+ ],
+ "diem_nho": [
+  "Chẩn đoán tiểu phế quản: tiền triệu 1–3 ngày, ho dai dẳng, thở nhanh hoặc rút lõm, ran rít hoặc ran nổ; đỉnh ngày 3–5; ho hết ở 90% trong 3 tuần (NICE NG9 2021 mục 1.1.1–1.1.4). Không xét nghiệm, X-quang thường quy (mục 1.3.6–1.3.7).",
+  "Chuyển ngay: ngừng thở, rất bệnh, rên hoặc rút lõm nặng hoặc trên 70 l/p, tím. Cân nhắc chuyển: thở trên 60 l/p, ăn 50–75%, mất nước, SpO₂ kéo dài dưới 92% (NICE mục 1.2.1–1.2.2); ra viện khi ổn định, ăn đủ, SpO₂ trên 90% trong 4 giờ gồm giấc ngủ (mục 1.5.1).",
+  "Không kháng sinh, corticoid, nước muối ưu trương, salbutamol (NICE mục 1.4.3; AAP KAS 2–5, 8); QĐ 3312/2015 mục 5.2 còn salbutamol khi thở rít (sổ mâu thuẫn). Dịch duy trì: 100 ml/kg cho 10 kg đầu, 50 ml/kg cho 10 kg tiếp; không dùng glucose 5% đơn thuần (WHO 2013 mục 10.2, A4.1)."
+ ],
+ "nguon": [
+  "TL-0260 · NICE NG9 – Bronchiolitis in children (cập nhật 08/2021): mục 1.1.1–1.1.10, 1.2.1–1.2.4, 1.3.2–1.3.9, 1.4.1–1.4.12, 1.5.1–1.5.3, 1.6.1",
+  "TL-0267 · AAP 2014 – Bronchiolitis (Pediatrics 2014;134:e1474; trẻ 1–23 tháng): KAS 1a–1c, 2, 4a, 5, 8, 9, 12a–b",
+  "TL-0037 · QĐ 3312/QĐ-BYT 2015: Viêm tiểu phế quản cấp ở trẻ em (mục 1.1–1.2, 3.1–3.3, 4.2, 5.1–5.2, tr. 275–277)",
+  "TL-0250 · WHO Pocket book of hospital care for children, ấn bản 2 (2013): Bảng 7 (tr. 81), mục 4.4 (tr. 90–91), 4.5 và Bảng 8 (tr. 91–93), 4.5.1 (tr. 94–96), 4.8 (tr. 120–121), Bảng 12 (tr. 128), 5.2.1 (tr. 129), 5.2.3 (tr. 134), 10.1–10.2 (tr. 304–305), Phụ lục 2 (paracetamol), Phụ lục 4 mục A4.1 (tr. 378)",
+  "TL-0137 · GINA 2026: mục 10 Diagnosis of asthma in children 5 years and younger (tr. 193–194)",
+  "TL-0015 · QĐ 708/QĐ-BYT 2015: Viêm màng não mủ mục 4.2 (paracetamol 15 mg/kg/lần, không quá 60 mg/kg/ngày)",
+  "Không có trong tài liệu đã tải: tai biến cụ thể của truyền glucose 5% ở bé này; liên quan nước uống không sạch với tiểu phế quản; mốc tái khám (3 ngày, 3 tuần); mốc đi nhóm trẻ lại; số giọt nước muối; lưu lượng oxy; nồng độ salbutamol khí dung; đơn vị liều salbutamol trong bản chữ QĐ 3312 ('150g/kg', nghi µg); chụp kiểm tra sau khi khỏi; giá trị natri bình thường; nirsevimab ở Việt Nam (TL-0276 chưa có toàn văn); mẫu ghi nhận từ chối"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-11-30 (bản 1): viết mới theo đặc tả NH-0529 (3 lượt: ve_hen, chuyen_tuyen, ve_hen). Tài liệu đã đọc: NICE NG9 mục 1.1–1.6; AAP 2014 KAS 1a–1c, 2, 4a, 5, 8, 9, 12; QĐ 3312/2015 bài Viêm tiểu phế quản cấp; WHO Pocket book 2013 mục 4.4–4.5.1, 4.8, 5.2, 10.1–10.2, A4.1; GINA 2026 mục 10. Australasian 2025 chỉ cho trẻ dưới 12 tháng nên không làm căn cứ.",
+  "Áp dụng không đổi các mục sổ mâu thuẫn: thuốc giãn phế quản, corticoid (NH-0521 #1, NH-0523); kháng sinh khi thở nhanh kèm rút lõm ở trẻ 12–23 tháng (lượt 2); truyền dịch theo yêu cầu = w; từ chối xét nghiệm (NH-0470, TH-0379); ho 14 ngày (WHO mục 4.4) so với 3 tuần (NICE mục 1.1.2) khác bệnh. Mới: glucose 5% đơn thuần chấm h (WHO mục 10.2 tr. 305, A4.1 tr. 378, mục 5.2.1 tr. 129). Hồ sơ ra viện lượt 3 (oxy 1 đêm, natri 136 mmol/L) là dữ kiện thiết kế. Âm thanh tim AT-TIM-NHANH-01 (khoảng 115 l/p) dùng cho mạch 112–148 l/p như các ca trước."
+ ]
+}
