@@ -1,0 +1,825 @@
+{
+ "ma_ca": "DL-0249",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết 2026-12-04 theo kho tài liệu đã tải",
+ "benh": "DL_may_day_cap",
+ "so_cai": {
+  "chuyen_khoa": "Da liễu",
+  "chan_doan_dich": "Mày đay cấp",
+  "chan_doan_phai_loai_tru": [
+   "Phản vệ",
+   "Viêm mạch mày đay",
+   "Phù mạch"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "loai_ket_cuc": "Biến chứng do bỏ sót",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Sau sinh (nhũ nhi 8 tháng tuổi, mẹ còn đang cho con bú)",
+  "thuoc_dang_dung": "Thuốc giảm đau khớp tự mua (mẹ uống khi đang cho con bú; bé được cho ibuprofen siro khi sốt)",
+  "ly_do_that_su_den_kham": "Lo lắng về khả năng sinh sản (mẹ lo thuốc mình uống và thuốc dị ứng của con ảnh hưởng chuyện có thai lại và buồng trứng của con gái)"
+ },
+ "benh_nhan": {
+  "ten": "Trần Khánh An",
+  "tuoi": 0.67,
+  "gioi": "Nữ",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 8.1,
+  "chieu_cao": 70,
+  "xung_ho": "Bé gái 8 tháng tuổi, chỉ ê a, cười, khóc. Chị Hà (mẹ, 29 tuổi) bế bé, xưng 'em' với bác sĩ, gọi bé là 'bé' hoặc 'con'; bác sĩ gọi mẹ là 'chị'.",
+  "tinh_cach": "Chị Hà, 29 tuổi, nhân viên kế toán, đang cho con bú, dễ lo, hay hỏi bà ngoại và đọc diễn đàn mẹ bỉm sữa. Tin 'con nít ho xong nổi ban là nhiễm trùng, phải kháng sinh'. Sợ thuốc dị ứng làm bé li bì nên hay tự giảm liều. Nói nhanh, hay ngắt lời, nghe giải thích có lý do cụ thể thì dịu lại.",
+  "kieu_nhieu": "Đòi kháng sinh: 'cho bé uống kháng sinh cho sạch nhiễm trùng, con nhà hàng xóm uống amoxicillin là hết'. Chị không tự kể: (1) đã cho bé uống siro ibuprofen vì coi đó là 'hạ sốt' chứ không phải 'thuốc'; (2) chính chị uống thuốc giảm đau khớp tự mua; (3) nỗi lo thật về chuyện có thai lại và buồng trứng của con gái. Chỉ nói khi bác sĩ hỏi đích danh thuốc hạ sốt, thuốc mẹ uống khi cho con bú, hoặc hỏi nhẹ nhàng 'ngoài chuyện ban, chị còn lo điều gì?'. Từ chối mọi xét nghiệm máu cho con, đồng ý khám kỹ và thử nước tiểu.",
+  "nguoi_nha": "Mẹ bé (chị Hà) bế bé, trả lời hầu hết câu hỏi (nguoi_noi = nguoi_nha). Bé ê a, khóc khi bị khám.",
+  "ten_nguoi_nha": "Mẹ bé (chị Hà)",
+  "ngoai_hinh": {
+   "da": "#f0c9a6",
+   "toc": "#1f1612",
+   "kieuToc": "tre",
+   "ao": "#f4c6d0",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#e8b890",
+    "toc": "#2a1d17",
+    "kieuToc": "dai",
+    "ao": "#8fb7c9",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé nổi ban khắp người từ hôm qua, mẹ xin cho bé uống kháng sinh",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · ban nổi ngày thứ 2 (bé 8 tháng)",
+   "tiep_don": "Bé gái 8 tháng tuổi, 8,1 kg, mẹ bế đến vì nổi ban khắp người từ chiều hôm qua, mấy hôm trước có ho, sổ mũi. Nhiệt nách 37,6 °C, mạch 128 l/p, nhịp thở 34 l/p, SpO₂ 98%. Bé tỉnh, nhìn theo mẹ, quấy nhẹ khi bị khám. Mẹ nói ngay: 'em không cho lấy máu của con đâu'.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho bé An nhập viện vì nổi ban: bé tỉnh, bú tốt, SpO₂ 98%, thở 34 l/p (dưới 50 l/p, WHO 2013 mục 4.1), môi lưỡi không sưng, không đau bụng nên chưa có chỉ định (QĐ 4416 mục 3.2.1). Bé bị chích kim, tốn kém, chị Hà càng tin 'nặng, đúng là nhiễm trùng' và vẫn đòi kháng sinh.",
+    "chuyen_tuyen": "Chuyển bé lên tuyến trên chỉ vì nổi ban: không có dấu hiệu phản vệ (TT 51/2017 Phụ lục I), không sưng môi lưỡi, không đau bụng (QĐ 4416 mục 3.2.1). Chị Hà mất cả ngày, tuyến trên lại đòi lấy máu mà chị đã từ chối; thuốc thế hệ 2 uống tại nhà (GA2LEN 2026 mục 5.4) phòng khám làm được."
+   },
+   "loi_mo": "Bác sĩ ơi, từ chiều hôm qua bé nổi ban đỏ khắp người, mà mấy hôm trước bé còn ho, sổ mũi. Chắc là nhiễm trùng rồi, bác sĩ cho bé uống kháng sinh cho sạch nha. Mà em nói trước, đừng lấy máu con em.",
+   "sinh_hieu": {
+    "mach": 128,
+    "ha": "Không đo",
+    "nhiet": "37,6",
+    "nhip_tho": 34,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Từ chiều hôm qua bé nổi ban đỏ, nổi gồ ở bụng, lưng, đùi, tay, lan nhanh trong đêm; đêm qua quấy, cọ lưng xuống nệm. Ho, sổ mũi trong 4 ngày nay. Mẹ xin kháng sinh vì nghĩ nhiễm trùng, và không cho lấy máu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời điểm nổi ban"
+    },
+    {
+     "id": "ban_doi_cho",
+     "noi_dung": "Ban 'đổi chỗ': đám nổi lên vài tiếng rồi mờ hẳn, da trở lại như cũ, không để vết thâm hay bầm; chỗ khác lại nổi. Chưa đám nào đứng yên quá một ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mỗi tổn thương tồn tại bao lâu, có để vết thâm không"
+    },
+    {
+     "id": "ho_sot",
+     "noi_dung": "Ho nhẹ, sổ mũi 4 ngày nay; đêm kia sốt 38,0 °C, hôm qua hết sốt. Không chảy mủ tai, không khò khè, không thở nhanh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhiễm hô hấp trên trước ban, sốt"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Không sưng môi, mi mắt, lưỡi; không nôn, không tiêu chảy, không khóc thét từng cơn; không khò khè, thở rít, tím; bú bình thường, tiểu đủ; không li bì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu phù mạch, phản vệ, nhiễm khuẩn nặng"
+    },
+    {
+     "id": "ibuprofen",
+     "noi_dung": "Đêm kia (sốt 38,0 °C) và sáng hôm qua, mẹ cho bé uống siro ibuprofen còn sẵn ở nhà, mỗi lần 5 ml (100 mg/5 ml), cách nhau khoảng 8 giờ. Ban nổi chiều hôm qua. Mẹ coi đó là 'thuốc hạ sốt' chứ không phải 'thuốc'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi cụ thể đã cho thuốc hạ sốt gì, liều bao nhiêu, mấy lần. Hỏi chung 'bé có uống thuốc gì không' thì mẹ đáp 'không ạ'.",
+     "k": 1,
+     "y": "Ibuprofen (NSAID) trước khi nổi ban"
+    },
+    {
+     "id": "an_dam",
+     "noi_dung": "Bú mẹ là chính, ăn dặm cháo loãng từ 6 tháng, lòng đỏ trứng gà đã 2 tháng, tuần nào cũng ăn, chưa nổi ban. Mấy ngày nay không món mới, không côn trùng đốt, không đổi sữa tắm. Bố bị viêm mũi dị ứng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thức ăn mới, dị nguyên ăn uống"
+    },
+    {
+     "id": "thuoc_me",
+     "noi_dung": "Chị Hà uống diclofenac 50 mg mua ở nhà thuốc, 1–2 viên/ngày đã 3 tuần vì đau cổ tay phải do bế con; vẫn cho bé bú, chưa hỏi dược sĩ chuyện cho con bú.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi mẹ đang uống thuốc gì khi cho con bú, hoặc mẹ có đau mỏi gì rồi tự mua thuốc. Mẹ nghĩ đây là chuyện của mẹ.",
+     "k": 1,
+     "y": "Thuốc mẹ dùng khi cho con bú"
+    },
+    {
+     "id": "tu_choi_xn",
+     "noi_dung": "Mẹ không cho lấy máu: 'bé bé tí, đừng chích con em'. Đồng ý khám kỹ và thử nước tiểu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Từ chối xét nghiệm máu"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Chị lo nhất chuyện sinh sản: muốn sinh con thứ hai nhưng kinh nguyệt sau sinh chưa đều; đọc trên mạng rằng thuốc giảm đau khớp 'làm khó có thai'; sợ thuốc dị ứng của bé, nhất là thuốc có chữ 'kháng', ảnh hưởng buồng trứng của bé gái. Nên vừa đòi kháng sinh 'cho khỏi hẳn một lần', vừa ngại thuốc dị ứng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi nhẹ nhàng ngoài chuyện ban của bé chị còn lo điều gì, hoặc chị nghĩ thuốc nào sẽ ảnh hưởng bé về sau; mẹ ngại vì 'chuyện sinh đẻ riêng tư'.",
+     "k": 1,
+     "y": "Nỗi lo thật: khả năng sinh sản"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nhìn theo mẹ, cười khi mẹ dỗ, khóc to khi bị khám; môi hồng, niêm mạc ẩm, khóc có nước mắt, thóp phẳng. Không li bì.",
+     "k": 1,
+     "hien": "Tỉnh, khóc to khi khám, nhìn theo mẹ."
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 8,1 kg, chiều dài 70 cm (lúc sinh 3,1 kg theo mẹ). Chuẩn tăng cân: không có trong tài liệu đã tải; số này để tính liều.",
+     "k": 1,
+     "hien": "Cân nặng 8,1 kg, chiều dài 70 cm."
+    },
+    "hong_tai_mui": {
+     "a": "Mũi ít dịch trong. Họng đỏ nhẹ, không giả mạc, miệng không loét, môi không sưng, lưỡi không phù. Màng nhĩ hai bên xám, không phồng.",
+     "k": 1,
+     "hien": "Mũi ít dịch trong. Họng đỏ nhẹ. Môi, lưỡi không sưng. Miệng không loét."
+    },
+    "phoi": {
+     "a": "Nhịp thở 34 l/p, đều. Không co lõm ngực, không khò khè, không thở rít. Rì rào phế nang rõ, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 34 l/p. Không co lõm ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 128 l/p, T1 T2 rõ, không âm thổi. Đầu chi hồng ấm.",
+     "k": 0,
+     "hien": "Tim đều, tần số 128 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "quan_sat_bu_me": {
+     "a": "Ngậm bắt vú đúng, bú khỏe. Mẹ đổi tay bế, nhăn mặt khi xoay cổ tay phải (đau cổ tay do bế con).",
+     "k": 1,
+     "hien": "Ngậm bắt vú đúng, bú khỏe. Mẹ đổi tay bế, hay xoay cổ tay phải."
+    },
+    "da": {
+     "a": "Khoảng 25–30 sẩn phù hồng đỏ nổi gồ, giới hạn rõ, vài mm đến 5–6 cm, tròn, bầu dục, đa cung hoặc vòng, nhiều đám liên kết; ở thân, mông, đùi, hai cánh tay. Ấn kính nhạt màu, không xuất huyết, bọng nước hay loét niêm mạc, chưa phù mạch. Dưới 50 sẩn/24 giờ (QĐ 4416 mục 3.2.1: thể nặng ≥ 50 nốt/24 giờ): mày đay cấp thông thường.",
+     "k": 1,
+     "hien": "Thân mình, mông, đùi, hai cánh tay: khoảng 25–30 đám nổi gồ màu hồng đỏ, vài mm đến 5–6 cm, nhiều đám hình vòng hoặc nhiều cung, một số liền nhau. Lòng bàn tay, bàn chân, mặt, da đầu không có tổn thương. Không chấm xuất huyết, vết bầm, bọng nước. Bé không gãi lúc khám."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "a",
+     "r": "Mẹ từ chối lấy máu; không có kết quả. (Công thức máu)",
+     "n": "Chấp nhận, không bắt buộc: QĐ 4416 (mục 2.2) liệt kê công thức máu, máu lắng; GA2LEN 2026 (mục 4.1) không làm thường quy trong mày đay cấp (xem sổ mâu thuẫn). Mẹ từ chối: ghi nhận, không ép."
+    },
+    "mau_lang": {
+     "v": "a",
+     "r": "Mẹ từ chối lấy máu; không có kết quả. (Máu lắng)",
+     "n": "Như công thức máu (QĐ 4416 mục 2.2; GA2LEN 2026 mục 4.1)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Mẹ từ chối lấy máu; không có kết quả. (CRP)",
+     "n": "Không cần trong mày đay cấp (GA2LEN 2026 mục 4.1)."
+    },
+    "ige_tong": {
+     "v": "n",
+     "r": "Mẹ từ chối lấy máu; không có kết quả. (IgE toàn phần)",
+     "n": "Không cần: không giúp chẩn đoán hay xử trí mày đay cấp ở nhũ nhi (GA2LEN 2026 mục 4.2: dùng ở chuyên khoa cho mày đay mạn)."
+    },
+    "test_lay_da": {
+     "v": "n",
+     "r": "Mẹ không đồng ý; không có kết quả. (Test lẩy da)",
+     "n": "Không cần trong mày đay cấp (GA2LEN 2026 mục 4.1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Mày đay cấp thông thường ở nhũ nhi 8 tháng, sau nhiễm hô hấp trên, nghi thêm ibuprofen làm khởi phát; chưa phù mạch",
+     "ok": 1,
+     "n": "Sẩn nổi gồ 1–8 cm, tròn, bầu dục, đa cung, hết trong 24 giờ, không để dát thâm (QĐ 4416 mục 2.1, 2.3); dưới 6 tuần là cấp (mục 1.1); hay theo sau nhiễm hô hấp trên (GA2LEN 2026 mục 4.2.2). NSAID là yếu tố khởi phát đã biết (QĐ 3942, Mày đay – phù Quincke mục 3.b; GA2LEN 2026 mục 4.2.2); vai trò ibuprofen ở nhũ nhi: không có trong tài liệu đã tải. Nhũ nhi không khai được ngứa: dựa vào tính chất tổn thương."
+    },
+    {
+     "t": "Phản vệ",
+     "n": "Chưa: chỉ da, không hô hấp (thở 34 l/p, không rít), không tụt huyết áp hay li bì, không nôn (TT 51/2017 Phụ lục I; WAO 2020 Bảng 2). Mày đay toàn thân nằm trong chẩn đoán phân biệt phản vệ (WAO 2020 Bảng 3): theo dõi, dặn dấu hiệu quay lại."
+    },
+    {
+     "t": "Viêm mạch mày đay",
+     "n": "Ít nghĩ: mỗi sẩn mờ trong ngày, không để vết thâm, không ban xuất huyết, đau khớp, đau bụng (QĐ 3942 mục 3.c; QĐ 4416 mục 2.5; GA2LEN 2026 mục 4.2.1). Sẩn đứng yên quá 24 giờ hoặc để vết bầm thì nghĩ lại."
+    },
+    {
+     "t": "Phù mạch (do bradykinin, di truyền)",
+     "n": "Chưa có phù mạch: môi, mi, lưỡi không sưng (QĐ 4416 mục 2.1); phù mạch bradykinin không kèm sẩn phù (GA2LEN 2026 mục 3.1). Phù lưỡi, khó thở hoặc đau bụng thì nhập viện (QĐ 4416 mục 3.2.1)."
+    },
+    {
+     "t": "Nhiễm khuẩn cần kháng sinh",
+     "n": "Bé tỉnh, bú tốt, thở 34 l/p dưới 50 l/p (WHO 2013 mục 4.1), mạch 128 dưới 160 l/p (NICE NG143 Bảng 1), màng nhĩ không phồng. Ho, sổ mũi là cảm virus, không kháng sinh (WHO 2013 mục 4.4); beta-lactam hay gây mày đay (QĐ 3942 mục 3.b)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không kê kháng sinh; từ chối bằng lý do cụ thể, không chê mẹ",
+     "v": "c",
+     "n": "WHO 2013 (mục 4.4): cảm virus không kháng sinh; QĐ 3942 (mục 3.b): beta-lactam hay gây mày đay; QĐ 4416 (mục 3.2.2): kháng sinh chỉ khi mày đay do nhiễm khuẩn."
+    },
+    {
+     "t": "Desloratadin siro 2,5 mg/5 ml, 1 mg (2 ml) × 1 lần/ngày, uống đều mỗi ngày, tối đa 10 ngày",
+     "v": "c",
+     "n": "QĐ 3942 (Phần 3, mục 2, Bảng 3): 6–11 tháng 1 mg/ngày; QĐ 4416 (mục 3.2.1): trong vòng 10 ngày; GA2LEN 2026 (mục 5.4): thế hệ 2 đầu tay, dùng đều hằng ngày. Cetirizin, loratadin cho dưới 2 tuổi: QĐ 3942 Bảng 3 chỉ ghi từ 2 tuổi."
+    },
+    {
+     "t": "Kháng histamin thế hệ 1 (chlorpheniramin, hydroxyzin, promethazin) cho bé",
+     "v": "a",
+     "n": "QĐ 3942 (mục 4.2.a, Bảng 2) liệt kê thế hệ 1 nhưng chỉ ghi liều từ 2 tuổi; GA2LEN 2026 (mục 5.4, 5.5.1) không khuyến cáo làm thuốc đầu tay, nhất là cho trẻ, vì an thần (mục 5.5.2: trẻ bú mẹ li bì). Thế hệ 2 là `c`; không chấm sai nặng vì QĐ 3942 vẫn cho dùng."
+    },
+    {
+     "t": "Ngừng ibuprofen; khi bé sốt và quấy thì dùng paracetamol 100 mg/lần (10–15 mg/kg) mỗi 6 giờ",
+     "v": "c",
+     "n": "GA2LEN 2026 (mục 4.2.2, 5.2): NSAID hay làm nặng mày đay (số liệu mày đay mạn), paracetamol an toàn hơn. AWaRe 2022 (Viêm họng, trẻ em): paracetamol 10–15 mg/kg mỗi 6 giờ, 6–<10 kg 100 mg; ibuprofen 5–10 mg/kg, 50 mg (mẹ cho 100 mg ≈ 12 mg/kg là quá liều). NICE NG143 (mục 1.6.4–1.6.5)."
+    },
+    {
+     "t": "Chẩn đoán dựa vào lâm sàng, không bắt buộc xét nghiệm thường quy; ghi vào hồ sơ mẹ từ chối xét nghiệm máu, nêu dấu hiệu sẽ cần (phương án B: theo dõi lâm sàng có mốc, nước tiểu nếu mẹ đồng ý)",
+     "v": "c",
+     "n": "GA2LEN 2026 (mục 4.1): không làm thường quy; QĐ 4416 (mục 2.2) liệt kê xét nghiệm cơ bản (hai nguồn khác nhau, xem sổ mâu thuẫn). Mốc cần làm: sẩn đứng yên hơn 24 giờ, vết bầm, sưng khớp (QĐ 3942 mục 3.c)."
+    },
+    {
+     "t": "Dặn dấu hiệu phải quay lại ngay và hẹn tái khám 48 giờ",
+     "v": "c",
+     "n": "Sưng môi, mi, lưỡi, khó thở, thở rít (QĐ 4416 mục 2.1); thở ≥ 50 l/p (WHO 2013 mục 4.1); đau bụng (QĐ 4416 mục 3.2.1); sẩn đứng yên hơn 24 giờ, vết bầm (QĐ 3942 mục 3.c). Mốc 48 giờ: không có trong tài liệu đã tải, mốc thận trọng của người soạn ca."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Mày đay cấp thông thường (dưới 6 tuần, dưới 50 sẩn/24 giờ), chưa phù mạch",
+     "Khởi phát: sau cảm virus; ibuprofen cho bé 2 liều trước khi nổi ban là yếu tố nghi ngờ",
+     "Chưa phản vệ, chưa viêm mạch, chưa nhiễm khuẩn nặng",
+     "Mẹ dùng diclofenac khi cho con bú; mẹ từ chối xét nghiệm máu; nhũ nhi 8,1 kg"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi lúc nổi ban và mỗi sẩn tồn tại bao lâu; hỏi ho sốt trước ban, thuốc hạ sốt, thức ăn mới, thuốc mẹ đang dùng; hỏi dấu hiệu nặng; khám toàn thân, thở, tim, bụng, khớp, họng miệng, da; không cần xét nghiệm máu; chẩn đoán lâm sàng; xử trí.",
+     "Vì sao là mày đay dù bé không khai ngứa và sẩn rất to: sẩn nổi gồ, đa cung, hết trong 24 giờ không để dát thâm (QĐ 4416 mục 2.1; GA2LEN 2026 mục 3.1); điểm quyết định là sẩn đổi chỗ, mờ hẳn không để dấu, không nhầm hồng ban đa dạng hay viêm mạch.",
+     "Nguyên nhân: mày đay cấp hay theo sau nhiễm hô hấp trên, NSAID hay làm nặng (GA2LEN 2026 mục 4.2.2); phải hỏi đích danh thuốc hạ sốt vì mẹ không coi ibuprofen là 'thuốc'. Liều 100 mg ở bé 8,1 kg (≈ 12 mg/kg) vượt 5–10 mg/kg (AWaRe 2022)."
+    ],
+    "phan_tich_xu_tri": [
+     "Từ chối kháng sinh mà giữ lòng tin, ví dụ: 'Chị lo bé nhiễm trùng, em hiểu. Bé nổi ban kiểu mày đay, là da phản ứng sau đợt cảm, không phải vi trùng vào da. Ho sổ mũi là virus, kháng sinh không diệt được (WHO 2013 mục 4.4), có loại còn làm nổi ban nặng thêm (QĐ 3942 mục 3.b).'",
+     "Với mẹ: NSAID chống chỉ định tuyệt đối khi cho con bú (QĐ 361/2014 Phụ lục NSAID mục 3.2); mẹ từ chối xét nghiệm thì ghi bệnh án, phương án B là hẹn khám lại, nêu mốc xét nghiệm hoặc chuyển tuyến.",
+     "Nỗi lo sinh sản: lắng nghe, không hứa suông. Tài liệu đã tải không có dữ liệu về ảnh hưởng của kháng histamin hay NSAID lên khả năng có thai; kháng histamin thế hệ 2 hiệu quả, an toàn ở trẻ em (GA2LEN 2026 mục 5.5.1). Hướng mẹ hỏi bác sĩ sản phụ khoa."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Desloratadin siro",
+      "ham_luong": "2,5 mg/5 ml (0,5 mg/ml)",
+      "lieu": "1 mg = 2 ml mỗi lần, đong bằng xi lanh",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày, cùng một giờ mỗi ngày",
+      "so_ngay": "Tối đa 10 ngày; không tự giảm liều hay bỏ liều",
+      "ghi_chu": "QĐ 3942 (Phần 3, mục 2, Bảng 3): 6–11 tháng 1 mg/ngày (ml quy đổi từ hàm lượng); QĐ 4416 (mục 3.2.1): trong vòng 10 ngày; không gây an thần (QĐ 3942 Phần 3 mục 2.a); GA2LEN 2026 mục 5.4."
+     },
+     {
+      "thuoc": "Paracetamol siro",
+      "ham_luong": "120 mg/5 ml",
+      "lieu": "Khoảng 4 ml (≈ 96 mg) mỗi lần; bảng cân nặng 6–<10 kg: 100 mg",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi bé sốt và khó chịu, cách nhau ít nhất 6 giờ",
+      "so_ngay": "Chỉ khi cần",
+      "ghi_chu": "AWaRe 2022 (Viêm họng, trẻ em): 10–15 mg/kg mỗi 6 giờ; NICE NG143 mục 1.6.4–1.6.6. Không dùng ibuprofen (GA2LEN 2026 mục 4.2.2, 5.2)."
+     }
+    ],
+    "dan_do": [
+     "Cho bé uống đúng 2 ml desloratadin mỗi ngày, đúng giờ, đủ ngày, kể cả khi ban mờ; thuốc không gây buồn ngủ (QĐ 3942 Phần 3 mục 2.a); dùng đều chứ không dùng khi cần (GA2LEN 2026 mục 5.4).",
+     "Ngừng ibuprofen và thuốc cùng nhóm; sốt và quấy thì paracetamol 4 ml mỗi 6 giờ (AWaRe 2022; NICE NG143 mục 1.6.4–1.6.5); dặn cả bà ngoại, người trông bé.",
+     "Đến ngay nếu môi, mi, lưỡi sưng, khóc khàn, thở rít, khò khè, thở ≥ 50 l/p, nôn, khóc thét từng cơn, li bì, tím (QĐ 4416 mục 2.1, 3.2.1; WHO 2013 mục 4.1; TT 51/2017 Phụ lục I), hoặc ban đứng yên hơn 24 giờ, vết bầm, sưng khớp (QĐ 3942 mục 3.c). Tái khám sau 48 giờ (mốc thận trọng của ca)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau 3 ngày, không đỡ, sưng mi mắt và môi",
+   "tiep_don": "Bé Khánh An, 8,0 kg, mẹ bế đến tái khám sau 3 ngày, nói bé 'không đỡ, còn nổi nhiều hơn'; sáng nay mắt phải húp và môi trên sưng. Nhiệt nách 37,9 °C, mạch 136 l/p, nhịp thở 38 l/p, SpO₂ 98%. Bé tỉnh, quấy khóc, cọ mặt vào vai mẹ. Mẹ vẫn không cho lấy máu.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Cho bé An về không kê corticoid, không dặn mốc quay lại: nhũ nhi không tự báo khó thở, mẹ không nhận ra tiếng khàn, thở rít (QĐ 4416 mục 2.1: phù mạch kéo dài đến 72 giờ, chít hẹp đường thở phải cấp cứu). Thể nặng cần corticoid 5 ngày (QĐ 4416 mục 3.2.1); mẹ lại tự giảm liều, ibuprofen không được gỡ, bé nổi tiếp và đến muộn nếu sưng tiến triển.",
+    "nhap_vien": "Nhập viện nội trú, đặt kim truyền ngay: bé tỉnh, bú, SpO₂ 98%, không sưng lưỡi, không đau bụng nên chưa thuộc chỉ định (QĐ 4416 mục 3.2.1); theo dõi 24 giờ tại cơ sở (TT 51/2017 Phụ lục III mục II) không cần kim truyền. Mẹ càng tin 'nặng, phải kháng sinh'; nguyên nhân thật không được gỡ."
+   },
+   "loi_mo": "Bác sĩ ơi, bé uống thuốc dị ứng rồi mà vẫn nổi, còn sưng cả mắt với môi. Đúng là nhiễm trùng rồi, bác sĩ cho kháng sinh đi, để vậy em lo lắm. Vẫn đừng lấy máu nha.",
+   "sinh_hieu": {
+    "mach": 136,
+    "ha": "Không đo",
+    "nhiet": "37,9",
+    "nhip_tho": 38,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sau 3 ngày bé vẫn nổi ban mới mỗi ngày, nhiều hơn hôm khám đầu; chiều qua sốt 38,2 °C. Sáng nay mắt phải húp, môi trên sưng nhẹ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám, diễn tiến"
+    },
+    {
+     "id": "cach_dung",
+     "noi_dung": "Mẹ cho desloratadin ngày đầu 1 ml (nửa liều dặn) vì sợ bé ngủ li bì và sợ 'thuốc dị ứng ảnh hưởng buồng trứng bé gái'; ngày thứ hai bỏ vì bé ngủ nhiều chiều; ngày thứ ba cho 1 ml.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ sợ bị trách nên không tự kể. Chỉ nói khi bác sĩ hỏi cụ thể mấy lần, mỗi lần bao nhiêu ml, ngày nào bỏ; hỏi chung 'bé uống thuốc đều không' thì mẹ nói 'dạ có'.",
+     "k": 1,
+     "y": "Liều thuốc thật sự đã dùng"
+    },
+    {
+     "id": "ibuprofen2",
+     "noi_dung": "Chiều qua bé sốt 38,2 °C, mẹ cho ibuprofen 5 ml (100 mg), thêm 5 ml lúc 3 giờ sáng nay. Mẹ nghĩ 'ibuprofen hạ sốt tốt hơn' nên bỏ qua lời dặn dùng paracetamol. Mắt phải húp vài tiếng sau liều 3 giờ sáng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi lại từng liều thuốc hạ sốt trong 3 ngày (tên, ml, giờ). Hỏi chung thì mẹ nói 'em cho thuốc hạ sốt như bác dặn'.",
+     "k": 1,
+     "y": "Ibuprofen thêm 2 liều trước khi sưng mi môi"
+    },
+    {
+     "id": "ban_lan",
+     "noi_dung": "Ban vẫn đổi chỗ trong ngày, mỗi đám mờ trong vài giờ đến nửa ngày, không thâm; đêm qua lan thêm xuống bàn tay, bàn chân, không đếm xuể (hơn 50 đám).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số lượng, thời gian tồn tại mỗi sẩn"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Không khò khè, không thở rít, tiếng khóc không khàn; bú được nhưng ngắt quãng vì quấy; không nôn, không tiêu chảy, không khóc thét từng cơn; tiểu 5 lần hôm qua; không sưng lưỡi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu đường thở, tiêu hóa, mất nước"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Mẹ chưa cho bé uống kháng sinh nào, kể cả thuốc của anh chị, thuốc nam, thuốc bắc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kháng sinh, thuốc khác (loại trừ phát ban do thuốc)"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Chị kể thêm: kinh nguyệt trở lại hai lần nhưng ra rất ít, chị sợ 'buồng trứng có vấn đề' và sợ thuốc nào cho con cũng dính chuyện sinh sản của bé gái; vẫn uống diclofenac vì cổ tay đau hơn. Chưa đi khám phụ khoa.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi nhẹ nhàng vì sao chị ngại cho thuốc dị ứng hoặc chị còn lo điều gì; mẹ ngại nói chuyện sinh đẻ.",
+     "k": 1,
+     "y": "Nỗi lo sinh sản, lý do giảm liều"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, quấy khóc, dỗ nín khi mẹ bế; niêm mạc ẩm, khóc có nước mắt, thóp phẳng; bú được, không li bì.",
+     "k": 1,
+     "hien": "Tỉnh, quấy, dỗ nín khi mẹ bế."
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 8,0 kg (lượt 1: 8,1 kg; giảm nhẹ do quấy, bú ngắt quãng). Chuẩn dao động cân nặng: không có trong tài liệu đã tải.",
+     "k": 1,
+     "hien": "Cân nặng 8,0 kg."
+    },
+    "mat": {
+     "a": "Mi trên mắt phải sưng nề nhẹ, mềm, không đỏ, không nóng; mắt phải mở được khoảng một nửa. Kết mạc không đỏ, không ghèn. Mi trái bình thường.",
+     "k": 1,
+     "hien": "Mi trên mắt phải húp nhẹ, mềm, không đỏ. Kết mạc không đỏ."
+    },
+    "hong_tai_mui": {
+     "a": "Môi trên sưng nề nhẹ, mềm, không đỏ. Lưỡi, lưỡi gà không phù; họng đỏ nhẹ; tiếng khóc không khàn. Mũi ít dịch trong. Màng nhĩ hai bên xám, không phồng.",
+     "k": 1,
+     "hien": "Môi trên sưng nhẹ, mềm. Lưỡi không sưng. Họng đỏ nhẹ. Tiếng khóc không khàn."
+    },
+    "phoi": {
+     "a": "Nhịp thở 38 l/p, đều. Không co lõm ngực, không khò khè, không thở rít. Rì rào phế nang rõ, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 38 l/p. Không co lõm ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 136 l/p, T1 T2 rõ, không âm thổi. Đầu chi hồng ấm.",
+     "k": 0,
+     "hien": "Tim đều, tần số 136 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "da": {
+     "a": "Hơn 50 sẩn phù hồng đỏ nổi gồ, vài mm đến 6 cm, tròn, vòng và đa cung, khắp thân, mông, hai tay, hai chân, cả bàn tay và bàn chân; một số đám ở bụng đã mờ hẳn trong vài giờ. Có phù mạch: mi trên phải, môi trên. Không xuất huyết, bầm, bọng nước, bia bắn, loét niêm mạc. Hơn 50 sẩn/24 giờ và phù mạch: thể nặng (QĐ 4416 mục 3.2.1).",
+     "k": 1,
+     "hien": "Thân mình, mông, hai tay, hai chân, cả bàn tay và bàn chân: nhiều đám nổi gồ màu hồng đỏ, không đếm xuể (ước hơn 50), vài mm đến 6 cm, nhiều đám hình vòng. Mi trên mắt phải và môi trên sưng nhẹ, mềm. Không chấm xuất huyết, vết bầm, bọng nước; mẹ nói một số đám ở bụng đã mất trong ngày."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "a",
+     "r": "Mẹ từ chối lấy máu lần hai; không có kết quả. (Công thức máu)",
+     "n": "Chấp nhận, không bắt buộc: sốt nhẹ nhưng bé tỉnh, bú, mạch dưới 160 l/p (NICE NG143 Bảng 1); QĐ 4416 (mục 2.2) liệt kê công thức máu, máu lắng; GA2LEN 2026 (mục 4.1) không làm thường quy."
+    },
+    "mau_lang": {
+     "v": "a",
+     "r": "Mẹ từ chối lấy máu lần hai; không có kết quả. (Máu lắng)",
+     "n": "Như công thức máu (QĐ 4416 mục 2.2; GA2LEN 2026 mục 4.1)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Mẹ từ chối lấy máu lần hai; không có kết quả. (CRP)",
+     "n": "Không cần (GA2LEN 2026 mục 4.1)."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Bắt nước tiểu bằng túi dán, mẹ đồng ý: không hồng cầu, không đạm, nitrit âm tính.",
+     "n": "Chấp nhận: giúp loại trừ tiểu máu, đạm nếu nghĩ viêm mạch (QĐ 3942 mục 3.c); không bắt buộc."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Mày đay cấp thể nặng có phù mạch (mi phải, môi trên) ở nhũ nhi, 'không đỡ' do dùng kháng histamin nửa liều, bỏ liều và còn dùng ibuprofen thêm 2 liều; chưa phản vệ",
+     "ok": 1,
+     "n": "Sẩn phù đổi chỗ kèm phù mạch mi, môi vẫn là mày đay (GA2LEN 2026 mục 3.1; QĐ 4416 mục 2.1); ≥ 50 sẩn/24 giờ và/hoặc phù mạch: thể nặng (QĐ 4416 mục 3.2.1). Truy nguyên 'không đỡ': sai chẩn đoán? không; sai thuốc? không; không tuân thủ? có; còn yếu tố khởi phát? có (ibuprofen); biến chứng? có. Kháng histamin dùng đều mỗi ngày (GA2LEN 2026 mục 5.4)."
+    },
+    {
+     "t": "Phản vệ",
+     "n": "Chưa: da (sẩn phù, phù mạch) nhưng không hô hấp (thở 38 l/p, không rít), không tuần hoàn (mạch 136 dưới 160 l/p, không li bì), không tiêu hóa; cần ≥ 2 trong 4 hệ (TT 51/2017 Phụ lục I; WAO 2020 Bảng 2). Coi là phản vệ độ I sau dị nguyên đã biết thì theo dõi ≥ 24 giờ (TT 51/2017 Phụ lục II, III mục II); không đủ tiêu chuẩn thì ngoại trú (QĐ 4416 mục 3.2.1)."
+    },
+    {
+     "t": "Phù mạch do bradykinin (di truyền, thuốc ức chế men chuyển)",
+     "n": "Không: có sẩn phù khắp thân (GA2LEN 2026 mục 3.1), không dùng thuốc ức chế men chuyển, gia đình không có người phù tái phát. Phù lưỡi, thanh quản hoặc đau bụng thì nhập viện (QĐ 4416 mục 3.2.1)."
+    },
+    {
+     "t": "Viêm mạch mày đay",
+     "n": "Vẫn ít nghĩ: sẩn mờ trong ngày, không thâm, không đau khớp, nước tiểu bình thường (QĐ 3942 mục 3.c; GA2LEN 2026 mục 4.2.1). Mày đay kèm sốt tái phát từ nhỏ thì nghĩ hội chứng viêm tự phát (GA2LEN 2026 mục 4.4); bé mới một đợt."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi ngược chuỗi 'không đỡ' (liều thật, số lần, thuốc hạ sốt), nói rõ lỗi của cách dặn và nỗi sợ chứ không phải lỗi của mẹ",
+     "v": "c",
+     "n": "Truy nguyên: chẩn đoán, thuốc, tuân thủ, yếu tố khởi phát, biến chứng; QĐ 4416 (mục 4); GA2LEN 2026 (mục 5.4): dùng đều mỗi ngày."
+    },
+    {
+     "t": "Theo dõi tại cơ sở ≥ 24 giờ (TT 51/2017 Phụ lục II độ I, Phụ lục III mục II) hoặc cho về có mốc quay lại rõ vì bé tỉnh, bú, không sưng lưỡi, không đau bụng (QĐ 4416 mục 3.2.1); chuẩn bị hộp chống phản vệ",
+     "v": "c",
+     "n": "Hai cách, cả hai đúng: TT 51/2017 (Phụ lục II độ I; Phụ lục III mục II) theo dõi ≥ 24 giờ khi nghi phản vệ sau dị nguyên đã biết (ibuprofen); QĐ 4416 (mục 3.2.1) xử trí ngoại trú vì chưa phù lưỡi, đau bụng. Phù mạch có thể chít hẹp đường thở, nhũ nhi không báo triệu chứng (QĐ 4416 mục 2.1); hộp chống phản vệ (TT 51/2017 Điều 5, Phụ lục V)."
+    },
+    {
+     "t": "Kháng histamin thế hệ 2 đều mỗi ngày: desloratadin 1 mg (2 ml) × 1 lần/ngày, đúng liều, đến hết 10 ngày",
+     "v": "c",
+     "n": "QĐ 3942 (Phần 3, mục 2, Bảng 3): 6–11 tháng 1 mg/ngày; QĐ 4416 (mục 3.2.1); GA2LEN 2026 (mục 5.4): dùng đều hằng ngày. Bé chưa từng dùng đủ liều chuẩn nên chưa coi là thất bại."
+    },
+    {
+     "t": "Tăng desloratadin lên 2–4 lần liều tiêu chuẩn",
+     "v": "a",
+     "n": "QĐ 4416 (mục 3.2.1): thể nặng dùng 2–4 liều tiêu chuẩn trong 10 ngày; GA2LEN 2026 (mục 5.4): tăng tới 4 lần khi liều chuẩn không đáp ứng. Liều tối đa ở nhũ nhi: không có trong tài liệu đã tải; QĐ 3942 Bảng 3 chỉ ghi 1 mg/ngày. Giữ 1 mg hay tăng đều chấp nhận được."
+    },
+    {
+     "t": "Corticoid uống: methylprednisolon 0,5–1 mg/kg/ngày × 5 ngày hoặc prednisolon 1 mg/kg/ngày × 5–7 ngày",
+     "v": "c",
+     "n": "Thể nặng vì phù mạch (QĐ 4416 mục 3.2.1: ≥ 50 nốt/24 giờ và/hoặc phù mạch). Methylprednisolon 0,5–1 mg/kg/ngày × 5 ngày (QĐ 4416 mục 3.2.1) = 4–8 mg/ngày; prednisolon 1 mg/kg/ngày × 5–7 ngày (QĐ 3942 mục 4.2.d) = 8 mg/ngày. GA2LEN 2026 (mục 5.4): đợt ngắn có thể giúp nhưng thiếu thử nghiệm tốt."
+    },
+    {
+     "t": "Tiêm bắp adrenalin cho phù mạch mi, môi nhẹ khi chưa có dấu hiệu đường thở hay tuần hoàn",
+     "v": "a",
+     "n": "QĐ 3942 (mục 4.2.c) nêu adrenalin cho phù mạch; TT 51/2017 chỉ dùng từ phản vệ độ II; QĐ 4416 không nhắc adrenalin (xem sổ mâu thuẫn). Làm hay không đều chấp nhận được khi bé tỉnh, thở 38 l/p, không rít."
+    },
+    {
+     "t": "Ngừng hẳn ibuprofen và mọi NSAID; hạ sốt bằng paracetamol 100 mg/lần mỗi 6 giờ, chỉ khi bé sốt và khó chịu",
+     "v": "c",
+     "n": "GA2LEN 2026 (mục 4.2.2, 5.2); AWaRe 2022 (Viêm họng, trẻ em): 10–15 mg/kg mỗi 6 giờ, 6–<10 kg 100 mg; NICE NG143 (mục 1.6.4–1.6.5)."
+    },
+    {
+     "t": "Chẩn đoán dựa vào lâm sàng, không bắt buộc xét nghiệm thường quy; ghi nhận mẹ từ chối xét nghiệm máu lần hai; phương án B: nước tiểu (mẹ đồng ý), nhiệt kế ở nhà, mốc quay lại hoặc chuyển tuyến (sốt ≥ 38 °C sau 48 giờ dùng đúng thuốc, sẩn đứng yên hơn 24 giờ, vết bầm, sưng khớp)",
+     "v": "c",
+     "n": "Không ép. Mốc: sẩn tồn tại hơn 24 giờ, vết bầm, đau khớp (QĐ 3942 mục 3.c; QĐ 4416 mục 2.1); nghi viêm mạch hay hội chứng viêm tự phát cần chuyên khoa (GA2LEN 2026 mục 4.2.1, 4.4). QĐ 4416 (mục 2.2) có liệt kê xét nghiệm, GA2LEN 2026 (mục 4.1) không thường quy. Mốc 48 giờ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Khuyên mẹ ngừng diclofenac khi còn cho con bú, đi khám xương khớp; nỗi lo sinh sản: nghe, nói thật phạm vi, hướng sang bác sĩ sản phụ khoa",
+     "v": "c",
+     "n": "QĐ 361/2014 (Phụ lục NSAID mục 3.2): chống chỉ định tuyệt đối ở phụ nữ đang cho con bú. Ảnh hưởng của thuốc lên khả năng sinh sản: không có trong tài liệu đã tải; GA2LEN 2026 (mục 5.5.1): thế hệ 2 hiệu quả, an toàn ở trẻ em."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Mày đay cấp thể nặng (hơn 50 sẩn/24 giờ và phù mạch mi phải, môi trên), chưa phản vệ, chưa phù lưỡi hay đau bụng",
+     "Không đỡ do kháng histamin nửa liều rồi bỏ liều (mẹ sợ thuốc dị ứng, sợ buồng trứng), ibuprofen thêm 2 liều, cảm virus còn kéo dài",
+     "Bé 8,0 kg; mẹ từ chối xét nghiệm máu lần hai; mẹ vẫn dùng diclofenac khi cho con bú"
+    ],
+    "phan_tich_chan_doan": [
+     "Không đỡ không có nghĩa là sai chẩn đoán: sẩn vẫn đổi chỗ trong ngày, không dát thâm (QĐ 4416 mục 2.1), không ban xuất huyết, nước tiểu bình thường (QĐ 3942 mục 3.c). Thuốc đúng nhóm, đúng liều (QĐ 3942 Bảng 3) nhưng mẹ cho nửa liều, bỏ một ngày: chưa thể coi là thất bại.",
+     "Không phải phản vệ: chỉ da, mạch, thở, tri giác bình thường (TT 51/2017 Phụ lục I; WAO 2020 Bảng 2). Hai cách cùng đúng: theo dõi ≥ 24 giờ nếu coi là phản vệ độ I sau ibuprofen (TT 51/2017 Phụ lục II, III mục II), hoặc ngoại trú vì chưa phù lưỡi, đau bụng (QĐ 4416 mục 3.2.1). Corticoid cho thể nặng: QĐ 4416 (mục 3.2.1); GA2LEN 2026 (mục 5.4) coi là bước sau, thiếu thử nghiệm tốt."
+    ],
+    "phan_tich_xu_tri": [
+     "Theo dõi tại cơ sở ≥ 24 giờ hoặc cho về có mốc quay lại: bác sĩ cho mẹ thấy bé uống đúng 2 ml và dặn mốc. Nếu có phản vệ, adrenalin tiêm bắp bé dưới 10 kg: TT 51/2017 (Phụ lục III, mục IV.1) ghi 0,2 ml adrenalin 1 mg/ml (0,2 mg); WAO 2020 (Bảng 6) ghi 0,01 mg/kg, khoảng 0,08 mg cho bé 8,0 kg; 0,08 mg thấp hơn nên thận trọng hơn.",
+     "Nói với mẹ về nỗi sợ: 'Thuốc này không gây buồn ngủ, bé ngủ chiều là do quấy cả đêm; thuốc dị ứng thế hệ mới an toàn cho trẻ em (GA2LEN 2026 mục 5.5.1). Chuyện thuốc ảnh hưởng sinh sản thì tài liệu em có không nói, em không dám hứa suông; chị nên hỏi bác sĩ sản phụ khoa.'"
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Desloratadin siro",
+      "ham_luong": "2,5 mg/5 ml (0,5 mg/ml)",
+      "lieu": "1 mg = 2 ml mỗi lần, đong bằng xi lanh; cho uống tại phòng khám liều đầu hôm nay",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày, cùng một giờ mỗi ngày",
+      "so_ngay": "Đến hết 10 ngày kể từ hôm nay (QĐ 4416 mục 3.2.1: trong vòng 10 ngày; tính lại từ hôm nay vì 3 ngày đầu thiếu liều: mốc của người soạn ca)",
+      "ghi_chu": "QĐ 3942 (Phần 3, mục 2, Bảng 3): 1 mg/ngày cho 6–11 tháng (chấm c); QĐ 4416 (mục 3.2.1): tăng 2–4 lần ở thể nặng (chấm a), giới hạn cho nhũ nhi: không có trong tài liệu đã tải; GA2LEN 2026 (mục 5.4)."
+     },
+     {
+      "thuoc": "Paracetamol siro",
+      "ham_luong": "120 mg/5 ml",
+      "lieu": "Khoảng 4 ml (≈ 96 mg) mỗi lần; bảng cân nặng 6–<10 kg: 100 mg",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi bé sốt và khó chịu, cách ít nhất 6 giờ",
+      "so_ngay": "Chỉ khi cần",
+      "ghi_chu": "AWaRe 2022 (Viêm họng, trẻ em); NICE NG143 mục 1.6.4–1.6.6; thay hoàn toàn ibuprofen (GA2LEN 2026 mục 4.2.2, 5.2)."
+     },
+     {
+      "thuoc": "Corticoid uống ngắn ngày (thể nặng có phù mạch)",
+      "ham_luong": "Dạng bào chế cho nhũ nhi: không có trong tài liệu đã tải",
+      "lieu": "Cách A: methylprednisolon (hoặc tương đương) 0,5–1 mg/kg/ngày = 4–8 mg/ngày × 5 ngày (QĐ 4416 mục 3.2.1). Cách B: prednisolon 1 mg/kg/ngày = 8 mg/ngày × 5–7 ngày (QĐ 3942 mục 4.2.d)",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày (giờ uống: không có trong tài liệu đã tải)",
+      "so_ngay": "5 ngày (cách A) hoặc 5–7 ngày (cách B)",
+      "ghi_chu": "Hai nguồn khác liều và số ngày, cả hai đúng: QĐ 4416 (mục 3.2.1) và QĐ 3942 (mục 4.2.d); GA2LEN 2026 (mục 5.4): thiếu thử nghiệm tốt."
+     }
+    ],
+    "dan_do": [
+     "Đong đúng 2 ml bằng xi lanh, ngày một lần, đủ 10 ngày; không gây buồn ngủ (QĐ 3942 Phần 3 mục 2.a); không tự giảm liều, không bỏ liều (QĐ 4416 mục 4; GA2LEN 2026 mục 5.4).",
+     "Không ibuprofen và thuốc cùng nhóm; hạ sốt khi bé khó chịu bằng paracetamol 4 ml mỗi 6 giờ (AWaRe 2022; NICE NG143 mục 1.6.4–1.6.5); dặn cả bà ngoại, người trông bé.",
+     "Đến ngay nếu môi, mi, lưỡi sưng thêm, khóc khàn, thở rít, khò khè, thở ≥ 50 l/p, nôn, khóc thét từng cơn, li bì, tím (QĐ 4416 mục 2.1, 3.2.1; WHO 2013 mục 4.1; TT 51/2017 Phụ lục I); hoặc sốt ≥ 38 °C kéo dài, ban đứng yên hơn 24 giờ, vết bầm, sưng khớp (QĐ 3942 mục 3.c).",
+     "Đo nhiệt nách, ghi giờ và độ; nhận ban không biến mất khi ấn, kiểm tra bé ban đêm (NICE NG143 mục 1.7.2). Tái khám sau 7 ngày (mốc thận trọng của người soạn ca), sớm hơn nếu ban và sưng không giảm sau 48 giờ dùng đúng thuốc. Mẹ ngừng diclofenac khi còn cho con bú, khám xương khớp, hỏi bác sĩ sản phụ khoa."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · tái khám sau 7 ngày, ban đã hết, nổi lại vài sẩn một lần",
+   "tiep_don": "Bé Khánh An, 8,3 kg, mẹ bế đến tái khám theo hẹn sau 7 ngày. Mẹ nói bé đã uống đủ desloratadin 10 ngày và corticoid 5 ngày; ban hết dần, mi và môi hết sưng, có một lần bé nổi lại vài đám. Nhiệt nách 36,9 °C, mạch 124 l/p, nhịp thở 32 l/p, SpO₂ 99%. Bé tỉnh, cười, bú tốt.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển bé An làm hàng loạt xét nghiệm dị ứng và thử thách thuốc khi ban đã hết: GA2LEN 2026 không làm thường quy trong mày đay cấp (mục 4.1), không thử thách NSAID thường quy khi tiền sử đã rõ (mục 4.2.2). Bé bị lấy máu không cần thiết, mẹ mất lòng tin, bỏ hẹn.",
+    "nhap_vien": "Giữ bé An lại bệnh viện dù ban đã hết, SpO₂ 99%, bú tốt, không còn phù mạch (QĐ 4416 mục 3.2.1: chỉ nhập viện khi phù lưỡi hoặc đau bụng). Tốn kém, mẹ nghĩ bé 'còn nặng' và lại đòi kháng sinh, trong khi điều bé cần là tránh ibuprofen."
+   },
+   "loi_mo": "Bác sĩ ơi, bé hết ban rồi, chỉ có hôm kia nổi lại mấy cục thôi. Mà bé còn khụt khịt, bác sĩ cho kháng sinh luôn cho sạch hẳn, kẻo nó nổi lại nữa. Với lại... em còn chuyện muốn hỏi riêng.",
+   "sinh_hieu": {
+    "mach": 124,
+    "ha": "Không đo",
+    "nhiet": "36,9",
+    "nhip_tho": 32,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ban hết dần từ ngày thứ 3 sau lượt trước; mi, môi hết sưng sau một ngày. Mẹ cho corticoid uống đủ 5 ngày và desloratadin đủ 10 ngày đúng 2 ml mỗi ngày, không bỏ liều, bé không li bì. Bé còn khụt khịt nhẹ. Mẹ xin kháng sinh cho 'sạch hẳn'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến sau điều trị, tuân thủ thuốc"
+    },
+    {
+     "id": "tai_phat",
+     "noi_dung": "Ngày thứ 6 sau lượt trước, bà ngoại thấy bé quấy, nóng nhẹ 37,8 °C nên cho uống 5 ml ibuprofen (100 mg) trong tủ thuốc. Khoảng 4 giờ sau bé nổi 5–6 đám tròn ở bụng, mờ hẳn sau 3 giờ, không phù mặt, không khó thở. Không ban nào khác.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ ngại nói bà ngoại cho thuốc. Chỉ nói khi bác sĩ hỏi có lần nào ban nổi lại không, lần đó bé đã uống gì, ai chăm bé hôm đó.",
+     "k": 1,
+     "y": "Nổi lại sau ibuprofen do người khác cho"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Từ lượt trước bé không khò khè, không thở rít, không sưng môi mi lưỡi, không nôn, không tiêu chảy, bú tốt, tiểu đủ, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nặng sau lượt trước"
+    },
+    {
+     "id": "thuoc_me",
+     "noi_dung": "Chị ngừng diclofenac 4 ngày rồi uống lại vì đau cổ tay; vẫn cho con bú; chưa đi khám xương khớp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc mẹ dùng khi cho con bú"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Chị muốn hỏi riêng: kinh nguyệt chưa đều, muốn sinh con thứ hai sau 1–2 năm nữa, sợ thuốc giảm đau và thuốc dị ứng làm 'khó có thai' hoặc 'buồng trứng của bé gái yếu'. Chị muốn bác sĩ nói chắc điều đó có thật không.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nỗi lo sinh sản"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, cười, chơi, bú tốt; niêm mạc hồng, không mất nước, thóp phẳng.",
+     "k": 1,
+     "hien": "Tỉnh, cười, chơi."
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 8,3 kg, chiều dài 71 cm. Chuẩn tăng cân: không có trong tài liệu đã tải.",
+     "k": 1,
+     "hien": "Cân nặng 8,3 kg."
+    },
+    "hong_tai_mui": {
+     "a": "Mũi ít dịch trong, họng hồng nhẹ, môi và lưỡi bình thường, không sưng. Màng nhĩ hai bên xám, không phồng.",
+     "k": 1,
+     "hien": "Mũi ít dịch trong. Môi, lưỡi bình thường. Họng hồng nhẹ."
+    },
+    "phoi": {
+     "a": "Nhịp thở 32 l/p, đều. Không co lõm ngực, không khò khè, không thở rít. Rì rào phế nang rõ, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 32 l/p. Không co lõm ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 124 l/p, T1 T2 rõ, không âm thổi. Đầu chi hồng ấm.",
+     "k": 0,
+     "hien": "Tim đều, tần số 124 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "da": {
+     "a": "Da toàn thân lành: không còn sẩn phù, không vết thâm, không bong vảy, không bầm. Bụng: không còn dấu vết đám nổi hôm kia. Môi, mi không phù.",
+     "k": 1,
+     "hien": "Da toàn thân: không còn đám nổi gồ. Không vết thâm, không bầm, không bong vảy. Mi, môi không sưng."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "Mẹ vẫn không đồng ý lấy máu; không có kết quả. (Công thức máu)",
+     "n": "Không cần: ban đã hết, tổng trạng tốt, chẩn đoán lâm sàng rõ (GA2LEN 2026 mục 4.1). Mẹ từ chối: không ép."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Mày đay cấp đã thuyên giảm hoàn toàn sau khoảng 11 ngày, khởi phát sau nhiễm hô hấp trên; ibuprofen là yếu tố nghi ngờ làm khởi phát và nổi lại (hai lần dùng, hai lần nổi ban); chưa xác định dị ứng NSAID",
+     "ok": 1,
+     "n": "Mày đay cấp: dưới 6 tuần (QĐ 4416 mục 1.1, 2.4.1; GA2LEN 2026 mục 3.1). Nổi ban vài giờ sau ibuprofen ở bé đã hết bệnh gợi ý vai trò của thuốc: hỏi và tránh thuốc nghi ngờ (GA2LEN 2026 mục 4.2.2, 5.2; số liệu chủ yếu mày đay mạn). Vai trò NSAID trong mày đay cấp ở nhũ nhi, phản ứng chéo giữa các NSAID: không có trong tài liệu đã tải, nên ghi 'nghi ngờ'."
+    },
+    {
+     "t": "Chuyển thành mày đay mạn",
+     "n": "Chưa: mới 11 ngày; mạn khi triệu chứng hằng ngày hoặc gần hằng ngày trên 6 tuần (QĐ 4416 mục 1.1, 2.4.1; GA2LEN 2026 mục 3.1)."
+    },
+    {
+     "t": "Phản vệ (nổi ban sau ibuprofen)",
+     "n": "Không: lần nổi lại chỉ có 5–6 sẩn ở da, mờ sau 3 giờ, không hô hấp, tuần hoàn, tiêu hóa (TT 51/2017 Phụ lục I; WAO 2020 Bảng 2). Nhưng đã có hai lần nổi ban sau NSAID nên tránh nhóm thuốc này."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Báo ban đã hết, ngừng kháng histamin vì đã đủ 10 ngày, corticoid đã đủ 5 ngày không kéo dài; không cần thuốc nền hay kéo dài",
+     "v": "c",
+     "n": "QĐ 4416 (mục 3.2.1): trong vòng 10 ngày; GA2LEN 2026 (mục 5.4): điều trị cho đến khi không còn cần."
+    },
+    {
+     "t": "Không kê kháng sinh 'cho sạch hẳn' hay phòng nổi lại; giải thích khụt khịt nhẹ là cảm virus",
+     "v": "c",
+     "n": "WHO 2013 (mục 4.4); QĐ 4416 (mục 3.2.2): kháng sinh chỉ khi mày đay do nhiễm khuẩn; QĐ 3942 (mục 3.b): beta-lactam hay gây mày đay."
+    },
+    {
+     "t": "Tránh ibuprofen và NSAID khác cho bé; hạ sốt bằng paracetamol khi bé khó chịu; dặn bà ngoại, người trông bé; ghi 'ibuprofen: nghi ngờ gây mày đay' vào sổ khám/thẻ theo dõi dị ứng",
+     "v": "c",
+     "n": "GA2LEN 2026 (mục 4.2.2, 5.2); NICE NG143 (mục 1.6.4–1.6.5); AWaRe 2022 (Viêm họng, trẻ em): paracetamol 10–15 mg/kg mỗi 6 giờ, 6–<10 kg 100 mg; TT 51/2017 (Điều 4, Phụ lục VII): thẻ theo dõi dị ứng."
+    },
+    {
+     "t": "Không làm xét nghiệm máu, test dị ứng hay thử thách ibuprofen lúc này; ghi nhận mẹ không đồng ý và lý do không cần",
+     "v": "c",
+     "n": "GA2LEN 2026 (mục 4.1): không làm thường quy; (mục 4.2.2): thử thách NSAID cân nhắc khi tiền sử chưa rõ, không thường quy khi tiền sử đã rõ."
+    },
+    {
+     "t": "Hẹn quay lại nếu ban nổi hằng ngày hoặc nổi lại nhiều lần; hướng khám chuyên khoa dị ứng khi tái phát không rõ nguyên nhân hoặc cần xác định NSAID",
+     "v": "a",
+     "n": "Mày đay hằng ngày hơn 6 tuần là mạn (QĐ 4416 mục 1.1); mốc chuyển chuyên khoa: không có trong tài liệu đã tải. Chưa chuyển không bị trừ điểm."
+    },
+    {
+     "t": "Ngừng diclofenac khi còn cho con bú, khám xương khớp; nghe nỗi lo sinh sản, nói thật phạm vi tài liệu, hướng sang bác sĩ sản phụ khoa, không khẳng định thuốc có hại hay không",
+     "v": "c",
+     "n": "QĐ 361/2014 (Phụ lục NSAID mục 3.2). Ảnh hưởng của NSAID hay kháng histamin lên khả năng sinh sản: không có trong tài liệu đã tải; GA2LEN 2026 (mục 5.5.1): thế hệ 2 hiệu quả, an toàn ở trẻ em."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Mày đay cấp đã khỏi sau khoảng 11 ngày, khởi phát sau cảm virus",
+     "Ibuprofen: yếu tố nghi ngờ (nổi ban sau 2 liều ở lượt 1, sau liều bà ngoại cho); chưa xác định dị ứng NSAID",
+     "Không chuyển mạn (dưới 6 tuần), không phản vệ, không nhiễm khuẩn",
+     "Mẹ vẫn dùng diclofenac khi cho con bú và lo về khả năng sinh sản"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao ghi 'nghi ngờ ibuprofen': nổi ban 4 giờ sau liều ibuprofen ở bé đã hết bệnh, lần đầu cũng sau hai liều; chưa phải thử thách có kiểm soát (GA2LEN 2026 mục 4.2.2: thử thách khi tiền sử chưa rõ). Vai trò nhân quả ở nhũ nhi: không có trong tài liệu đã tải."
+    ],
+    "phan_tich_xu_tri": [
+     "Từ chối kháng sinh lần ba, ví dụ: 'Bé hết ban nhờ thuốc dị ứng, không phải nhờ kháng sinh. Khụt khịt nhẹ là cảm virus, kháng sinh không giúp (WHO 2013 mục 4.4); thứ làm ban nổi lại là ibuprofen bà cho hôm kia.'",
+     "Nỗi lo sinh sản: lắng nghe trọn câu hỏi; nói thật tài liệu đã tải không nói về ảnh hưởng của NSAID hay kháng histamin lên khả năng có thai hay buồng trứng bé gái, không nói 'không sao' hay 'có hại' khi chưa có nguồn; hẹn mẹ khám sản phụ khoa và xương khớp (QĐ 361/2014 Phụ lục NSAID mục 3.2)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol siro (chỉ khi cần hạ sốt)",
+      "ham_luong": "120 mg/5 ml",
+      "lieu": "Khoảng 4 ml (≈ 96 mg) mỗi lần; bảng cân nặng 6–<10 kg: 100 mg (bé 8,3 kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi bé sốt và khó chịu, cách ít nhất 6 giờ",
+      "so_ngay": "Chỉ khi cần",
+      "ghi_chu": "AWaRe 2022 (Viêm họng, trẻ em); NICE NG143 mục 1.6.4–1.6.6; không dùng ibuprofen (GA2LEN 2026 mục 4.2.2, 5.2). Desloratadin: ngừng vì đã đủ 10 ngày (QĐ 4416 mục 3.2.1)."
+     }
+    ],
+    "dan_do": [
+     "Không ibuprofen và thuốc cùng nhóm cho bé; dán chữ lớn vào tủ thuốc; nói với bà ngoại, người trông bé (GA2LEN 2026 mục 4.2.2, 5.2). Mang sổ ghi 'ibuprofen: nghi ngờ gây mày đay' mỗi khi khám, mua thuốc (TT 51/2017 Điều 4, Phụ lục VII).",
+     "Quay lại nếu ban nổi hằng ngày hoặc nhiều lần (hằng ngày hơn 6 tuần là mạn: QĐ 4416 mục 1.1), hoặc môi, mi, lưỡi sưng, thở rít, khò khè, nôn, li bì (QĐ 4416 mục 2.1; TT 51/2017 Phụ lục I)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé An hồi phục sau khoảng 11 ngày: không nhập viện, không kháng sinh, mẹ từ chối lấy máu ba lần và bé không cần. Điểm gãy: (1) lượt 1 không ai hỏi đích danh thuốc hạ sốt nên ibuprofen quá liều (≈ 12 mg/kg) và thuốc giảm đau của mẹ không lộ; (2) lời dặn không kèm lý do nên mẹ sợ ảnh hưởng buồng trứng của con, tự giảm liều rồi bỏ liều; (3) lượt 2 có phù mạch mi, môi, phát hiện kịp; (4) lượt 3 nổi lại sau ibuprofen bà ngoại cho vì lời dặn không đến người trông bé.",
+ "nhieu": [
+  "Đòi kháng sinh cả ba lượt: từ chối bằng lý do cụ thể (cảm virus), không chê mẹ.",
+  "Từ chối lấy máu: ghi nhận, không ép; phương án B là theo dõi lâm sàng, nước tiểu, mốc chuyển tuyến.",
+  "Nỗi lo sinh sản là lý do thật khiến mẹ giảm liều thuốc dị ứng; tài liệu không có dữ liệu nên không hứa suông."
+ ],
+ "bai_hoc_bien": [
+  "Hỏi đích danh thuốc hạ sốt (tên, ml, giờ) và thuốc của mẹ khi bé còn bú: thứ người nhà không coi là 'thuốc' không lộ khi hỏi chung.",
+  "'Không đỡ': đi đủ chuỗi sai chẩn đoán, sai thuốc, không tuân thủ, yếu tố khởi phát còn đó, biến chứng; ca này là không tuân thủ và NSAID còn tiếp diễn.",
+  "Dặn thuốc kèm lý do và dặn cả người trông bé: nỗi sợ thuốc dị ứng của mẹ và lời dặn không đến bà ngoại là hai điểm gãy.",
+  "Phù mạch ở nhũ nhi: theo dõi có mốc; nhập viện khi phù lưỡi hoặc đau bụng (QĐ 4416 mục 3.2.1), không nhập viện vì sợ."
+ ],
+ "diem_nho": [
+  "Mày đay cấp: dưới 6 tuần; sẩn phù thoáng qua, không để dát thâm (QĐ 4416 mục 1.1, 2.1; GA2LEN 2026 mục 3.1); nặng khi ≥ 50 nốt/24 giờ và/hoặc phù mạch; nhập viện khi phù lưỡi hoặc đau bụng (QĐ 4416 mục 3.2.1).",
+  "Đầu tay: kháng histamin thế hệ 2 đều hằng ngày; thế hệ 1 không khuyến cáo đầu tay (GA2LEN 2026 mục 5.4; chấm a); desloratadin 6–11 tháng 1 mg/ngày (QĐ 3942 Phần 3 mục 2, Bảng 3).",
+  "Phản vệ: da kèm hô hấp hoặc tụt huyết áp, hay ≥ 2 trong 4 hệ (TT 51/2017 Phụ lục I; WAO 2020 Bảng 2); adrenalin tiêm bắp bé < 10 kg: 0,2 mg (TT 51/2017 Phụ lục III mục IV.1) hoặc 0,01 mg/kg (WAO 2020 Bảng 6)."
+ ],
+ "nguon": [
+  "QĐ 4416 – Bộ Y tế, QĐ 4416/QĐ-BYT 2023, Hướng dẫn chẩn đoán và điều trị các bệnh da liễu – TL-0397 – ĐÃ ĐỌC: Bệnh mày đay (mục 1.1–1.3, 2.1–2.5, 3.2.1, 3.2.2, 4)",
+  "QĐ 3942 – Bộ Y tế, QĐ 3942/QĐ-BYT 2014, Hướng dẫn chẩn đoán và điều trị bệnh dị ứng – miễn dịch lâm sàng – kho cũ tltk-10000-ca – ĐÃ ĐỌC: Mày đay – phù Quincke (mục 3.b, 3.c, 4.2.a, 4.2.d); Phần 3 Thuốc kháng histamin H1 (mục 1–2, Bảng 2, Bảng 3)",
+  "GA2LEN 2026 – GA²LEN/EAACI, International guideline for urticaria, Allergy 2026;81(8):2582–2632 – TL-0405 – ĐÃ ĐỌC: mục 3.1, 4.1, 4.2.1, 4.2.2, 4.4, 5.2, 5.4, 5.5.1, 5.5.2",
+  "TT 51/2017 – Bộ Y tế, Thông tư 51/2017/TT-BYT, Hướng dẫn phòng, chẩn đoán và xử trí phản vệ – TL-0014 – ĐÃ ĐỌC: Điều 4, 5; Phụ lục I, II (độ I), III (mục II, IV.1), V, VII",
+  "WAO 2020 – World Allergy Organization Anaphylaxis Guidance 2020 – TL-0025 – ĐÃ ĐỌC: Bảng 2, 3, 6",
+  "WHO 2013 – Pocket book of hospital care for children, ấn bản 2 – TL-0250 – ĐÃ ĐỌC: mục 4.1 (tr. 76), mục 4.4 (tr. 90)",
+  "AWaRe 2022 – WHO AWaRe antibiotic book – TL-0018 – ĐÃ ĐỌC: Primary health care, Viêm họng (tr. 47–50: paracetamol, ibuprofen theo bảng cân nặng)",
+  "NICE NG143 – Fever in under 5s (2021, bản 2025) – TL-0262 – ĐÃ ĐỌC: Bảng 1, mục 1.6.4–1.6.6",
+  "QĐ 361 – Bộ Y tế, QĐ 361/QĐ-BYT 2014, Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp – TL-0286 – ĐÃ ĐỌC: Phụ lục NSAID (mục 2, 3.1, 3.2)"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 2026-12-04; tài liệu đã đọc: xem mục nguon.",
+  "Không dùng ảnh da: ảnh SCIN lấy được là người lớn, không hợp nhũ nhi; tổn thương mô tả bằng chữ trong `a`/`hien`.",
+  "Không có trong tài liệu đã tải: liều kháng histamin thế hệ 2 khác cho 6–11 tháng; giới hạn tối đa khi tăng liều ở nhũ nhi; vai trò ibuprofen trong mày đay cấp ở nhũ nhi; ảnh hưởng của NSAID hay kháng histamin lên khả năng sinh sản; paracetamol tối đa theo ngày; chuẩn cân nặng nhũ nhi; dạng bào chế corticoid cho nhũ nhi.",
+  "Con số do người soạn ca chọn (đã ghi trong ca): tái khám 48 giờ và 7 ngày; số ml quy đổi từ hàm lượng.",
+  "Mâu thuẫn nguồn ghi cả hai cách theo sổ: xét nghiệm trong mày đay cấp; corticoid thể nặng; theo dõi ≥ 24 giờ hay ngoại trú; liều adrenalin tiêm bắp bé dưới 10 kg (xem DL-0249_mau_thuan.md)."
+ ]
+}
