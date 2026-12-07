@@ -1,0 +1,928 @@
+{
+ "ma_ca": "NH-1369",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết 2026-12-07 (Sonnet) NH-1369",
+ "benh": "NH_sot_khong_ro_o_nhiem_nhu_nhi",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Sốt không rõ ổ nhiễm (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Nhiễm khuẩn huyết",
+   "SXH",
+   "Nhiễm trùng tiểu"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị (chiều ngày 3 mẹ ngưng siro ho thảo dược, đổi sang amoxicillin gói tự mua; bé bắt đầu sốt rạng sáng hôm sau, mẹ tin là do đổi thuốc)",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng (bà ngoại 64 tuổi uống warfarin 3 mg mỗi tối vì rung nhĩ; bé không dùng, thuốc để trên kệ cao)",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe (nhà trẻ tư thục đòi giấy để nhận bé từ thứ Hai tuần sau)"
+ },
+ "benh_nhan": {
+  "ten": "Lâm Bảo Ngọc",
+  "tuoi": 0.75,
+  "gioi": "Nữ",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 8.6,
+  "chieu_cao": 71,
+  "xung_ho": "Bé 9 tháng, chưa nói được, bi bô, khóc to khi bị khám, nín khi mẹ bế. Mẹ kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em' và gọi bé là 'bé Ngọc' hoặc 'con'.",
+  "tinh_cach": "Mẹ 29 tuổi, kế toán công ty may, nói nhanh, hay hỏi các mẹ trong nhóm Zalo và cô bán thuốc quen, quen tự xử trí trước rồi mới đi khám. Sợ bị bác sĩ trách vì 'tự ý cho kháng sinh' nên hay nói 'không sao đâu bác sĩ'. Thương con, hơi cuống khi bị hỏi dồn, bình tĩnh lại khi được hỏi từng việc cụ thể và được ghi nhận 'chị lo là đúng'.",
+  "kieu_nhieu": "Tự uống thuốc trước 5 ngày và chỉ khai một phần: hỏi chung 'có cho bé thuốc gì không' thì mẹ nói 'chỉ thuốc hạ sốt thôi'. Siro ho, gói kháng sinh (tên, số gói, số ngày) và giờ cho paracetamol chỉ lộ khi hỏi từng loại thuốc, hỏi tên thuốc, hoặc xin xem túi thuốc, vỏ thuốc. Mẹ tin bé sốt vì 'đổi thuốc' và đòi đổi lại. Lượt 2 mẹ giấu thêm một liều ibuprofen đêm qua, chỉ khai khi hỏi từng thuốc đã cho kể từ lần khám trước. Lý do thật (giấy chứng nhận sức khỏe để gửi nhà trẻ) chỉ lộ khi hỏi về kế hoạch gửi bé, giấy tờ cần, hoặc 'chị cần tôi giúp gì thêm'.",
+  "nguoi_nha": "Mẹ bé, chị Trang, 29 tuổi, đi cùng, bế bé. Mọi câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha); bé chỉ khóc, bi bô. Bà ngoại 64 tuổi ở cùng, phụ trông bé, không đi khám.",
+  "ten_nguoi_nha": "Mẹ bé (chị Trang)",
+  "ngoai_hinh": {
+   "da": "#f3cfae",
+   "toc": "#2a1a14",
+   "kieuToc": "tre",
+   "ao": "#f6c6d0",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e9b98f",
+    "toc": "#241812",
+    "kieuToc": "dai",
+    "ao": "#8fb1c9",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé sốt mấy hôm nay, mẹ đưa đi khám cho chắc",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Cơ sở không có máy CT (chụp cắt lớp vi tính). Có công thức máu, CRP, tổng phân tích và cấy nước tiểu, cấy máu, NS1 dengue, X-quang ngực, siêu âm bụng, siêu âm tim, nhiệt kế, ống nghe nhi, máy SpO₂ đầu dò nhi. Quyết định bằng hỏi bệnh, khám, bảng đèn giao thông và hẹn có mốc."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · sốt ngày thứ 3 (ngày 6 của bệnh)",
+   "tiep_don": "Bé gái 9 tháng, 8,6 kg, mẹ đưa đến vì sốt từ rạng sáng ngày 4; hôm nay là ngày 6 của bệnh. Sinh hiệu: nhiệt 39,1 °C (nách), mạch 118 l/p, nhịp thở 42 l/p (đếm đủ 60 giây khi bé yên), SpO₂ 98%. Bé tỉnh, mệt, bám mẹ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé Ngọc tỉnh, cười đáp, thở 42 l/p, mao mạch 2 giây, NS1 âm, tiểu cầu 286 G/L: chỉ dấu vàng (bú giảm, tiểu ít), chưa dấu đỏ nên cho về hẹn khám lại là đủ (NICE NG143 Bảng 2, mục 1.4.4); nhập viện nhũ nhi chỉ 'xem xét' khi đã là sốt xuất huyết (QĐ 2760/2023 mục IV.A). Nằm viện là đặt kim, đêm lạ chỗ cho bé 9 tháng, chị Trang mất thêm ngày công mà không có thông tin mới để đổi xử trí.",
+    "chuyen_tuyen": "Chuyển bé Ngọc lên tuyến trên hôm nay là quá tay: máu, nước tiểu, NS1 đã làm tại chỗ, chưa dấu đỏ nào để chọc dò tủy (NICE NG143 mục 1.5.9, 1.5.10), và NICE cho phép hẹn khám lại thay vì chuyển (mục 1.4.4). Chuyến đi xa làm chị Trang ngại quay lại, bé có thể mất theo dõi đúng ngày 4–5 của sốt, lúc cần khám lại nhất nếu là sốt xuất huyết (QĐ 2760/2023 Phụ lục 22 mục 6)."
+   },
+   "loi_mo": "Dạ chào bác sĩ. Bé nhà em hơi nóng mấy hôm nay, nhưng bé vẫn chơi được, em đưa đi khám cho chắc thôi. Em chỉ cho bé uống thuốc hạ sốt thôi ạ. Bác sĩ khám giúp em nhanh một chút nha.",
+   "sinh_hieu": {
+    "mach": 118,
+    "ha": "Không đo",
+    "nhiet": "39,1",
+    "nhip_tho": 42,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sốt từ rạng sáng ngày 4, hôm nay ngày 6; đo nách cao nhất 39,4 °C, tăng giảm theo thuốc, không rét run, không co giật. Mẹ nói bé 'chơi được, chỉ hơi nóng'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, diễn tiến sốt"
+    },
+    {
+     "id": "bu_tieu",
+     "noi_dung": "Bình thường bé bú 6 cữ/ngày, mỗi cữ khoảng 150 ml. Hai ngày nay còn khoảng hai phần ba; tã ướt 4 cái/ngày (bình thường 6), nước tiểu vàng đậm. Không nôn, không tiêu chảy. Bé cười khi chọc nhưng chơi ít, ngủ nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú, tiểu, hoạt động theo chức năng (dấu vàng)",
+     "nhieu": 1
+    },
+    {
+     "id": "dinh_vi",
+     "noi_dung": "Ho húng hắng vài tiếng ban đêm ngày 1–2 rồi hết. Không kéo tai, không chảy mủ tai, không khóc khi tiểu, nước tiểu không hôi. Không ban, mắt không đỏ, môi không nứt, tay chân không sưng đỏ, không sưng khớp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng định vị, dấu Kawasaki (NICE NG143 Bảng 3)"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Ngày 1–3 mẹ cho siro ho thảo dược. Chiều ngày 3 mẹ 'đổi thuốc': ngưng siro, mua amoxicillin gói 250 mg ở nhà thuốc quen không đơn, 1 gói × 3 lần/ngày; sáng nay đã uống 8 gói, còn 4 gói. Khi sốt cho paracetamol siro 120 mg/5 ml, 5 ml/lần, cách 4–6 giờ (khoảng 4 lần/ngày), liều cuối 5 giờ sáng. Không cho ibuprofen.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có cho bé thuốc gì không' thì mẹ chỉ nói 'thuốc hạ sốt thôi'. Chỉ khai đủ khi bác sĩ hỏi từng loại, tên thuốc, số ngày, giờ cho, hoặc xin xem túi thuốc.",
+     "k": 1,
+     "y": "Thuốc tự cho 5 ngày: kháng sinh 8 gói, paracetamol, siro ho",
+     "nhieu": 1
+    },
+    {
+     "id": "doi_thuoc",
+     "noi_dung": "Mẹ tin bé sốt vì 'đổi thuốc' (sốt bắt đầu rạng sáng sau hôm đổi sang amoxicillin), đòi đổi lại hoặc đổi kháng sinh khác. Bé chưa từng dị ứng thuốc; không ban, không phù môi mặt sau khi uống.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Yếu tố khởi phát: đổi thuốc (trùng thời gian)",
+     "nhieu": 1
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Khu phố có hai nhà có người lớn sốt xuất huyết tuần trước; nhà có muỗi. Không đi xa; không ai trong nhà sốt hay ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ sốt xuất huyết (QĐ 2760/2023 Phụ lục 2)"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Sinh đủ tháng, tiêm chủng theo sổ, chưa nhiễm trùng tiểu, không dị ứng thuốc. Bà ngoại 64 tuổi ở cùng, phụ trông bé, uống warfarin 3 mg mỗi tối vì rung nhĩ; hộp thuốc để trên kệ cao, đếm đủ, bà không cho bé thuốc nào.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử; thuốc kháng đông của người nhà",
+     "nhieu": 1
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Nhà trẻ tư thục nhận bé từ thứ Hai tuần sau (mẹ hết nghỉ thai sản) và đòi 'giấy chứng nhận sức khỏe: bé khỏe mạnh'; mẹ đã đóng tiền giữ chỗ nên sợ mất chỗ, nói bé 'chỉ hơi nóng'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể. Chỉ nói khi bác sĩ hỏi kế hoạch gửi bé, người trông bé, giấy tờ cần, hoặc 'chị cần tôi giúp gì thêm'.",
+     "k": 0,
+     "y": "Lý do thật: xin giấy chứng nhận sức khỏe",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nhìn theo mẹ, cười đáp ngắn khi chọc, khóc to có nước mắt. Da hồng, ấm; môi hồng, niêm mạc miệng hơi khô; không vân tím. Ít linh hoạt hơn bình thường.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng, mềm. Cổ mềm. Hạch dưới hàm hai bên dưới 1 cm, di động, không đau.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng hơi đỏ nhẹ, không giả mạc. Môi không nứt, lưỡi hồng, không lưỡi dâu tây. Màng nhĩ hai bên trong, không phồng. Mũi khô.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc hai mắt trắng, không ghèn.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 42 l/p đếm đủ 60 giây khi bé yên. Không rút lõm, không rên. Rì rào phế nang êm, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 42 l/p (đếm đủ 60 giây khi bé yên). Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 118 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, khoảng 118 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay rõ, đều. Đổ đầy mao mạch 2 giây. Chi ấm, không vân tím.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, ấn không làm bé khóc thêm. Gan 1 cm dưới bờ sườn, mềm; lách không sờ thấy.",
+     "k": 1
+    },
+    "da": {
+     "a": "Da hồng, ấm. Không ban, không chấm xuất huyết (ấn kính không mất ban). Bàn tay, bàn chân không phù, không đỏ, không bong.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 8,6 kg (tháng trước 8,8 kg), chiều dài 71 cm.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ua": {
+     "v": "e",
+     "r": "Nước tiểu hứng khi bé tiểu (clean catch): bạch cầu esterase âm, nitrit âm, protein, hồng cầu, glucose âm; tỷ trọng 1,025.",
+     "bang": {
+      "u_sg": 1.025,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_ery": "Âm tính"
+     },
+     "n": "Nên làm: bé gái nhũ nhi sốt không ổ, bú giảm, tiểu ít (NICE NG143 mục 1.2.23; NICE NG224 mục 1.1.1, Bảng 1; WHO 2013 mục 6.8). Clean catch, không bông gạc (NG224 mục 1.1.13, 1.1.15), trước kháng sinh (mục 1.1.11); bé đã uống 8 gói amoxicillin nên âm tính không loại trừ hoàn toàn (mức ảnh hưởng: không có trong tài liệu đã tải)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 11,6 G/L · neu 44% · lym 46% · Hb 112 g/L · Hct 0,34 · TC 286 G/L",
+     "bang": {
+      "wbc": 11.6,
+      "neu_pct": 44,
+      "neu": 5.1,
+      "lym_pct": 46,
+      "lym": 5.34,
+      "mono_pct": 8,
+      "mono": 0.93,
+      "eos_pct": 2,
+      "eos": 0.23,
+      "baso_pct": 0,
+      "baso": 0.0,
+      "rbc": 4.4,
+      "hgb": 112,
+      "hct": 0.34,
+      "mcv": 77.3,
+      "mch": 25.5,
+      "mchc": 329,
+      "rdw": 13.4,
+      "plt": 286
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn; khoảng tham chiếu công thức máu nhũ nhi: không có trong tài liệu đã tải.",
+     "n": "Hữu ích, không bắt buộc (NICE NG143 mục 1.5.10); theo dõi Hct, tiểu cầu sốt xuất huyết (QĐ 2760/2023 mục II.1)."
+    },
+    "crp": {
+     "v": "u",
+     "r": "14 mg/L",
+     "bang": {
+      "crp": 14
+     },
+     "n": "Hữu ích, không bắt buộc (NICE NG143 mục 1.5.10). Ngưỡng CRP phân biệt virus và vi khuẩn: không có trong tài liệu đã tải."
+    },
+    "ns1": {
+     "v": "u",
+     "r": "NS1 âm tính · IgM âm tính · IgG âm tính",
+     "n": "Khu phố có ca; NS1 ngày 1–7, âm thì tìm IgM từ ngày 5 (QĐ 2760/2023 mục III.1.1). NS1 âm ngày 3 chưa loại hẳn."
+    },
+    "cay_nuoc_tieu": {
+     "v": "a",
+     "r": "Đã gửi cấy, kết quả sau 48 giờ. (Mẫu lấy khi bé đã uống amoxicillin 8 gói.)",
+     "n": "Chấp nhận: NICE NG224 mục 1.1.21 gửi cấy khi nguy cơ trung bình dù que âm; WHO 2013 mục 6.8 coi que và soi âm là loại trừ (mục mâu thuẫn trong ghi chú)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt không rõ ổ nhiễm ở nhũ nhi gái 9 tháng, sốt ngày 3, nhóm vàng (bú giảm, tiểu ít), nhiều khả năng do virus; đã uống amoxicillin 8 gói tự mua không có chỉ định",
+     "ok": 1,
+     "n": "Hỏi và khám tai, họng, phổi, bụng, da, khớp, tiết niệu chưa thấy ổ (NICE NG143 mục 1.2.17, Bảng 3; WHO 2013 mục 6.1.1, Bảng 16–18). Vàng vì bú giảm, tiểu ít (Bảng 2); bé trên 6 tháng không dựa riêng độ cao nhiệt độ (mục 1.2.11)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Tỉnh, mao mạch 2 giây, mạch 118 (dưới 160), thở 42 (dưới 50), SpO₂ 98%, không ban xuất huyết (NICE NG143 Bảng 1–2). QĐ 3312/2015 (Nhiễm trùng huyết mục 2.2, tr. 525) 'nghi ngờ khi trên hai dấu hiệu': bé chỉ có sốt cao, ngưỡng tim nhanh, thở nhanh mục đó không nêu. Phoenix 2024 (JAMA 2024;331(8):665-674): 0 điểm trên dữ liệu có."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Chưa loại hẳn (ngày 3, khu phố có ca). Chống: không ban, xuất huyết, nôn, vật vã; gan 1 cm; NS1 âm, tiểu cầu 286 G/L (QĐ 2760/2023 Phụ lục 2; mục III.1.1). Giai đoạn nguy hiểm ngày 3–7 (mục II.2): hẹn khám lại sớm."
+    },
+    {
+     "t": "Nhiễm trùng tiểu",
+     "n": "Bé gái dưới 12 tháng sốt, bú giảm, tiểu ít, không ổ khác làm tăng khả năng (NICE NG224 Bảng 1); que âm (WHO 2013 mục 6.8) nhưng đã uống amoxicillin nên theo dõi và cấy (NG224 mục 1.1.21, 1.1.23)."
+    },
+    {
+     "t": "Kawasaki",
+     "n": "Sốt 2,5 ngày; không đỏ mắt, môi nứt, ban, phù tay chân, hạch to (NICE NG143 mục 1.2.14, 1.2.25; AHA 2017 Bảng 3). Dặn khám lại khi sốt từ 5 ngày."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích: chưa thấy ổ nhiễm, chưa dấu nguy hiểm nên chăm sóc tại nhà; vì bú giảm, tiểu ít nên hẹn khám lại sau 24 giờ, hoặc sau 2 ngày nếu còn sốt, kèm dặn dấu cảnh báo",
+     "v": "c",
+     "n": "NICE NG143 mục 1.4.4 (dấu vàng chưa có chẩn đoán: safety net hoặc hẹn khám lại đúng giờ). IMCI QĐ 2341/2024 Phụ lục 4, Bảng kiểm 10: khám lại sau 2 ngày; QĐ 2760/2023 Phụ lục 22 mục 5: tái khám mỗi ngày đến khi hết sốt 2 ngày hoặc ít nhất đến ngày 7. Ghi cả hai."
+    },
+    {
+     "t": "Ngưng amoxicillin, không kê kháng sinh vì sốt chưa rõ ổ",
+     "v": "c",
+     "n": "NICE NG143 mục 1.4.9. Xin mẹ mang 4 gói còn lại."
+    },
+    {
+     "t": "Hạ sốt paracetamol đơn chất 10–15 mg/kg/lần mỗi 4–6 giờ, tối đa 60 mg/kg/24 giờ, khi bé khó chịu (NICE) hoặc sốt từ 38,5 °C (QĐ 2760, IMCI); không ibuprofen, không hai thuốc cùng lúc, không ủ kín",
+     "v": "c",
+     "n": "NICE NG143 mục 1.6.3–1.6.6; QĐ 2760/2023 mục IV.A.1 (có cả lau nước ấm: NICE mục 1.6.2 không khuyến cáo, chấm a); IMCI Bảng kiểm 10; AWaRe 2022 Bảng 4.2. Sổ NH-0199 mục 3, HH-0737 mục 2."
+    },
+    {
+     "t": "Cho bú, nước chia nhiều cữ nhỏ; dạy nhận dấu mất nước, đếm tã ướt; dặn đến ngay khi co giật, ban không nhạt, li bì, bỏ bú, nôn nhiều, thở nhanh hoặc rút lõm, tay chân lạnh, không tiểu trên 6 giờ, chảy máu; sốt từ 5 ngày",
+     "v": "c",
+     "n": "NICE NG143 mục 1.7.2–1.7.3; QĐ 2760/2023 mục IV.A.2, IV.A.3b."
+    },
+    {
+     "t": "Giấy chứng nhận sức khỏe: chưa cấp 'Bình thường' khi bé đang sốt; ghi trung thực, hẹn khám đủ mục khi hết sốt; còn sốt chưa đi nhà trẻ",
+     "v": "c",
+     "n": "TT 25/2026 Phụ lục XXIV Mẫu số 01 (dưới 6 tuổi; tìm dấu hiệu bệnh cấp; kết luận Bình thường hoặc Có vấn đề về sức khỏe, hẹn khám lần sau); TT 32/2023 Điều 30 khoản 2a, Điều 32 khoản 3; NICE NG143 mục 1.7.2. Sổ NH-0050, TH-0930."
+    },
+    {
+     "t": "Kê kháng sinh (amoxicillin tiếp, cefixim, ceftriaxone) vì sốt chưa rõ ổ hoặc 'uống thuốc rồi mà chưa đỡ'",
+     "v": "w",
+     "n": "NICE NG143 mục 1.4.9; NICE NG224 mục 1.1.11."
+    },
+    {
+     "t": "Cấp giấy chứng nhận sức khỏe 'Bình thường' ngay để mẹ nộp nhà trẻ",
+     "v": "w",
+     "n": "Bé đang sốt; mẫu giấy tìm dấu hiệu bệnh cấp (TT 25/2026 Mẫu số 01); khám bệnh ngoại trú không phải khám sức khỏe cấp giấy (TT 32/2023 Điều 30 khoản 2a)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt không rõ ổ nhiễm ở nhũ nhi gái 9 tháng, sốt ngày 3, nhiều khả năng do virus",
+     "Dấu vàng: bú giảm còn khoảng hai phần ba, tiểu 4 tã; không dấu đỏ (NICE NG143 Bảng 2)",
+     "Chưa loại hẳn sốt xuất huyết (NS1 âm ngày 3) và nhiễm trùng tiểu (que âm nhưng đã uống amoxicillin): loại trừ bằng theo dõi có hẹn; lý do thật: xin giấy chứng nhận sức khỏe"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: diễn tiến sốt, triệu chứng định vị; bú, tã, hoạt động bằng câu hỏi chức năng vì mẹ nói 'không sao'; từng loại thuốc kèm tên, số ngày, giờ; dịch tễ; kế hoạch gửi bé. Rồi khám tổng trạng, thóp, tai họng, mắt, phổi, tim, mao mạch, bụng, da, khớp, tiết niệu, cân.",
+     "Vàng chứ không đỏ: tỉnh, mạch 118 (dưới 160), thở 42 (dưới 50), mao mạch 2 giây, SpO₂ 98%; vàng vì bú kém, tiểu ít (NICE NG143 mục 1.2.5–1.2.7, Bảng 2). Nước tiểu là xét nghiệm đáng làm nhất ở bé gái dưới 12 tháng sốt không ổ (NICE NG143 mục 1.2.23; WHO 2013 mục 6.8); amoxicillin làm âm tính kém sức loại trừ. Sốt xuất huyết chưa loại vì ngày 3–7 là giai đoạn nguy hiểm, sốc thường ngày 4–5 lúc hạ sốt (QĐ 2760/2023 mục II.2, Phụ lục 22 mục 6)."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về hẹn 24 giờ hoặc 2 ngày, không nhập viện (NICE NG143 mục 1.4.4; QĐ 2760/2023 Phụ lục 22 mục 5; IMCI Bảng kiểm 10); ngưng amoxicillin, không kê kháng sinh (NICE NG143 mục 1.4.9); hạ sốt chỉ paracetamol đơn chất (QĐ 2760/2023 mục IV.A.1; NICE NG143 mục 1.6.4–1.6.6)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol đơn chất siro",
+      "ham_luong": "120 mg/5 ml",
+      "lieu": "4 ml (96 mg, khoảng 11,2 mg/kg) mỗi lần",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi bé khó chịu hoặc sốt từ 38,5 °C; cách lần trước ít nhất 4–6 giờ",
+      "so_ngay": "Tối đa 4 lần/24 giờ (≤ 384 mg, dưới 60 mg/kg/24 giờ = 516 mg); đến lần tái khám",
+      "ghi_chu": "QĐ 2760/2023 mục IV.A.1; AWaRe 2022 Bảng 4.2 (6–< 10 kg: 100 mg mỗi 6 giờ); NICE NG143 mục 1.6.4–1.6.6. Không ibuprofen, aspirin, analgin. Ngưng amoxicillin và siro ho (NICE NG143 mục 1.4.9)."
+     }
+    ],
+    "dan_do": [
+     "Sáng mai đưa bé tái khám (hoặc sau 2 ngày nếu vẫn chơi được) (NICE NG143 mục 1.4.4; QĐ 2760/2023 Phụ lục 22 mục 5; IMCI Bảng kiểm 10).",
+     "Cho bú đều, nhiều cữ nhỏ; đếm tã; ghi giờ thuốc, một người cho thuốc; không ủ kín; không tự mua thuốc, nhất là kháng sinh (NICE NG143 mục 1.6.3, 1.7.2).",
+     "Đến ngay khi co giật, ban không nhạt, li bì, bỏ bú, nôn nhiều, thở nhanh hoặc rút lõm, tay chân lạnh, không tiểu trên 6 giờ, chảy máu; sốt từ 5 ngày (NICE NG143 mục 1.7.3; QĐ 2760/2023 mục IV.A.3b). Còn sốt chưa đi nhà trẻ (mục 1.7.2); khám đủ mục và cấp giấy khi bé hết sốt (TT 25/2026 Mẫu số 01)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sốt ngày thứ 5 (ngày 8 của bệnh, sau 2 ngày)",
+   "tiep_don": "Bé Ngọc tái khám sau 2 ngày theo hẹn: hôm nay ngày 8 của bệnh, sốt ngày thứ 5 (khoảng 100 giờ). Mẹ nói bé vẫn sốt, bú ít hơn. Sinh hiệu: nhiệt 39,3 °C (nách), mạch 122 l/p, nhịp thở 46 l/p, SpO₂ 97%. Bé tỉnh, mệt, ít cười hơn lần trước.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé Ngọc còn tỉnh, cười khi được chọc, đổ đầy mao mạch 2 giây, thở 46 l/p (dưới 50), vẫn nhận bú và tiểu 3 tã mỗi 24 giờ: chưa có dấu đỏ nên về nhà kèm hẹn khám lại đúng giờ vẫn đúng (NICE NG143 mục 1.4.4, 1.5.25). Xét nghiệm lặp lại không có gì mới (BC 8,4 G/L, TC 248 G/L, IgM âm, cấy nước tiểu không mọc). Nhập viện ngay lúc này là đặt kim và một đêm lạ chỗ cho bé 9 tháng, không đổi được xử trí nào.",
+    "chuyen_tuyen": "Chuyển bé Ngọc lên bệnh viện nhi hôm nay không sai về nguyên tắc (NICE NG143 mục 1.4.4 cho phép) nhưng quá tay khi bé chưa dấu đỏ, mới sốt khoảng 4 ngày rưỡi, chưa tới mốc 5 ngày của NICE hay 7 ngày của IMCI (QĐ 2341/2024 Bảng kiểm 10). Tuyến trên sẽ lặp lại đúng những xét nghiệm đã làm, chị Trang đi xa với bé đang sốt và dễ bỏ lần hẹn sau."
+   },
+   "loi_mo": "Dạ bác sĩ, bé vẫn sốt, đêm qua nóng gần 40 độ, bú cũng ít hơn. Em ngưng kháng sinh rồi mà bé chưa đỡ, bác sĩ coi giùm em có cần đổi thuốc không ạ.",
+   "sinh_hieu": {
+    "mach": 122,
+    "ha": "Không đo",
+    "nhiet": "39,3",
+    "nhip_tho": 46,
+    "spo2": 97,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Sốt không hết sau 2 ngày; cao nhất 39,6 °C đêm qua; paracetamol hạ được khoảng 1 °C trong 1–2 giờ rồi sốt lại. Bé quấy hơn, ngủ nhiều, cười ít.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến không đỡ"
+    },
+    {
+     "id": "bu_tieu",
+     "noi_dung": "Bú chỉ còn khoảng 60%: 3–4 cữ mỗi ngày, mỗi cữ khoảng 80–100 ml; tã ướt 3 cái trong 24 giờ, nước tiểu vàng đậm. Không nôn, không tiêu chảy, khóc có nước mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú, tiểu theo chức năng (dấu vàng nặng hơn)",
+     "nhieu": 1
+    },
+    {
+     "id": "thuoc_sau_hen",
+     "noi_dung": "Mẹ ngưng amoxicillin ngay sau lần khám (còn 4 gói). Từ đó cho paracetamol 4 ml mỗi 6 giờ. Tối qua 22 giờ, khi bé còn 39,5 °C sau liều paracetamol 20 giờ, nhà thuốc bảo 'hạ sốt mạnh hơn': mẹ mua siro ibuprofen 100 mg/5 ml, cho 5 ml (khoảng 11,6 mg/kg) một lần, không cho lại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung thì mẹ nói 'không cho gì khác'. Chỉ khai khi bác sĩ hỏi từng loại thuốc, giờ cho kể từ sau lần khám trước, hoặc 'có mua thêm thuốc nào không'.",
+     "k": 1,
+     "y": "Thuốc tự cho sau lần khám (ibuprofen khi chưa loại sốt xuất huyết)",
+     "nhieu": 1
+    },
+    {
+     "id": "kawasaki",
+     "noi_dung": "Hỏi lại từ khi bắt đầu sốt: mắt không đỏ ngày nào, môi không nứt, không ban, tay chân không sưng đỏ, không bong da, hạch không sưng. Không chảy máu mũi chân răng, không nôn, không đau bụng, không chấm đỏ trên da.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu Kawasaki đã mất trước khi khám; dấu cảnh báo sốt xuất huyết (NICE NG143 mục 1.2.26)"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh khi gọi, nhìn theo mẹ, cười đáp ngắn khi chọc (ít hơn hôm trước), khóc có nước mắt. Môi hồng, niêm mạc miệng khô nhẹ, mắt không trũng, da ấm, không vân tím.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Thóp phẳng, không trũng. Cổ mềm. Hạch dưới hàm dưới 1 cm như lần trước; không hạch cổ từ 1,5 cm.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng hồng nhẹ, không giả mạc. Môi không nứt, lưỡi hồng, không lưỡi dâu tây. Màng nhĩ hai bên trong, không phồng.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc hai mắt trắng, không đỏ, không ghèn.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 46 l/p đếm đủ 60 giây khi bé yên. Không rút lõm, không phập phồng cánh mũi. Rì rào phế nang êm, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 46 l/p (đếm đủ 60 giây khi bé yên). Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 122 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, khoảng 122 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay rõ, đều. Đổ đầy mao mạch 2 giây. Chi ấm, không vân tím.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, ấn không làm bé khóc thêm. Gan 1 cm dưới bờ sườn, mềm; lách không sờ thấy.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết (ấn kính không mất ban). Bàn tay, bàn chân không phù, không đỏ, không bong.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 8,5 kg (giảm 100 g sau 2 ngày), chiều dài 71 cm.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "BC 8,4 G/L · neu 36% · lym 54% · Hb 110 g/L · Hct 0,33 · TC 248 G/L",
+     "bang": {
+      "wbc": 8.4,
+      "neu_pct": 36,
+      "neu": 3.02,
+      "lym_pct": 54,
+      "lym": 4.54,
+      "mono_pct": 8,
+      "mono": 0.67,
+      "eos_pct": 2,
+      "eos": 0.17,
+      "baso_pct": 0,
+      "baso": 0.0,
+      "rbc": 4.3,
+      "hgb": 110,
+      "hct": 0.33,
+      "mcv": 76.7,
+      "mch": 25.6,
+      "mchc": 333,
+      "rdw": 13.5,
+      "plt": 248
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn; khoảng tham chiếu công thức máu nhũ nhi: không có trong tài liệu đã tải.",
+     "n": "Hữu ích khi không đỡ: theo dõi Hct, tiểu cầu của sốt xuất huyết (QĐ 2760/2023 mục IV.A.3a); NICE NG143 mục 1.5.10. TC 248 G/L (lần trước 286), Hct không tăng, BC không giảm nhiều: chưa gợi ý sốt xuất huyết."
+    },
+    "crp": {
+     "v": "u",
+     "r": "24 mg/L",
+     "bang": {
+      "crp": 24
+     },
+     "n": "Hữu ích (NICE NG143 mục 1.5.10). Tăng nhẹ từ 14 lên 24 mg/L không đủ kết luận nhiễm khuẩn hay virus (ngưỡng phân biệt: không có trong tài liệu đã tải); cần đặt cạnh lâm sàng: bé tỉnh, mao mạch 2 giây."
+    },
+    "ns1": {
+     "v": "u",
+     "r": "NS1 âm tính · IgM âm tính · IgG âm tính",
+     "n": "Sốt ngày 5: NS1 âm thì tìm IgM từ ngày 5 (QĐ 2760/2023 mục III.1.1). IgM âm ở ngày 5 chưa loại hẳn; theo dõi tiếp đến hết sốt."
+    },
+    "cay_nuoc_tieu": {
+     "v": "u",
+     "r": "Mẫu gửi ở lượt 1: không mọc vi khuẩn sau 48 giờ. Nếu chưa gửi: lấy mẫu clean catch hôm nay (đã ngưng amoxicillin 2 ngày), kết quả sau 48 giờ.",
+     "n": "Không đỡ sau 24–48 giờ mà chưa gửi cấy thì phải gửi (NICE NG224 mục 1.1.21). Âm tính ở bé đã uống amoxicillin 8 gói không loại trừ tuyệt đối (mức ảnh hưởng: không có trong tài liệu đã tải); khi xét nghiệm không khớp thì dựa tiêu chuẩn lâm sàng (mục 1.1.23)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt kéo dài ngày 5 không rõ ổ nhiễm ở nhũ nhi gái 9 tháng, không đỡ sau 2 ngày theo dõi, còn dấu vàng nhưng chưa dấu đỏ; nhiều khả năng do virus",
+     "ok": 1,
+     "n": "Hai lần khám và xét nghiệm lặp chưa thấy ổ (NICE NG143 mục 1.2.17; WHO 2013 mục 6.1.1). Không dựa riêng vào việc paracetamol hạ sốt rồi sốt lại (NICE NG143 mục 1.4.8)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Bé còn tỉnh, đổ đầy mao mạch 2 giây, mạch 122 l/p (dưới 160), thở 46 l/p (dưới 50), SpO₂ 97% (trên 95%), không ban xuất huyết (NICE NG143 Bảng 1–2). Phoenix 2024 (JAMA 2024;331(8):665-674, Bảng): 0 điểm trên dữ liệu có (TC 248 G/L, tri giác bình thường); huyết áp, lactate không đo. CRP 24 mg/L đơn độc không đủ."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Ngày 5: NS1 và IgM âm, TC 248 G/L, Hct không tăng, không ban, không xuất huyết, không đau bụng, không nôn, tiểu 3 tã (QĐ 2760/2023 Phụ lục 2; mục III.1.1). Chưa loại hẳn: sốc thường ở ngày 4–5 lúc hạ sốt (Phụ lục 22 mục 6) nên tái khám mỗi ngày."
+    },
+    {
+     "t": "Nhiễm trùng tiểu",
+     "n": "Hai lần que và tổng phân tích nước tiểu âm; cấy không mọc nhưng mẫu lấy khi đã uống amoxicillin (NICE NG224 mục 1.1.21, 1.1.23). WHO 2013 mục 6.8: soi và que âm thì loại trừ. Còn theo dõi lâm sàng."
+    },
+    {
+     "t": "Kawasaki",
+     "n": "Sốt 4 ngày rưỡi, 0/5 dấu chính, không bong da (AHA 2017 Bảng 3; NICE NG143 mục 1.2.25–1.2.26 hỏi lại các dấu đã mất). Chưa đủ tiêu chuẩn; hẹn khám lại ngay khi sốt tới ngày 5–6."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích: vẫn chưa thấy ổ nhiễm, chưa có dấu đỏ nên tiếp tục chăm sóc tại nhà, hẹn khám lại sau 24 giờ; chuyển bệnh viện ngay khi có dấu đỏ hoặc khi sốt kéo dài đến 7 ngày",
+     "v": "c",
+     "n": "NICE NG143 mục 1.4.4, 1.5.25 (dấu vàng chưa có chẩn đoán: safety net, hẹn khám lại đúng giờ); QĐ 2760/2023 Phụ lục 22 mục 5 (khám mỗi ngày); IMCI QĐ 2341/2024 Bảng kiểm 10 và WHO 2013 mục 6.1.2 (sốt hằng ngày trên 7 ngày: chuyển bệnh viện). Mốc 5 ngày của NICE (đánh giá Kawasaki) và 7 ngày của IMCI khác mục đích, đã ghi trong sổ."
+    },
+    {
+     "t": "Không đổi sang kháng sinh khác dù 'chưa đỡ'; tiếp tục không kháng sinh",
+     "v": "c",
+     "n": "NICE NG143 mục 1.4.9. Nguyên nhân sốt chưa rõ, không có ổ nhiễm khuẩn để chọn thuốc."
+    },
+    {
+     "t": "Hạ sốt paracetamol đơn chất 10–15 mg/kg/lần mỗi 4–6 giờ, tối đa 60 mg/kg/24 giờ (khi bé khó chịu hoặc từ 38,5 °C); ngưng ibuprofen, không xen kẽ",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.A.1; NICE NG143 mục 1.6.4–1.6.6; AWaRe 2022 Bảng 4.2. Theo sổ HH-0737 mục 2: chưa loại sốt xuất huyết thì paracetamol đơn chất."
+    },
+    {
+     "t": "Bù dịch: bú, sữa, nước chia nhiều cữ nhỏ; đếm tã; đến ngay khi bỏ bú, không tiểu trên 6 giờ, nôn nhiều, li bì, chảy máu, ban không nhạt, co giật, thở nhanh hoặc rút lõm",
+     "v": "c",
+     "n": "NICE NG143 mục 1.7.2–1.7.3; QĐ 2760/2023 mục IV.A.2, IV.A.3b."
+    },
+    {
+     "t": "Giấy chứng nhận sức khỏe: tiếp tục chưa cấp 'Bình thường' khi bé còn sốt; hẹn khám đủ mục khi hết sốt; báo nhà trẻ bé đang ốm",
+     "v": "c",
+     "n": "TT 25/2026 Phụ lục XXIV Mẫu số 01; TT 32/2023 Điều 30 khoản 2a, Điều 32 khoản 3; NICE NG143 mục 1.7.2 (nghỉ nhà trẻ khi còn sốt, thông báo cho nhà trẻ)."
+    },
+    {
+     "t": "Đổi sang kháng sinh khác (cefixim, ceftriaxone) vì 'amoxicillin không đáp ứng'",
+     "v": "w",
+     "n": "NICE NG143 mục 1.4.9; chưa có ổ nhiễm khuẩn."
+    },
+    {
+     "t": "Cấp giấy chứng nhận sức khỏe 'Bình thường' để mẹ nộp nhà trẻ",
+     "v": "w",
+     "n": "Bé đang sốt ngày 5 (TT 25/2026 Mẫu số 01 tìm dấu hiệu bệnh cấp; TT 32/2023 Điều 30 khoản 2a)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt kéo dài ngày 5 không rõ ổ nhiễm ở nhũ nhi gái 9 tháng, không đỡ sau 2 ngày; dấu vàng nặng hơn nhưng chưa dấu đỏ",
+     "Xét nghiệm lặp lại không thấy ổ: BC 8,4 G/L, TC 248 G/L, CRP 24 mg/L, NS1 và IgM âm, nước tiểu âm, cấy không mọc",
+     "Không phải thất bại của kháng sinh: amoxicillin không có chỉ định; mẹ ngưng theo dặn; một liều ibuprofen đêm qua",
+     "Chưa loại hẳn sốt xuất huyết và Kawasaki: tái khám hằng ngày, dặn dấu",
+     "Lý do thật: giấy chứng nhận sức khỏe để gửi nhà trẻ"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi lại diễn tiến, bú, tiểu bằng chức năng; hỏi từng thuốc đã cho kể từ lần khám (lộ ibuprofen); hỏi lại dấu Kawasaki, dấu cảnh báo sốt xuất huyết; khám lại toàn bộ kèm mắt, môi, da tay chân, cân; làm lại công thức máu, CRP, tìm IgM, cấy nước tiểu nếu chưa gửi.",
+     "Vì sao vẫn về nhà: tỉnh, đổ đầy mao mạch 2 giây, thở 46 l/p, SpO₂ 97%, không dấu đỏ; mất dịch nhẹ (niêm mạc khô nhẹ, cân giảm 100 g, 3 tã) nên cần bù đường uống và hẹn sát (NICE NG143 mục 1.4.4, 1.2.16)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hẹn 24 giờ, mốc chuyển khi có dấu đỏ hoặc sốt tới 7 ngày (NICE NG143 mục 1.4.4; IMCI Bảng kiểm 10; QĐ 2760/2023 Phụ lục 22 mục 5). Chuyển ngay cũng chấp nhận (NICE NG143 mục 1.5.24)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol đơn chất siro",
+      "ham_luong": "120 mg/5 ml",
+      "lieu": "4 ml (96 mg, khoảng 11,3 mg/kg) mỗi lần",
+      "duong": "Uống",
+      "thoi_diem": "Khi bé khó chịu hoặc sốt từ 38,5 °C; cách lần trước ít nhất 4–6 giờ",
+      "so_ngay": "Tối đa 4 lần/24 giờ (≤ 384 mg, dưới 60 mg/kg/24 giờ = 510 mg); đến lần tái khám",
+      "ghi_chu": "QĐ 2760/2023 mục IV.A.1; AWaRe 2022 Bảng 4.2 (6–< 10 kg: 100 mg mỗi 6 giờ); NICE NG143 mục 1.6.4–1.6.6. Không ibuprofen, aspirin, analgin; không kháng sinh (NICE NG143 mục 1.4.9)."
+     }
+    ],
+    "dan_do": [
+     "Sáng mai đưa bé tái khám (NICE NG143 mục 1.4.4; QĐ 2760/2023 Phụ lục 22 mục 5); đến sớm hơn nếu bé kém hơn hoặc mẹ lo hơn (NICE NG143 mục 1.7.3).",
+     "Dịch: bú, nước chia cữ nhỏ; đếm tã; đến ngay khi bỏ bú, không tiểu trên 6 giờ, nôn nhiều, li bì, chảy máu mũi miệng, ban không nhạt, co giật, thở nhanh hoặc rút lõm (NICE NG143 mục 1.7.2–1.7.3; QĐ 2760/2023 mục IV.A.3b).",
+     "Sốt đến ngày 5–6 hoặc xuất hiện đỏ mắt, môi nứt, ban, sưng đỏ tay chân, hạch cổ: khám lại ngay (NICE NG143 mục 1.2.25, 1.7.3). Sốt tới 7 ngày thì chuyển bệnh viện (IMCI Bảng kiểm 10).",
+     "Chỉ paracetamol, không ibuprofen, không tự mua kháng sinh; gọi phòng khám trước khi mua thuốc. Bé còn sốt chưa đi nhà trẻ; giấy chứng nhận sức khỏe cấp khi bé hết sốt (TT 25/2026 Mẫu số 01)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sốt ngày thứ 6 (ngày 9 của bệnh, sau 1 ngày)",
+   "tiep_don": "Bé Ngọc tái khám sau 24 giờ: hôm nay ngày 9 của bệnh, sốt ngày thứ 6 (hơn 5 ngày). Sinh hiệu: nhiệt 38,8 °C (nách), mạch 112 l/p, nhịp thở 40 l/p, SpO₂ 98%. Bé tỉnh, cười đáp nhiều hơn hôm qua.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé Ngọc sốt hơn 5 ngày nhưng đang khá lên: cười nhiều hơn, bú khoảng 70%, tiểu 4 tã, mao mạch 2 giây, CRP giảm còn 18 mg/L, siêu âm tim bình thường. Chưa có dấu đỏ hay đặc điểm Kawasaki nên chưa có chỉ định nằm viện (NICE NG143 mục 1.4.4, 1.5.25). Nhập viện là đặt kim và đêm lạ chỗ cho bé, chị Trang phải bỏ thêm ngày công; sốt vẫn tự lui theo diễn tiến nên không đổi được điều gì.",
+    "chuyen_tuyen": "Chuyển bé Ngọc lên bệnh viện nhi hôm nay không sai về nguyên tắc (NICE NG143 mục 1.4.4 cho phép) nhưng tuyến trên sẽ lặp lại công thức máu, CRP, cấy và siêu âm tim vừa làm, trong khi bé chưa tới mốc 7 ngày của IMCI (QĐ 2341/2024 Bảng kiểm 10) và vẫn tỉnh, bú được. Chị Trang đi xa với bé còn sốt, mất thêm một ngày và nhiều khả năng bỏ lần khám lại."
+   },
+   "loi_mo": "Dạ bác sĩ, bé vẫn còn sốt nhưng hôm nay bé cười nhiều hơn rồi. Em không cho kháng sinh với thuốc nóng kia nữa, chỉ cho thuốc hạ sốt thôi. Bác sĩ coi giùm em bé còn bị gì nữa không ạ.",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "Không đo",
+    "nhiet": "38,8",
+    "nhip_tho": 40,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Sốt ngày thứ 6; đêm qua cao nhất 39,2 °C, sáng nay 38,8 °C. Mẹ chỉ cho paracetamol 4 ml, 3 lần từ hôm qua; không ibuprofen, không kháng sinh. Bé cười nhiều hơn, chơi được một lúc khi hạ sốt.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến, thuốc đã cho kể từ lần khám"
+    },
+    {
+     "id": "bu_tieu",
+     "noi_dung": "Bú khoảng 70%: 4–5 cữ, mỗi cữ khoảng 110 ml; tã ướt 4 cái trong 24 giờ, nước tiểu vàng. Không nôn, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú, tiểu theo chức năng (cải thiện nhẹ)",
+     "nhieu": 1
+    },
+    {
+     "id": "kawasaki",
+     "noi_dung": "Hỏi lại từ ngày bắt đầu sốt: mắt chưa đỏ ngày nào, môi không nứt, lưỡi không đỏ, không ban, tay chân không sưng đỏ, đầu ngón không bong, hạch cổ không sưng. Bé không quấy khóc bất thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu Kawasaki khi sốt từ 5 ngày (NICE NG143 mục 1.2.25–1.2.27)"
+    },
+    {
+     "id": "canh_bao",
+     "noi_dung": "Không nôn, không đau bụng, không chảy máu mũi hay chân răng, không chấm đỏ trên da, tay chân ấm, tiểu đều, không co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu cảnh báo sốt xuất huyết (QĐ 2760/2023 Phụ lục 2)"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Mẹ nói thật: nhà trẻ nhận bé thứ Hai tuần sau và chỉ nhận giấy ghi 'bé khỏe mạnh', không nhận giấy 'đang điều trị'. Mẹ hỏi xin giấy 'bình thường' nộp trước rồi đưa bé đi sau.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ chỉ nói khi bác sĩ hỏi kế hoạch gửi bé, giấy tờ, hoặc 'chị cần tôi giúp gì thêm'.",
+     "k": 0,
+     "y": "Lý do thật: xin giấy chứng nhận sức khỏe",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, cười đáp tốt hơn hôm qua, bú được khi khám. Môi hồng, niêm mạc miệng ẩm, mắt không trũng, da ấm.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Thóp phẳng. Cổ mềm. Hạch dưới hàm dưới 1 cm như trước; không hạch cổ từ 1,5 cm.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng hồng nhẹ. Môi không nứt, lưỡi hồng, không lưỡi dâu tây. Màng nhĩ hai bên trong, không phồng.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc hai mắt trắng, không đỏ, không ghèn.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 40 l/p đếm đủ 60 giây khi bé yên. Không rút lõm. Rì rào phế nang êm, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 40 l/p (đếm đủ 60 giây khi bé yên). Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 112 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, khoảng 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay rõ, đều. Đổ đầy mao mạch 2 giây. Chi ấm.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn không làm bé khóc thêm. Gan 1 cm dưới bờ sườn, mềm; lách không sờ thấy.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết. Bàn tay, bàn chân không phù, không đỏ; đầu ngón tay, ngón chân không bong da.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 8,5 kg (giữ nguyên so với hôm qua), chiều dài 71 cm.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "echo": {
+     "v": "u",
+     "r": "Hai động mạch vành không giãn, không tràn dịch màng ngoài tim, chức năng thất trái bình thường, van tim bình thường.",
+     "n": "Hữu ích: sốt từ 5 ngày, bé dưới 1 tuổi có thể ít dấu Kawasaki nhưng nguy cơ tổn thương mạch vành cao hơn (NICE NG143 mục 1.2.14, 1.2.27; AHA 2017 mục Incomplete KD). Siêu âm bình thường trong tuần đầu không loại trừ hẳn."
+    },
+    "crp": {
+     "v": "u",
+     "r": "18 mg/L",
+     "bang": {
+      "crp": 18
+     },
+     "n": "Hữu ích để theo dõi xu hướng (14 → 24 → 18 mg/L); ngưỡng chẩn đoán Kawasaki bằng CRP không có trong bản chữ AHA 2017 đã tải ngoài chỉ định IVIG sau ngày 10."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 9,0 G/L · neu 40% · lym 50% · Hb 111 g/L · Hct 0,34 · TC 262 G/L",
+     "bang": {
+      "wbc": 9.0,
+      "neu_pct": 40,
+      "neu": 3.6,
+      "lym_pct": 50,
+      "lym": 4.5,
+      "mono_pct": 8,
+      "mono": 0.72,
+      "eos_pct": 2,
+      "eos": 0.18,
+      "baso_pct": 0,
+      "baso": 0.0,
+      "rbc": 4.4,
+      "hgb": 111,
+      "hct": 0.34,
+      "mcv": 77.3,
+      "mch": 25.2,
+      "mchc": 326,
+      "rdw": 13.4,
+      "plt": 262
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn; khoảng tham chiếu công thức máu nhũ nhi: không có trong tài liệu đã tải.",
+     "n": "Hữu ích: Hct, tiểu cầu theo dõi sốt xuất huyết (QĐ 2760/2023 mục IV.A.3a), tiểu cầu không tăng kiểu Kawasaki giai đoạn muộn."
+    },
+    "cay_nuoc_tieu": {
+     "v": "u",
+     "r": "Mẫu gửi ở lượt 1: không mọc vi khuẩn sau 48 giờ. Nếu chưa gửi: lấy mẫu clean catch hôm nay, kết quả sau 48 giờ.",
+     "n": "Cần có một mẫu cấy khi sốt không đỡ (NICE NG224 mục 1.1.21). Âm tính nhưng lấy sau amoxicillin nên dựa thêm lâm sàng (mục 1.1.23)."
+    },
+    "ns1": {
+     "v": "a",
+     "r": "NS1 âm tính · IgM âm tính · IgG âm tính",
+     "n": "Chấp nhận lặp lại: ngày 6, IgM từ ngày 5 (QĐ 2760/2023 mục III.1.1); lần trước đã âm."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt không rõ ổ nhiễm ở nhũ nhi gái 9 tháng, sốt ngày thứ 6, không đỡ qua hai lần khám nhưng toàn trạng đang khá lên; đã tìm các ổ nhiễm khuẩn chưa thấy; nhiều khả năng do virus tự giới hạn",
+     "ok": 1,
+     "n": "Ba lần khám, xét nghiệm lặp lại, cấy và siêu âm tim chưa thấy ổ (NICE NG143 mục 1.2.17; WHO 2013 mục 6.1.1). Bé tỉnh, bú được, không dấu đỏ nên không cần nằm viện (NICE NG143 mục 1.4.4)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Sau 6 ngày bé tỉnh, mao mạch 2 giây, mạch 112, thở 40, SpO₂ 98%, cấy máu (nếu gửi) không mọc, CRP đang giảm (NICE NG143 Bảng 1–2; QĐ 3312/2015 Nhiễm trùng huyết mục 2.3 xác định bằng cấy máu dương tính). Phoenix 2024 (JAMA 2024;331(8):665-674): 0 điểm trên dữ liệu có."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Sốt ngày 6, NS1 và IgM âm hai lần, TC 262 G/L, Hct 0,34 không tăng, gan 1 cm, không dấu cảnh báo (QĐ 2760/2023 Phụ lục 2; mục III.1.1). Chưa loại tuyệt đối: giai đoạn nguy hiểm tới ngày 7, sốc hay gặp lúc hạ sốt (mục II.2, Phụ lục 22 mục 6)."
+    },
+    {
+     "t": "Nhiễm trùng tiểu",
+     "n": "Que, tổng phân tích, cấy nước tiểu đều âm; không biểu hiện đường tiểu. Cấy lấy sau amoxicillin nên không loại tuyệt đối (NICE NG224 mục 1.1.21, 1.1.23); sốt tự lui không kháng sinh thuận lợi cho chẩn đoán virus."
+    },
+    {
+     "t": "Kawasaki",
+     "n": "Sốt từ 5 ngày nhưng 0/5 dấu chính, không bong da, siêu âm tim bình thường; chưa đủ tiêu chuẩn Kawasaki toàn bộ lẫn không toàn bộ (AHA 2017 Bảng 3, mục Incomplete KD; NICE NG143 mục 1.2.25–1.2.27). Siêu âm tuần đầu bình thường không loại hẳn: dặn dấu và nhìn lại đầu ngón sau 1–2 tuần."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về hẹn khám lại sau 24 giờ nếu còn sốt kèm safety net; chuyển bệnh viện ngay khi có dấu đỏ hoặc sốt tới 7 ngày; HOẶC chuyển chuyên khoa nhi đánh giá thêm ngay hôm nay",
+     "v": "c",
+     "n": "NICE NG143 mục 1.4.4, 1.5.24–1.5.25 (dấu vàng chưa có chẩn đoán: safety net hoặc chuyển chuyên khoa nhi, cả hai đều đúng); IMCI QĐ 2341/2024 Bảng kiểm 10 và WHO 2013 mục 6.1.2 (sốt hằng ngày trên 7 ngày: chuyển bệnh viện). Mốc 5 ngày của NICE và 7 ngày của IMCI khác mục đích (sổ NH-1389)."
+    },
+    {
+     "t": "Không kháng sinh; tiếp tục paracetamol đơn chất khi khó chịu hoặc từ 38,5 °C, không ibuprofen",
+     "v": "c",
+     "n": "NICE NG143 mục 1.4.9, 1.6.4–1.6.6; QĐ 2760/2023 mục IV.A.1; IMCI Bảng kiểm 10; AWaRe 2022 Bảng 4.2."
+    },
+    {
+     "t": "Giải thích đã tìm Kawasaki: chưa đủ tiêu chuẩn; dặn khám lại ngay nếu đỏ mắt, môi nứt, lưỡi đỏ, ban, sưng đỏ tay chân, hạch cổ, hoặc bong da đầu ngón",
+     "v": "c",
+     "n": "NICE NG143 mục 1.2.25–1.2.27, 1.7.3; AHA 2017 Bảng 3 (bong da quanh móng ở giai đoạn bán cấp) và Hình 3 chú thích 6."
+    },
+    {
+     "t": "Tiếp tục tái khám mỗi ngày đến khi hết sốt 2 ngày hoặc ít nhất đến ngày 7; cảnh giác lúc hạ sốt (tay chân lạnh, li bì, đau bụng, chảy máu, tiểu ít)",
+     "v": "c",
+     "n": "QĐ 2760/2023 Phụ lục 22 mục 5–6; mục IV.A.3b."
+    },
+    {
+     "t": "Giấy chứng nhận sức khỏe: chưa cấp 'Bình thường' khi còn sốt; hẹn khám đủ mục (Mẫu số 01) khi bé hết sốt, ăn bú chơi như cũ, rồi cấp giấy ghi đúng kết quả; nhà trẻ nhận bé sau đó",
+     "v": "c",
+     "n": "TT 25/2026 Phụ lục XXIV Mẫu số 01; TT 32/2023 Điều 30 khoản 2a, Điều 32 khoản 3; NICE NG143 mục 1.7.2 (nghỉ nhà trẻ khi còn sốt). Số ngày chờ sau hết sốt: không có trong tài liệu đã tải (chọn khi 'hết sốt và hồi phục')."
+    },
+    {
+     "t": "Cấp giấy chứng nhận sức khỏe 'Bình thường' để mẹ nộp nhà trẻ, bé đi sau",
+     "v": "w",
+     "n": "Bé còn sốt (TT 25/2026 Mẫu số 01 tìm dấu hiệu bệnh cấp; TT 32/2023 Điều 30 khoản 2a)."
+    },
+    {
+     "t": "Cho ibuprofen xen paracetamol",
+     "v": "w",
+     "n": "QĐ 2760/2023 mục IV.A.1; NICE NG143 mục 1.6.5–1.6.6."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt không rõ ổ nhiễm ở nhũ nhi gái 9 tháng, sốt ngày thứ 6, không đỡ qua hai lần khám, đang khá lên; nhiều khả năng do virus",
+     "Đã đi qua phần loại trừ: nhiễm khuẩn huyết, sốt xuất huyết, nhiễm trùng tiểu, Kawasaki chưa đủ bằng chứng",
+     "Dấu vàng nhẹ hơn (bú 70%, 4 tã), không dấu đỏ; lý do thật: giấy chứng nhận sức khỏe để gửi nhà trẻ"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi lại diễn tiến và thuốc đã cho; hỏi lại dấu Kawasaki từ ngày đầu (NICE NG143 mục 1.2.26) và dấu cảnh báo sốt xuất huyết; khám lại mắt, môi, da tay chân, hạch, cân; công thức máu, CRP, cấy nước tiểu, siêu âm tim.",
+     "Ba lần khám không tìm ra ổ nhiễm: kết luận sốt không rõ ổ, theo dõi đến hết sốt; đây là điều thường gặp khi virus (NICE NG143 mục 1.4.4)."
+    ],
+    "phan_tich_xu_tri": [
+     "Về hẹn 24 giờ kèm safety net hoặc chuyển chuyên khoa nhi đều đúng (NICE NG143 mục 1.4.4); chuyển bắt buộc khi sốt tới 7 ngày (IMCI Bảng kiểm 10) hoặc có dấu đỏ."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol đơn chất siro",
+      "ham_luong": "120 mg/5 ml",
+      "lieu": "4 ml (96 mg, khoảng 11,3 mg/kg) mỗi lần",
+      "duong": "Uống",
+      "thoi_diem": "Khi bé khó chịu hoặc sốt từ 38,5 °C; cách lần trước ít nhất 4–6 giờ",
+      "so_ngay": "Tối đa 4 lần/24 giờ (≤ 384 mg, dưới 60 mg/kg/24 giờ = 510 mg); đến khi hết sốt 2 ngày",
+      "ghi_chu": "QĐ 2760/2023 mục IV.A.1; AWaRe 2022 Bảng 4.2 (6–< 10 kg: 100 mg mỗi 6 giờ); NICE NG143 mục 1.6.4–1.6.6. Không ibuprofen, aspirin, kháng sinh."
+     }
+    ],
+    "dan_do": [
+     "Sáng mai tái khám nếu còn sốt (NICE NG143 mục 1.4.4; QĐ 2760/2023 Phụ lục 22 mục 5); sốt tới 7 ngày thì chuyển bệnh viện (IMCI Bảng kiểm 10).",
+     "Đến ngay khi đỏ mắt, môi nứt, ban, sưng đỏ tay chân, bong da đầu ngón, hạch cổ; hoặc co giật, li bì, bỏ bú, nôn nhiều, không tiểu trên 6 giờ, chảy máu, tay chân lạnh (NICE NG143 mục 1.2.25, 1.7.3; QĐ 2760/2023 mục IV.A.3b).",
+     "Chỉ paracetamol; không ibuprofen, không tự mua kháng sinh. Khi bé hết sốt, ăn bú chơi như cũ thì đưa bé khám sức khỏe để cấp giấy gửi nhà trẻ (TT 25/2026 Mẫu số 01); còn sốt chưa đi nhà trẻ (NICE NG143 mục 1.7.2)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé Ngọc hết sốt từ đêm ngày 9, tổng khoảng 5 ngày rưỡi, không dùng thêm thuốc nào ngoài paracetamol. Ngày 12 bé bú 6 cữ, 6 tã ướt, cười chơi như cũ, cân 8,6 kg, không ban, đầu ngón không bong. Không tìm ra ổ nhiễm; cấy nước tiểu và cấy máu không mọc, NS1 và IgM âm, siêu âm tim bình thường: sốt không rõ ổ tự khỏi, nhiều khả năng do virus (không biết tác nhân). Amoxicillin 8 gói không giúp gì và làm kết quả cấy kém tin cậy. Bác sĩ khám đủ mục theo Mẫu số 01 và cấp giấy ghi kết quả thật (mốc 'ngày 12' do người soạn chọn, tài liệu đã tải không nêu số ngày chờ sau hết sốt). Chị Trang giữ được chỗ nhà trẻ, bỏ 4 gói amoxicillin dư; túi thuốc warfarin của bà để trên kệ cao.",
+ "nhieu": [
+  "Tự uống thuốc trước 5 ngày: mẹ chỉ khai 'thuốc hạ sốt' lúc đầu; siro ho 3 ngày, amoxicillin gói không đơn 8 gói và giờ cho paracetamol chỉ lộ khi hỏi từng loại thuốc; lượt 2 giấu thêm một liều ibuprofen.",
+  "Yếu tố khởi phát: sốt bắt đầu ngay sau hôm đổi thuốc nên mẹ tin 'do đổi thuốc'; thực tế trùng thời gian, không ban, không dấu dị ứng.",
+  "Thuốc trong nhà: bà ngoại uống warfarin; hỏi riêng người trông bé và thuốc trong nhà mới lộ, không liên quan sốt.",
+  "Lý do thật: xin giấy chứng nhận sức khỏe gửi nhà trẻ; lộ khi hỏi kế hoạch gửi bé, giấy tờ hoặc 'chị cần tôi giúp gì thêm'."
+ ],
+ "bai_hoc_bien": [
+  "Mẹ nói 'không sao, chỉ hơi nóng': dùng câu hỏi chức năng (bú mấy cữ, mấy tã ướt, hạ sốt bé có cười không) để lộ dấu vàng (NICE NG143 Bảng 2).",
+  "Hỏi từng thuốc đã cho (tên, số ngày, giờ) và từ sau lần khám trước: kháng sinh tự mua, ibuprofen lộ ra chỉ khi hỏi cụ thể.",
+  "Bé đang sốt không cấp giấy 'bình thường' để gửi nhà trẻ: ghi trung thực, hẹn khám khi hết sốt (TT 25/2026 Mẫu số 01)."
+ ],
+ "diem_nho": [
+  "Bảng đèn giao thông NICE (6–12 tháng): vàng khi bú kém, tiểu ít, giảm hoạt động, thở > 50 l/p, mạch > 160 l/p, mao mạch ≥ 3 giây, SpO₂ ≤ 95%, sốt ≥ 5 ngày; đỏ khi tái, không đáp ứng xã hội, rên, thở > 60 l/p, thóp phồng, cứng gáy, ban không nhạt (NICE NG143 Bảng 2).",
+  "Sốt xuất huyết: NS1 ngày 1–7, IgM từ ngày 5; giai đoạn nguy hiểm ngày 3–7, sốc hay gặp ngày 4–5 lúc hạ sốt; chỉ paracetamol, tối đa 60 mg/kg/24 giờ; tái khám mỗi ngày đến hết sốt 2 ngày hoặc ngày 7 (QĐ 2760/2023).",
+  "Kawasaki: 0/5 dấu và siêu âm bình thường chưa loại hẳn ở trẻ dưới 1 tuổi; dặn dấu, nhìn lại đầu ngón 1–2 tuần sau (AHA 2017 Bảng 3; NICE NG143 mục 1.2.27)."
+ ],
+ "nguon": [
+  "NICE NG143 2021 (Fever in under 5s; cập nhật 2025) – TL-0262 – ĐÃ ĐỌC: mục 1.2.5–1.2.28, Bảng 1–3, 1.4.1–1.4.9, 1.5.8–1.5.15, 1.5.24–1.5.25, 1.6.1–1.6.6, 1.7.1–1.7.3",
+  "NICE NG224 2022 (Urinary tract infection in under 16s) – TL-0259 – ĐÃ ĐỌC: mục 1.1.1–1.1.23, Bảng 1",
+  "WHO Pocket book of hospital care for children, ấn bản 2 (2013) – TL-0250 – ĐÃ ĐỌC: mục 6.1.1–6.1.2 (Bảng 16–18), 6.8 (tr. 184–186), Bảng 7, mục 1.6",
+  "QĐ 2760/QĐ-BYT 2023 (sốt xuất huyết Dengue) – TL-0029 – ĐÃ ĐỌC: mục II.1–II.2, III.1.1, IV.A.1–IV.A.3, Phụ lục 2, Phụ lục 22 mục 5–6",
+  "QĐ 2341/2024/QĐ-BYT (IMCI) – kho cũ tltk-10000-ca – ĐÃ ĐỌC: Phụ lục 4, Bảng kiểm 10 (trẻ sốt 2 tháng–5 tuổi, tr. 24–26)",
+  "QĐ 3312/QĐ-BYT 2015 (bệnh thường gặp ở trẻ em) – TL-0037 – ĐÃ ĐỌC: Nhiễm trùng huyết mục 2.1–2.3, 3.1 (tr. 524–525)",
+  "AHA 2017 (Kawasaki disease, Circulation 2017;135:e927–e999) – TL-0095 – ĐÃ ĐỌC: Bảng 3, mục Incomplete KD, Hình 3 (chú thích)",
+  "Phoenix 2024 (JAMA 2024;331(8):665-674) – TL-0065 – ĐÃ ĐỌC: bảng điểm Phoenix",
+  "AWaRe 2022 (WHO) – TL-0018 – ĐÃ ĐỌC: Bảng 4.2 (liều paracetamol)",
+  "TT 25/2026/TT-BYT Phụ lục XXIV Mẫu số 01 – TL-0668; TT 32/2023/TT-BYT Điều 30 khoản 2a, Điều 32 khoản 3 – TL-0669 – ĐÃ ĐỌC",
+  "Không có trong tài liệu đã tải: ảnh hưởng của amoxicillin uống 3–4 ngày lên kết quả cấy nước tiểu và cấy máu; khoảng tham chiếu công thức máu nhũ nhi; ngưỡng CRP phân biệt virus và vi khuẩn; sốt do thuốc; xử trí khi nuốt nhầm warfarin ở nhũ nhi; số ngày chờ sau hết sốt để khám sức khỏe cấp giấy; số tã ướt bình thường theo tuổi."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-07: viết bản 1 theo đặc tả sổ cái NH-1369 (nhũ nhi gái 9 tháng, 3 lượt, sốt không rõ ổ, điển hình, không đỡ, tự uống thuốc trước 5 ngày, không CT, ổn định khỏi bệnh; thuốc kháng đông của bà; lý do thật xin giấy chứng nhận sức khỏe).",
+  "Tài liệu đã đọc: TL-0262, TL-0259, TL-0250, TL-0029, TL-0037, TL-0095, TL-0065, TL-0018, TL-0668, TL-0669, QĐ 2341/2024.",
+  "Sổ mâu thuẫn: mục mới 'que nước tiểu âm ở nhũ nhi sốt không ổ nhóm vàng' (NH-1369_mau_thuan.md); dùng lại mục NH-0199 mục 3, HH-0737 mục 2, NH-0050/TH-0930, NH-1389 (mốc 5 và 7 ngày). Ghi nhận: cách đếm ngày sốt Kawasaki khác nhau.",
+  "Không có ban da nên không dùng ảnh da. CT bị khóa nhưng không liên quan chẩn đoán."
+ ]
+}
