@@ -1,0 +1,782 @@
+{
+ "ma_ca": "NH-1197",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_choc_nhu_nhi_vung_ta",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Chốc (impetigo)",
+  "chan_doan_phai_loai_tru": [
+   "Thủy đậu",
+   "Herpes"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Có",
+  "so_luot_kham": 3,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Trẻ nhũ nhi (nghề của mẹ: bán rau ở chợ)",
+  "yeu_to_khoi_phat": "Khởi phát âm thầm, từ từ (vài chấm đỏ ở nếp bẹn tưởng hăm tã, tăng dần trong 2 tuần)",
+  "thuoc_dang_dung": "Tự mua amoxicillin (gói bột 250 mg ở tiệm thuốc, cho bé uống 5 ngày)",
+  "ly_do_that_su_den_kham": "Giấu triệu chứng thật vì ngại ngùng (tổn thương ở vùng tã, mẹ ngại nói và ngại cho xem)",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao",
+  "gioi": "Nữ"
+ },
+ "benh_nhan": {
+  "ten": "Lê Hà My",
+  "tuoi": 0.67,
+  "gioi": "Nữ",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 8.0,
+  "chieu_cao": 69,
+  "xung_ho": "Bé gái 8 tháng chưa nói được, chỉ ê a, khóc, quấy, cười khi được dỗ. Mẹ (chị Nhung, 27 tuổi) kể bệnh thay bé: mẹ gọi bác sĩ là 'bác sĩ', xưng 'em'; bác sĩ gọi mẹ là 'chị'.",
+  "tinh_cach": "Mẹ bán rau ở chợ từ 3 giờ sáng đến trưa, thu nhập theo ngày, ít nói, hay e dè, lo tiền. Bé hay cười, quấy khi bị ướt tã hoặc ngứa, thích mút tay và cào.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: mẹ nói ngay 'cho em xin thuốc thôi, đừng làm xét nghiệm, nhà em không có tiền'. Nếu bác sĩ nói rõ xét nghiệm nào thật sự đổi cách chữa (và giá) thì mẹ chịu làm đúng cái đó; chỉ định tràn lan thì mẹ bỏ về. Mẹ ngại nói chuyện vùng tã, chỉ nói khi được hỏi nhẹ nhàng, không trách.",
+  "nguoi_nha": "Mẹ bé (chị Nhung), 27 tuổi, bế bé đi khám; mọi câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha). Bé chỉ phản ứng (khóc, quấy, cười) khi khám.",
+  "ten_nguoi_nha": "Mẹ bé (chị Nhung)",
+  "ngoai_hinh": {
+   "da": "#8a5a3c",
+   "toc": "#1d1512",
+   "kieuToc": "tre",
+   "ao": "#f4b6c2",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#b07a56",
+    "toc": "#241a14",
+    "kieuToc": "dai",
+    "ao": "#9fb7d6",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 8 tháng nổi mụn đỏ, đóng vảy ở đùi trái, uống thuốc tự mua không đỡ",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Cơ sở không có máy CT."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái 8 tháng, 8,0 kg, mẹ bế đến lúc 9 giờ vì mụn đỏ đóng vảy ở đùi trái, đã uống thuốc tự mua 5 ngày không đỡ, tối qua bé sốt. Sinh hiệu: nhiệt 38,0 °C, mạch 118 l/p, nhịp thở 36 l/p, SpO₂ 99%. Bé tỉnh, hơi quấy, vẫn bú được. Mẹ dặn trước: 'bác sĩ cho em xin thuốc thôi, đừng làm xét nghiệm nhé'.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện bé Hà My ngay hôm nay là quá tay: bé tỉnh, bú được, SpO₂ 99%, mạch không nhanh (NICE NG143 mục 1.2.15), không bong da, không quầng đỏ lan; chốc ở trẻ ≤ 1 tuổi chỉ 'cân nhắc' chuyển hoặc xin ý kiến chuyên khoa (NICE NG153 mục 1.1.16), thể nhẹ uống ngoại trú là đủ (AWaRe 2022 chương 16). Chị Nhung bán rau theo ngày, nằm viện là mất thu nhập cộng viện phí mà vẫn chỉ cần kháng sinh uống đúng loại; chị càng ngại quay lại tái khám.",
+    "chuyen_tuyen": "Chuyển bé lên bệnh viện nhi tỉnh 'để xem chốc' chỉ tốn kém: đường xa, chờ lâu, chị mang ít tiền mà gần như chắc bị chỉ định công thức máu, CRP, cấy dịch... trong khi chẩn đoán chốc chủ yếu dựa lâm sàng (QĐ 4416 Chốc mục 2.3) và các xét nghiệm đó không đổi hướng điều trị hôm nay (mục 2.2). Bé chưa có dấu hiệu bệnh nặng hơn như viêm mô tế bào (NICE NG153 mục 1.1.15), chị dễ bỏ giữa chừng.",
+    "theo_doi": "Chỉ cho bôi thuốc và theo dõi mà không đổi kháng sinh uống: bé đã uống amoxicillin 5 ngày mà tổn thương tăng thêm, có sốt và có bọng nước. NICE NG153 mục 1.1.5: mọi chốc bọng nước phải uống kháng sinh; IDSA 2014 khuyến cáo I.2: uống khi nhiều tổn thương. Tổn thương lan tiếp và có thể thành viêm mô bào, viêm hạch, nhiễm khuẩn huyết nếu không điều trị (QĐ 4416 Chốc mục 2.1)."
+   },
+   "loi_mo": "Bác sĩ ơi, bé nhà em nổi mụn đỏ đóng vảy ở đùi, em cho uống thuốc kháng sinh 5 ngày rồi mà không hết. Bác sĩ cho em xin thuốc bôi thôi, đừng bắt làm xét nghiệm nha, nhà em không có tiền.",
+   "sinh_hieu": {
+    "mach": 118,
+    "ha": "Không đo",
+    "nhiet": "38,0",
+    "nhip_tho": 36,
+    "spo2": 99,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé nổi mụn đỏ, đóng vảy vàng ở đùi trái, đã uống thuốc tự mua 5 ngày không đỡ. Mẹ xin thuốc bôi và không muốn làm xét nghiệm vì nhà không có tiền.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Khoảng 2 tuần trước mẹ thấy vài chấm đỏ nhỏ ở nếp bẹn, tưởng hăm tã nên bôi kem kẽm, không đỡ. Chấm đỏ tăng dần, vài chỗ thành mụn đục rồi vỡ đóng vảy; hơn một tuần nay bé cào nên lan xuống đùi trái.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát âm thầm, tiến triển từ từ"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Bé sốt nhẹ từ tối qua (mẹ không đo, sờ thấy nóng). Bú còn khoảng 3/4 lượng thường ngày, vẫn cười khi dỗ. Không nôn, không tiêu chảy, đi tiểu khoảng 5 lần/ngày, nước tiểu vàng nhạt. Không li bì, không co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng toàn thân, dấu hiệu nguy hiểm, bú, nước tiểu"
+    },
+    {
+     "id": "thuoc_tu_mua",
+     "noi_dung": "Mẹ mua gói bột amoxicillin 250 mg ở tiệm thuốc (người bán bảo 'mụn mủ thì uống amoxicillin'), pha nửa gói, ngày 2 lần, đủ 5 ngày, hết cách đây 2 hôm. Bé không phát ban, không tiêu chảy. Chưa bôi kháng sinh; chỉ bôi kem kẽm vùng tã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc tự mua (amoxicillin), thuốc bôi"
+    },
+    {
+     "id": "dang_ton_thuong",
+     "noi_dung": "Chấm đỏ rồi mụn đục như mủ, vài chỗ phồng thành bọng nhỏ chứa nước vàng trong rồi vỡ. Không mụn nước thành chùm, không mọc từng đợt, không nốt trong miệng; thân, lưng, mặt, tay không có nốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dạng tổn thương (phân biệt thủy đậu, herpes)"
+    },
+    {
+     "id": "tiep_xuc",
+     "noi_dung": "Trong nhà không ai bị thủy đậu, zona hay có mụn nước quanh môi; không ai ngứa về đêm. Bé chưa đi nhà trẻ; buổi sáng khi mẹ đi chợ bà nội trông bé.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc thủy đậu, herpes; ai trông bé"
+    },
+    {
+     "id": "vung_ta",
+     "noi_dung": "Phần lớn tổn thương nằm ở vùng tã: nếp bẹn phải, mông phải, quanh hậu môn, có vài bọng nhỏ. Mẹ không nói vì ngại cho người lạ nhìn vùng kín của con và sợ bị cho là chăm con không sạch.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể, lúc đầu chỉ nói 'ở đùi'. Chỉ nói khi bác sĩ hỏi về vùng tã, thay tã, mông, bẹn, hậu môn hoặc xin cởi tã khám, nhất là khi hỏi nhẹ nhàng, không trách.",
+     "k": 1,
+     "y": "Lý do thật: ngại nói tổn thương vùng tã",
+     "nhieu": 1
+    },
+    {
+     "id": "thay_ta",
+     "noi_dung": "Bé mặc tã dán, mẹ thay 3 lần/ngày (sáng, trưa, tối), có đêm tã nặng ướt; mẹ dùng tã dè để tiết kiệm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thói quen thay tã (nóng ẩm, điều kiện thuận lợi)"
+    },
+    {
+     "id": "kinh_te",
+     "noi_dung": "Mẹ mang theo khoảng 300.000 đồng, còn phải mua thuốc và tã; nghe người quen kể 'vào khám là bị làm cả loạt xét nghiệm tốn kém'. Bác sĩ giải thích rõ xét nghiệm nào đổi cách chữa thì mẹ chịu làm cái đó; chỉ định tràn lan thì mẹ bỏ về.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Nhiễu: không đủ tiền xét nghiệm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, hơi quấy, mắt linh hoạt, cười khi dỗ. Môi hồng, niêm mạc miệng ẩm, thóp phẳng, khóc có nước mắt, da véo trở lại nhanh: không mất nước. Không rút lõm ngực. Không ban đỏ lan tỏa; da lành không bong thành mảng.",
+     "k": 1
+    },
+    "da": {
+     "a": "Đùi trái (mặt trước – ngoài): một cụm khoảng 12 tổn thương tròn hoặc bầu dục 0,5–2 cm, nền đỏ ướt trợt nông, nhiều tổn thương phủ vảy tiết nâu vàng, vài tổn thương lõm nhỏ đáy vảy sẫm, vài sẩn đỏ nhỏ xen kẽ. Quầng đỏ quanh tổn thương hẹp, không nóng, không đường đỏ lan. Bụng, lưng, ngực, mặt, hai tay, lòng bàn tay – bàn chân: không tổn thương. Không mụn nước thành cụm vòng cung, không nốt ở nhiều giai đoạn cùng lúc.",
+     "k": 1,
+     "hien": "Đùi trái: một cụm khoảng 12 tổn thương trợt ướt, nhiều chỗ phủ vảy nâu vàng, vài chỗ lõm nhỏ; da bụng, lưng, ngực, mặt, tay bình thường.",
+     "media": [
+      {
+       "vi_tri": "Đùi trái (mặt trước – ngoài)",
+       "id": "HA-DA-0031",
+       "chu": "Cụm tổn thương trợt đỏ ướt, vài chỗ phủ vảy nâu vàng, vài sẩn đỏ nhỏ xung quanh ở đùi."
+      }
+     ]
+    },
+    "quan_sat_hau_mon": {
+     "a": "Vùng tã: nếp bẹn phải, mông phải và quanh hậu môn có 6 tổn thương 5–10 mm: 2 bọng nước nông còn nguyên, nhăn nheo, dịch vàng trong (8 và 10 mm); 4 chỗ trợt đỏ ướt có viền vảy mỏng quanh bờ (bọng đã vỡ), không vảy dày. Da quanh hậu môn đỏ nhẹ, hơi ẩm. Âm hộ, nếp bẹn trái không tổn thương; không loét đục lỗ, không mụn nước thành cụm vòng cung, không dát đỏ kèm mụn mủ vệ tinh. Da quanh tổn thương không nóng, không nề. Hạch bẹn phải 6 mm, mềm, di động.",
+     "k": 1,
+     "hien": "Nếp bẹn phải – mông phải – quanh hậu môn: 2 bọng nước nông nguyên vẹn (8 và 10 mm) và 4 chỗ trợt ướt có viền vảy mỏng; âm hộ, nếp bẹn trái không tổn thương."
+    },
+    "rang_ham_mat": {
+     "a": "Niêm mạc miệng hồng, không mụn nước, không loét, không giả mạc.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều, tần số khoảng 118 l/p (không phải nhịp nhanh theo NICE NG143 mục 1.2.15), T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số khoảng 118 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp tim nhanh đều khoảng 115 l/p, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 36 l/p. Không co lõm lồng ngực, không thở rít. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 36 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "BC 13,5 G/L · Neutrophil 52% · Hb 108 g/L · TC 380 G/L",
+     "bang": {
+      "wbc": 13.5,
+      "neu_pct": 52.0,
+      "neu": 7.02,
+      "lym_pct": 38.0,
+      "lym": 5.13,
+      "mono_pct": 7.0,
+      "mono": 0.95,
+      "eos_pct": 2.0,
+      "eos": 0.27,
+      "baso_pct": 1.0,
+      "baso": 0.14,
+      "hgb": 108,
+      "plt": 380
+     },
+     "n": "Không cần (50.000 đồng): chốc chẩn đoán chủ yếu lâm sàng (QĐ 4416 Chốc mục 2.3); bạch cầu, CRP chỉ 'có thể tăng' (mục 2.2); AWaRe 2022 chương 16: không cần ở ca nhẹ."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 12 mg/L",
+     "bang": {
+      "crp": 12
+     },
+     "n": "Không cần (như công thức máu): QĐ 4416, Chốc mục 2.2–2.3. Giá 80.000 đồng."
+    },
+    "cay_dich_da": {
+     "v": "a",
+     "r": "Nhuộm Gram dịch bọng nước: cầu khuẩn gram dương xếp chùm, nhiều bạch cầu đa nhân. Cấy và kháng sinh đồ trả sau 48–72 giờ (nếu làm được).",
+     "n": "Chấp nhận, không bắt buộc: IDSA 2014 khuyến cáo I.1 (Gram, cấy giúp xác định căn nguyên, điều trị không cần ở ca điển hình); QĐ 4416 mục 2.2 (cấy giúp ca khó); NICE NG153 mục 1.1.9, 1.1.12. Trả sau 48–72 giờ nên không đổi quyết định hôm nay; khoảng 250.000 đồng. Nếu chỉ làm MỘT xét nghiệm thì đáng để dành khi bé không đỡ, không phải công thức máu hay CRP."
+    },
+    "pcr_hsv": {
+     "v": "n",
+     "r": "PCR HSV-1/HSV-2 và VZV: âm tính",
+     "n": "Không cần (700.000 đồng): không mụn nước cụm vòng cung, không tiền triệu (QĐ 4416 Herpes simplex mục 2.1); chốc chẩn đoán lâm sàng (Chốc mục 2.3)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Chốc ở vùng tã (bẹn phải, mông phải, quanh hậu môn; có bọng nước nông) và đùi trái (không bọng nước), khoảng 18 tổn thương, nhũ nhi 8 tháng 8,0 kg, sốt nhẹ, đã dùng amoxicillin 5 ngày không đỡ",
+     "ok": 1,
+     "n": "Không bọng nước: vảy tiết vàng mật ong trên nền đỏ ướt, hay lan, nhiều tổn thương; bọng nước: bọng nông nhăn nheo dịch vàng trong, hay ở nách và quanh hậu môn trẻ nhỏ (QĐ 4416 Chốc mục 2.1). Yếu tố thuận lợi: tuổi nhỏ, nóng ẩm (mục 1.2). Chẩn đoán chủ yếu lâm sàng (mục 2.3). Không quầng lan, không bong da."
+    },
+    {
+     "t": "Thủy đậu",
+     "n": "Ít nghĩ: không có sẩn, mụn nước, mụn mủ, vảy cùng lúc; thân, tay, mặt không nốt, miệng sạch (QĐ 4416 Thủy đậu mục 2.1); ủ bệnh khoảng 14 ngày (10–23 ngày; CDC 2024: 10–21 ngày), không tiếp xúc."
+    },
+    {
+     "t": "Herpes simplex (kể cả vùng hậu môn – sinh dục)",
+     "n": "Ít nghĩ: không mụn nước đứng thành cụm 2–10 xếp vòng cung, không vết trợt đa cung, không tiền triệu ngứa rát, miệng không tổn thương, không ai trong nhà có mụn nước quanh môi (QĐ 4416 Herpes simplex mục 2.1). NICE NG153 mục 1.1.9 nhắc nghĩ lại herpes simplex khi đánh giá lại."
+    },
+    {
+     "t": "Hội chứng bong vảy da do tụ cầu",
+     "n": "Chưa nghĩ: thể lan tỏa có sốt, bú kém, ban đỏ mịn ở nếp gấp, 24–48 giờ sau thành bọng nhẽo liên kết thành mảng (QĐ 4416, SSSS mục 2.1). Bé bú còn, da lành không bong, bọng nhỏ khu trú; nghĩ lại khi bọng lan, da bong, bỏ bú."
+    },
+    {
+     "t": "Hăm tã do nấm Candida",
+     "n": "Ít nghĩ: Candida da biểu hiện dát đỏ rõ rệt, đôi khi trợt kèm mụn mủ vệ tinh; kháng sinh phổ rộng là yếu tố thuận lợi (QĐ 4416, Nhiễm Candida mục 1.2, 2.1). Bé có bọng nước, vảy tiết vàng và tổn thương rải ở đùi, không dát đỏ rõ với mụn vệ tinh; nhớ khi bé đã uống amoxicillin."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chẩn đoán bằng lâm sàng; giải thích vì sao hôm nay không cần công thức máu, CRP, PCR, Tzanck; nếu mẹ chỉ chịu một xét nghiệm thì để dành cấy dịch tổn thương cho khi bé không đỡ",
+     "v": "c",
+     "n": "QĐ 4416 (Chốc mục 2.2–2.3); IDSA 2014 khuyến cáo I.1; NICE NG153 mục 1.1.12–1.1.14; AWaRe 2022 chương 16 (không cần xét nghiệm, hình ảnh ở ca nhẹ). CT không có và không cần. Giá theo danh mục của app."
+    },
+    {
+     "t": "Đổi amoxicillin tự mua sang kháng sinh uống phủ tụ cầu và liên cầu theo cân 8,0 kg, ngoại trú: cephalexin 25 mg/kg/ngày chia 4 (≈ 50 mg × 4; QĐ 4416) hoặc 25–50 mg/kg/ngày chia 3–4, 7 ngày (IDSA; vd 125 mg × 3) hoặc 250 mg × 2 lần/ngày, 5 ngày (AWaRe); hoặc flucloxacillin 62,5–125 mg × 4 lần/ngày, 5 ngày (NICE)",
+     "v": "c",
+     "n": "Nhiều tổn thương hoặc có bọng nước thì uống: QĐ 4416 mục 3.2.2; IDSA 2014 khuyến cáo I.2, I.2b, Bảng 2; NICE NG153 mục 1.1.5, Bảng 2; AWaRe 2022 chương 16. Các nguồn khác nhau về thuốc, liều, số ngày (mục sổ DL-0416, NH-1196): ghi cả các cách, đều đúng; QĐ 4416 thấp nhất, AWaRe (≈ 62 mg/kg/ngày) cao nhất."
+    },
+    {
+     "t": "Làm sạch nhẹ bằng gạc nước muối sinh lý 0,9% làm mềm vảy; thay tã ngay khi ướt hoặc bẩn, để vùng tã khô; cắt ngắn móng, rửa tay mẹ, khăn riêng",
+     "v": "c",
+     "n": "QĐ 4416 (Chốc mục 3.2.1: nước muối sinh lý 9‰; mục 1.2: nóng ẩm; mục 3.1, 4: tránh tự lây, cắt móng); NICE NG153 mục 1.1.1. Tần suất thay tã, kem bảo vệ da: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Sốt 38,0 °C: không dùng thuốc chỉ để hạ nhiệt độ; chỉ khi bé khó chịu rõ thì paracetamol 10–15 mg/kg/lần (80–120 mg) mỗi 4–6 giờ, tối đa 60 mg/kg/ngày (480 mg), không dùng hai thuốc cùng lúc",
+     "v": "c",
+     "n": "NICE NG143 2021 mục 1.6.4–1.6.6; WHO Pocket book 2013 tr. 251 (mục Pain control) (10–15 mg/kg mỗi 4–6 giờ); QĐ 708/2015 Viêm màng não mủ mục 4.2 (không quá 60 mg/kg/ngày)."
+    },
+    {
+     "t": "Dặn đưa bé quay lại ngay nếu sốt cao hơn, bỏ bú, nôn, li bì, co giật, bọng nước lan thêm, da bong thành mảng, quầng đỏ lan quanh tổn thương; hẹn tái khám sau 3–4 ngày",
+     "v": "c",
+     "n": "NICE NG153 mục 1.1.7–1.1.8 (quay lại nếu xấu nhanh hoặc chưa đỡ); IDSA 2014 Hình 1 (bọng nước, bong da là dấu hiệu sâu); WHO 2024 (dấu hiệu nguy hiểm toàn thân). Mốc 3–4 ngày: không có trong tài liệu đã tải, chọn vì nhũ nhi có sốt và đang đổi thuốc (suy luận)."
+    },
+    {
+     "t": "Chỉ bôi kháng sinh tại chỗ (mupirocin hoặc acid fusidic), không uống",
+     "v": "a",
+     "n": "Chấp nhận, không phải đáp án: IDSA 2014 khuyến cáo I.2a, QĐ 4416 mục 3.2.1 cho bôi, nhưng bé nhiều tổn thương, có bọng nước, sốt (IDSA I.2; NICE NG153 mục 1.1.5). Không nguồn nào nói bôi gây hại (mục sổ NH-1186)."
+    },
+    {
+     "t": "Bôi thêm mupirocin hoặc acid fusidic cùng lúc với thuốc uống",
+     "v": "a",
+     "n": "Chấp nhận: QĐ 4416 mục 3.1 kết hợp tại chỗ và toàn thân; NICE NG153 mục 1.1.6 không khuyên, mục 1.1.4: bôi kéo dài làm kháng thuốc nhanh (mục sổ DL-0416)."
+    },
+    {
+     "t": "Nhập viện hoặc gửi bệnh viện nhi ngay hôm nay",
+     "v": "a",
+     "n": "Chấp nhận, quá mức: NICE NG153 mục 1.1.16 chỉ 'cân nhắc' chuyển với chốc bọng nước ở trẻ ≤ 1 tuổi; mục 1.1.15 chuyển khi có viêm mô tế bào; AWaRe 2022: tĩnh mạch chỉ khi lan nhanh, không đáp ứng uống (mục sổ NH-1185)."
+    },
+    {
+     "t": "Cho bé uống tiếp hoặc tăng liều amoxicillin",
+     "v": "w",
+     "n": "Không nằm trong bảng thuốc chốc của QĐ 4416 mục 3.2.2, IDSA 2014 Bảng 2, NICE Bảng 2, AWaRe chương 16 (chỉ amoxicillin/clavulanic); đã dùng 5 ngày không đỡ. AWaRe chương 2 Bảng 2.3: tránh dùng kháng sinh còn dư, mua không đơn. Cơ chế vì sao không hiệu quả: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Bôi kem có corticoid lên vùng tã cho đỡ đỏ",
+     "v": "w",
+     "n": "Không có trong phác đồ chốc (QĐ 4416, IDSA 2014, NICE NG153, AWaRe 2022); corticosteroid và kháng sinh phổ rộng là yếu tố thuận lợi của Candida da (QĐ 4416 Nhiễm Candida mục 1.2); tài liệu không nói bôi corticoid vào chốc có hại (suy luận)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Chốc ở vùng tã (nếp bẹn phải, mông phải, quanh hậu môn; có bọng nước nông) và đùi trái (không bọng nước), khoảng 18 tổn thương, nhũ nhi 8 tháng 8,0 kg; nghi tụ cầu vàng ± liên cầu",
+     "Yếu tố thuận lợi: nóng ẩm vùng tã (thay tã thưa), bé cào làm lan xuống đùi",
+     "Chưa biến chứng: tỉnh, bú còn, không mất nước, không quầng đỏ lan, không bong da; sốt 38,0 °C kèm hạch bẹn phản ứng nhỏ",
+     "Đã loại trừ thủy đậu, herpes simplex, hội chứng bong vảy da do tụ cầu, hăm tã Candida",
+     "Bối cảnh: đã tự cho amoxicillin 5 ngày không đỡ; mẹ ngại nói vùng tã; không đủ tiền xét nghiệm; cơ sở không có CT"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: khởi phát âm thầm 2 tuần từ nếp bẹn, lan xuống đùi do cào (QĐ 4416 Chốc mục 2.1). Chỉ nhìn đùi sẽ bỏ sót phần lớn tổn thương.",
+     "Khám: đùi trái vảy nâu vàng trên nền đỏ ướt (không bọng nước); vùng tã có bọng nước nông, viền vảy mỏng sau khi vỡ (QĐ 4416 mục 2.1). Nhiều tổn thương, sốt, đã thất bại với amoxicillin: uống kháng sinh phủ tụ cầu.",
+     "Không phải thủy đậu: không nhiều giai đoạn tổn thương, thân – mặt – tay sạch, không tiếp xúc (QĐ 4416 Thủy đậu mục 2.1; CDC 2024). Không phải herpes simplex: không cụm mụn nước vòng cung, không tiền triệu (Herpes simplex mục 2.1). Không phải SSSS (mục 2.1), chưa phải Candida (Nhiễm Candida mục 2.1).",
+     "Không đủ tiền: không xét nghiệm nào đổi quyết định hôm nay (QĐ 4416 mục 2.3; AWaRe 2022 chương 16). Cấy dịch (khoảng 250.000 đồng, trả sau 48–72 giờ) là cái duy nhất đáng để dành nếu bé không đỡ (NICE NG153 mục 1.1.12, 1.1.14); công thức máu, CRP chỉ 'có thể tăng' (QĐ 4416 mục 2.2).",
+     "Không có CT: không ảnh hưởng; chốc không cần hình ảnh, siêu âm chỉ khi nghi áp xe (AWaRe 2022 chương 16)."
+    ],
+    "phan_tich_xu_tri": [
+     "Đổi sang kháng sinh uống phủ tụ cầu và liên cầu, ngoại trú: QĐ 4416 mục 3.2.2; IDSA 2014 khuyến cáo I.2, I.2b; NICE NG153 mục 1.1.5; AWaRe 2022 chương 16. Thuốc, liều, số ngày khác nhau giữa nguồn: ghi cả các cách, đều đúng (QĐ 4416 ≈ 25 mg/kg/ngày thấp nhất; AWaRe ≈ 62 mg/kg/ngày cao nhất).",
+     "Kết hợp bôi và uống: QĐ 4416 mục 3.1 ủng hộ, NICE NG153 mục 1.1.6 không khuyên (mục sổ DL-0416): uống là đáp án, bôi thêm chấp nhận.",
+     "Amoxicillin đơn thuần không có trong phác đồ chốc; amoxicillin/clavulanic có (QĐ 4416, IDSA, AWaRe) nhưng cephalexin, cloxacillin hẹp phổ hơn và được AWaRe ưu tiên.",
+     "Ngoại trú vì tỉnh, bú còn, không viêm mô tế bào (NICE NG153 mục 1.1.15–1.1.16; AWaRe 2022); nhập viện chấp nhận nhưng quá mức. Hẹn 3–4 ngày vì nhũ nhi có sốt đổi thuốc.",
+     "Chăm sóc tại chỗ, giảm lây (QĐ 4416 mục 3.2.1, 4); hạ sốt chỉ khi khó chịu (NICE NG143 mục 1.6.4–1.6.6)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Cephalexin (hoặc cloxacillin, flucloxacillin)",
+      "ham_luong": "Hàm lượng chế phẩm: không có trong tài liệu đã tải (tính theo mg)",
+      "lieu": "Cephalexin: 25 mg/kg/ngày chia 4 ≈ 50 mg × 4 lần (QĐ 4416 mục 3.2.2); hoặc 25–50 mg/kg/ngày chia 3–4, vd 125 mg × 3 lần (IDSA 2014 Bảng 2); hoặc 250 mg × 2 lần/ngày, 6–<10 kg (AWaRe 2022 chương 16). Cloxacillin 125 mg × 4 lần (AWaRe) hoặc 50–100 mg/kg/ngày chia 3–4 (QĐ 4416). Flucloxacillin 62,5–125 mg × 4 lần (NICE Bảng 2, 1 tháng–1 tuổi)",
+      "duong": "Uống",
+      "thoi_diem": "Đều các cữ trong ngày, pha đúng hướng dẫn",
+      "so_ngay": "7 ngày (IDSA khuyến cáo I.2b) hoặc 5 ngày (NICE Bảng 2, AWaRe; NICE tăng 7 ngày tùy số tổn thương)",
+      "ghi_chu": "Thận trọng hơn: QĐ 4416; cao nhất: AWaRe ≈ 62 mg/kg/ngày (mục sổ NH-1196, DL-0434). Ngưng amoxicillin tự mua, bỏ phần dư (AWaRe chương 2 Bảng 2.3). Không kết hợp thuốc bôi (NICE 1.1.6) hoặc có thể kết hợp (QĐ 4416 mục 3.1)."
+     },
+     {
+      "thuoc": "Nước muối sinh lý 0,9%",
+      "ham_luong": "NaCl 0,9%",
+      "lieu": "Gạc tẩm đắp lên vảy tiết",
+      "duong": "Dùng ngoài",
+      "thoi_diem": "1–2 lần/ngày, trước khi lau khô",
+      "so_ngay": "Đến khi bong hết vảy",
+      "ghi_chu": "QĐ 4416 (Chốc mục 3.2.1); thời lượng mỗi lần đắp bằng nước muối: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol (chỉ khi bé khó chịu rõ)",
+      "ham_luong": "Theo chế phẩm sẵn có (tính theo mg)",
+      "lieu": "10–15 mg/kg/lần = 80–120 mg",
+      "duong": "Uống",
+      "thoi_diem": "Cách 4–6 giờ khi khó chịu; tối đa 60 mg/kg/24 giờ (480 mg)",
+      "so_ngay": "Chỉ khi cần",
+      "ghi_chu": "WHO Pocket book 2013 tr. 251 (mục Pain control); NICE NG143 mục 1.6.4–1.6.6; QĐ 708/2015 Viêm màng não mủ mục 4.2. Không dùng hai thuốc hạ sốt cùng lúc."
+     }
+    ],
+    "dan_do": [
+     "Uống thuốc đủ số ngày dù nốt khô sớm; không dùng thuốc dư, không tự mua kháng sinh (AWaRe 2022 chương 2 Bảng 2.3).",
+     "Thay tã ngay khi ướt hoặc bẩn, để vùng tã khô; cắt ngắn móng, rửa tay mẹ và bà nội, khăn riêng (QĐ 4416 mục 1.2, 3.1, 4; NICE NG153 mục 1.1.1; tần suất thay tã: không có trong tài liệu đã tải).",
+     "Quay lại ngay nếu sốt cao hơn, bỏ bú, nôn, li bì, co giật, bọng nước lan, da bong thành mảng, quầng đỏ lan (NICE NG153 mục 1.1.7; WHO 2024; IDSA 2014 Hình 1).",
+     "Tái khám sau 3–4 ngày; chỉ làm cấy dịch khi bé không đỡ, để dành tiền cho xét nghiệm đó (NICE NG153 mục 1.1.12)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 4 ngày",
+   "tiep_don": "Tái khám ngày thứ 4 theo hẹn, hôm nay là ngày thứ 4 uống cephalexin. Mẹ cho uống đủ cữ, bé hết sốt, bú lại tốt; các nốt ở đùi khô vảy nhưng vùng tã còn trợt ướt và mẹ thấy thêm 2 nốt mới ở bẹn. Sinh hiệu: nhiệt 36,9 °C, mạch 116 l/p, nhịp thở 32 l/p, SpO₂ 99%. Bé tỉnh, cười.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện bé Hà My vì 'còn nốt mới, có thể kháng thuốc' là quá tay: bé hết sốt, bú tốt, nốt cũ đã khô; hai nốt mới nhỏ, không quầng đỏ lan, không bong da (IDSA 2014 Hình 1: mức nhẹ; NICE NG153 mục 1.1.15). Kháng sinh tĩnh mạch chỉ khi lan nhanh, không đáp ứng thuốc uống (AWaRe 2022 chương 16). Chị Nhung mất ngày chợ và viện phí, còn nguyên nhân thật của nốt mới (tã ướt lâu, bé cào) vẫn không được nói tới.",
+    "chuyen_tuyen": "Chuyển bé lên bệnh viện nhi 'cấy tìm tụ cầu kháng thuốc' khi chưa hết đợt uống là quá sớm: NICE NG153 mục 1.1.12 chỉ gợi ý swab khi chưa đỡ SAU KHI hoàn tất đợt uống; bé đang đáp ứng. Cấy trả sau 48–72 giờ, tiền đi lại và xét nghiệm vượt khả năng của chị Nhung, chị dễ bỏ thuốc giữa chừng.",
+    "theo_doi": "Giữ bé lại phòng khám theo dõi cả buổi là không cần: bé hết sốt, bú tốt, không dấu nguy hiểm (WHO 2024), việc cần làm (uống đủ thuốc, giữ vùng tã khô, tái khám) chị làm được ở nhà; chị Nhung chỉ mất thêm buổi bán hàng."
+   },
+   "loi_mo": "Bác sĩ ơi, bé hết sốt, bú được rồi, mấy cái ở đùi khô hết, mà dưới tã vẫn còn ướt ướt, lại có thêm hai nốt nữa. Em lo thuốc không hợp. Bác sĩ đổi thuốc khác mạnh hơn được không, mà đừng bắt em làm xét nghiệm nha.",
+   "sinh_hieu": {
+    "mach": 116,
+    "ha": "Không đo",
+    "nhiet": "36,9",
+    "nhip_tho": 32,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đã uống cephalexin 4 ngày, đủ cữ. Bé hết sốt từ ngày thứ 2 của thuốc, bú tốt. Cụm ở đùi trái khô, đóng vảy; vùng tã còn trợt ướt, thêm 2 nốt mới ở nếp bẹn trái. Mẹ lo thuốc không hợp và muốn đổi thuốc mạnh hơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám"
+    },
+    {
+     "id": "uong_thuoc",
+     "noi_dung": "Mẹ pha thuốc đúng hướng dẫn, uống đủ cữ, bé không nôn, không tiêu chảy, không phát ban. Mẹ không còn cho amoxicillin; nửa gói dư vẫn cất ở nhà.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, tác dụng phụ, thuốc dư"
+    },
+    {
+     "id": "ta",
+     "noi_dung": "Mẹ đã thay tã 4 lần/ngày nhưng sáng khi bà nội trông bé, nhiều hôm tã ướt đến trưa mới thay; mẹ chưa cắt móng cho bé. Bé hay cào và chà tay vào vùng tã khi bực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vệ sinh, thay tã, cào (tự lây, nóng ẩm)"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Không sốt từ ngày thứ 2 của thuốc, không bỏ bú, không li bì; nước tiểu vàng nhạt khoảng 6 lần/ngày, không đỏ nâu; mặt và mi mắt không phù.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu toàn thân, nước tiểu, phù"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Mẹ nghỉ một buổi chợ để đi khám. Chị vẫn xin 'đừng làm xét nghiệm' vì tiền, nhưng chịu làm một xét nghiệm nếu bác sĩ nói rõ nó đổi cách chữa.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Nhiễu: không đủ tiền xét nghiệm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, cười, bú tốt. Môi hồng, niêm mạc miệng ẩm, thóp phẳng, không mất nước. Da lành không bong, không ban đỏ lan tỏa. Cân nặng 8,1 kg.",
+     "k": 1
+    },
+    "da": {
+     "a": "Đùi trái: cụm tổn thương cũ đã khô, còn khoảng 5 chỗ phủ vảy nâu vàng dày, các chỗ còn lại se lại, nền đỏ nhạt; không tổn thương mới, không quầng đỏ lan, không nóng. Bụng, lưng, ngực, mặt, tay: không tổn thương.",
+     "k": 1,
+     "hien": "Đùi trái: khoảng 5 chỗ phủ vảy nâu vàng, phần còn lại se khô, nền đỏ nhạt; không nốt mới. Bụng, lưng, mặt, tay bình thường."
+    },
+    "quan_sat_hau_mon": {
+     "a": "Nếp bẹn phải, mông phải: các chỗ trợt cũ đã se, đóng vảy mỏng khô, bọng nước cũ xẹp hết. Nếp bẹn trái: 2 tổn thương mới 4–5 mm, trợt ướt, phủ ít vảy vàng, nền đỏ. Da vùng tã ẩm, nhăn do ướt lâu, quanh hậu môn đỏ nhẹ. Không bọng nước mới, không loét, không quầng đỏ lan, không nóng, không nề, không dát đỏ kèm mụn vệ tinh. Hạch bẹn phải 4 mm, mềm.",
+     "k": 1,
+     "hien": "Bẹn phải – mông phải: vảy mỏng khô, không bọng nước. Nếp bẹn trái: 2 chỗ trợt ướt mới 4–5 mm. Da vùng tã ẩm, nhăn; không quầng đỏ lan."
+    }
+   },
+   "cls": {
+    "cay_dich_da": {
+     "v": "a",
+     "r": "Nhuộm Gram dịch tổn thương mới ở bẹn trái: cầu khuẩn gram dương xếp chùm, bạch cầu đa nhân. Cấy: tụ cầu vàng nhạy methicillin, nhạy cephalexin (trả sau 48–72 giờ, nếu làm được).",
+     "n": "Chấp nhận, chưa bắt buộc: bé đang đáp ứng. NICE NG153 mục 1.1.12 chỉ gợi ý swab khi chưa đỡ sau khi hết đợt uống; mục 1.1.14 đổi thuốc theo kết quả. 250.000 đồng, trả sau 48–72 giờ nên không đổi quyết định hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Chốc đang đáp ứng một phần với cephalexin (ngày 4): đùi và bẹn phải đang lành; 2 tổn thương mới ở nếp bẹn trái do tã ướt lâu và bé cào; chưa biến chứng",
+     "ok": 1,
+     "n": "Nốt cũ khô, hết sốt sau 48 giờ thuốc, nốt mới nhỏ ở vùng ẩm: hồi phục chậm do tự lây truyền, vệ sinh kém, không phải thất bại (QĐ 4416 Chốc mục 2.1: bệnh có thể dai dẳng do tự lây truyền, vệ sinh kém; lành sau 1–2 tuần; NICE NG153 mục 1.1.8–1.1.9)."
+    },
+    {
+     "t": "Thất bại điều trị (tụ cầu kháng methicillin hoặc kháng thuốc)",
+     "n": "Chưa nghĩ: đã đáp ứng (khô vảy, hết sốt), nốt mới có lý giải. Khi nghi MRSA: doxycycline, clindamycin hoặc SMX-TMP (IDSA 2014 khuyến cáo I.2b; QĐ 4416 mục 3.2.2: TMP-SMX 6–8 mg TMP/kg/ngày chia 2). Nghĩ lại nếu hết đợt mà chưa đỡ (NICE mục 1.1.12)."
+    },
+    {
+     "t": "Viêm mô tế bào, viêm cầu thận sau chốc, nhiễm khuẩn huyết",
+     "n": "Chưa có: không quầng đỏ lan, không sốt, bú tốt, tiểu vàng nhạt, không phù (QĐ 4416 Chốc mục 2.1)."
+    },
+    {
+     "t": "Hăm tã bội nhiễm Candida sau kháng sinh",
+     "n": "Chưa nghĩ: kháng sinh phổ rộng là yếu tố thuận lợi (QĐ 4416, Nhiễm Candida mục 1.2) nhưng chưa có dát đỏ rõ kèm mụn mủ vệ tinh (mục 2.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tiếp tục cùng kháng sinh, cùng liều cho đủ 7 ngày (IDSA) hoặc tối thiểu 5 ngày (NICE, AWaRe; bé đã uống 4 ngày); không đổi, không tăng liều, không thêm thuốc",
+     "v": "c",
+     "n": "IDSA 2014 khuyến cáo I.2b: uống 7 ngày; NICE NG153 Bảng 2: 5 ngày, có thể 7 ngày tùy số tổn thương; AWaRe 2022 chương 16: 5 ngày, kéo dài nếu chưa cải thiện. Đã có mục sổ về số ngày (DL-0416, NH-1196)."
+    },
+    {
+     "t": "Sửa nguyên nhân nốt mới: thay tã ngay khi ướt (nhờ cả bà nội), lau rửa nhẹ nước sạch rồi để khô, cắt ngắn móng, ngăn bé cào và chà tay vào tổn thương, rửa tay, khăn riêng",
+     "v": "c",
+     "n": "QĐ 4416 mục 1.2 (nóng ẩm), mục 3.1, 4 (tránh tự lây, cắt móng); NICE NG153 mục 1.1.1. Hướng dẫn chăm sóc tã cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giải thích cho mẹ: nốt mới do tã ướt và bé cào, không phải thuốc không hợp; thuốc đang đúng hướng (hết sốt, nốt cũ khô); đổi thuốc mạnh hơn hay tiêm không có lợi",
+     "v": "c",
+     "n": "AWaRe 2022 chương 16 (tĩnh mạch chỉ khi lan nhanh và không đáp ứng thuốc uống); NICE NG153 mục 1.1.8–1.1.9, 1.1.14 (chỉ đổi thuốc theo swab khi chưa đỡ)."
+    },
+    {
+     "t": "Chưa làm xét nghiệm hôm nay; nếu hết đợt thuốc mà chưa đỡ hoặc nặng lên thì mới lấy swab (cấy dịch), đó là xét nghiệm duy nhất đáng bỏ tiền",
+     "v": "c",
+     "n": "NICE NG153 mục 1.1.12, 1.1.14; QĐ 4416 mục 2.2 (cấy giúp ca khó). Giá theo danh mục của app: cấy 250.000 đồng, trả sau 48–72 giờ."
+    },
+    {
+     "t": "Dặn quay lại ngay nếu sốt lại, bỏ bú, li bì, bọng nước hoặc quầng đỏ lan, da bong, phù mặt, tiểu đỏ nâu hoặc ít; hẹn tái khám sau 3–6 ngày hoặc khi hết thuốc",
+     "v": "c",
+     "n": "NICE NG153 mục 1.1.7–1.1.8; QĐ 4416 Chốc mục 2.1 (viêm cầu thận); WHO 2024. Khoảng cách tái khám: không có trong tài liệu đã tải (suy luận)."
+    },
+    {
+     "t": "Gửi swab (nhuộm Gram, cấy) ngay hôm nay",
+     "v": "a",
+     "n": "Chấp nhận, chưa bắt buộc: NICE NG153 mục 1.1.12 (sau khi hết đợt uống mà chưa đỡ); QĐ 4416 mục 2.2; tốn tiền, trả sau 48–72 giờ."
+    },
+    {
+     "t": "Đổi sang kháng sinh khác (amoxicillin/clavulanic, ceftriaxon tiêm, clindamycin, SMX-TMP phủ MRSA)",
+     "v": "a",
+     "n": "Chấp nhận, không cần: QĐ 4416 mục 3.2.2 liệt kê amoxicillin/clavulanic, ceftriaxon (20–80 mg/kg/ngày tiêm), TMP-SMX; IDSA 2014 Bảng 2 (clindamycin 20 mg/kg/ngày chia 3). Chưa có dấu thất bại; AWaRe ưu tiên thuốc hẹp phổ."
+    },
+    {
+     "t": "Nhập viện truyền kháng sinh tĩnh mạch",
+     "v": "a",
+     "n": "Chấp nhận, quá mức: không sốt, bú tốt, không lan nhanh (AWaRe 2022 chương 16; IDSA 2014 Hình 1)."
+    },
+    {
+     "t": "Quay lại cho uống amoxicillin tự mua còn dư",
+     "v": "w",
+     "n": "Không có trong phác đồ chốc (QĐ 4416 mục 3.2.2, IDSA Bảng 2, NICE Bảng 2, AWaRe chương 16); đã không hiệu quả 5 ngày; AWaRe chương 2 Bảng 2.3: tránh dùng kháng sinh còn dư."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Chốc ở vùng tã và đùi trái đang đáp ứng một phần với cephalexin (ngày 4/7), hồi phục chậm do tã ướt lâu và bé cào",
+     "Nốt mới: 2 tổn thương nhỏ ở nếp bẹn trái; chưa biến chứng, không dấu hiệu thất bại điều trị",
+     "Chưa chấp nhận: MRSA/kháng thuốc, viêm mô tế bào, viêm cầu thận, Candida",
+     "Bối cảnh: không đủ tiền xét nghiệm; không có CT"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: uống đủ cữ, hết sốt từ ngày thứ 2, nốt đùi khô; tã vẫn thay thưa khi bà nội trông, bé cào: hồi phục chậm, chưa phải thất bại sớm (NICE NG153 mục 1.1.8–1.1.9; QĐ 4416 Chốc mục 2.1).",
+     "Khám: nốt cũ khô vảy, nốt mới chỉ ở nếp bẹn trái ẩm; không quầng lan, không bong da, không mụn vệ tinh.",
+     "Không xét nghiệm hôm nay vì không đổi quyết định; swab chỉ khi hết đợt mà chưa đỡ (NICE NG153 mục 1.1.12): cách xếp ưu tiên khi thiếu tiền."
+    ],
+    "phan_tich_xu_tri": [
+     "Tiếp tục cùng thuốc đủ số ngày (IDSA 2014 khuyến cáo I.2b: 7 ngày; NICE NG153 Bảng 2, AWaRe 2022: 5 ngày): ghi cả hai, đều đúng.",
+     "Sửa nguyên nhân: tã ướt, cào, móng dài (QĐ 4416 mục 1.2, 3.1, 4; NICE mục 1.1.1); chỉ đổi thuốc thì nốt mới vẫn xuất hiện.",
+     "Không đổi kháng sinh, không nhập viện: không có dấu thất bại (AWaRe chương 16; NICE mục 1.1.14)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Cephalexin (tiếp tục, cùng thuốc đã kê lượt 1)",
+      "ham_luong": "Hàm lượng chế phẩm: không có trong tài liệu đã tải",
+      "lieu": "Giữ nguyên như lượt 1 (8,1 kg): ≈ 50 mg × 4 lần/ngày (QĐ 4416) hoặc 125 mg × 3 lần/ngày (IDSA) hoặc 250 mg × 2 lần/ngày (AWaRe)",
+      "duong": "Uống",
+      "thoi_diem": "Đều các cữ",
+      "so_ngay": "Uống tiếp 3 ngày để đủ 7 ngày (IDSA) hoặc ít nhất đủ 5 ngày (NICE, AWaRe)",
+      "ghi_chu": "QĐ 4416 mục 3.2.2; IDSA 2014 khuyến cáo I.2b, Bảng 2; AWaRe 2022 chương 16; NICE NG153 Bảng 2. Không thêm thuốc uống khác."
+     },
+     {
+      "thuoc": "Nước muối sinh lý 0,9%",
+      "ham_luong": "NaCl 0,9%",
+      "lieu": "Gạc tẩm đắp lên vảy còn lại",
+      "duong": "Dùng ngoài",
+      "thoi_diem": "1–2 lần/ngày",
+      "so_ngay": "Đến khi bong hết vảy",
+      "ghi_chu": "QĐ 4416 (Chốc mục 3.2.1)."
+     }
+    ],
+    "dan_do": [
+     "Thay tã ngay khi ướt, nhờ bà nội làm cùng; lau rửa nhẹ rồi để khô; cắt ngắn móng cho bé (QĐ 4416 mục 1.2, 4).",
+     "Uống thuốc đủ ngày dù da sạch; bỏ thuốc amoxicillin dư (AWaRe 2022 chương 2 Bảng 2.3).",
+     "Quay lại ngay nếu sốt lại, bỏ bú, li bì, bọng nước hoặc quầng đỏ lan, da bong, phù mặt, tiểu đỏ nâu hoặc ít (NICE NG153 mục 1.1.7; QĐ 4416 mục 2.1).",
+     "Hết thuốc mà chưa đỡ thì quay lại để lấy swab; chỉ làm xét nghiệm đó khi cần."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sau 6 ngày",
+   "tiep_don": "Tái khám sau 6 ngày: bé uống đủ 7 ngày cephalexin, hết thuốc 3 hôm trước. Da sạch, chỉ còn vài vết thâm nhạt; bé bú tốt, không sốt. Mẹ xin thêm thuốc 'cho chắc' và hỏi có phải thử nước tiểu hay máu để biết bé hết hẳn chưa. Sinh hiệu: nhiệt 36,8 °C, mạch 112 l/p, nhịp thở 30 l/p, SpO₂ 99%. Bé tỉnh, cười.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Giữ bé nhập viện 'xét nghiệm cho chắc' khi da đã lành, bú tốt, không sốt, không phù là không có chỉ định: chốc lành sau 1–2 tuần (QĐ 4416 Chốc mục 2.1). Chị Nhung mất ngày bán hàng và viện phí, trong khi bé chỉ cần dặn dò phòng tái phát.",
+    "chuyen_tuyen": "Chuyển bệnh viện nhi thử máu, nước tiểu 'cho yên tâm' khi bé không phù, tiểu vàng nhạt, bú tốt chỉ tốn tiền: viêm cầu thận sau chốc tiên lượng lành tính (QĐ 4416 Chốc mục 2.1); xét nghiệm thường quy sau khi khỏi: không có trong tài liệu đã tải. Chị Nhung đang thiếu tiền sẽ ngại quay lại khi bé thật sự cần.",
+    "theo_doi": "Cho thêm một đợt kháng sinh 'phòng tái phát' hoặc hẹn tái khám hằng tuần nhiều tuần: không tài liệu đã tải nào chỉ định kháng sinh kéo dài hay dự phòng cho chốc đã khỏi; NICE NG153 mục 1.1.4 nêu dùng kéo dài hoặc lặp lại làm kháng thuốc phát triển nhanh (nói về thuốc bôi; thuốc uống: không có trong tài liệu đã tải). Thuốc dư ở nhà thêm, mẹ càng dễ tự cho bé uống lần sau (AWaRe chương 2 Bảng 2.3)."
+   },
+   "loi_mo": "Bác sĩ ơi, bé hết thuốc rồi, da sạch, chỉ còn mấy vết thâm. Bác sĩ cho em xin thêm thuốc cho chắc nha. Mà có phải thử nước tiểu với máu không, nếu không cần thì thôi, em đỡ tốn.",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "Không đo",
+    "nhiet": "36,8",
+    "nhip_tho": 30,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé uống đủ 7 ngày cephalexin, da sạch. Mẹ xin thêm thuốc 'cho chắc' và hỏi có cần xét nghiệm kiểm tra không; nếu không cần thì thôi cho đỡ tốn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám"
+    },
+    {
+     "id": "khoi",
+     "noi_dung": "Từ ngày thứ 5 của thuốc các nốt khô, bong vảy; không còn nốt mới 4 ngày nay; vùng tã hết ướt từ ngày thứ 6. Chỉ còn vết thâm nhạt ở đùi và bẹn. Bé không sốt từ lượt 2, bú tốt, tăng 0,3 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến sau lượt 2, nốt mới"
+    },
+    {
+     "id": "nuoc_tieu",
+     "noi_dung": "Nước tiểu vàng nhạt khoảng 6 lần/ngày, không đỏ nâu hay như nước rửa thịt; mặt, mi mắt, chân không phù; không bỏ bú.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nước tiểu, phù (viêm cầu thận sau chốc)"
+    },
+    {
+     "id": "thuoc_du",
+     "noi_dung": "Ở nhà còn nửa gói amoxicillin tự mua; mẹ định giữ 'phòng khi bé nổi mụn lại'. Cephalexin đã uống hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc dư tại nhà, ý định tự cho thuốc"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Mẹ nói lúc đầu ngại vì sợ bác sĩ chê chăm con không sạch; được hỏi nhẹ nhàng nên chị nói được. Từ nay bé có gì ở vùng kín chị sẽ cho bác sĩ xem ngay.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Thu hoạch lý do thật: ngại ngùng"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Mẹ vẫn lo tiền; nếu bác sĩ nói không cần xét nghiệm thì chị yên tâm và không đòi.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, cười, bú tốt. Không phù mặt, mi mắt, chân. Da véo trở lại nhanh. Cân nặng 8,3 kg.",
+     "k": 1
+    },
+    "da": {
+     "a": "Đùi trái: không còn vảy, không trợt, không sẩn đỏ; còn vài vết thâm nhạt 0,5–1 cm, mặt da phẳng, không sẹo lõm. Bụng, lưng, mặt, tay: không tổn thương.",
+     "k": 1,
+     "hien": "Đùi trái: da lành, vài vết thâm nhạt 0,5–1 cm, không vảy, không trợt. Bụng, lưng, mặt, tay bình thường."
+    },
+    "quan_sat_hau_mon": {
+     "a": "Nếp bẹn hai bên, mông, quanh hậu môn: da lành, không trợt, không vảy, không bọng nước; còn vài vết thâm mờ ở bẹn phải và mông phải. Da vùng tã khô, không đỏ. Không hạch bẹn.",
+     "k": 1,
+     "hien": "Nếp bẹn hai bên, mông, quanh hậu môn: da lành, khô, vài vết thâm mờ; không trợt, không vảy."
+    }
+   },
+   "cls": {
+    "ua": {
+     "v": "a",
+     "r": "Tổng phân tích nước tiểu: không hồng cầu, không protein, bạch cầu âm tính, tỷ trọng 1,015.",
+     "n": "Chấp nhận, không bắt buộc: viêm cầu thận sau chốc tiên lượng lành tính (QĐ 4416 Chốc mục 2.1); bé không phù, tiểu vàng nhạt. Lịch xét nghiệm nước tiểu sau chốc: không có trong tài liệu đã tải (mục sổ NH-1185). Giá 40.000 đồng: nếu mẹ muốn yên tâm thì chỉ làm xét nghiệm này."
+    },
+    "cay_dich_da": {
+     "v": "n",
+     "r": "Không có tổn thương để lấy bệnh phẩm.",
+     "n": "Không cần: da đã lành; NICE NG153 mục 1.1.12 chỉ khi chưa đỡ."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Chốc đã khỏi sau 7 ngày cephalexin; còn vết thâm nhạt; không biến chứng",
+     "ok": 1,
+     "n": "Da lành không vảy, hết nốt mới, bú tốt, không phù, tiểu bình thường. Chốc lành sau 1–2 tuần; chốc loét mới để lại sẹo (QĐ 4416 Chốc mục 2.1)."
+    },
+    {
+     "t": "Viêm cầu thận sau nhiễm khuẩn da",
+     "n": "Chưa có: không phù, tiểu vàng nhạt (QĐ 4416 Chốc mục 2.1: tiên lượng lành tính). Dặn dấu hiệu quay lại."
+    },
+    {
+     "t": "Chốc tái phát",
+     "n": "Chưa: không có nốt mới. Tái phát thường xuyên thì gửi swab, cân nhắc quệt mũi (NICE NG153 mục 1.1.13)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận đã khỏi, ngừng mọi thuốc, không kéo dài hay thêm kháng sinh 'cho chắc', không xét nghiệm kiểm tra thường quy",
+     "v": "c",
+     "n": "QĐ 4416 (Chốc mục 2.1: lành sau 1–2 tuần); NICE NG153 mục 1.1.4 (đợt ngắn); IDSA 2014 khuyến cáo I.2b: 7 ngày. Xét nghiệm thường quy sau khi khỏi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Bỏ nửa gói amoxicillin dư; không tự cho bé uống kháng sinh khi nổi mụn lại, quay lại khám sớm",
+     "v": "c",
+     "n": "AWaRe 2022 chương 2 Bảng 2.3: tránh dùng kháng sinh còn dư, tránh mua kháng sinh không đơn; amoxicillin đơn thuần không có trong phác đồ chốc (QĐ 4416 mục 3.2.2, IDSA Bảng 2, NICE Bảng 2, AWaRe chương 16)."
+    },
+    {
+     "t": "Giải thích vì sao không cần thử máu, nước tiểu khi bé đã khỏi và không dấu hiệu viêm cầu thận; dặn phù mặt, tiểu đỏ nâu hoặc ít thì quay lại",
+     "v": "c",
+     "n": "QĐ 4416 Chốc mục 2.1 (viêm cầu thận lành tính); lịch kiểm tra nước tiểu: không có trong tài liệu đã tải. Tôn trọng tình trạng tài chính của mẹ."
+    },
+    {
+     "t": "Phòng tái phát: tã khô, thay sớm, cắt móng, rửa tay, khăn riêng, xử trí sạch vết muỗi đốt và trầy; bé có tổn thương vùng tã thì cho bác sĩ xem sớm, tái phát thường xuyên thì gửi swab",
+     "v": "c",
+     "n": "QĐ 4416 mục 1.2, 4; NICE NG153 mục 1.1.1, 1.1.13. Dặn không trách mẹ (bài học từ lượt 1)."
+    },
+    {
+     "t": "Thử tổng phân tích nước tiểu cho yên tâm",
+     "v": "a",
+     "n": "Chấp nhận, không bắt buộc (mục sổ NH-1185): QĐ 4416 Chốc mục 2.1; lịch xét nghiệm: không có trong tài liệu đã tải; 40.000 đồng, rẻ nhất."
+    },
+    {
+     "t": "Kê thêm một đợt kháng sinh uống 'cho chắc' hoặc để mẹ giữ thuốc dự phòng",
+     "v": "w",
+     "n": "Da đã lành, không có chỉ định; AWaRe 2022 chương 2 Bảng 2.3: tránh giữ kháng sinh dư và dùng không đơn; NICE NG153 mục 1.1.4 (dùng kéo dài hoặc lặp lại làm kháng thuốc, nêu cho thuốc bôi; thuốc uống: không có trong tài liệu đã tải)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Chốc ở vùng tã và đùi trái đã khỏi sau 7 ngày cephalexin; còn vết thâm nhạt, không sẹo",
+     "Không biến chứng: không phù, tiểu vàng nhạt, không nốt mới",
+     "Kết cục tốt không hợp thức hóa việc ẩu lúc đầu (tự cho amoxicillin, ngại nói vùng tã, thay tã thưa)"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: khô vảy từ ngày thứ 5, hết nốt mới 4 ngày, vùng tã khô từ ngày thứ 6, không sốt, bú tốt (QĐ 4416 Chốc mục 2.1).",
+     "Khám: da lành, vết thâm nhạt, không phù.",
+     "Xét nghiệm 'cho chắc' không có chỉ định ở bé đã khỏi; muốn yên tâm thì chỉ nước tiểu (40.000 đồng)."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngừng thuốc: đợt 7 ngày đã đủ (IDSA 2014 khuyến cáo I.2b; NICE, AWaRe 5 ngày); không kéo dài hay lặp lại kháng sinh.",
+     "Bỏ thuốc dư và không tự mua kháng sinh (AWaRe 2022 chương 2 Bảng 2.3); amoxicillin đơn thuần không có trong phác đồ chốc.",
+     "Phòng tái phát và dặn dấu hiệu viêm cầu thận (QĐ 4416 mục 2.1, 4). Nói thẳng với mẹ: lần này may mắn bé không bong da hay nhiễm khuẩn huyết, nhưng không phải lý do để làm lại như cũ."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Ngừng mọi thuốc; bỏ nửa gói amoxicillin dư; không tự cho bé uống kháng sinh khi nổi mụn lại (AWaRe 2022 chương 2 Bảng 2.3).",
+     "Vết thâm nhạt sẽ nhạt dần; tránh cào, cắt móng, tã khô (QĐ 4416 mục 4).",
+     "Quay lại nếu có nốt mới, sốt, bỏ bú, phù mặt, tiểu đỏ nâu hoặc ít (NICE NG153 mục 1.1.7; QĐ 4416 mục 2.1).",
+     "Không cần xét nghiệm lại khi bé khỏe; muốn yên tâm thì chỉ nước tiểu."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé Hà My uống cephalexin đủ 7 ngày, các nốt khô và bong vảy từ ngày thứ 5, vùng tã khô từ ngày thứ 6, da lành chỉ còn vết thâm nhạt, không sốt, không phù, không tái phát. Chặng đầu là chuỗi xử trí ẩu may mắn không để lại hậu quả: mẹ ngại nói vùng tã nên đến muộn, tự cho amoxicillin đơn thuần 5 ngày không hiệu quả, thay tã thưa. Bé không bị bong da, viêm mô tế bào hay nhiễm khuẩn huyết, nhưng kết cục tốt này không hợp thức hóa cách làm đó.",
+ "nhieu": [
+  "Không đủ tiền xét nghiệm: mẹ xin 'đừng làm xét nghiệm', chỉ có khoảng 300.000 đồng; bác sĩ phải nói rõ xét nghiệm nào đổi quyết định (cấy dịch, để dành khi không đỡ; NICE NG153 mục 1.1.12) và cái nào bỏ được (công thức máu, CRP, PCR; QĐ 4416 Chốc mục 2.2–2.3). Giá lấy từ danh mục của app.",
+  "Giấu triệu chứng thật vì ngại ngùng: mẹ chỉ nói 'ở đùi', ngại vùng tã (2 bọng nước, 4 chỗ trợt ở bẹn, mông, quanh hậu môn); chỉ lộ khi hỏi vùng tã hoặc khám quanh hậu môn (QĐ 4416 Chốc mục 2.1).",
+  "Tự mua amoxicillin: 5 ngày, không đỡ, không có trong phác đồ chốc (QĐ 4416, IDSA 2014, NICE NG153, AWaRe 2022 chỉ có amoxicillin/clavulanic); bỏ thuốc dư (AWaRe chương 2 Bảng 2.3).",
+  "Khởi phát âm thầm: 2 tuần từ vài chấm đỏ ở nếp bẹn tưởng hăm tã; lan xuống đùi do bé cào (QĐ 4416 Chốc mục 1.2, 2.1).",
+  "Nghề của mẹ (bán rau, thu nhập theo ngày, bà nội trông buổi sáng): tã dè, thay thưa; mất ngày chợ khi nhập viện hay chuyển tuyến.",
+  "Không có CT: không ảnh hưởng; chốc không cần chẩn đoán hình ảnh, siêu âm chỉ khi nghi áp xe (AWaRe 2022 chương 16).",
+  "Cờ đỏ: nhũ nhi ≤ 1 tuổi có bọng nước vùng tã (NICE NG153 mục 1.1.16), sốt 38,0 °C, thất bại với amoxicillin; nghĩ tới hội chứng bong vảy da, viêm mô tế bào, nhiễm khuẩn huyết (QĐ 4416 Chốc mục 2.1, SSSS mục 2.1)."
+ ],
+ "bai_hoc_bien": [
+  "Hỏi vùng tã và khám quanh hậu môn ở nhũ nhi nổi mụn: mẹ ngại có thể giấu phần lớn tổn thương; hỏi nhẹ nhàng, không trách (QĐ 4416 Chốc mục 2.1).",
+  "Chốc nhiều tổn thương hoặc có bọng nước: uống kháng sinh phủ tụ cầu và liên cầu (QĐ 4416 mục 3.2.2; IDSA 2014 I.2; NICE NG153 mục 1.1.5; AWaRe 2022); amoxicillin đơn thuần không có trong phác đồ. Liều nhũ nhi tính theo cân, các nguồn khác nhau, ghi cả hai.",
+  "Không đủ tiền: xếp ưu tiên xét nghiệm theo câu hỏi 'có đổi quyết định hôm nay không?'; cấy dịch để dành khi không đỡ (NICE NG153 mục 1.1.12).",
+  "Hồi phục chậm không phải thất bại: tìm nguyên nhân tại chỗ (tã ướt, cào, móng dài) trước khi đổi thuốc (NICE NG153 mục 1.1.8–1.1.9; QĐ 4416 mục 2.1).",
+  "Phân biệt thủy đậu, herpes simplex, SSSS, Candida bằng hình thái và tiếp xúc (QĐ 4416: Chốc mục 2.4; Thủy đậu, Herpes simplex, SSSS, Nhiễm Candida mục 2.1).",
+  "Đã khỏi thì dừng thuốc, bỏ thuốc dư; kết cục tốt không hợp thức hóa cách làm sai ban đầu (near miss)."
+ ],
+ "diem_nho": [
+  "Chốc không bọng nước: vảy tiết vàng mật ong trên nền đỏ ướt, quanh hốc tự nhiên và chi; chốc bọng nước: bọng nông nhăn nheo chứa dịch vàng trong, nách và quanh hậu môn trẻ nhỏ (QĐ 4416 mục 2.1).",
+  "Cephalexin trẻ em: 25 mg/kg/ngày chia 4 (QĐ 4416); 25–50 mg/kg/ngày chia 3–4, 7 ngày (IDSA 2014); 25 mg/kg/liều mỗi 12 giờ, 6–<10 kg: 250 mg, 5 ngày (AWaRe 2022).",
+  "Chưa đỡ sau đợt uống: cân nhắc swab (NICE NG153 mục 1.1.12); đánh giá lại: herpes simplex, viêm mô tế bào, kháng sinh đã dùng (mục 1.1.9); chốc bọng nước ở trẻ ≤ 1 tuổi: cân nhắc chuyển hoặc xin ý kiến (mục 1.1.16).",
+  "Biến chứng: viêm mô bào, viêm bạch mạch, viêm hạch, nhiễm khuẩn huyết, viêm cầu thận lành tính (QĐ 4416 mục 2.1)."
+ ],
+ "nguon": [
+  "QĐ 4416 – Bộ Y tế, QĐ 4416/QĐ-BYT 2023, Hướng dẫn chẩn đoán và điều trị các bệnh da liễu – TL-0397 – ĐÃ ĐỌC: Chốc mục 1.1–1.3, 2.1–2.4, 3.1, 3.2.1, 3.2.2, 4; Thủy đậu mục 2.1–2.3; Herpes simplex mục 2.1; Hội chứng bong vảy da do tụ cầu mục 1.3, 2.1; Nhiễm Candida mục 1.2, 2.1",
+  "IDSA 2014 – Stevens DL et al., Practice guidelines for the diagnosis and management of skin and soft tissue infections, Clin Infect Dis 2014;59(2):e10–52 – TL-0270 – ĐÃ ĐỌC: khuyến cáo I.1, I.2 (a, b, c); Bảng 2 (dòng chốc, MSSA); Hình 1",
+  "NICE NG153 2020 – Impetigo: antimicrobial prescribing – TL-0428 – ĐÃ ĐỌC: mục 1.1.1–1.1.16, 1.2.1, Bảng 2 và chú thích",
+  "AWaRe 2022 – WHO AWaRe antibiotic book – TL-0018 – ĐÃ ĐỌC: chương 16 (impetigo, erysipelas, cellulitis; 2 trang tóm tắt); chương 2 Bảng 2.3 (tiếp theo: tránh dùng kháng sinh còn dư, tránh xin kháng sinh không đơn)",
+  "CDC 2024 – Clinical Overview of Chickenpox (Varicella) – TL-0255 – ĐÃ ĐỌC: thời gian ủ bệnh, đặc điểm lâm sàng, biến chứng",
+  "NICE NG143 2021 – Fever in under 5s: assessment and initial management – TL-0262 – ĐÃ ĐỌC: mục 1.2.15 (Bảng 1 nhịp nhanh), 1.2.16, 1.6.4–1.6.6, 1.7.2",
+  "WHO Pocket book 2013 – Pocket book of hospital care for children – TL-0250 – ĐÃ ĐỌC: tr. 251 (mục Pain control) (paracetamol 10–15 mg/kg mỗi 4–6 giờ)",
+  "QĐ 708/2015 – Bộ Y tế, Hướng dẫn sử dụng kháng sinh – TL-0015 – ĐÃ ĐỌC: Viêm màng não mủ mục 4.2 (paracetamol không quá 60 mg/kg/ngày)",
+  "WHO 2024 – Guideline on management of pneumonia and diarrhoea in children up to 10 years of age – TL-0245 – ĐÃ ĐỌC: chú thích dấu hiệu nguy hiểm toàn thân",
+  "Không có trong tài liệu đã tải: hàm lượng chế phẩm cephalexin, cloxacillin, paracetamol; giới hạn tuổi nhũ nhi của mupirocin, acid fusidic; ngưỡng SIRS nhũ nhi; chăm sóc tã cụ thể (tần suất thay, kem bảo vệ da); cơ chế amoxicillin đơn thuần không hiệu quả với tụ cầu; lịch xét nghiệm nước tiểu sau chốc; khoảng cách tái khám nhũ nhi (3–4, 3–6 ngày là suy luận); giá xét nghiệm (danh mục của app)."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-07, bản 1 (viết: Sonnet). Tài liệu đã đọc: TL-0397, TL-0270, TL-0428, TL-0018 (chương 16, chương 2), TL-0255, TL-0262, TL-0250, TL-0015, TL-0245.",
+  "Theo sổ mâu thuẫn, không quyết lại: kết hợp bôi và uống (DL-0416); thuốc, liều, số ngày kháng sinh (DL-0416, NH-1179, DL-0434, NH-1196); chốc bọng nước bôi hay uống (NH-1186 mục 1); chốc nhũ nhi có sốt nhẹ ngoại trú hay chuyển viện, xét nghiệm nước tiểu sau khỏi chấm a (NH-1185); amoxicillin đơn thuần chấm w khi tiếp tục (NH-1186 mục 3). Không có mâu thuẫn mới.",
+  "Thiết kế: tổn thương chủ yếu ở vùng tã (bọng nước nhỏ) và đùi trái; kháng sinh uống từ lượt 1. Lượt 2 đỡ một phần do tã ướt và cào; lượt 3 khỏi. Cấy dịch chấm a (không bắt buộc, để dành), công thức máu, CRP, PCR chấm n. Ảnh da: dùng lại HA-DA-0031 (SCIN) đã có trong kho cho tổn thương đùi trái; vùng tã mô tả bằng chữ (không ảnh vùng kín).",
+  "Chỗ nghi ngờ: ảnh HA-DA-0031 là chốc không bọng nước ở đùi của trẻ có vẻ lớn hơn nhũ nhi (đã dùng ở NH-1173, NH-1179, NH-1193)."
+ ]
+}
