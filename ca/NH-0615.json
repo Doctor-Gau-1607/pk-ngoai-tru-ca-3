@@ -1,0 +1,723 @@
+{
+ "ma_ca": "NH-0615",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-09)",
+ "benh": "NH_viem_phoi_tre_em_hoc_sinh",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Viêm phổi trẻ em",
+  "chan_doan_phai_loai_tru": [
+   "Lao",
+   "Dị vật đường thở",
+   "Viêm tiểu phế quản"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Mất ngủ kéo dài",
+  "thuoc_dang_dung": "Thuốc nam không rõ loại",
+  "ly_do_that_su_den_kham": "Muốn được truyền dịch",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Thanh Mai",
+  "tuoi": 10,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 5",
+  "can_nang": 30,
+  "chieu_cao": 138,
+  "xung_ho": "Bé 10 tuổi, xưng 'con', gọi bác sĩ là 'bác sĩ', trả lời ngắn, lễ phép, hay phải ngừng giữa câu vì ho. Mẹ là người kể bệnh chính: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em' với bác sĩ.",
+  "tinh_cach": "Bé nhút nhát, sợ kim tiêm, sợ 'chụp tia' vì nghe bạn nói. Mẹ (chị Liên, 38 tuổi, chủ tiệm may) nói nhanh, thương con, tin 'chai nước biển có sinh tố' giúp con có sức, ngại đi xét nghiệm vì 'tốn tiền, mất buổi bán', lo con thiếu ngủ nhiều tuần vì học thêm buổi tối nên 'yếu người mới sinh bệnh'.",
+  "kieu_nhieu": "Mẹ tự cho bé uống thuốc nam (nấu gói lá) 5 ngày nay. Hỏi chung 'có cho uống thuốc gì không' thì mẹ chỉ nói 'thuốc hạ sốt và thuốc ho thuốc mát'; chỉ khai rõ gói lá, mua ở đâu, mấy bát mỗi ngày, mấy ngày khi bác sĩ hỏi cụ thể và nhẹ nhàng, không trách. Mẹ và bé đều từ chối lấy máu, mẹ còn từ chối chụp X-quang ở lượt 1.",
+  "nguoi_nha": "Mẹ bé (chị Liên), 38 tuổi, đi cùng, trả lời hầu hết câu hỏi (nguoi_noi = nguoi_nha). Khi bác sĩ hỏi thẳng bé (đau chỗ nào, có sợ không, ngủ được không) thì bé trả lời ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Liên)",
+  "ngoai_hinh": {
+   "da": "#f0c6a2",
+   "toc": "#1a1411",
+   "kieuToc": "dai",
+   "ao": "#f4a6b8",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e6b48e",
+    "toc": "#2a1d16",
+    "kieuToc": "ngan",
+    "ao": "#6aa0b8",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé ho sốt 5 ngày, mệt, ngủ kém; mẹ xin truyền nước cho bé có sức",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · ho sốt ngày thứ 5",
+   "tiep_don": "Bé gái 10 tuổi, 30 kg, học sinh lớp 5, mẹ đưa đến vì ho và sốt 5 ngày nay, mệt, ăn ít, ngủ kém. Mẹ xin cho bé truyền nước để có sức học. Sinh hiệu: nhiệt 38,9 °C, mạch 116 l/p, HA 100/62 mmHg, nhịp thở 34 l/p, SpO₂ 96%. Bé tỉnh, hơi mệt, phải ngừng giữa câu để ho.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện ngay cho Mai là quá mức: bé tỉnh, uống được, SpO₂ 96%, không rút lõm, không dấu hiệu nặng (QĐ 101/2014 mục V.2, VII.1; WHO 2013 mục 4.2.2 tr. 86: điều trị ngoại trú). Ở viện bé bị lấy máu, đặt kim mà bé sợ và mẹ đang từ chối; mẹ nghỉ bán cả tuần và càng tin 'phải nằm viện, phải truyền mới khỏi'.",
+    "chuyen_tuyen": "Chuyển Mai lên bệnh viện nhi ngay khi chưa có dấu hiệu nặng làm cả nhà đi xa, chờ lâu, tốn kém mà xử trí không khác (NICE NG250 2025 khuyến cáo 1.2.6 chỉ 'cân nhắc'; QĐ 101 mục VII.1). Mẹ vốn ngại xét nghiệm có thể bỏ giữa chừng, mất theo dõi.",
+    "theo_doi": "Giữ Mai lại truyền dịch vài giờ theo ý mẹ là không có chỉ định: bé uống được, môi ẩm, tiểu bình thường; bù dịch tĩnh mạch chỉ khi mất nước không uống được (QĐ 101 mục VII.2.3b). Bé phải đặt kim, sợ hơn; mẹ tin truyền nước là thuốc chính nên dễ bỏ liều kháng sinh uống ở nhà."
+   },
+   "loi_mo": "Bác sĩ ơi, con em ho sốt mấy hôm nay, đêm ho không ngủ được, mệt lắm. Bác sĩ cho nó truyền chai nước biển có sinh tố cho có sức đi nha, em thấy nó yếu quá.",
+   "sinh_hieu": {
+    "mach": 116,
+    "ha": "100/62",
+    "nhiet": "38,9",
+    "nhip_tho": 34,
+    "spo2": 96,
+    "canh_bao": [
+     "nhiet",
+     "mach",
+     "nhip_tho"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Cháu ho và sốt 5 ngày nay, mệt, ăn ít. Mẹ xin cho cháu truyền nước biển có sinh tố để có sức đi học; cháu thức khuya học thêm nhiều tuần nay nên mẹ nghĩ 'yếu người nên mới bệnh'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời gian bệnh"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho khởi phát từ từ, ban đầu ho khan, hai ngày nay ho có đờm (bé nuốt, không khạc). Ho nhiều về đêm, ho từng cơn làm bé thức giấc. Đau nhói nhẹ ở ngực phải khi hít sâu và khi ho mạnh. Không ho ra máu, không ho rũ rượi rồi nôn, không rít khi hít vào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm ho, đau ngực kiểu màng phổi"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Sốt từ chiều 5 ngày trước, 38,5–39,2 °C, uống paracetamol giảm 1–2 giờ rồi sốt lại; đêm qua 39,2 °C, ớn lạnh, chưa co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiểu sốt, thời gian sốt"
+    },
+    {
+     "id": "tho",
+     "noi_dung": "Mẹ thấy con thở nhanh hơn thường, ngực không lõm khi thở, môi không tím, nói được từng câu ngắn rồi ho, không thở rên, không khò khè, không thở rít.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thở nhanh, không suy hô hấp nặng"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Lớp bé tuần này có 4–5 bạn nghỉ vì ho sốt. Nhà không ai ho kéo dài.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ học đường (Mycoplasma ở trẻ học đường)"
+    },
+    {
+     "id": "mat_ngu",
+     "noi_dung": "Hai tuần nay bé học thêm ba tối mỗi tuần và ôn thi giữa kỳ, ngủ khoảng 5 giờ mỗi đêm, ăn uống thất thường. Mệt, 'nóng trong' trước khi ho khoảng 2–3 ngày. 5 ngày nay ho đêm nên ngủ càng ít.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: mất ngủ kéo dài",
+     "nhieu": 1
+    },
+    {
+     "id": "thuoc_nam",
+     "noi_dung": "Từ lúc bắt đầu ho (5 ngày nay) mẹ nấu gói lá khô mua của người quen ở chợ, nghe nói 'giải nhiệt, trị ho, dễ ngủ', cho bé uống 2 bát mỗi ngày. Không biết tên các vị, bao bì không ghi thành phần, còn giữ một gói. Ngoài ra chỉ có paracetamol 325 mg ngày 2–3 lần; chưa dùng kháng sinh, aspirin, ibuprofen.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có uống thuốc gì không' thì mẹ chỉ nói 'thuốc hạ sốt và thuốc ho thuốc mát'. Chỉ khai rõ khi bác sĩ hỏi cụ thể: thuốc nam hay thuốc bắc, mua ở đâu, uống từ bao giờ, mấy lần, còn giữ gói không, có kháng sinh không.",
+     "k": 1,
+     "y": "Thuốc tự dùng 5 ngày, không rõ thành phần; chưa dùng kháng sinh",
+     "nhieu": 1
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Chưa từng dị ứng thuốc, không dị ứng penicillin hay amoxicillin. Không hen, không khò khè tái diễn, chưa từng viêm phổi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dị ứng, tiền sử hô hấp (chọn kháng sinh, loại trừ hen)"
+    },
+    {
+     "id": "xam_nhap",
+     "noi_dung": "Bé không bị sặc hay ho sặc sụa lúc ăn, chơi; không ngậm hạt, bút, đồ chơi trong miệng; ho không khởi phát đột ngột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có hội chứng xâm nhập (loại trừ dị vật đường thở)"
+    },
+    {
+     "id": "lao",
+     "noi_dung": "Không ai trong nhà hay người thân ho kéo dài hoặc đang chữa lao. Bé có sẹo BCG ở cánh tay trái, không sút cân, không ra mồ hôi đêm, trước đợt này ăn ngủ bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc lao, triệu chứng toàn thân kéo dài (loại trừ lao)"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn ít, uống được nước và sữa, uống khoảng 1 lít mỗi ngày; không nôn, không tiêu chảy; đi tiểu 4 lần mỗi ngày, nước vàng nhạt. Không li bì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống được, không mất nước (không có chỉ định truyền dịch)"
+    },
+    {
+     "id": "dau_hong",
+     "noi_dung": "Bé hơi đau họng hai ngày đầu, nay hết; nôn một lần sau cơn ho, không nôn thêm; không đau bụng, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nhiễu: đau họng, nôn sau ho (hướng viêm họng, tiêu hóa)",
+     "nhieu": 1
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Khi bác sĩ đề nghị xét nghiệm máu: bé sợ kim, 'con sợ lắm'; mẹ nói 'tốn tiền, rút máu con yếu thêm, xét nghiệm xong cũng cho thuốc y vậy'. Khi đề nghị chụp X-quang ngực: mẹ nghe nói 'chụp tia ảnh hưởng con gái' nên không đồng ý. Cả hai đồng ý khám kỹ, đo SpO₂ và theo dõi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm máu và X-quang: lý do, phạm vi chấp nhận"
+    },
+    {
+     "id": "y_muon_that",
+     "noi_dung": "Điều mẹ lo nhất là bé 'kiệt sức vì thức khuya' rồi bệnh nặng thêm, nên mẹ muốn truyền nước 'bổ' cho mau khỏi. Mẹ nghĩ truyền nước là thuốc chính, uống thuốc không nhanh bằng; chưa nghĩ truyền dịch cũng phải đặt kim, mà bé đang sợ kim.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ chỉ nói khi bác sĩ hỏi 'chị lo điều gì nhất' hoặc 'chị mong muốn gì ở buổi khám hôm nay', hoặc khi giải thích truyền dịch cũng đặt kim.",
+     "k": 0,
+     "y": "Động cơ thật: muốn truyền dịch cho khỏe nhanh"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 30 kg, cao 138 cm. Bé tỉnh, trả lời đúng, mệt nhẹ, ho từng cơn khi nói dài. Môi hồng, niêm mạc ẩm, véo da trở lại nhanh, đầu chi ấm, mao mạch dưới 2 giây: không mất nước. Quầng thâm nhẹ quanh mắt.",
+     "k": 1,
+     "hien": "Cân 30 kg. Tỉnh, mệt nhẹ, ho từng cơn khi nói dài. Môi hồng."
+    },
+    "dau_mat_co": {
+     "a": "Hạch cổ nhỏ, di động, không đau. Cổ mềm, không cứng gáy.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng hơi đỏ, amidan không to, không mủ, không giả mạc. Màng nhĩ hai bên bình thường. Mũi ít dịch trong.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim nhanh đều 116 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 116 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 34 l/p. Lồng ngực cân đối, không co lõm lồng ngực, không phập phồng cánh mũi. Rung thanh tăng nhẹ và gõ hơi đục ở đáy phổi phải (phía sau). Nghe thấy ran nổ nhỏ hạt khu trú ở đáy phổi phải; phổi trái rì rào phế nang êm dịu. Không ran rít, không ran ngáy, không tiếng cọ màng phổi, thông khí hai bên đều, không giảm thông khí một bên.",
+     "k": 1,
+     "hien": "Nhịp thở 34 l/p. Không co lõm lồng ngực, không phập phồng cánh mũi.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt khu trú ở đáy phổi phải."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau khu trú, hố chậu phải không đau, gan lách không sờ thấy dưới bờ sườn.",
+     "k": 0
+    },
+    "da": {
+     "a": "Sẹo BCG ở cánh tay trái. Không ban, không chấm xuất huyết, không tím.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "a",
+     "r": "Bé và mẹ không đồng ý lấy máu (bé sợ kim, mẹ ngại tốn kém). Không có kết quả.",
+     "n": "Không bắt buộc. QĐ 101/2014 mục VI.2: công thức máu, CRP chỉ làm ở cơ sở có máy, thường tăng khi vi khuẩn, bình thường nếu virus hoặc vi khuẩn không điển hình; mục VII.1.1: khi không có xét nghiệm hỗ trợ vẫn cho kháng sinh uống cho mọi trẻ viêm phổi. Được từ chối sau tư vấn (Luật KBCB 15/2023 Điều 13 khoản 1); trẻ chưa thành niên thì mẹ quyết định (Điều 15 khoản 3a)."
+    },
+    "crp": {
+     "v": "a",
+     "r": "Không làm: cần lấy máu, bé và mẹ từ chối. Không có kết quả.",
+     "n": "Như công thức máu: không bắt buộc (QĐ 101/2014 mục VI.2). Kết quả CRP không có ngưỡng cho trẻ em trong tài liệu đã tải và không đổi xử trí hôm nay."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Mẹ không đồng ý chụp X-quang ngực (lo 'tia ảnh hưởng con gái'). Không có kết quả.",
+     "n": "Không bắt buộc. QĐ 101/2014 mục VI.1 và QĐ 3312/2015 (mục 2.1): nơi có máy thì X-quang là bằng chứng khách quan nhưng chẩn đoán chủ yếu dựa vào lâm sàng (QĐ 101 mục V). QĐ 708/2015 Phụ lục 1 khuyến cáo 5.2 và WHO 2013 mục 4.1 tr. 77: không chụp thường quy cho thể không cần nhập viện; chỉ khi nặng, không đáp ứng, nghi biến chứng hoặc chẩn đoán chưa rõ. Nêu rõ sẽ đề nghị lại nếu bé không đáp ứng."
+    },
+    "mycoplasma": {
+     "v": "n",
+     "r": "Không làm (cần lấy máu hoặc dịch hô hấp, bé và mẹ từ chối; kết quả cũng không về kịp trong ngày).",
+     "n": "Không cần để quyết định hôm nay: xét nghiệm mất 240 phút và không đổi thuốc đầu tay (QĐ 3312/2015 Viêm phổi không điển hình mục 4–5: PCR hoặc huyết thanh xác định căn nguyên; lâm sàng, dịch tễ gợi ý)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi cộng đồng không nặng ở trẻ gái 10 tuổi, thùy dưới phổi phải, ngày bệnh thứ 5, nghi vi khuẩn không điển hình (Mycoplasma pneumoniae); chưa có xét nghiệm vì bé và mẹ từ chối",
+     "ok": 1,
+     "n": "Ho, sốt kèm thở nhanh (34 l/p, ngưỡng trẻ > 5 tuổi ≥ 30 l/p) và ran nổ khu trú đáy phổi phải (QĐ 3312/2015 mục 1.1; QĐ 101/2014 mục V.1). Không rút lõm, SpO₂ 96%, uống được: không nặng (QĐ 101 mục V.2). Trẻ > 5 tuổi hay gặp Mycoplasma (QĐ 101 mục IV); lớp có nhiều bạn ho sốt, NICE NG250 2025 (ghi chú Bảng 1–2): Mycoplasma bùng phát khoảng 4 năm một lần, hay gặp ở trẻ học đường."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Nghi lao ở trẻ khi bệnh kéo dài trên 02 tuần cùng ho kéo dài, sốt không rõ, giảm cân, mồ hôi đêm, hoặc viêm phổi cấp không đáp ứng kháng sinh 02 tuần; hỏi tiếp xúc nguồn lây (QĐ 162/2024 Phần II Bảng 1 mục 1.1a; mục 3.4.1c). Bé ho 5 ngày, khởi phát cấp, không tiếp xúc, có sẹo BCG, không sút cân."
+    },
+    {
+     "t": "Dị vật đường thở",
+     "n": "Hay gặp ở trẻ 6 tháng–5 tuổi, có hội chứng xâm nhập, tiếng lật phật hoặc rít một bên (QĐ 3312/2015 Dị vật đường thở mục 2, 3.1–3.2, tr. 279–280). Bé 10 tuổi, không sặc, sốt cao, thông khí hai bên đều; dị vật mới thì X-quang ít giá trị (mục 3.3)."
+    },
+    {
+     "t": "Viêm tiểu phế quản",
+     "n": "Bệnh của trẻ còn bú, ran rít, ran ngáy, co kéo cơ hô hấp (QĐ 3312/2015 mục 1.2, 3.1, tr. 275); NICE NG9 2021 khuyến cáo 1.1.1: dưới 2 tuổi. Bé 10 tuổi, không ran rít, có đông đặc khu trú."
+    },
+    {
+     "t": "Hen hoặc đợt khò khè",
+     "n": "Không khò khè, không ran rít, không tiền sử khò khè hay hen; WHO 2013 mục 4.2.2 tr. 87 dặn loại khò khè khi bé không đáp ứng, nên xét lại ở lượt tái khám."
+    },
+    {
+     "t": "Viêm phổi nặng hoặc có biến chứng (tràn dịch màng phổi, nhiễm khuẩn huyết)",
+     "n": "Tỉnh, uống được, không rút lõm, SpO₂ 96% (QĐ 101/2014 mục V.2; QĐ 708/2015 Phụ lục 1 khuyến cáo 5.3: nhập viện khi SpO₂ < 92%). Không gõ đục kèm giảm thông khí (QĐ 101 mục VII.3.1a). X-quang chưa chụp được."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Điều trị ngoại trú tại nhà, hẹn tái khám sau 2–3 ngày hoặc sớm hơn nếu có dấu hiệu nặng; dặn mẹ dấu hiệu phải đưa bé đến ngay (thở nhanh hơn, khó thở, rút lõm lồng ngực, bỏ ăn hoặc uống kém, li bì, tím)",
+     "v": "c",
+     "n": "QĐ 101/2014 mục VII.1; QĐ 3312/2015 mục 4.1; WHO 2013 mục 4.2.2 tr. 86. Hẹn khám lại sau 3 ngày (QĐ 101 mục VII.1.2; WHO 2013 tr. 87) hoặc sau 2 ngày (QĐ 708/2015 Phụ lục 1 khuyến cáo 5.3): đều dùng được (sổ mâu thuẫn, HH-0876)."
+    },
+    {
+     "t": "Kháng sinh uống, một trong hai cách: macrolid (azithromycin 10 mg/kg × 1 lần/ngày lúc đói = 300 mg, 5 ngày; hoặc clarithromycin 15 mg/kg/ngày chia 2 lần, 7 ngày) HOẶC amoxicillin 500 mg × 3 lần/ngày × 3 ngày",
+     "v": "c",
+     "n": "Macrolid: QĐ 101/2014 mục VII.1.1b (azithromycin 3–5 ngày, clarithromycin 7 ngày); QĐ 3312/2015 mục 4.1.2 tr. 264 (azithromycin 5 ngày, clarithromycin 7–10 ngày). Amoxicillin: NICE NG250 2025 khuyến cáo 1.6.4, Bảng 2. WHO 2024 khuyến cáo 8: không chọn thuốc cho 5–9 tuổi. Khác nhau vì năm và bối cảnh (BYT nhấn Mycoplasma ở trẻ lớn; NICE theo nghi ngờ lâm sàng); phối hợp ngay từ đầu chấm a (sổ mâu thuẫn, NH-0619 mục 1)."
+    },
+    {
+     "t": "Ghi nhận bé và mẹ từ chối xét nghiệm máu và X-quang sau khi tư vấn bằng lý do cụ thể (tuổi, thở nhanh nhưng chưa nặng, vì sao làm xét nghiệm, vì sao hôm nay chưa bắt buộc), nghe nỗi sợ kim và sợ tia, không ép; hồ sơ ghi cam kết từ chối; nói rõ sẽ đề nghị lại nếu bé không đáp ứng; chuyển sang phương án B là khám kỹ, SpO₂, kháng sinh theo kinh nghiệm, hẹn tái khám",
+     "v": "c",
+     "n": "Luật KBCB 15/2023 Điều 13 khoản 1, Điều 10 khoản 4, Điều 15 khoản 3a; QĐ 101/2014 mục VII.1.1 (không có xét nghiệm vẫn cho kháng sinh uống). Mẫu cam kết, tuổi cần hỏi ý kiến bé, cách giúp bé bớt sợ kim: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giải thích vì sao chưa cần truyền dịch bằng dấu hiệu cụ thể (bé uống được, môi ẩm, tiểu bình thường, SpO₂ 96%); truyền cũng là đặt kim; cho uống đủ nước, ăn lỏng dễ tiêu chia nhỏ bữa",
+     "v": "c",
+     "n": "QĐ 101/2014 mục VII.1 và VII.2.3b (bù dịch tĩnh mạch chỉ khi mất nước không uống được); WHO 2013 mục 4.2.2 tr. 86. Lượng nước mỗi ngày: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng thuốc nam không rõ thành phần; mang gói còn lại và ảnh bao bì đến lần tái khám; ghi tên, nguồn mua, thời gian dùng",
+     "v": "c",
+     "n": "Thuốc truyền thống có thể gây ngộ độc (WHO 2013 mục 1.6 tr. 26); tránh thuốc có hại không cần thiết (mục 4.2.2 tr. 87). Tác dụng, tương tác của gói thuốc: không có trong tài liệu đã tải. Thức uống ấm ngọt làm dịu họng: WHO 2013 mục 4.4; QĐ 101 mục VII.1."
+    },
+    {
+     "t": "Hạ sốt bằng paracetamol đơn chất 10–15 mg/kg/lần (300–450 mg) khi sốt ≥ 38,5 °C hoặc khi sốt ≥ 39 °C làm bé khó chịu; mặc thoáng; không dùng thuốc ho chứa codein, atropin",
+     "v": "c",
+     "n": "QĐ 101/2014 mục VII.2.3a và QĐ 3312/2015 mục 4.2.2: ≥ 38,5 °C, paracetamol 10–15 mg/kg/lần cách 6 giờ; WHO 2013 mục 4.4: khi ≥ 39 °C làm bé khó chịu; tránh atropin, codein, cồn (mục 4.2.2 tr. 87). Ghi cả hai ngưỡng (NH-0199 mục 3)."
+    },
+    {
+     "t": "Truyền dịch hoặc truyền kháng sinh theo yêu cầu của mẹ",
+     "v": "w",
+     "n": "Không có chỉ định: bé uống được (QĐ 101/2014 mục VII.2.3b); viêm phổi không nặng dùng kháng sinh uống (mục VII.1.1); tiêm, truyền dành cho viêm phổi nặng (mục VII.2.2)."
+    },
+    {
+     "t": "Kê thuốc ho chứa codein hoặc atropin, hoặc kháng sinh phổ rộng đường tiêm (ceftriaxon) cho viêm phổi không nặng",
+     "v": "w",
+     "n": "WHO 2013 mục 4.2.2 tr. 87 tránh atropin, codein; QĐ 101/2014 mục VII.2.2 dành ceftriaxon cho viêm phổi nặng khi thất bại; beta-lactam không phủ Mycoplasma (mục IV)."
+    },
+    {
+     "t": "Nài ép, giữ bé lại để lấy máu hoặc chụp phim bằng được, hoặc từ chối khám tiếp vì mẹ không đồng ý xét nghiệm",
+     "v": "w",
+     "n": "Người bệnh không bị ép buộc khám, chữa bệnh (Luật KBCB 15/2023 Điều 10 khoản 4); sau tư vấn phải ghi nhận cam kết (Điều 13 khoản 1) và tiếp tục theo dõi bằng phương án B."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển bệnh viện nhi ngay hôm nay",
+     "v": "a",
+     "n": "Không bắt buộc: QĐ 101/2014 mục VII.1; WHO 2013 tr. 86; NICE NG250 2025 khuyến cáo 1.2.6 'cân nhắc' chuyển. Không nguồn nào nói gây hại (NH-0619 mục 3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi cộng đồng không nặng, thùy dưới phổi phải, bé gái 10 tuổi 30 kg, ngày bệnh thứ 5; nghi Mycoplasma pneumoniae (dịch tễ lớp học, tuổi học đường), căn nguyên chưa xác định",
+     "Chưa có công thức máu, CRP, X-quang vì bé và mẹ từ chối; đã ghi nhận và có phương án B",
+     "Đã loại trừ ở mức lâm sàng: lao, dị vật đường thở, viêm tiểu phế quản; chưa thấy hen hay biến chứng",
+     "Yếu tố khởi phát: mất ngủ kéo dài vì học thêm và ôn thi; tự dùng thuốc nam không rõ thành phần 5 ngày",
+     "Nhiễu: mẹ muốn truyền dịch để bé có sức; mẹ ngại xét nghiệm vì tốn tiền, sợ kim, sợ tia"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: hỏi thời gian ho, sốt, thở nhanh, đau ngực; dịch tễ lớp học; tiếp xúc lao, hội chứng xâm nhập, tiền sử khò khè; thuốc đã dùng (nhất là thuốc nam), dị ứng; khám toàn thân và mất nước, nhịp thở, SpO₂, rút lõm, nghe phổi, bụng; đề nghị cận lâm sàng; kết luận rồi xử trí.",
+     "Chẩn đoán chủ yếu dựa vào lâm sàng: ho, sốt kèm thở nhanh (trẻ > 5 tuổi ≥ 30 l/p) hoặc phổi có tiếng bất thường (QĐ 101/2014 mục V.1; QĐ 3312/2015 mục 1.1). Không nặng: tỉnh, uống được, không rút lõm, SpO₂ ≥ 90% (QĐ 101 mục V.2). WHO 2024 khuyến cáo 7: không có tiêu chuẩn lâm sàng chuẩn cho 5–9 tuổi.",
+     "Căn nguyên: Mycoplasma khoảng 50% ở trẻ > 5 tuổi (QĐ 101 mục IV); triệu chứng toàn thân rầm rộ, thực thể nghèo nàn (QĐ 3312 Viêm phổi không điển hình mục 3). Bé có ran khu trú nên chưa loại phế cầu; căn nguyên không đổi xử trí ban đầu.",
+     "Loại trừ: lao (ho 5 ngày, không sút cân, không tiếp xúc; QĐ 162/2024 Phần II Bảng 1 mục 1.1a); dị vật (không hội chứng xâm nhập; QĐ 3312 Dị vật đường thở mục 2–3); viêm tiểu phế quản (trẻ còn bú; QĐ 3312 mục 1.2).",
+     "Máu và X-quang không bắt buộc ở thể không nặng (QĐ 101 mục VI so với WHO 2013 mục 4.1 tr. 77). Không thể là 'chỉ thiếu ngủ': sốt 39 °C, thở 34 l/p, ran nổ khu trú không giải thích được bằng mất ngủ."
+    ],
+    "phan_tich_xu_tri": [
+     "Điều trị tại nhà, hẹn tái khám 2–3 ngày (QĐ 101/2014 mục VII.1; QĐ 708/2015 Phụ lục 1 khuyến cáo 5.3; WHO 2013 tr. 87); nguồn nào cũng dặn quay lại ngay khi nặng.",
+     "Kháng sinh uống, ghi cả hai: macrolid (QĐ 101 mục VII.1.1b; QĐ 3312 mục 4.1.2) hoặc amoxicillin 3 ngày (NICE NG250 2025 Bảng 2); WHO 2024 khuyến cáo 8 để trống. Nếu bé nhận amoxicillin cần nhớ Mycoplasma kháng tự nhiên beta-lactam (QĐ 101 mục IV) khi tái khám.",
+     "Từ chối: không có xét nghiệm vẫn có kháng sinh uống (QĐ 101 mục VII.1.1); tôn trọng sau tư vấn, ghi cam kết (Luật KBCB 15/2023 Điều 13 khoản 1; mẹ là người đại diện, Điều 15 khoản 3a). Điểm dạy: đề nghị đủ, nói lý do, nghe nỗi sợ, nêu mốc đề nghị lại; không ép.",
+     "Không truyền dịch, không tiêm kháng sinh: bé uống được (QĐ 101 mục VII.2.3b); giải thích bằng dấu hiệu cụ thể. Thuốc nam: ngưng (WHO 2013 mục 1.6 tr. 26). Hạ sốt paracetamol; không thuốc ho codein, atropin (WHO 2013 tr. 87).",
+     "Quay lại ngay khi thở nhanh hơn, rút lõm, không uống được, li bì, tím (QĐ 101 mục VII.1; NICE NG250 2025 khuyến cáo 1.10.3–1.10.4). Sốt và khó thở thường hết trong 3–4 ngày sau khi bắt đầu thuốc, ho có thể tới 4 tuần (NICE 1.10.2)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Lựa chọn A – Azithromycin",
+      "ham_luong": "Hỗn dịch 200 mg/5 ml (hoặc viên 250 mg)",
+      "lieu": "10 mg/kg × 1 lần/ngày = 300 mg (7,5 ml hỗn dịch)",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày, lúc đói",
+      "so_ngay": "5 ngày (QĐ 101: 3–5 ngày; QĐ 3312: 5 ngày)",
+      "ghi_chu": "QĐ 101/2014 mục VII.1.1b; QĐ 3312/2015 mục 4.1.2 tr. 264. Cùng nhóm: clarithromycin 15 mg/kg/ngày chia 2 lần (225 mg × 2), 7 ngày (QĐ 101) hoặc 7–10 ngày (QĐ 3312); NICE NG250 2025 Bảng 2: clarithromycin 250 mg × 2 lần/ngày × 3 ngày cho bé 30–40 kg."
+     },
+     {
+      "thuoc": "Lựa chọn B – Amoxicillin",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg × 3 lần/ngày (≈ 50 mg/kg/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "3 lần/ngày, cách đều trong ngày",
+      "so_ngay": "3 ngày (NICE khuyến cáo 1.6.6: dừng sau 5 ngày trừ khi chưa ổn định)",
+      "ghi_chu": "NICE NG250 2025 khuyến cáo 1.6.4 và Bảng 2 (5–11 tuổi); NICE ghi có thể dùng liều cao hơn (xem BNF trẻ em, không có trong tài liệu đã tải). QĐ 101 nêu amoxicillin 80 mg/kg/ngày chia 2 cho trẻ < 5 tuổi và khi đổi hoặc kết hợp ở trẻ > 5 tuổi (mục VII.1.2)."
+     },
+     {
+      "thuoc": "Paracetamol đơn chất",
+      "ham_luong": "Viên 325 mg",
+      "lieu": "325 mg/lần (≈ 11 mg/kg; khoảng 10–15 mg/kg là 300–450 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt ≥ 38,5 °C (QĐ 101) hoặc ≥ 39 °C làm bé khó chịu (WHO 2013), cách nhau ít nhất 6 giờ",
+      "so_ngay": "Những ngày còn sốt; tối đa 60 mg/kg/24 giờ (1.800 mg)",
+      "ghi_chu": "QĐ 101/2014 mục VII.2.3a; QĐ 3312/2015 mục 4.2.2; WHO 2013 mục 4.4; trần 60 mg/kg/24 giờ: QĐ 708/2015 Viêm màng não mủ mục 4.2; AWaRe 2022 tr. 50 cho ≥ 30 kg tới 4 g/ngày (cao hơn, mức 60 mg/kg thận trọng hơn; NH-0142)."
+     },
+     {
+      "thuoc": "Nước ấm ngọt, oresol hoặc nước trái cây",
+      "ham_luong": "Theo hướng dẫn nhà sản xuất nếu dùng oresol",
+      "lieu": "Uống nhiều theo nhu cầu, từng ngụm nếu bé chán uống",
+      "duong": "Uống",
+      "thoi_diem": "Rải đều trong ngày, thêm khi sốt",
+      "so_ngay": "Đến khi hết sốt và ăn uống lại bình thường",
+      "ghi_chu": "WHO 2013 mục 4.2.2 tr. 86, mục 4.4; QĐ 101/2014 mục VII.1. Lượng nước mỗi ngày: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Bé bị viêm phổi chưa nặng, uống thuốc ở nhà là đủ; truyền nước không làm bé khỏi nhanh hơn mà phải đặt kim, điều bé sợ (QĐ 101/2014 mục VII.2.3b).",
+     "Hôm nay chưa lấy máu và chụp phim theo ý gia đình; bác sĩ ghi hồ sơ và xin chị ký cam kết (Luật KBCB 15/2023 Điều 13 khoản 1). Nếu bé không đỡ, bác sĩ sẽ đề nghị lại; chị đổi ý lúc nào cũng được.",
+     "Ngưng gói thuốc nam, mang gói còn lại đến lần sau. Không tự cho thuốc khác, nhất là thuốc ho chứa codein.",
+     "Uống kháng sinh đủ, đúng giờ (azithromycin lúc đói buổi sáng); paracetamol khi ≥ 38,5 °C hoặc bé khó chịu; uống nhiều nước ấm, ăn lỏng chia nhỏ bữa; cho bé ngủ đủ, nghỉ học đến khi hết sốt, tạm ngừng học thêm buổi tối.",
+     "Đưa bé đến ngay nếu thở nhanh hơn, khó thở, ngực lõm, uống kém hoặc bỏ ăn, li bì, môi tím (QĐ 101 mục VII.1; NICE NG250 2025 khuyến cáo 1.10.4).",
+     "Tái khám sau 2–3 ngày (QĐ 708/2015 Phụ lục 1 khuyến cáo 5.3; QĐ 101 mục VII.1.2)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau 3 ngày điều trị (ngày bệnh thứ 8)",
+   "tiep_don": "Bé Mai tái khám theo hẹn sau 3 ngày dùng kháng sinh theo đơn hôm trước, mẹ cho uống đủ liều đúng giờ và đã ngưng thuốc nam. Bé vẫn sốt, ho nhiều, ăn rất ít, hai đêm nay vẫn ho không ngủ được; mẹ nói 'uống ba ngày rồi mà con không bớt', xin nhập viện cho bé 'được truyền nước'. Sinh hiệu: nhiệt 38,3 °C, mạch 104 l/p, HA 98/60 mmHg, nhịp thở 28 l/p, SpO₂ 96%. Bé tỉnh, mệt hơn, nằm tựa vào mẹ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện cho Mai chỉ để 'truyền nước' như mẹ xin là sai lý do: bé tỉnh, uống được, SpO₂ 96%, thở 28 l/p chưa vượt 30 l/p, chưa nặng lên (QĐ 101/2014 mục VII.1.2, Phụ lục 1: không nặng lên thì đổi hoặc kết hợp thuốc). Nhập viện vì sốt dai dẳng có thể chấp nhận, nhưng bé bị lấy máu, đặt kim mà bé sợ, mẹ tưởng truyền nước là điều trị chính nên dễ sao nhãng thuốc; thuốc đổi vẫn cần 2–3 ngày mới thấy đáp ứng.",
+    "chuyen_tuyen": "Chuyển Mai lên bệnh viện nhi ngay trong ngày khi phim không biến chứng và còn thuốc để đổi là quá mức: không nặng lên, chưa tràn dịch hay suy hô hấp (QĐ 101/2014 mục VII.3.1a, Phụ lục 1; NICE NG250 2025 khuyến cáo 1.2.6 chỉ 'cân nhắc'). Cả nhà mất cả ngày, tốn kém, mẹ vốn ngại xét nghiệm có thể bỏ về giữa chừng, mất theo dõi."
+   },
+   "loi_mo": "Bác sĩ ơi, em cho con uống thuốc đủ ba ngày rồi mà nó vẫn sốt, ho không bớt, đêm qua lại không ngủ được. Em bỏ gói thuốc lá rồi đó. Bác sĩ cho nó nhập viện, truyền nước cho có sức đi bác sĩ.",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "98/60",
+    "nhiet": "38,3",
+    "nhip_tho": 28,
+    "spo2": 96,
+    "canh_bao": [
+     "nhiet",
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "sot_khong_do",
+     "noi_dung": "Sốt liên tục 3 ngày qua, chiều tối 38,6–38,9 °C, sáng 38 °C; uống paracetamol 325 mg hạ khoảng 1–2 giờ. Ho không giảm, nhiều nhất về đêm. Không có ngày nào hết sốt.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến sau lượt 1: sốt và ho không đỡ"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Mẹ cho bé uống azithromycin 300 mg (7,5 ml) mỗi sáng, đủ 3 liều, lúc đói, không bỏ liều, không nôn. Mẹ ngưng hẳn thuốc nam từ hôm tái khám và mang gói còn lại (giấy báo, ghi 'thuốc nam gia truyền', không thành phần, không nơi sản xuất). Không dùng thuốc nào khác ngoài paracetamol.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ và thuốc đã dùng (loại trừ sai liều, bỏ thuốc)"
+    },
+    {
+     "id": "an_uong_it",
+     "noi_dung": "Hôm nay bé chỉ ăn được nửa chén cháo, uống khoảng 800 ml cả ngày. Đi tiểu 3 lần, nước vàng sậm vừa. Không nôn, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống, lượng nước tiểu, mất nước"
+    },
+    {
+     "id": "dau_hieu_nang_am",
+     "noi_dung": "Bé tỉnh, không li bì, không thở rên, ngực không lõm khi thở, môi không tím, không bỏ ăn hoàn toàn, vẫn uống được. Ho nhiều hơn nhưng không ra máu. Đau ngực phải khi ho vẫn như hôm trước, không đau tăng lên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nặng: không có (không nặng lên)"
+    },
+    {
+     "id": "khoe_khe",
+     "noi_dung": "Bé không khò khè, không nghe thấy tiếng rít khi thở, chưa dùng thuốc xịt hay thuốc giãn phế quản.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ khò khè (WHO 2013 mục 4.2.2 tr. 87)"
+    },
+    {
+     "id": "tu_choi_2",
+     "noi_dung": "Hỏi lại lấy máu: bé vẫn rất sợ kim, mẹ vẫn nói 'rút máu con yếu thêm'; cả hai chưa đồng ý ở phòng khám, mẹ nói sẽ cho bé lấy máu nếu nằm viện mà bác sĩ cho là cần. X-quang: mẹ vẫn lo tia, nhưng sau khi bác sĩ giải thích bé đã uống thuốc 3 ngày chưa đỡ, cần xem phổi có biến chứng không, mẹ đồng ý chụp một phim.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối lần 2: máu vẫn từ chối, X-quang chấp nhận sau giải thích"
+    },
+    {
+     "id": "y_muon_that_2",
+     "noi_dung": "Mẹ vẫn xin nhập viện để 'truyền nước cho mau khỏi'. Sau khi bác sĩ giải thích bằng tiêu chí cụ thể và hỏi mẹ lo điều gì, mẹ nói sợ nhất là bé 'nặng lên thành viêm phổi nặng như con chị hàng xóm', nằm viện sẽ yên tâm hơn. Mẹ chịu đổi thuốc, hẹn tái khám sớm và nghe dặn dấu hiệu nặng. Nhà cách bệnh viện nhi tỉnh khoảng 20 km (40 phút), cách phòng khám chưa đầy 10 phút; mẹ ở nhà chăm, có điện thoại, đưa bé đến lại được bất cứ lúc nào.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Động cơ thật của mẹ: sợ bệnh nặng thêm, muốn nằm viện truyền nước"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt hơn hôm trước, môi hơi khô, lưỡi ẩm, mắt không trũng, mao mạch hồi phục 2 giây, đầu chi ấm, không li bì. Cân nặng 29,5 kg (sụt 0,5 kg).",
+     "k": 1,
+     "hien": "Cân 29,5 kg. Tỉnh, mệt, môi hơi khô."
+    },
+    "tim": {
+     "a": "Tim nhanh đều 104 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 28 l/p, không co lõm lồng ngực, không phập phồng cánh mũi. Rung thanh tăng và gõ đục rõ hơn ở đáy phổi phải (phía sau), không có hội chứng ba giảm. Nghe thấy ran nổ nhỏ hạt ở đáy phổi phải, phạm vi rộng hơn một chút so với hôm trước; phổi trái rì rào phế nang êm dịu. Không ran rít, không tiếng cọ màng phổi, thông khí hai bên đều.",
+     "k": 1,
+     "hien": "Nhịp thở 28 l/p. Không co lõm lồng ngực, không phập phồng cánh mũi.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt khu trú ở đáy phổi phải."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "u",
+     "r": "Đám mờ không đồng nhất, ranh giới không rõ ở vùng đáy phổi phải (thùy dưới), có hình phế quản chứa khí. Góc sườn hoành phải còn nhọn, không tràn dịch màng phổi. Không thấy hạch rốn phổi to, không ứ khí khu trú, không hang. Phổi trái sạch, bóng tim bình thường.",
+     "ab": 1,
+     "n": "Nên làm vì không đáp ứng sau 3 ngày: WHO 2013 mục 4.1 tr. 77 (chụp khi không đáp ứng điều trị, nghi biến chứng, chẩn đoán chưa rõ); QĐ 708/2015 Phụ lục 1 khuyến cáo 5.2 (chụp lại khi triệu chứng dai dẳng dù đã điều trị đúng); QĐ 101/2014 mục VII.3.1a (sốt dai dẳng dù kháng sinh phù hợp: tìm tràn dịch). Phim loại tràn dịch, hạch rốn phổi (lao), ứ khí, xẹp phổi (dị vật) (sổ mâu thuẫn, NH-0619 mục 2)."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "Đông đặc thùy dưới phổi phải, có hình khí phế quản đồ; không tràn dịch màng phổi.",
+     "ab": 1,
+     "n": "Có thể thay hoặc bổ sung cho X-quang để tìm tràn dịch. NICE NG250 2025 khuyến cáo 1.4.2 nói siêu âm phổi dùng được tại bệnh viện; QĐ 101/2014 mục VII.3.2 nhắc siêu âm khi có biến chứng. Chấp nhận, không bắt buộc."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Bé và mẹ vẫn không đồng ý lấy máu. Không có kết quả.",
+     "n": "Không bắt buộc ở phòng khám: QĐ 101/2014 mục VI.2; NICE NG250 2025 khuyến cáo 1.11.7: CRP hoặc PCT sau 3–4 ngày chỉ cho người đang nằm viện khi lo thất bại. Không đổi xử trí hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi cộng đồng thùy dưới phổi phải đáp ứng kém sau 3 ngày macrolid (không đỡ, không nặng lên), chưa có biến chứng tràn dịch trên phim; nghi Mycoplasma pneumoniae kháng macrolid hoặc căn nguyên phế cầu",
+     "ok": 1,
+     "n": "Sau 3 ngày vẫn sốt, ho không giảm; thở giảm 34 → 28 l/p (dưới 30), SpO₂ 96%, không rút lõm: không nặng lên (QĐ 101/2014 mục VII.1.2, Phụ lục 1). X-quang đông đặc thùy dưới phải, không tràn dịch. Macrolid không hiệu quả sau 3 ngày gợi ý kháng macrolid (Liang 2026 mục 3.3.3; mục 3.1.1: Nhật Bản trên 50%, Trung Quốc khoảng 80%; số liệu Việt Nam: không có trong tài liệu đã tải). Chưa loại phế cầu."
+    },
+    {
+     "t": "Thất bại do dùng thuốc sai cách hoặc không tuân thủ",
+     "n": "Mẹ cho uống đủ 3 liều, lúc đói, đúng 10 mg/kg (QĐ 101 mục VII.1.1b), không nôn, đã bỏ thuốc nam. Nếu bé nhận amoxicillin ở lượt 1 thì thuốc không phủ vi khuẩn không điển hình (QĐ 101 mục IV)."
+    },
+    {
+     "t": "Biến chứng: tràn dịch hoặc tràn mủ màng phổi, áp xe phổi, tràn khí màng phổi",
+     "n": "Gõ đục nhưng không ba giảm, không cọ màng phổi; góc sườn hoành phải còn nhọn, không hang, không mức khí-dịch (QĐ 101 mục VII.3.1–3.3). Nghĩ lại nếu sốt kéo dài thêm hoặc đau ngực tăng."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Bệnh mới 8 ngày, chưa đến mốc 2 tuần, không tiếp xúc, không sút cân, phim không hạch rốn phổi to hay hang (QĐ 162/2024 Phần II Bảng 1 mục 1.1a, Bảng 2). Nghĩ lại nếu không đáp ứng kháng sinh sau 02 tuần."
+    },
+    {
+     "t": "Dị vật đường thở",
+     "n": "Không hội chứng xâm nhập; phim không xẹp phổi, không ứ khí khu trú (QĐ 3312/2015 Dị vật đường thở mục 3.1, 3.3, tr. 279–280)."
+    },
+    {
+     "t": "Hen hoặc đợt khò khè",
+     "n": "Không khò khè, chưa dùng thuốc giãn phế quản; WHO 2013 mục 4.2.2 tr. 87: loại khò khè trước khi nhập viện tìm nguyên nhân."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không nặng lên nên điều trị ngoại trú, đổi hoặc kết hợp amoxicillin 80 mg/kg/ngày chia 2 lần × 5 ngày (QĐ 101/2014) HOẶC cân nhắc tetracyclin hoặc quinolon khi macrolid không hiệu quả sau 3 ngày, do chuyên khoa nhi chỉ định (Liang 2026; QĐ 3312/2015)",
+     "v": "c",
+     "n": "QĐ 101/2014 mục VII.1.2, Phụ lục 1: trẻ > 5 tuổi không thuyên giảm nhưng không nặng lên thì đổi hoặc kết hợp amoxicillin 80 mg/kg/ngày chia 2 lần × 5 ngày. Liang 2026 mục 3.3.3: macrolid không hiệu quả sau 3 ngày thì cân nhắc tetracyclin hoặc quinolon; mục 3.1.1: hạn chế ở trẻ em, chỉ dùng khi đặc biệt, chuyên khoa giám sát; QĐ 3312/2015 mục 6.3: levofloxacin 20 mg/kg/ngày. Liều tetracyclin cho trẻ 8–11 tuổi: không có trong tài liệu đã tải. Khác nhau vì QĐ 101 theo hướng phế cầu, Liang 2026 theo kháng macrolid ở Đông Á (HH-1450 mục 2). Nếu lượt 1 là amoxicillin: thêm hoặc đổi macrolid (QĐ 101 mục VII.1.2; NICE NG250 2025 Bảng 2: clarithromycin 250 mg × 2 lần/ngày × 3 ngày cho 30–40 kg)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 ngày (hoặc sớm hơn nếu nặng lên); nếu sau 2–3 ngày vẫn sốt, còn thở nhanh hoặc nặng lên thì nhập viện tìm nguyên nhân và điều trị",
+     "v": "c",
+     "n": "QĐ 101/2014 mục VII.1.2 (không giảm sốt, còn thở nhanh hoặc nặng lên: nhập viện); WHO 2013 mục 4.2.2 tr. 87 (không cải thiện, loại khò khè, nhập viện tìm biến chứng); NICE NG250 2025 khuyến cáo 1.10.3–1.10.4. Mốc 2 ngày: QĐ 708/2015 Phụ lục 1 khuyến cáo 5.3."
+    },
+    {
+     "t": "Giải thích bằng dấu hiệu cụ thể vì sao chưa nhập viện (tỉnh, uống được, SpO₂ 96%, thở 28 l/p, phim không biến chứng) và vì sao truyền nước không phải thuốc chữa viêm phổi; hỏi mẹ lo điều gì nhất; thống nhất mốc nhập viện",
+     "v": "c",
+     "n": "QĐ 101/2014 mục VII.2.3b; động cơ thật của mẹ là sợ bệnh nặng thêm (dữ kiện ca). Cách giúp mẹ yên tâm không dùng truyền dịch: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ghi nhận mẹ đồng ý X-quang nhưng vẫn từ chối lấy máu; nói rõ khi nhập viện sẽ đề nghị lại; hồ sơ ghi cam kết",
+     "v": "c",
+     "n": "Luật KBCB 15/2023 Điều 13 khoản 1, Điều 10 khoản 4, Điều 15 khoản 3a. Máu không bắt buộc lượt này (QĐ 101 mục VI.2)."
+    },
+    {
+     "t": "Tiếp tục uống nhiều nước, ăn lỏng chia nhỏ bữa; hạ sốt paracetamol đơn chất như lượt trước; ngưng hẳn thuốc nam, mang gói đến khi khám lại; cho bé ngủ nghỉ",
+     "v": "c",
+     "n": "QĐ 101/2014 mục VII.1, VII.2.3a; WHO 2013 mục 4.2.2 tr. 86–87, mục 1.6 tr. 26."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển bệnh viện nhi hôm nay để tìm nguyên nhân thất bại",
+     "v": "a",
+     "n": "Chấp nhận: WHO 2013 tr. 87 và QĐ 101 mục VII.1.2 dành cho trẻ còn sốt, thở nhanh hoặc nặng lên; bé thở 28 l/p, không nặng lên nên có thể đổi thuốc ngoại trú (QĐ 101 Phụ lục 1); NICE 1.2.6 'cân nhắc' chuyển. Hai hướng đều đúng, khác ở mức thận trọng; nhà gần, mẹ ở nhà chăm nên ngoại trú an toàn (thiết kế ca)."
+    },
+    {
+     "t": "Truyền dịch tại phòng khám, hoặc tiêm kháng sinh (ceftriaxon) theo yêu cầu của mẹ",
+     "v": "w",
+     "n": "Không chỉ định: bé uống được, chưa nặng (QĐ 101/2014 mục VII.2.2–2.3b); ceftriaxon dành cho viêm phổi nặng; beta-lactam không phủ Mycoplasma (mục IV)."
+    },
+    {
+     "t": "Cho bé về mà không đổi thuốc, không hẹn tái khám, hoặc dặn 'uống tiếp cho hết' dù đã 3 ngày không đỡ",
+     "v": "w",
+     "n": "Không giảm sốt sau 3 ngày phải đổi, kết hợp thuốc hoặc nhập viện (QĐ 101/2014 mục VII.1.2; WHO 2013 tr. 87; NICE NG250 2025 khuyến cáo 1.10.3)."
+    },
+    {
+     "t": "Nài ép, dỗ dành hoặc giữ bé lại để lấy máu bằng được",
+     "v": "w",
+     "n": "Luật KBCB 15/2023 Điều 10 khoản 4 (không bị ép buộc); Điều 13 khoản 1."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi cộng đồng thùy dưới phổi phải đáp ứng kém sau 3 ngày macrolid, ngày bệnh thứ 8, chưa nặng lên, chưa có tràn dịch màng phổi; nghi Mycoplasma pneumoniae kháng macrolid hoặc phế cầu",
+     "Không do sai liều hay bỏ thuốc; không có hội chứng xâm nhập, không khò khè, chưa đủ mốc nghi lao",
+     "Đã có phim ngực (mẹ đồng ý lần này); vẫn chưa có công thức máu, CRP vì bé và mẹ từ chối",
+     "Nhiễu: mẹ muốn nhập viện để truyền nước; thuốc nam đã ngưng; thiếu ngủ kéo dài"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: hỏi diễn tiến sau 3 ngày điều trị (QĐ 101/2014 mục VII.1.2); tuân thủ thuốc (liều, giờ, nôn), thuốc nam đã ngưng chưa; dấu hiệu nặng; khò khè, hội chứng xâm nhập, tiếp xúc lao; ăn uống, nước tiểu; khám toàn thân, nhịp thở, SpO₂, rút lõm, nghe và gõ phổi; đề nghị X-quang vì không đáp ứng; kết luận rồi xử trí.",
+     "Phân loại sau 3 ngày (QĐ 101/2014 mục VII.1.2): giảm sốt, thở chậm hơn thì tiếp tục; không giảm sốt, còn thở nhanh hoặc nặng lên thì nhập viện; không thuyên giảm nhưng không nặng lên thì đổi hoặc kết hợp thuốc. Bé còn sốt nhưng thở 28 l/p (dưới 30), SpO₂ 96%, uống được, không rút lõm: nhóm không thuyên giảm, không nặng lên. NICE NG250 2025 khuyến cáo 1.10.3: chưa đỡ trong 3 ngày thì tìm tư vấn lại.",
+     "Vì sao thất bại: đủ liều đúng giờ (loại sai liều); phim không biến chứng (loại tràn dịch, áp xe); chưa đủ 2 tuần, không tiếp xúc (loại lao); không hội chứng xâm nhập, không xẹp phổi, ứ khí (loại dị vật). Còn lại: Mycoplasma kháng macrolid (Liang 2026 mục 3.1.1; số liệu Việt Nam: không có trong tài liệu đã tải) hoặc căn nguyên khác như phế cầu.",
+     "X-quang có chỉ định vì không đáp ứng (WHO 2013 mục 4.1 tr. 77; QĐ 708/2015 Phụ lục 1 khuyến cáo 5.2). Mẹ từ chối lượt 1 nhưng đồng ý lượt 2 nhờ mục đích được nói rõ: từ chối không vĩnh viễn nếu lý do thay đổi.",
+     "Máu không bắt buộc: công thức máu, CRP không phân biệt căn nguyên (QĐ 101 mục VI.2); NICE NG250 2025 khuyến cáo 1.11.7–1.11.8 dành cho người nằm viện."
+    ],
+    "phan_tich_xu_tri": [
+     "Đổi hoặc kết hợp amoxicillin 80 mg/kg/ngày chia 2 lần × 5 ngày (QĐ 101 mục VII.1.2, Phụ lục 1); bé 30 kg: 2.400 mg/ngày = 1.200 mg × 2. Kết hợp (uống nốt azithromycin cho đủ 5 ngày, còn 2 ngày) hoặc đổi (ngừng azithromycin) đều đúng. Liang 2026 mục 3.3.3 nêu hướng tetracyclin hoặc quinolon khi macrolid không hiệu quả sau 3 ngày; ở trẻ 10 tuổi chỉ dùng khi có chuyên khoa nhi (mục 3.1.1) nên không kê tại phòng khám.",
+     "Ngoại trú vì không nặng lên (QĐ 101 Phụ lục 1); nhập viện cũng đúng (WHO 2013 tr. 87; QĐ 101 mục VII.1.2 khi còn sốt, thở nhanh), nên cần mốc rõ: tái khám sau 2 ngày, nhập viện nếu sốt kéo dài, thở nhanh, rút lõm, uống kém hoặc nặng lên. Nhà gần, mẹ ở nhà, có điện thoại là điều kiện theo dõi (thiết kế ca).",
+     "Truyền dịch không chỉ định (QĐ 101 mục VII.2.3b); điều mẹ sợ là bé nặng thêm nên nói rõ mốc nhập viện. Thuốc nam: tiếp tục ngưng (WHO 2013 mục 1.6 tr. 26).",
+     "Tôn trọng từ chối lấy máu, ghi hồ sơ (Luật KBCB 15/2023 Điều 13 khoản 1); nói trước nếu nhập viện, bệnh viện sẽ đề nghị lại máu, cấy, tìm căn nguyên.",
+     "Hạ sốt, nước, dinh dưỡng như lượt 1 (QĐ 101 mục VII.1, VII.2.3a). Quay lại ngay khi thở nhanh hơn, khó thở, rút lõm, bỏ ăn, uống kém, li bì, tím (QĐ 101 mục VII.1; NICE NG250 2025 khuyến cáo 1.10.4)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin",
+      "ham_luong": "Viên hoặc gói theo hàm lượng sẵn có (hàm lượng bán tại Việt Nam: không có trong tài liệu đã tải)",
+      "lieu": "80 mg/kg/ngày = 2.400 mg/ngày chia 2 lần = 1.200 mg × 2 lần/ngày (quy đổi theo hàm lượng có sẵn, sai số khoảng 10%)",
+      "duong": "Uống",
+      "thoi_diem": "2 lần/ngày, sáng và tối, sau ăn nhẹ",
+      "so_ngay": "5 ngày",
+      "ghi_chu": "QĐ 101/2014 mục VII.1.2 và Phụ lục 1 (trẻ > 5 tuổi: đổi hoặc kết hợp amoxicillin 80 mg/kg/ngày chia 2 lần × 5 ngày). Bé không dị ứng penicillin. NICE NG250 2025 Bảng 2 ghi amoxicillin 500 mg × 3 lần/ngày × 3 ngày cho 5–11 tuổi và nói có thể dùng liều cao hơn: liều thấp hơn QĐ 101."
+     },
+     {
+      "thuoc": "Azithromycin (kết hợp: uống nốt; đổi: ngừng)",
+      "ham_luong": "Hỗn dịch 200 mg/5 ml",
+      "lieu": "300 mg (10 mg/kg) × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày, lúc đói",
+      "so_ngay": "Uống nốt đến đủ 5 ngày (còn 2 ngày) nếu chọn kết hợp; ngừng nếu chọn đổi",
+      "ghi_chu": "QĐ 101/2014 mục VII.1.1b, VII.1.2; QĐ 3312/2015 mục 4.1.2 tr. 264 (5 ngày). Nếu bé nhận amoxicillin ở lượt 1: thêm clarithromycin 250 mg × 2 lần/ngày × 3 ngày (NICE NG250 2025 Bảng 2, bé 30–40 kg) hoặc azithromycin 10 mg/kg/ngày × 3–5 ngày (QĐ 101 mục VII.1.1b)."
+     },
+     {
+      "thuoc": "Paracetamol đơn chất",
+      "ham_luong": "Viên 325 mg",
+      "lieu": "325 mg/lần (≈ 11 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt ≥ 38,5 °C hoặc khi bé khó chịu, cách nhau ít nhất 6 giờ",
+      "so_ngay": "Những ngày còn sốt; tối đa 60 mg/kg/24 giờ (1.770 mg)",
+      "ghi_chu": "QĐ 101/2014 mục VII.2.3a; WHO 2013 mục 4.4; trần QĐ 708/2015 Viêm màng não mủ mục 4.2; AWaRe 2022 tr. 50 cao hơn (4 g/ngày), mức 60 mg/kg thận trọng hơn."
+     },
+     {
+      "thuoc": "Nước ấm, oresol hoặc nước trái cây; cháo, súp loãng",
+      "ham_luong": "—",
+      "lieu": "Uống nhiều theo nhu cầu, ăn chia nhỏ bữa",
+      "duong": "Uống",
+      "thoi_diem": "Rải đều trong ngày",
+      "so_ngay": "Đến khi ăn uống lại bình thường",
+      "ghi_chu": "QĐ 101/2014 mục VII.1, VII.2.3b; WHO 2013 mục 4.2.2 tr. 86. Lượng nước mỗi ngày: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Bé chưa đỡ sau 3 ngày nhưng chưa nặng lên: phim cho thấy phổi phải viêm, không có nước hay mủ quanh phổi. Bác sĩ đổi thuốc, kết hợp thêm amoxicillin; thường 2–3 ngày sau mới thấy đáp ứng (QĐ 101/2014 mục VII.1.2; NICE NG250 2025 khuyến cáo 1.10.2).",
+     "Nhập viện chưa cần hôm nay: bé uống được, thở chưa quá nhanh, SpO₂ ổn; sẽ cần nếu sốt kéo dài, thở nhanh hơn, ngực lõm, uống kém, li bì. Nhập viện không đồng nghĩa truyền nước: chỉ truyền khi không uống được (QĐ 101 mục VII.2.3b).",
+     "Hôm nay chị đồng ý chụp phim, chưa lấy máu; bác sĩ ghi hồ sơ. Nếu nhập viện, bệnh viện sẽ đề nghị lại xét nghiệm máu (Luật KBCB 15/2023 Điều 13 khoản 1).",
+     "Cho bé uống đủ hai thuốc, đúng giờ; không tự thêm thuốc nam hay thuốc ho. Uống nhiều nước, ăn lỏng chia nhỏ bữa, paracetamol khi ≥ 38,5 °C hoặc khó chịu, cho bé ngủ và nghỉ học.",
+     "Đưa bé đến ngay nếu thở nhanh hơn, khó thở, ngực lõm, bỏ ăn hoặc uống kém, li bì, môi tím, sốt cao liên tục, đau ngực nhiều (QĐ 101 mục VII.1; NICE NG250 2025 khuyến cáo 1.10.4).",
+     "Tái khám sau 2 ngày. Khi đã đỡ, ho có thể kéo dài tới 4 tuần không cần khám lại nếu bé khỏe (NICE NG250 2025 khuyến cáo 1.10.2); ho hoặc sốt quá 2 tuần cần khám lại loại trừ lao (QĐ 162/2024 Phần II Bảng 1 mục 1.1a)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Liên cho Mai uống amoxicillin kết hợp azithromycin đủ liều, bỏ hẳn gói thuốc nam. Sau 36 giờ bé bớt sốt, hết sốt hẳn vào ngày bệnh thứ 10, ăn được cháo, thở êm, ho giảm dần. Tái khám sau 2 ngày bé ổn, phổi còn ít ran, SpO₂ 98%; chị Liên hiểu vì sao bé không cần nhập viện hay truyền nước và ký cam kết cho lần xét nghiệm máu sau nếu bệnh tái lại. Ho kéo dài khoảng 3 tuần rồi hết, bé đi học lại, giảm học thêm buổi tối. Diễn biến sau lượt 2 là thiết kế của ca, không có trong tài liệu đã tải.",
+ "nhieu": [
+  "Tự uống thuốc nam 5 ngày: hỏi chung mẹ chỉ khai 'thuốc hạ sốt, thuốc ho thuốc mát'; chỉ khai rõ gói lá khi hỏi loại, nguồn, số bát, số ngày. Tác dụng của gói thuốc: không có trong tài liệu đã tải; cách đúng: ngưng, giữ gói, hỏi có kháng sinh không.",
+  "Mất ngủ kéo dài (học thêm, ôn thi): dễ dừng ở 'thiếu ngủ nên yếu người'; nhưng sốt 39 °C, thở 34 l/p và ran nổ khu trú không giải thích được bằng thiếu ngủ.",
+  "Muốn truyền dịch: lời đòi bề mặt; nỗi lo thật là bé kiệt sức rồi nặng thêm. Mẹ chưa nghĩ truyền dịch cũng phải đặt kim, điều bé sợ.",
+  "Từ chối xét nghiệm: lượt 1 từ chối máu (sợ kim, tốn tiền) và X-quang (sợ tia); lượt 2 chấp nhận X-quang khi lý do được nói rõ, vẫn từ chối máu. Phương án B: khám kỹ, SpO₂, kháng sinh theo kinh nghiệm, mốc tái khám, ghi cam kết.",
+  "Đau họng hai ngày đầu và nôn một lần sau ho: nhiễu hướng viêm họng, tiêu hóa."
+ ],
+ "bai_hoc_bien": [
+  "Viêm phổi trẻ > 5 tuổi không nặng: chẩn đoán lâm sàng, điều trị ngoại trú; không có xét nghiệm vẫn cho kháng sinh uống (QĐ 101/2014 mục V.1, VII.1.1). Thuốc đầu tay: macrolid (BYT) hoặc amoxicillin 3 ngày (NICE 2025); WHO 2024 để trống cho 5–9 tuổi.",
+  "Từ chối xét nghiệm: đề nghị đủ, nói lý do, nghe nỗi sợ, không ép, ghi cam kết (Luật KBCB 15/2023 Điều 13 khoản 1), chuyển phương án B, nói trước mốc đề nghị lại. Khi lý do đổi (không đáp ứng điều trị) mẹ chấp nhận chụp X-quang.",
+  "Không đỡ sau 3 ngày: xét tuân thủ, thuốc có phủ vi khuẩn không điển hình không, biến chứng, chẩn đoán khác (lao, dị vật, khò khè). Còn thở nhanh hoặc nặng lên thì nhập viện; không nặng lên thì đổi hoặc kết hợp thuốc (QĐ 101 mục VII.1.2)."
+ ],
+ "diem_nho": [
+  "Thở nhanh ở trẻ > 5 tuổi: ≥ 30 l/p (QĐ 3312/2015 mục 1.1); bản chữ QĐ 101/2014 ghi '> 30' (có thể do OCR); bé thở 34 l/p, vượt cả hai.",
+  "Khám lại sau 3 ngày (QĐ 101 mục VII.1.2): giảm sốt, thở chậm hơn thì tiếp tục; không giảm sốt, còn thở nhanh hoặc nặng lên thì nhập viện; không thuyên giảm nhưng không nặng lên thì đổi hoặc kết hợp amoxicillin 80 mg/kg/ngày chia 2 lần × 5 ngày."
+ ],
+ "nguon": [
+  "QĐ 101/QĐ-KCB 2014 Hướng dẫn xử trí viêm phổi cộng đồng ở trẻ em (TL-0243) – ĐÃ ĐỌC: mục IV, V.1–2, VI.1–3, VII.1 (VII.1.1, VII.1.1b, VII.1.2), VII.2.2, VII.2.3a–b, VII.3.1–3.3, Phụ lục 1",
+  "QĐ 3312/2015/QĐ-BYT bệnh thường gặp ở trẻ em (TL-0037) – ĐÃ ĐỌC: Viêm phổi do vi khuẩn ở trẻ em mục 1–4 (tr. 262–265); Viêm phổi không điển hình ở trẻ em mục 3–6 (tr. 266–268); Dị vật đường thở mục 2–3 (tr. 279–280); Viêm tiểu phế quản cấp mục 1.2, 3.1 (tr. 275)",
+  "WHO 2024 Guideline on management of pneumonia and diarrhoea in children up to 10 years of age (TL-0245) – ĐÃ ĐỌC: khuyến cáo 7–8 và tóm tắt bằng chứng (tr. 15–18)",
+  "WHO 2013 Pocket book of hospital care for children, ấn bản 2 (TL-0250) – ĐÃ ĐỌC: mục 1.6 (tr. 26), mục 4.1 (tr. 76–77, Bảng 6), mục 4.2.2 (tr. 86–87), mục 4.4 (cảm lạnh, thuốc ho an toàn, hạ sốt)",
+  "NICE NG250 2025 Pneumonia: diagnosis and management (kho cũ tltk-10000-ca, 01 Hô hấp cấp tính) – ĐÃ ĐỌC: khuyến cáo 1.2.6, 1.4.2, 1.4.5, 1.6.4–1.6.6, Bảng 2 và ghi chú Bảng 1–2, 1.10.2–1.10.4, 1.11.1, 1.11.7–1.11.8",
+  "QĐ 162/QĐ-BYT 2024 Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao (TL-0123) – ĐÃ ĐỌC: Phần II Bảng 1 mục 1.1a (triệu chứng nghi lao ở trẻ em), mục 3.4.1 (c: tiền sử tiếp xúc nguồn lây)",
+  "Liang DF và cs, Open J Epidemiol 2026;16(2):352-380, Clinical care of Mycoplasma pneumoniae infection (TL-0136) – ĐÃ ĐỌC: mục 3.1.1, 3.3.3",
+  "QĐ 708/QĐ-BYT 2015 hướng dẫn sử dụng kháng sinh (TL-0015) – ĐÃ ĐỌC: Phụ lục 1 khuyến cáo 5.2, 5.3 (viêm phổi trẻ em); Viêm màng não mủ mục 4.2 (trần paracetamol 60 mg/kg/ngày)",
+  "NICE NG9 2021 Bronchiolitis in children (TL-0260) – ĐÃ ĐỌC: khuyến cáo 1.1.1",
+  "WHO AWaRe 2022 (TL-0018) – ĐÃ ĐỌC: tr. 50 (liều paracetamol ≥ 30 kg)",
+  "Luật Khám bệnh, chữa bệnh số 15/2023/QH15 (TL-0007) – ĐÃ ĐỌC: Điều 10 khoản 4, Điều 11 khoản 1, Điều 13 khoản 1, Điều 15 khoản 3a",
+  "KHÔNG CÓ TRONG TÀI LIỆU ĐÃ TẢI: ngưỡng bạch cầu, CRP cho trẻ 10 tuổi; tỉ lệ Mycoplasma kháng macrolid ở Việt Nam; liều tetracyclin cho trẻ 8–11 tuổi; amoxicillin liều cao theo BNF trẻ em; hàm lượng thuốc bán tại Việt Nam; tác dụng của thuốc nam và tương tác với kháng sinh; lượng nước uống mỗi ngày; mẫu cam kết từ chối xét nghiệm; cách giúp bé bớt sợ kim."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-09, viết: Sonnet): đặc tả NH-0615 (Nhi ngoại trú, học sinh nữ 10 tuổi, viêm phổi, 2 lượt, không đỡ, tự uống thuốc nam 5 ngày, từ chối xét nghiệm, muốn truyền dịch, mất ngủ kéo dài, ổn định khỏi). Tham khảo cấu trúc NH-0619, NH-1395.",
+  "Tài liệu đã đọc: TL-0243, TL-0037 (4 bài nhi hô hấp), TL-0245, TL-0250, NICE NG250 2025, TL-0123, TL-0136, TL-0015, TL-0260, TL-0018, TL-0007; vị trí chi tiết ghi ở trường nguon.",
+  "Thiết kế (không có nguồn): nhịp thở lượt 2 là 28 l/p (< 30) để bé thuộc nhóm 'không thuyên giảm nhưng không nặng lên' (QĐ 101 mục VII.1.2); đáp án lượt 2 ngoại trú, nhập viện chấm a; mẹ chấp nhận X-quang ở lượt 2; số liệu phim, siêu âm và diễn biến sau lượt 2 là giả định hợp bệnh cảnh. Lượt 2 viết bé uống azithromycin 3 ngày; nếu lượt 1 chọn amoxicillin, xử trí riêng ghi trong xu_tri và don_thuoc. Âm thanh: AT-TIM-NHANH-01, AT-PHOI-RAN-NO-01, AT-PHOI-BT-NL-01.",
+  "Mâu thuẫn: không có mâu thuẫn thật mới; áp dụng mục cũ: kháng sinh trẻ > 5 tuổi (NH-0619 mục 1, HH-1450 mục 1), X-quang (NH-0619 mục 2), nơi điều trị (mục 3), CRP (mục 4), macrolid không đáp ứng sau 3 ngày (HH-1450 mục 2), hẹn khám lại 2/3 ngày (HH-0876), hạ sốt và trần paracetamol (NH-0199 mục 3, NH-0142), truyền dịch theo yêu cầu (w), từ chối xét nghiệm (NH-0470, TH-0379), thuốc nam (ngưng, c).",
+  "Biến khó: 'mất ngủ kéo dài' là thức khuya học thêm, ôn thi; 'muốn truyền dịch' là nhiễu hai lượt; 'thuốc nam không rõ loại' trùng nhiễu tự uống thuốc 5 ngày."
+ ]
+}
