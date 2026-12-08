@@ -1,0 +1,721 @@
+{
+ "ma_ca": "NH-0665",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_tay_chan_mieng",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Tay chân miệng",
+  "chan_doan_phai_loai_tru": [
+   "Thủy đậu",
+   "Herpangina",
+   "Viêm não"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Sau đi xa ngồi lâu",
+  "thuoc_dang_dung": "Thuốc nhỏ mũi kéo dài",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Khánh Vy",
+  "tuoi": 12,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 7",
+  "can_nang": 38,
+  "chieu_cao": 148,
+  "xung_ho": "Bé 12 tuổi, nói rõ ràng, xưng 'con', gọi bác sĩ là 'bác sĩ'. Mẹ đi cùng: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em' và gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Vy ngoan, hơi ngại nói chuyện cơ thể, hay tự chẩn đoán 'chắc con nóng trong', thích nghe nhạc, lo thi giữa kỳ. Mẹ (chị Hạnh, 38 tuổi, công nhân may khoán) tháo vát, nói nhanh, thương con nhưng đếm từng đồng; tuần này nghỉ làm không lương.",
+  "kieu_nhieu": "Mẹ vào đầu đã xin 'đừng cho làm xét nghiệm, tiền em không còn nhiều'; bé và mẹ chỉ nói chuyện mũi (lý do hẹn). Sốt, loét miệng, ban lòng bàn tay chỉ lộ khi bác sĩ hỏi cụ thể; mẹ cho là 'mệt xe', bé cho là 'nhiệt miệng'. Thuốc nhỏ mũi chỉ kể khi bác sĩ hỏi thuốc mua không toa. Mẹ chấp nhận không xét nghiệm khi được giải thích xét nghiệm nào đổi được cách chữa, xét nghiệm nào không.",
+  "nguoi_nha": "Mẹ bé (chị Hạnh, 38 tuổi) đi cùng, kể bệnh chính; Vy tự trả lời khi được hỏi riêng về miệng, ban, ăn uống, giấc ngủ.",
+  "ten_nguoi_nha": "Mẹ bé (chị Hạnh)",
+  "ngoai_hinh": {
+   "da": "#e8b992",
+   "toc": "#17110d",
+   "kieuToc": "dai",
+   "ao": "#7fa9d6",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e3b088",
+    "toc": "#241913",
+    "kieuToc": "dai",
+    "ao": "#b99c6e",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Tái khám theo hẹn về nghẹt mũi kéo dài",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám nhi tư làm được xét nghiệm cơ bản (công thức máu, CRP, đường huyết) và X-quang; không có máy siêu âm (nên cũng không có CT, nội soi); không làm RT-PCR enterovirus. Bệnh viện nhi tỉnh cách khoảng 40 phút đi xe."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái 12 tuổi, 38 kg, học sinh lớp 7, mẹ đưa đến tái khám theo hẹn về nghẹt mũi kéo dài. Sinh hiệu: nhiệt 37,4 °C, mạch 88 l/p, nhịp thở 18 l/p, huyết áp 104/64 mmHg, SpO₂ 99%. Bé tỉnh, nói chuyện bình thường, hơi mệt.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện cho bé Vy vì 'sốt, loét miệng, nổi ban' là quá tay: bé hết sốt, tỉnh, uống được, mạch 88 l/p, không dấu độ 2a; QĐ 292/2024 chỉ cho nhập viện độ 1 khi người nhà lo lắng, nhà xa hoặc không đủ điều kiện theo dõi (mục III.3.1), mà nhà bé 3 km, bà nội trông. Mẹ lại nghỉ thêm ngày không lương, viện phí cộng dồn khi trong túi chỉ còn khoảng 200 nghìn; nằm phòng đông trẻ bệnh còn có nguy cơ lây chéo (mục VI.2). Bệnh không lui nhanh hơn vì chưa có thuốc đặc hiệu (mục III.1).",
+    "chuyen_tuyen": "Chuyển bé Vy lên bệnh viện nhi vì 'bệnh lạ ở tuổi 12' là chưa cần: phòng khám tư chỉ chuyển khi độ 2a trở lên hoặc độ 1 dưới 12 tháng, có bệnh phối hợp (QĐ 292/2024 mục III.2.1), còn bé độ 1, 12 tuổi. Mẹ mất nửa ngày công và tiền xe, tiền khám tuyến trên; ở đó bé vẫn chỉ được điều trị hỗ trợ như ở phòng khám và có thể bị đề nghị làm RT-PCR 600 000 đồng không đổi cách chữa (mục II.2.3, III.1)."
+   },
+   "loi_mo": "Dạ bác sĩ, bác sĩ hẹn hôm nay con bé quay lại coi cái mũi. Mũi nó vẫn nghẹt hoài, tối ngủ phải há miệng, em thấy nó nhỏ thuốc nhỏ mũi thêm. Bác sĩ khám giùm nha, mà bác sĩ đừng cho làm xét nghiệm đắt, tuần này em nghỉ làm đưa con về quê, tiền em không còn nhiều.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "104/64",
+    "nhiet": "37,4",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mẹ đưa bé đến vì có hẹn hôm nay: nghẹt mũi hơn 3 tuần chưa hết, tối ngủ há miệng, sáng dậy khô họng. Mẹ không nghĩ bé có bệnh gì mới.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: tái khám theo hẹn về mũi"
+    },
+    {
+     "id": "tai_chinh",
+     "noi_dung": "Mẹ là công nhân may khoán, tuần này nghỉ 5 ngày không lương để đưa bé về quê; trong túi còn khoảng 200 nghìn đồng, chồng làm xa gửi tiền cuối tháng. Mẹ xin đừng làm xét nghiệm 'đắt'; nếu bác sĩ giải thích rõ xét nghiệm nào đổi được cách chữa, xét nghiệm nào không thì mẹ chịu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Hoàn cảnh tài chính: phải xếp ưu tiên xét nghiệm",
+     "nhieu": 1
+    },
+    {
+     "id": "thuoc_mui",
+     "noi_dung": "Hơn 3 tuần nay bé tự nhỏ thuốc nhỏ mũi xylometazolin 0,1% mua ở quầy thuốc, mỗi bên 2–3 giọt, 3–4 lần/ngày; thuốc hết tác dụng nhanh nên đêm qua nhỏ cả lúc nửa đêm. Mẹ nghĩ 'thuốc nhỏ mũi đâu phải thuốc uống' nên không nhắc.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Mẹ chỉ kể khi bác sĩ hỏi thuốc đang dùng, kể cả thuốc mua không toa, thuốc nhỏ mũi.",
+     "k": 1,
+     "y": "Thuốc đang dùng: co mạch nhỏ mũi kéo dài"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Chiều tối hôm kia bé sốt 38,2 °C (đo nách); 6 giờ sáng hôm qua 38,4 °C, mẹ cho uống 1 viên paracetamol 500 mg, sau đó không sốt lại; sáng nay đo 37,2 °C, chưa uống thuốc nào thêm. Mẹ nghĩ do mệt xe nên không nói.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Mẹ không tự kể; chỉ nói khi bác sĩ hỏi bé có sốt dạo này không.",
+     "k": 1,
+     "y": "Diễn tiến sốt: dưới 39 °C, dưới 48 giờ (QĐ 292/2024 mục II.6.2.1)"
+    },
+    {
+     "id": "chuyen_di",
+     "noi_dung": "Năm ngày trước cả nhà đi xe khách về quê ngoại, ngồi xe 7 giờ liền (xe đông, đóng kín cửa), ở quê 2 ngày, ba ngày trước về lại cũng 7 giờ trên xe. Bé say xe, nôn 1 lần lúc về, mệt vài hôm; mẹ cho rằng sốt là do 'mệt đường xa'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau đi xa ngồi lâu; thời điểm tiếp xúc so với ủ bệnh 3–7 ngày (QĐ 292/2024 mục II.1.1)",
+     "nhieu": 1
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Ở quê, em họ 3 tuổi bị 'nhiệt miệng, nổi mụn ở tay chân' từ trước ngày bé về một ngày; bé hay bế em, ăn chung bánh, dùng chung cốc. Mẹ không liên hệ chuyện này với bệnh của con.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi có ai quanh bé bị nổi mụn, loét miệng, hoặc ở quê tiếp xúc với ai.",
+     "k": 1,
+     "y": "Dịch tễ: tiếp xúc ca bệnh (QĐ 292/2024 mục II.3.1)"
+    },
+    {
+     "id": "mieng",
+     "noi_dung": "Từ hôm qua bé rát trong miệng, nhai cơm đau nên chỉ ăn mì, cháo nguội, khoảng một nửa so với thường ngày; uống nước bình thường, tiểu 3–4 lần/ngày, nước tiểu vàng nhạt. Bé tự cho là 'nhiệt miệng' (ăn đồ nóng ở quê). Không nôn từ hôm về.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau miệng, ăn uống, tiểu (nguy cơ mất nước)"
+    },
+    {
+     "id": "ban",
+     "noi_dung": "Sáng nay bé thấy lòng bàn tay đỏ, hơi châm chích khi rửa tay, không ngứa nhiều; lòng bàn chân có vài chấm đỏ nhỏ, đi lại không đau. Mặt, ngực, bụng, lưng, mông không nổi gì. Không thấy mụn nước. Bé tưởng 'nóng trong' nên không nói.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vị trí và dạng ban"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Đêm qua bé ngủ khoảng 8 giờ liền, không giật mình chới với, không run tay chân, không đi loạng choạng, không nôn, không đau đầu, không sợ ánh sáng, không buồn ngủ bất thường; hôm nay vẫn nghe nhạc, trả lời nhanh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu thần kinh: giật mình, nôn, ngủ gà, thất điều, đau đầu (QĐ 292/2024 mục II.5.1, II.6.2)"
+    },
+    {
+     "id": "thuy_dau",
+     "noi_dung": "Năm lên 6 tuổi bé bị thủy đậu, ban nổi khắp người, ở nhà 10 ngày, còn 2–3 sẹo lõm nhỏ ở trán; mẹ không còn sổ tiêm chủng. Quanh bé hiện không ai bị thủy đậu hay zona.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử thủy đậu (loại trừ thủy đậu)"
+    },
+    {
+     "id": "dieu_kien",
+     "noi_dung": "Nhà cách phòng khám khoảng 3 km, có xe máy. Mẹ đi làm lại từ ngày mai; bé ở nhà với bà nội 68 tuổi tỉnh táo, mẹ về buổi chiều, có điện thoại liên lạc, bà biết gọi mẹ khi bé có gì lạ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Điều kiện theo dõi tại nhà; nhà xa, người nhà lo lắng (QĐ 292/2024 mục III.3.1)"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Bé không dị ứng thuốc; từng uống paracetamol nhiều lần, chưa phản ứng gì. Hôm qua ngoài paracetamol 1 viên và thuốc nhỏ mũi, bé không dùng thuốc nào khác, chưa dùng kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Dị ứng thuốc, thuốc khác (loại ban dị ứng)"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói chuyện rõ, hơi mệt. Môi hồng, hơi khô vì thở miệng, mắt không trũng, véo da trở lại ngay. Thời gian đổ đầy mao mạch 2 giây, chi ấm. Cân nặng 38 kg. Nhiệt 37,4 °C.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Niêm mạc má phải 1 vết loét nông 3 mm nền đỏ; mặt bên lưỡi trái 1 vết 2 mm; mặt trong môi dưới 1 vết 2 mm vừa vỡ bọng nước nhỏ; đau khi chạm. Vòm miệng mềm và trụ amidan không có vết loét. Không loét sâu có dịch tiết, lợi không chảy máu.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, amidan không to, không mủ, không giả mạc. Niêm mạc mũi phù nề, đỏ, ít dịch trong, hai khe mũi hẹp; không mủ. Màng nhĩ hai bên bình thường.",
+     "k": 1
+    },
+    "da": {
+     "a": "Lòng bàn tay hai bên: nhiều đám hồng ban phẳng 2–8 mm, vài đám liền nhau ở mô cái và gốc ngón, ấn nhẹ nhạt đi, không thấy bóng nước rõ (có ảnh). Lòng bàn chân: 3–4 chấm hồng ban 2–3 mm ở gốc ngón cái hai bên. Mông, gối, khuỷu không có ban. Mặt, thân, lưng, nách, da đầu không có ban; không có tổn thương nhiều giai đoạn; 2–3 sẹo lõm nông cũ ở trán. Không chấm xuất huyết, không vảy tiết, không mủ.",
+     "k": 1,
+     "hien": "Lòng bàn tay hai bên có nhiều đám đỏ hồng phẳng; lòng bàn chân có vài chấm đỏ nhỏ. Mặt, thân và lưng không có ban.",
+     "media": [
+      {
+       "vi_tri": "Lòng bàn tay hai bên",
+       "id": "HA-DA-0543",
+       "chu": "Lòng bàn tay hai bên có nhiều đám hồng ban phẳng đỏ hồng, vài mm đến khoảng 1 cm, ở mô cái, gan tay và nền các ngón; chưa thấy bóng nước rõ."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, Glasgow 15, cổ mềm, Kernig và Brudzinski âm tính. Không rung giật nhãn cầu, không lác. Sức cơ 5/5 bốn chi, trương lực bình thường. Không run chi, đi thẳng một đường không loạng choạng. Nuốt không sặc, giọng nói bình thường. Không giật mình chới với trong lúc khám, kể cả khi nằm ngửa.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p."
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Không co lõm lồng ngực, phổi không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Hạch dưới hàm hai bên khoảng 1 cm, di động, không đau. Cổ mềm.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, gan lách không to.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Hai bắp chân không sưng, không đau, không đỏ, đối xứng (bé ngồi xe nhiều giờ).",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "BC 7,6 G/L · Neutrophil 58% · Hb 126 g/L · TC 290 G/L",
+     "n": "Không cần ở độ 1: chẩn đoán ca lâm sàng dựa vào lâm sàng và dịch tễ (QĐ 292/2024 mục II.3.1); phiếu xét nghiệm CTM, đường huyết nhanh nằm ở độ 2a (Phụ lục 1). Bạch cầu thường bình thường, chỉ > 16 G/L hoặc tiểu cầu > 400 G/L liên quan biến chứng (mục II.2.1). Tiết kiệm 50 000 đồng."
+    },
+    "crp": {
+     "v": "n",
+     "r": "4 mg/L",
+     "n": "Không cần: CRP trong tay chân miệng thường < 10 mg/L (QĐ 292/2024 mục II.2.1), không đổi cách xử trí. Tiết kiệm 80 000 đồng."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "5,0 mmol/L",
+     "n": "Chấp nhận, không bắt buộc ở độ 1: đường huyết nhanh thuộc phiếu độ 2a (QĐ 292/2024 Phụ lục 1); > 160 mg% (8,9 mmol/L) liên quan biến chứng (mục II.2.1). Chỉ 20 000 đồng nên làm không bị trừ điểm."
+    },
+    "pcr_entero": {
+     "v": "n",
+     "n": "Cơ sở không làm và không cần. QĐ 292/2024 mục II.2.3: RT-PCR khi có điều kiện từ độ 2b hoặc cần chẩn đoán phân biệt; mục II.3.1: ca lâm sàng chẩn đoán bằng lâm sàng và dịch tễ. Chi phí 600 000 đồng vượt khả năng gia đình."
+    },
+    "tzanck": {
+     "v": "n",
+     "n": "Không cần: không có phỏng nước nhiều lứa tuổi rải rác toàn thân; thủy đậu chẩn đoán chủ yếu bằng lâm sàng, xét nghiệm khẳng định hiếm dùng (TL-0038, Thủy đậu mục 3.3). Chi phí 100 000 đồng."
+    },
+    "cho_dich_nao_tuy": {
+     "v": "n",
+     "n": "Không cần: chỉ định chọc dò tủy sống khi nghi ngờ có dấu hiệu tổn thương thần kinh (QĐ 292/2024 mục II.2.2); bé không có dấu nào. Chi phí 300 000 đồng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tay chân miệng độ 1, thể không điển hình (bé 12 tuổi, hồng ban phẳng ở lòng bàn tay, loét miệng ít), ngày bệnh thứ 3, chưa có dấu hiệu biến chứng",
+     "ok": 1,
+     "n": "Loét miệng ở niêm mạc, lưỡi; hồng ban lòng bàn tay, lòng bàn chân; sốt nhẹ đã hết; tiếp xúc em họ bệnh 5 ngày trước, nằm trong ủ bệnh 3–7 ngày (QĐ 292/2024 mục II.1.1, II.3.1). Độ 1 là chỉ có phát ban và/hoặc loét miệng (mục II.6.1). Bệnh gặp ở mọi lứa tuổi, thường dưới 5 tuổi (mục I); thể không điển hình có thể ban không rõ ràng (mục II.1.2)."
+    },
+    {
+     "t": "Viêm mũi do dùng thuốc co mạch nhỏ mũi kéo dài (bệnh kèm, không phải nguyên nhân sốt)",
+     "ok": 1,
+     "n": "Nghẹt mũi hơn 3 tuần, nhỏ xylometazolin 3–4 lần/ngày, thuốc hết tác dụng nhanh phải nhỏ dày hơn. Xịt co mạch kéo dài có thể làm bệnh nặng hơn (QĐ 5643/2015, Viêm mũi xoang cấp tính mục 4.2.1); dùng lâu có thể dẫn đến viêm mũi do thuốc và nghẹt nặng hơn khi ngưng (EPOS 2020 mục 6.1.10); ARIA-EAACI 2024–2025 Bảng 1: không dùng quá 5 ngày, trẻ em nên tránh. Tài liệu đã tải không có tiêu chuẩn chẩn đoán riêng của viêm mũi do thuốc ở trẻ em."
+    },
+    {
+     "t": "Thủy đậu",
+     "n": "Ủ bệnh 10–21 ngày, ban mọc đầu ở mặt và thân, nhiều giai đoạn trên cùng vùng da (TL-0038, Thủy đậu mục 3.1); ban tay chân miệng nhỏ hơn, tập trung ở tay, chân, mông (mục 3.4; QĐ 292/2024 mục II.4.2). Bé mặt và thân sạch, đã từng bị thủy đậu năm 6 tuổi (tiền sử, không phải xét nghiệm miễn dịch)."
+    },
+    {
+     "t": "Herpangina",
+     "n": "Tài liệu đã tải không có hướng dẫn riêng và không có tiêu chuẩn phân biệt herpangina với tay chân miệng; IDSA 2012 Bảng 3 chỉ nêu Coxsackievirus gây herpangina. Ca này loét ở má, lưỡi, môi, kèm hồng ban lòng bàn tay và bàn chân, nên chẩn đoán tay chân miệng (QĐ 292/2024 mục II.3.1) và cách xử trí độ 1 đúng cho cả hai."
+    },
+    {
+     "t": "Viêm não – màng não",
+     "n": "Không đau đầu, không nôn, cổ mềm, Kernig và Brudzinski âm tính, Glasgow 15, không giật mình, không thất điều, không rung giật nhãn cầu, sức cơ bình thường (QĐ 292/2024 mục II.4.3, II.5.1, II.6.2). Chưa có dấu độ 2a trở lên; sốt chưa đến 39 °C, chưa đến 2 ngày."
+    },
+    {
+     "t": "Ban dị ứng (hồng ban đa dạng)",
+     "n": "Dị ứng: hồng ban đa dạng, không có phỏng nước (QĐ 292/2024 mục II.4.2). Bé từng dùng paracetamol nhiều lần không phản ứng; ban chỉ ở lòng bàn tay, chân kèm loét miệng và có tiếp xúc ca bệnh nên nghĩ tay chân miệng hơn."
+    },
+    {
+     "t": "Loét áp-tơ (nhiệt miệng)",
+     "n": "Viêm loét miệng áp-tơ: vết loét sâu, có dịch tiết, hay tái phát (QĐ 292/2024 mục II.4.1). Vết loét của bé nông, 2–3 mm, vừa vỡ bọng nước, đi kèm sốt và ban tay chân; không tái phát nhiều lần."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Điều trị ngoại trú tại phòng khám: tay chân miệng độ 1, không nhập viện, không chuyển tuyến",
+     "v": "c",
+     "n": "QĐ 292/2024 mục III.2.1: phòng khám tư khám và điều trị ngoại trú độ 1; chuyển tuyến khi độ 2a trở lên hoặc độ 1 với trẻ dưới 12 tháng hoặc có bệnh phối hợp. Bé 12 tuổi, không giật mình, không dấu độ 2a. Viêm mũi do thuốc co mạch được coi là không phải 'bệnh phối hợp' làm đổi xử trí (tài liệu không định nghĩa thuật ngữ; cách áp dụng như mục sổ mâu thuẫn NH-0674)."
+    },
+    {
+     "t": "Không xét nghiệm lúc này, không kháng sinh, không thuốc kháng virus; điều trị hỗ trợ và theo dõi; giải thích cho mẹ vì sao tiết kiệm được",
+     "v": "c",
+     "n": "Chưa có thuốc đặc hiệu, chỉ điều trị hỗ trợ (QĐ 292/2024 mục III.1); chẩn đoán lâm sàng (mục II.3.1); RT-PCR từ độ 2b (mục II.2.3); kháng sinh chỉ khi bội nhiễm hoặc chưa loại trừ nhiễm khuẩn nặng (mục III.4.4.7, nằm trong phần độ 4). Xét nghiệm nào đổi được quyết định: không có ở độ 1."
+    },
+    {
+     "t": "Ngưng ngay thuốc nhỏ mũi co mạch; rửa mũi, nhỏ mũi bằng nước muối sinh lý; hẹn tái khám riêng về mũi nếu nghẹt kéo dài",
+     "v": "c",
+     "n": "QĐ 5643/2015 (Viêm mũi xoang cấp tính mục 4.2.1): xịt oxymetazoline ngắn ngày (ví dụ 3 ngày), xịt kéo dài có thể làm bệnh nặng hơn; rửa mũi thường xuyên bằng nước muối sinh lý. ARIA-EAACI 2024–2025 Bảng 1: không dùng thuốc co mạch quá 5 ngày; trẻ em nên tránh (xem sổ mâu thuẫn 'thuốc co mạch nhỏ mũi': 3 ngày hoặc 5 ngày, khác bối cảnh). Cách ngưng (ngưng ngay hay giảm dần): không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hạ sốt, giảm đau khi sốt hoặc đau miệng làm bé bỏ ăn: paracetamol 10–15 mg/kg/lần (38 kg: 380–570 mg, chọn 500 mg) mỗi 4–6 giờ, tối đa 60 mg/kg/ngày; hoặc ibuprofen 5–10 mg/kg/lần mỗi 6–8 giờ; không aspirin",
+     "v": "c",
+     "n": "QĐ 292/2024 mục III.3.1 (paracetamol 10–15 mg/kg mỗi 4–6 giờ; ibuprofen 5–10 mg/kg mỗi 6–8 giờ), mục III.3.2.1 (trần paracetamol 60 mg/kg/ngày, ibuprofen 40 mg/kg/ngày, không aspirin). Thời điểm dùng khi bé khó chịu: theo mục sổ mâu thuẫn 'hạ sốt' (NH-0199, NH-0666)."
+    },
+    {
+     "t": "Ăn lỏng, dễ tiêu, nguội mát, chia nhiều bữa nhỏ; uống đủ nước; vệ sinh răng miệng; thuốc antacid làm dịu loét; không làm vỡ mụn nước",
+     "v": "c",
+     "n": "QĐ 292/2024 mục III.3.1. Tên và liều antacid: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cho bé nghỉ học 7–10 ngày kể từ khi phát bệnh; tách đồ dùng, rửa tay xà phòng, lau sàn nhà, giữ khoảng cách với em nhỏ",
+     "v": "c",
+     "n": "QĐ 292/2024 mục III.3.1 (nghỉ học, sau 7–10 ngày kể từ khi phát bệnh mới đi học lại; rửa tay trước và sau chăm sóc trẻ, vệ sinh môi trường), mục VI.3 (không đến trường học trong 7–10 ngày đầu)."
+    },
+    {
+     "t": "Dặn dấu hiệu cần đưa bé quay lại ngay: sốt trên 39 °C hoặc kéo dài trên 48 giờ, nôn nhiều, lừ đừ hoặc kích thích, giật mình, thở nhanh khó thở, da nổi vân tím, hôn mê, co giật, ăn uống quá ít, hoặc bà/mẹ thấy lo",
+     "v": "c",
+     "n": "QĐ 292/2024 mục III.3.1; Phụ lục 3. Biến chứng thần kinh, tim mạch, hô hấp thường từ ngày 2 đến ngày 5, có thể đến ngày 7 (mục II.1.1, II.5)."
+    },
+    {
+     "t": "Hẹn tái khám ngày mai (ngày bệnh thứ 4) vì bé mới hết sốt chưa đủ 48 giờ, sau đó mỗi 1–2 ngày trong 7–10 ngày đầu",
+     "v": "c",
+     "n": "QĐ 292/2024 mục III.3.1: tái khám mỗi 1–2 ngày trong 7–10 ngày đầu; trẻ có sốt phải tái khám mỗi ngày cho đến khi hết sốt ít nhất 48 giờ. Bé hết sốt khoảng 28 giờ (theo cách thống nhất ở NH-0716)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 ngày (ngày bệnh thứ 5) vì bé đã hết sốt",
+     "v": "a",
+     "n": "Chưa đúng câu chữ QĐ 292/2024 mục III.3.1 (hết sốt chưa đủ 48 giờ); chấp nhận được nếu mẹ được dặn kỹ dấu hiệu nặng, vì mẹ đi làm lại và tiền hạn chế."
+    },
+    {
+     "t": "Nhập viện hoặc ở lại theo dõi vì sợ bà nội trông không kịp",
+     "v": "a",
+     "n": "QĐ 292/2024 mục III.3.1: nhập viện độ 1 khi người nhà lo lắng, nhà xa, không đủ điều kiện theo dõi; bà nội tỉnh táo, nhà 3 km, mẹ không lo nên không cần; tốn kém và có nguy cơ lây chéo (mục VI.2: cách ly theo nhóm bệnh)."
+    },
+    {
+     "t": "Cho phenobarbital hoặc thuốc an thần ngoại trú 'cho bé ngủ yên'",
+     "v": "w",
+     "n": "Phenobarbital 5–7 mg/kg/ngày chỉ nằm trong điều trị nội trú độ 2a (QĐ 292/2024 mục III.3.2.1). Giật mình và ngủ gà là tiêu chí chuyển độ 2b (mục II.6.2.2) nên an thần làm mất dấu hiệu theo dõi (suy luận, sổ mâu thuẫn 'Corticoid và thuốc an thần trong tay chân miệng')."
+    },
+    {
+     "t": "Cho tiếp thuốc nhỏ mũi co mạch 'vài ngày nữa cho đỡ nghẹt'",
+     "v": "w",
+     "n": "Bé đã dùng hơn 3 tuần, vượt xa mốc 3 ngày (QĐ 5643/2015, Viêm mũi xoang cấp tính mục 4.2.1: xịt kéo dài có thể làm bệnh nặng hơn) và 5 ngày (ARIA-EAACI 2024–2025 Bảng 1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tay chân miệng độ 1 (QĐ 292/2024 mục II.6.1), thể không điển hình: bé gái 12 tuổi, hồng ban phẳng ở lòng bàn tay và bàn chân, ít loét miệng, sốt nhẹ dưới 48 giờ",
+     "Ngày bệnh thứ 3, giai đoạn toàn phát; chưa có dấu hiệu biến chứng thần kinh, tim mạch, hô hấp",
+     "Đã loại trừ thủy đậu, herpangina, viêm não – màng não bằng khám và hỏi bệnh, không cần xét nghiệm",
+     "Viêm mũi do dùng thuốc co mạch nhỏ mũi kéo dài hơn 3 tuần (lý do bé đến hẹn), cần ngưng thuốc",
+     "Hoàn cảnh: gia đình khó khăn tài chính, bà nội trông bé ban ngày; đủ điều kiện điều trị ngoại trú"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: lý do hẹn, thuốc đang dùng (kể cả thuốc nhỏ mũi) → sốt dạo này, tiếp xúc, chuyến đi quê → miệng, ban, thần kinh → tiền sử thủy đậu → khám miệng, da lòng bàn tay chân, thần kinh, hạch, mất nước. Ca đến vì 'tái khám mũi' nên ba triệu chứng mới chỉ lộ khi bác sĩ chủ động hỏi sốt, miệng và bàn tay.",
+     "Vì sao tay chân miệng dù bé 12 tuổi và ban không như sách: bệnh gặp ở mọi lứa tuổi nhưng thường dưới 5 tuổi (QĐ 292/2024 mục I); thể không điển hình có thể ban không rõ (mục II.1.2). Loét miệng ở niêm mạc, lưỡi, hồng ban lòng bàn tay, lòng bàn chân, sốt nhẹ, tiếp xúc em họ bệnh 5 ngày trước (ủ bệnh 3–7 ngày; mục II.1.1) đủ cho chẩn đoán lâm sàng và dịch tễ (mục II.3.1). Chẩn đoán xác định cần RT-PCR hoặc phân lập (mục II.3.2), không cần cho xử trí độ 1.",
+     "Điều gì suýt làm ta bỏ qua: bé đến 'tái khám mũi', mẹ nghĩ sốt do mệt xe, bé nghĩ miệng là 'nhiệt miệng', ban chỉ là đám đỏ phẳng không có bóng nước; ngồi xe lâu và nôn lúc về dễ đánh lạc hướng sang say xe, mất nước. Ngồi xe khách đông và ở nhà người em bệnh là dịch tễ.",
+     "Phân độ: độ 1 vì chỉ có phát ban và loét miệng; sốt tối đa 38,4 °C (dưới 39 °C), khoảng 12 giờ (dưới 2 ngày), không nôn nhiều, không lừ đừ, không giật mình, mạch 88 l/p (QĐ 292/2024 mục II.6.1, II.6.2.1, II.6.2.2).",
+     "Loại trừ: thủy đậu ủ bệnh 10–21 ngày, ban mọc ở mặt và thân, nhiều giai đoạn (TL-0038, Thủy đậu mục 3.1), bé mặt và thân sạch, đã bị thủy đậu; herpangina: tài liệu đã tải không có tiêu chuẩn phân biệt riêng, ca này có ban tay chân nên xếp tay chân miệng; viêm não: không dấu hiệu thần kinh (QĐ 292/2024 mục II.5.1). Viêm mũi do thuốc co mạch: nghẹt hơn 3 tuần, nhỏ dày dần; tài liệu không có tiêu chuẩn chẩn đoán riêng."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, điều trị ngoại trú: độ 1 điều trị ngoại trú và theo dõi tại y tế cơ sở (QĐ 292/2024 mục III.3.1); phòng khám tư chuyển độ 2a trở lên (mục III.2.1). Không nhập viện vì bé không thuộc các lý do nhập viện độ 1.",
+     "Xếp ưu tiên xét nghiệm khi chỉ có 200 nghìn đồng: không xét nghiệm nào đổi được cách chữa ở độ 1 (chưa có thuốc đặc hiệu, mục III.1; RT-PCR từ độ 2b, mục II.2.3). Đường huyết nhanh (20 000 đồng) là mục rẻ nhất chấp nhận được. Điều tiết kiệm được dùng cho thuốc hạ sốt, nước muối và tái khám.",
+     "Việc cần làm ngay là ngưng thuốc co mạch (QĐ 5643/2015, Viêm mũi xoang cấp tính mục 4.2.1; ARIA-EAACI 2024–2025 Bảng 1; EPOS 2020 mục 6.1.10), vì nghẹt mũi làm bé thở miệng, khô miệng, càng đau loét miệng; dặn trước là vài đêm nghẹt mũi nhiều hơn (EPOS: nghẹt nặng hơn khi ngưng) để bé không nhỏ lại.",
+     "Hẹn tái khám ngày mai: hết sốt chưa đủ 48 giờ; biến chứng có thể xuất hiện đến ngày 7 nên hướng dẫn dấu hiệu nặng bằng lời cụ thể cho bà và mẹ (QĐ 292/2024 mục II.1.1, III.3.1)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "viên 500 mg",
+      "lieu": "1 viên/lần (13 mg/kg, 38 kg), tối đa 4 viên/24 giờ (2 000 mg = 52 mg/kg, dưới trần 60 mg/kg/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt hoặc khi đau miệng làm bé bỏ ăn, cách nhau ít nhất 4–6 giờ",
+      "so_ngay": "Đến khi hết sốt và hết đau miệng",
+      "ghi_chu": "QĐ 292/2024 mục III.3.1 (10–15 mg/kg/lần mỗi 4–6 giờ), mục III.3.2.1 (tối đa 60 mg/kg/ngày). Không dùng aspirin."
+     },
+     {
+      "thuoc": "Ibuprofen (thay thế paracetamol, chọn một trong hai)",
+      "ham_luong": "viên 200 mg",
+      "lieu": "1 viên/lần (5,3 mg/kg), tối đa 3 viên/24 giờ (600 mg = 15,8 mg/kg, dưới trần 40 mg/kg/ngày)",
+      "duong": "Uống, sau ăn",
+      "thoi_diem": "Khi sốt hoặc đau miệng, cách nhau 6–8 giờ",
+      "so_ngay": "Đến khi hết sốt và hết đau",
+      "ghi_chu": "QĐ 292/2024 mục III.3.1 (5–10 mg/kg/lần mỗi 6–8 giờ), mục III.3.2.1 (trần 40 mg/kg/ngày). Xen kẽ hai thuốc chỉ có ở độ 2a (mục III.3.2.1), ca này chỉ cần một thuốc."
+     },
+     {
+      "thuoc": "Thuốc antacid băng niêm mạc đường tiêu hóa dạng gel hoặc hỗn dịch",
+      "ham_luong": "Theo sản phẩm; không có trong tài liệu đã tải",
+      "lieu": "Không có trong tài liệu đã tải; theo tờ hướng dẫn sản phẩm",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn và trước khi ngủ nếu đau miệng",
+      "so_ngay": "Đến khi hết đau miệng",
+      "ghi_chu": "QĐ 292/2024 mục III.3.1: làm dịu vết loét miệng bằng thuốc băng niêm mạc đường tiêu hóa antacid."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Dung dịch rửa mũi, lọ 0,9%",
+      "lieu": "Rửa hoặc nhỏ mũi nhiều lần trong ngày; số giọt, số lần: không có trong tài liệu đã tải",
+      "duong": "Rửa, nhỏ mũi",
+      "thoi_diem": "Mỗi khi nghẹt mũi, trước khi ngủ",
+      "so_ngay": "Đến khi hết nghẹt mũi",
+      "ghi_chu": "QĐ 5643/2015, Viêm mũi xoang cấp tính mục 4.2.1: rửa mũi thường xuyên bằng nước muối sinh lý. Thay thế hoàn toàn xylometazolin; không nhỏ lại thuốc co mạch."
+     }
+    ],
+    "dan_do": [
+     "Ngưng thuốc nhỏ mũi xylometazolin; vài đêm đầu nghẹt mũi có thể nhiều hơn rồi đỡ dần, dùng nước muối thay thế; không nhỏ lại thuốc co mạch (QĐ 5643/2015 mục 4.2.1; ARIA-EAACI 2024–2025 Bảng 1).",
+     "Bệnh do virus, chưa có thuốc đặc hiệu, thuốc chỉ giúp đỡ sốt và đau; loét miệng và ban còn vài ngày nữa rồi tự lui, tổn thương da thường dưới 7 ngày (QĐ 292/2024 mục II.1.1, III.1).",
+     "Đưa bé đến ngay nếu sốt trên 39 °C hoặc quá 48 giờ, nôn nhiều, lừ đừ hoặc quấy khóc vô cớ, giật mình chới với, run tay chân, đi loạng choạng, thở nhanh, da nổi vân tím, co giật, không ăn uống được (QĐ 292/2024 mục III.3.1).",
+     "Nghỉ học 7–10 ngày kể từ khi phát bệnh; bé dùng cốc, khăn riêng; cả nhà rửa tay xà phòng sau khi chăm bé, lau sàn nhà, tránh tiếp xúc em nhỏ (QĐ 292/2024 mục III.3.1, VI.3).",
+     "Tái khám ngày mai (ngày bệnh thứ 4); nếu mẹ không đưa đến được thì gọi điện cho phòng khám và dặn bà quan sát bé cả ngày."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Tái khám sau 1 ngày (ngày bệnh thứ 4). Mẹ đưa bé đến theo hẹn, bé ngưng thuốc nhỏ mũi, uống thuốc đúng dặn. Sinh hiệu: nhiệt 36,8 °C, mạch 80 l/p, nhịp thở 18 l/p, huyết áp 100/62 mmHg, SpO₂ 99%. Bé tỉnh, vui, nói nhiều hơn hôm qua.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện 'cho chắc' khi bé đã hết sốt trên 48 giờ, ăn cơm mềm, tỉnh táo là quá tay: QĐ 292/2024 chỉ nhập viện độ 1 khi người nhà lo lắng, nhà xa, không đủ điều kiện theo dõi (mục III.3.1), mà bà nội tỉnh táo và nhà bé 3 km. Mẹ mất thêm ngày công và viện phí khi tiền còn rất ít, bé nằm cạnh trẻ bệnh nặng hơn trong khi bệnh đang tự lui (mục II.1.1).",
+    "chuyen_tuyen": "Chuyển bé lên tuyến trên 'làm xét nghiệm lấy giấy' là không cần: bé độ 1, không dấu độ 2a (QĐ 292/2024 mục III.2.1), RT-PCR chỉ từ độ 2b hoặc khi cần chẩn đoán phân biệt (mục II.2.3). Mẹ mất nửa ngày công, tiền xe và tiền xét nghiệm hàng trăm nghìn đồng mà kết quả không đổi việc nghỉ học 7–10 ngày (mục III.3.1)."
+   },
+   "loi_mo": "Bác sĩ ơi, con bé hết sốt rồi, miệng đỡ đau, ăn được cơm, tay cũng hết đỏ gần hết. Mai lớp nó thi giữa kỳ, em cho nó đi học được chưa bác sĩ? Với lại người ta nói phải xét nghiệm âm tính mới biết hết lây, mà em không đủ tiền, bác sĩ coi giùm.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "100/62",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "het_sot",
+     "noi_dung": "Từ 6 giờ sáng hôm kia (ngày bệnh 2) bé không sốt lại, kể cả đêm qua; sáng nay 36,7 °C. Từ hôm đó đến nay mẹ không cho uống thêm paracetamol (hơn 48 giờ).",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Hết sốt đủ 48 giờ chưa (QĐ 292/2024 mục III.3.1)"
+    },
+    {
+     "id": "mieng",
+     "noi_dung": "Miệng đỡ đau nhiều, chỉ còn một chỗ ở má phải chạm vào là đau; bé ăn được cơm mềm, canh, uống đủ nước, tiểu 4–5 lần/ngày nước trong. Mẹ có cho dùng gel antacid sau ăn và súc miệng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau miệng, ăn uống, tiểu"
+    },
+    {
+     "id": "ban",
+     "noi_dung": "Đỏ ở lòng bàn tay nhạt gần hết, không rát; lòng bàn chân hết chấm đỏ. Không nổi ban mới, không mụn nước, không vỡ, không mủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến ban"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Đêm qua bé ngủ ngon, không giật mình chới với, không run, không loạng choạng, không nôn, không đau đầu; sáng nay ăn sáng đầy đủ, vui, đòi đi học.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu thần kinh, biến chứng có thể đến ngày 7 (QĐ 292/2024 mục II.1.1, II.5.1)"
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Bé ngưng thuốc nhỏ mũi, chỉ nhỏ lại 1 lần lúc 2 giờ sáng đêm đầu vì nghẹt quá, sau đó dùng nước muối. Hai ngày nay đêm còn nghẹt nhưng ban ngày thở được bằng mũi, miệng đỡ khô.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đáp ứng khi ngưng thuốc co mạch"
+    },
+    {
+     "id": "di_hoc",
+     "noi_dung": "Ngày mai lớp thi giữa kỳ, bé và mẹ muốn đi học vì đã hết sốt. Mẹ đi làm lại, tiếc công nghỉ và sợ bé lỡ thi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mong muốn đi học lại ngay (nghỉ học 7–10 ngày: QĐ 292/2024 mục III.3.1)",
+     "nhieu": 1
+    },
+    {
+     "id": "xet_nghiem",
+     "noi_dung": "Hàng xóm bảo phải 'xét nghiệm âm tính mới biết hết lây', mẹ hỏi có cần xét nghiệm không nhưng nói rõ không đủ tiền, nếu không cần thì thôi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Nhiễu không đủ tiền xét nghiệm: có cần xét nghiệm kiểm tra khi đã khỏi không",
+     "nhieu": 1
+    },
+    {
+     "id": "nguoi_nha",
+     "noi_dung": "Bà nội và mẹ không có triệu chứng gì. Bé dùng cốc, khăn riêng từ hôm qua; em họ ở quê mẹ nghe nói đã đỡ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Người nhà trong nhà"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, vui, nói chuyện nhanh. Môi hồng, niêm mạc ẩm, mắt không trũng, véo da trở lại ngay, mao mạch 2 giây, chi ấm. Cân nặng 38 kg. Nhiệt 36,8 °C.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Má phải còn 1 vết loét nông 2 mm, đáy sạch, hồng viền; hai vết ở lưỡi và môi đã liền. Không vết mới, không bọng nước, không chảy máu.",
+     "k": 1
+    },
+    "da": {
+     "a": "Lòng bàn tay: hồng ban nhạt gần hết, còn vài vệt hồng nhạt ở mô cái và vài chấm thâm nhạt; không bóng nước, không vảy, không ban mới. Lòng bàn chân: không còn tổn thương. Mặt, thân, mông không có ban; không chấm xuất huyết, không mủ.",
+     "k": 1,
+     "hien": "Lòng bàn tay còn vài vệt hồng nhạt; lòng bàn chân không còn ban; không ban mới ở nơi khác."
+    },
+    "than_kinh": {
+     "a": "Tỉnh, Glasgow 15, cổ mềm, Kernig và Brudzinski âm tính. Không rung giật nhãn cầu, sức cơ 5/5, không run chi, đi thẳng một đường vững. Nuốt không sặc, giọng bình thường. Không giật mình trong lúc khám.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng hết đỏ, không giả mạc. Niêm mạc mũi còn phù nhẹ, ít dịch trong, khe mũi rộng hơn hôm trước; màng nhĩ bình thường.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 80 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 80 l/p."
+    },
+    "dau_mat_co": {
+     "a": "Hạch dưới hàm hai bên nhỏ khoảng 0,5 cm, không đau. Cổ mềm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "BC 6,9 G/L · Neutrophil 55% · Hb 127 g/L · TC 275 G/L",
+     "n": "Không cần: đã hết sốt, không dấu biến chứng, không có ngưỡng nào của tay chân miệng độ 1 cần theo dõi bằng công thức máu (QĐ 292/2024 mục II.2.1, Phụ lục 1). Tiết kiệm 50 000 đồng."
+    },
+    "pcr_entero": {
+     "v": "n",
+     "n": "Cơ sở không làm và không cần: RT-PCR khi có điều kiện từ độ 2b hoặc cần chẩn đoán phân biệt (QĐ 292/2024 mục II.2.3). Tài liệu đã tải không có điều kiện 'xét nghiệm âm tính' để đi học lại; mốc đi học lại là 7–10 ngày kể từ khi phát bệnh (mục III.3.1). Chi phí 600 000 đồng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tay chân miệng độ 1, ngày bệnh thứ 4, đang lui bệnh, không biến chứng",
+     "ok": 1,
+     "n": "Hết sốt 48 giờ, loét miệng gần liền, hồng ban nhạt dần, không giật mình, mạch 80 l/p (QĐ 292/2024 mục II.1.1: lui bệnh 3–5 ngày sau toàn phát; mục II.6.1). Chưa đến ngày 7 nên vẫn theo dõi biến chứng (mục II.1.1)."
+    },
+    {
+     "t": "Viêm mũi do thuốc co mạch, đang hồi phục sau ngưng thuốc",
+     "ok": 1,
+     "n": "Ngưng thuốc 2 ngày, ban ngày thở được bằng mũi, đêm còn nghẹt (QĐ 5643/2015 mục 4.2.1; EPOS 2020 mục 6.1.10). Thời gian hồi phục điển hình: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Biến chứng thần kinh (độ 2a trở lên)",
+     "n": "Không giật mình, ngủ ngon, Glasgow 15, thần kinh khám bình thường; sốt chưa bao giờ trên 39 °C hay quá 2 ngày (QĐ 292/2024 mục II.6.2)."
+    },
+    {
+     "t": "Bội nhiễm da",
+     "n": "Hồng ban nhạt dần, không vảy tiết, không mủ; tổn thương tay chân miệng rất hiếm khi loét hay bội nhiễm (QĐ 292/2024 mục II.1.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tiếp tục điều trị ngoại trú độ 1: không nhập viện, không chuyển tuyến, không xét nghiệm, không kháng sinh, không thuốc kháng virus",
+     "v": "c",
+     "n": "QĐ 292/2024 mục III.2.1, III.3.1, III.1; mục II.2.3 (RT-PCR từ độ 2b); mục III.4.4.7 (kháng sinh khi bội nhiễm)."
+    },
+    {
+     "t": "Giải thích 'đỡ' bằng tiêu chí: hết sốt trên 48 giờ không dùng hạ sốt, ăn uống được, không dấu thần kinh, hồng ban và loét miệng đang lui; ngưng paracetamol/ibuprofen (chỉ uống khi sốt lại hoặc đau); antacid đến khi hết đau miệng",
+     "v": "c",
+     "n": "QĐ 292/2024 mục II.1.1 (lui bệnh), III.3.1. Tiêu chuẩn xuất viện của QĐ (mục V.b: không sốt ≥ 24 giờ không dùng hạ sốt, không còn dấu độ ≥ 2a ≥ 48 giờ, ăn được) viết cho bệnh nhân điều trị nội trú, ca ngoại trú dùng tham khảo (cách áp dụng của người soạn). Thời điểm ngưng thuốc cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cho bé nghỉ học đủ 7–10 ngày kể từ khi phát bệnh (ngày bệnh 8–11), chưa cho thi giữa kỳ ngày mai; tìm cách xin thi bù với nhà trường",
+     "v": "c",
+     "n": "QĐ 292/2024 mục III.3.1: sau 7–10 ngày kể từ khi phát bệnh mới cho đi học lại; mục VI.3: không đến trường, nơi trẻ tập trung trong 7–10 ngày đầu. Bé nhẹ, hết sốt sớm: tài liệu không cho rút ngắn. Thủ tục thi bù, giấy xác nhận: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Không cần xét nghiệm âm tính để đi học lại; nói rõ với mẹ vì sao không cần và không tốn 600 000 đồng",
+     "v": "c",
+     "n": "QĐ 292/2024 mục II.2.3, II.3.2 (RT-PCR chẩn đoán xác định, từ độ 2b hoặc cần chẩn đoán phân biệt), mục III.3.1 (mốc 7–10 ngày); tài liệu đã tải không nêu xét nghiệm khẳng định hết lây."
+    },
+    {
+     "t": "Vẫn dặn dấu hiệu nặng cần quay lại ngay đến hết ngày bệnh thứ 7 (giật mình, nôn nhiều, lừ đừ, sốt lại trên 39 °C hoặc quá 48 giờ, thở nhanh, da nổi vân tím, co giật, ăn uống quá ít)",
+     "v": "c",
+     "n": "QĐ 292/2024 mục II.1.1 (biến chứng từ ngày 2 đến 5, có thể đến ngày 7), mục III.3.1."
+    },
+    {
+     "t": "Tiếp tục rửa mũi bằng nước muối sinh lý, không dùng lại thuốc co mạch; nếu nghẹt mũi kéo dài hoặc có sốt, đau mặt, chảy mũi mủ thì tái khám riêng",
+     "v": "c",
+     "n": "QĐ 5643/2015, Viêm mũi xoang cấp tính mục 4.2.1; ARIA-EAACI 2024–2025 Bảng 1. Mốc thời gian phải khám lại vì nghẹt mũi sau ngưng thuốc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 ngày (ngày bệnh thứ 6), sau đó khám xác nhận trước khi đi học lại; hoặc theo dõi tại nhà và quay lại khi có dấu hiệu nặng nếu mẹ không đủ tiền đi lại",
+     "v": "c",
+     "n": "QĐ 292/2024 mục III.3.1: tái khám mỗi 1–2 ngày trong 7–10 ngày đầu. Lịch cụ thể và việc 'khám xác nhận trước khi đi học lại' là cách áp dụng của người soạn; bé đã hết sốt trên 48 giờ nên hẹn thưa nhất trong khoảng 1–2 ngày."
+    },
+    {
+     "t": "Không hẹn thêm, chỉ dặn dấu hiệu nặng, vì bé đã hết sốt trên 48 giờ, tiền hạn chế",
+     "v": "a",
+     "n": "Không đúng câu chữ QĐ 292/2024 mục III.3.1 (tái khám mỗi 1–2 ngày trong 7–10 ngày đầu); chấp nhận được nếu bà nội và mẹ nắm kỹ dấu hiệu nặng và có cách liên lạc, vì biến chứng có thể đến ngày 7 (mục II.1.1)."
+    },
+    {
+     "t": "Làm RT-PCR enterovirus hoặc xét nghiệm 'âm tính' để lấy giấy đi học lại",
+     "v": "a",
+     "n": "Không cần: tài liệu không đặt điều kiện này; RT-PCR chỉ khi có điều kiện từ độ 2b hoặc cần chẩn đoán phân biệt (QĐ 292/2024 mục II.2.3). Chi phí 600 000 đồng vượt khả năng gia đình; không gây hại thể chất nên chấm a."
+    },
+    {
+     "t": "Cho bé đi thi, đi học lại ngay ngày mai vì đã hết sốt",
+     "v": "w",
+     "n": "QĐ 292/2024 mục III.3.1 và VI.3 nêu rõ nghỉ học và không đến trường học, nơi trẻ tập trung trong 7–10 ngày đầu để tránh lây. Bé còn loét miệng, còn thải virus (suy luận từ mục lây qua đường tiêu hóa, mục I)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tay chân miệng độ 1, ngày bệnh thứ 4, đang lui bệnh, không biến chứng",
+     "Hết sốt trên 48 giờ không dùng hạ sốt; ăn uống được; không dấu thần kinh",
+     "Viêm mũi do thuốc co mạch nhỏ mũi đang hồi phục sau 2 ngày ngưng thuốc",
+     "Chưa đủ 7–10 ngày kể từ khi phát bệnh nên chưa cho đi học; chưa quá ngày bệnh thứ 7 nên vẫn theo dõi biến chứng"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: sốt còn không và đã bao lâu → miệng, ăn uống, tiểu → ban đổi thế nào → thần kinh (giật mình, ngủ, nôn) → mũi sau ngưng thuốc → mong muốn đi học và xét nghiệm của mẹ → khám miệng, da, thần kinh, mất nước.",
+     "Đỡ hoàn toàn: hết sốt, ăn uống bình thường, hồng ban mờ, loét liền dần, thần kinh bình thường (QĐ 292/2024 mục II.1.1: lui bệnh 3–5 ngày sau toàn phát). Không phải 'khỏi hẳn': mới ngày 4, biến chứng thần kinh, tim mạch, hô hấp có thể đến ngày 7 (mục II.1.1, II.5), nên vẫn dặn dấu hiệu nặng.",
+     "Dạy tiêu chí xác nhận khỏi: dựa vào lâm sàng chứ không dựa vào xét nghiệm. Tài liệu đã tải không có xét nghiệm khẳng định hết lây hay điều kiện 'âm tính' để đi học lại; chẩn đoán xác định bằng RT-PCR hoặc phân lập (mục II.3.2) không dùng để theo dõi khỏi.",
+     "Diagnostic timeout: mẹ và bé muốn đi thi vì 'đã hết sốt'; hết sốt không đồng nghĩa hết lây, mốc nghỉ học là 7–10 ngày kể từ khi phát bệnh (QĐ 292/2024 mục III.3.1, VI.3)."
+    ],
+    "phan_tich_xu_tri": [
+     "Tiếp tục ngoại trú, thuốc chỉ khi cần: paracetamol hoặc ibuprofen chỉ uống khi sốt lại hoặc đau; antacid đến khi hết đau miệng (QĐ 292/2024 mục III.3.1).",
+     "Xếp ưu tiên khi không đủ tiền: dùng tiền cho tái khám và nước muối; không làm CTM, CRP, RT-PCR vì không đổi quyết định (mục II.2.1, II.2.3). Giải thích bằng tiêu chí cụ thể sẽ giúp mẹ chấp nhận không xét nghiệm.",
+     "Nghỉ học 7–10 ngày kể từ khi phát bệnh (ngày bệnh 8–11) và tái khám xác nhận trước khi đi học lại; vẫn rửa tay, đồ dùng riêng (mục III.3.1, VI.3). Giấy xin thi bù: không có trong tài liệu đã tải.",
+     "Mũi: tiếp tục nước muối, không dùng lại thuốc co mạch (QĐ 5643/2015 mục 4.2.1; ARIA-EAACI 2024–2025 Bảng 1); nghẹt nhiều hơn vài đêm sau ngưng là diễn tiến đã được báo trước (EPOS 2020 mục 6.1.10)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "viên 500 mg",
+      "lieu": "1 viên/lần (13 mg/kg, 38 kg), tối đa 4 viên/24 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi sốt lại hoặc đau miệng làm bé bỏ ăn, cách nhau ít nhất 4–6 giờ",
+      "so_ngay": "Ngưng khi hết sốt và hết đau",
+      "ghi_chu": "QĐ 292/2024 mục III.3.1, III.3.2.1 (tối đa 60 mg/kg/ngày). Không dùng aspirin."
+     },
+     {
+      "thuoc": "Thuốc antacid băng niêm mạc đường tiêu hóa",
+      "ham_luong": "Theo sản phẩm; không có trong tài liệu đã tải",
+      "lieu": "Không có trong tài liệu đã tải; theo tờ hướng dẫn sản phẩm",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn nếu còn đau miệng",
+      "so_ngay": "Đến khi hết đau miệng",
+      "ghi_chu": "QĐ 292/2024 mục III.3.1."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Dung dịch rửa mũi",
+      "lieu": "Số giọt, số lần: không có trong tài liệu đã tải",
+      "duong": "Rửa, nhỏ mũi",
+      "thoi_diem": "Khi nghẹt mũi, trước khi ngủ",
+      "so_ngay": "Đến khi hết nghẹt mũi",
+      "ghi_chu": "QĐ 5643/2015, Viêm mũi xoang cấp tính mục 4.2.1: rửa mũi thường xuyên bằng nước muối sinh lý."
+     }
+    ],
+    "dan_do": [
+     "Hết sốt, ăn được, hồng ban nhạt dần là bé đang lui bệnh; chưa phải khỏi hẳn, vì biến chứng có thể đến ngày 7 (QĐ 292/2024 mục II.1.1).",
+     "Nghỉ học đến khi đủ 7–10 ngày kể từ khi phát bệnh (khoảng ngày bệnh 8–11), không đi thi ngày mai; nhờ nhà trường sắp xếp thi bù (QĐ 292/2024 mục III.3.1).",
+     "Không cần xét nghiệm 'âm tính' để đi học lại; điều kiện là đủ ngày nghỉ, không sốt, ăn uống bình thường, hết đau miệng, và bác sĩ khám lại.",
+     "Đưa bé đến ngay nếu sốt lại trên 39 °C hoặc quá 48 giờ, nôn nhiều, lừ đừ, giật mình chới với, run tay chân, loạng choạng, thở nhanh, da nổi vân tím, co giật (QĐ 292/2024 mục III.3.1).",
+     "Tiếp tục rửa mũi nước muối; tuyệt đối không nhỏ lại thuốc co mạch; còn nghẹt mũi nhiều ngày thì khám riêng về mũi.",
+     "Tái khám sau 2 ngày (ngày bệnh thứ 6) để xác nhận trước khi đi học lại (QĐ 292/2024 mục III.3.1: tái khám mỗi 1–2 ngày); nếu khó đi lại thì gọi điện và theo dõi các dấu hiệu trên."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Khánh Vy khỏi bệnh không biến chứng: ngày bệnh thứ 6 tái khám, hồng ban lòng bàn tay mờ hết để lại vài vết thâm nhạt, loét miệng đã liền, không sốt lại; nghẹt mũi hết dần trong tuần sau khi ngưng thuốc nhỏ mũi, bé dùng nước muối. Bé nghỉ học đủ 7–10 ngày kể từ khi phát bệnh rồi đi học lại và xin thi bù giữa kỳ (QĐ 292/2024 mục III.3.1). Bà nội và mẹ không bị lây. Mẹ không phải làm xét nghiệm nào ngoài một lần khám lại, và hiểu rằng đi học lại dựa vào ngày bệnh và lâm sàng chứ không dựa vào xét nghiệm.",
+ "nhieu": [
+  "Đến vì tái khám mũi: mẹ và bé không coi sốt, miệng, ban là việc cần khám; chỉ lộ khi bác sĩ hỏi chủ động.",
+  "Say xe, nôn 1 lần lúc về, 'mệt đường xa': giải thích sốt, mệt, ăn kém trước khi hỏi dịch tễ; ngồi xe lâu và ở nhà người em bệnh là yếu tố dịch tễ, không phải nguyên nhân sốt do 'ngồi lâu'.",
+  "Thuốc nhỏ mũi co mạch kéo dài: gây nghẹt mũi, thở miệng, khô miệng làm loét miệng đau hơn; không gây sốt hay ban, không phải nguyên nhân của tay chân miệng.",
+  "Không đủ tiền xét nghiệm: lượt 1 mẹ xin không làm xét nghiệm; lượt 2 mẹ hỏi xét nghiệm 'âm tính' để cho đi học; cả hai không có xét nghiệm nào đổi quyết định ở độ 1.",
+  "Không có siêu âm: không cần cho ca này; siêu âm tim chỉ khi mạch nhanh trên 150 l/p, nghi viêm cơ tim hoặc sốc (QĐ 292/2024 mục II.2.2)."
+ ],
+ "bai_hoc_bien": [
+  "Ca đến vì lý do khác (tái khám mũi) vẫn phải hỏi sốt, miệng, ban, tiếp xúc; hỏi thuốc đang dùng gồm cả thuốc mua không toa và thuốc nhỏ mũi.",
+  "Tay chân miệng ở trẻ lớn và thể không điển hình (hồng ban phẳng, ít loét): vẫn nghĩ tới khi có loét miệng, hồng ban lòng bàn tay, chân và tiếp xúc ca bệnh (QĐ 292/2024 mục I, II.1.2, II.3.1).",
+  "Xếp ưu tiên khi không đủ tiền: xét nghiệm nào đổi được cách chữa; ở độ 1 không có, nói rõ cho mẹ bằng tiêu chí, không từ chối suông.",
+  "Đỡ hoàn toàn ở lượt 2 vẫn chưa phải hết bệnh: nghỉ học 7–10 ngày kể từ khi phát bệnh; khỏi xác nhận bằng lâm sàng, không cần xét nghiệm âm tính (tài liệu đã tải không nêu).",
+  "Thuốc co mạch nhỏ mũi dùng kéo dài làm nghẹt mũi nặng hơn: ngưng thuốc, dùng nước muối, báo trước vài đêm nghẹt nhiều hơn."
+ ],
+ "diem_nho": [
+  "Ủ bệnh 3–7 ngày; khởi phát 1–2 ngày; toàn phát 3–10 ngày; lui bệnh 3–5 ngày sau toàn phát; tổn thương da dưới 7 ngày; biến chứng từ ngày 2 đến 5, có thể đến ngày 7 (QĐ 292/2024 mục II.1.1).",
+  "Bệnh gặp ở mọi lứa tuổi, thường dưới 5 tuổi (mục I); thể không điển hình: ban không rõ hoặc chỉ loét miệng (mục II.1.2).",
+  "Độ 1: chỉ phát ban và/hoặc loét miệng; độ 2a: giật mình dưới 2 lần/30 phút không có lúc khám, hoặc sốt trên 39 °C hay trên 2 ngày kèm nôn nhiều, lừ đừ, khó ngủ, quấy khóc vô cớ; độ 2b nhóm 1: giật mình lúc khám, > 2 lần/30 phút, hoặc giật mình kèm ngủ gà hay mạch > 130 l/p (mục II.6.1, II.6.2).",
+  "Phòng khám tư: điều trị ngoại trú độ 1, chuyển tuyến độ 2a trở lên hoặc độ 1 dưới 12 tháng hoặc có bệnh phối hợp (mục III.2.1); nhập viện độ 1 khi người nhà lo lắng, nhà xa, không đủ điều kiện theo dõi (mục III.3.1).",
+  "Tái khám mỗi 1–2 ngày trong 7–10 ngày đầu; có sốt thì tái khám mỗi ngày đến khi hết sốt ít nhất 48 giờ; nghỉ học 7–10 ngày kể từ khi phát bệnh (mục III.3.1).",
+  "Thuốc co mạch nhỏ mũi: ví dụ 3 ngày, dùng kéo dài làm bệnh nặng hơn (QĐ 5643/2015, Viêm mũi xoang cấp tính mục 4.2.1); không dùng quá 5 ngày, trẻ em nên tránh (ARIA-EAACI 2024–2025 Bảng 1)."
+ ],
+ "nguon": [
+  "TL-0239 · Bộ Y tế, QĐ 292/QĐ-BYT ngày 06/02/2024, Hướng dẫn chẩn đoán, điều trị bệnh Tay chân miệng – ĐÃ ĐỌC TOÀN VĂN: mục I; II.1.1–1.2, II.2.1–2.4, II.3.1–3.2, II.4.1–4.4, II.5.1–5.2, II.6.1–6.4; III.1, III.2.1, III.3.1, III.3.2.1–3.2.2, III.4.4.7; V; VI.2–VI.3; Phụ lục 1, 3",
+  "TL-0038 · Bộ Y tế, QĐ 5642/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm – ĐÃ ĐỌC: Thủy đậu mục 1–4 (3.1, 3.2, 3.3, 3.4, 4.1)",
+  "TL-0158 · IDSA 2012, Group A streptococcal pharyngitis – ĐÃ ĐỌC: Bảng 3 (Coxsackievirus gây herpangina; không có tiêu chuẩn phân biệt với tay chân miệng)",
+  "TL-0130 · Bộ Y tế, QĐ 5643/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh tai mũi họng – ĐÃ ĐỌC: Viêm mũi xoang cấp tính mục 4.2.1 (rửa mũi, oxymetazoline ngắn ngày, xịt kéo dài làm nặng hơn)",
+  "TL-0546 · ARIA-EAACI 2024–2025 Part I (intranasal treatments) – ĐÃ ĐỌC: Bảng 1, khuyến cáo về thuốc co mạch nội mũi (không dùng dài hạn quá 5 ngày; trẻ em nên tránh)",
+  "EPOS 2020 (tltk-10000-ca, 01 Hô hấp cấp tính/Quốc tế) – ĐÃ ĐỌC: mục 6.1.10 (thuốc co mạch tại chỗ: dùng kéo dài có thể dẫn đến viêm mũi do thuốc và nghẹt nặng hơn khi ngưng); mục 4.6.8"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-08: viết bản 1 theo đặc tả sổ cái NH-0665 (tay chân miệng, nữ 12 tuổi, không điển hình, 2 lượt, đỡ hoàn toàn, không đủ tiền xét nghiệm, không có siêu âm). Tài liệu đã đọc: TL-0239 toàn văn; TL-0038 Thủy đậu mục 3; TL-0158 Bảng 3; TL-0130 Viêm mũi xoang cấp tính mục 4.2.1; TL-0546 Bảng 1; EPOS 2020 mục 6.1.10. Phân độ theo QĐ 292/2024 mục II.6 (thay QĐ 1003/2012).",
+  "Chỗ thiếu tài liệu (ghi 'không có trong tài liệu đã tải'): tiêu chuẩn phân biệt herpangina với tay chân miệng; tiêu chuẩn chẩn đoán viêm mũi do thuốc ở trẻ em; cách ngưng thuốc co mạch (ngưng ngay hay giảm dần) và thời gian hồi phục; liều antacid; liều nước muối; điều kiện xét nghiệm 'âm tính' để đi học lại (tài liệu không nêu); thủ tục xin thi bù. Tiêu chuẩn xuất viện QĐ 292 mục V.b viết cho điều trị nội trú, ca ngoại trú chỉ dùng tham khảo.",
+  "Ảnh da: HA-DA-0543 (SCIN, nhãn Viral Exanthem/Hand foot and mouth disease, trọng số 0,41 mỗi nhãn; ảnh hai lòng bàn tay trẻ em, hồng ban phẳng, không bóng nước). Chữ trong ca khớp ảnh.",
+  "Mâu thuẫn/nhắc: ngưỡng thuốc co mạch 3 ngày (QĐ 5643) và 5 ngày (ARIA) đã có mục sổ, ca ghi cả hai; 'bệnh phối hợp' theo mục NH-0674; hạ sốt theo NH-0199/NH-0666; hẹn tái khám theo cách thống nhất ở NH-0716."
+ ]
+}
