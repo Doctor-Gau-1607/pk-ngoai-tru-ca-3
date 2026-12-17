@@ -1,0 +1,756 @@
+{
+ "ma_ca": "NH-0078",
+ "phien_ban_kho": "0.3",
+ "benh": "NH_nhiem_khuan_ho_hap_tren_cap",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Nhiễm khuẩn hô hấp trên cấp (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Viêm tai giữa cấp"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Học sinh lớp 5",
+  "yeu_to_khoi_phat": "Sau uống nước không sạch (ly nước mía đá bán ngoài cổng trường, không rõ nguồn nước và đá)",
+  "thuoc_dang_dung": "Tự truyền dịch tại nhà (bà nhờ một chị y tá hàng xóm truyền một chai dịch đường tối hôm qua khi bé nôn, không rõ có pha thêm thuốc gì)",
+  "ly_do_that_su_den_kham": "Muốn được nghỉ học (bé ngại bài kiểm tra Toán cuối học kỳ chưa ôn kịp, muốn có giấy bác sĩ để cô cho thi bù)",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu"
+ },
+ "benh_nhan": {
+  "ten": "Hồ Ngọc Diệp",
+  "tuoi": 10,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 5",
+  "can_nang": 31,
+  "chieu_cao": 138,
+  "xung_ho": "Bé xưng 'con', gọi bác sĩ là 'bác sĩ', gọi bà là 'ngoại'. Bà ngoại (bà Sáu, 67 tuổi) xưng 'bà', gọi bác sĩ là 'bác sĩ', gọi bé là 'con Diệp'; bác sĩ gọi bà là 'bà'. Bố mẹ làm công nhân ở tỉnh khác, bà ở với cháu.",
+  "tinh_cach": "Diệp hiền, ít nói khi có người lớn, hay cúi đầu, sợ kim từ lần chích hôm qua, dễ buồn nôn khi bị ngoáy họng; chỉ nói rõ khi bác sĩ hỏi thẳng và nhẹ nhàng. Bà Sáu thương cháu, lo, nói nhiều, tin 'truyền nước cho mau khỏe', hay ngắt lời cháu nhưng nghe được khi giải thích bằng tiêu chí cụ thể.",
+  "kieu_nhieu": "Thân nhân trả lời thay: bà Sáu kể gần hết, nhấn mạnh bụng và nôn (nghĩ ngộ độc nước đá), bỏ sót ho, sổ mũi, rát họng vì cho là 'vặt'. Khi bác sĩ hỏi thẳng Diệp hoặc hỏi riêng bé, bé mới nói thêm; lý do thật muốn nghỉ học chỉ lộ khi hỏi riêng nhẹ nhàng. Từ chối xét nghiệm là quyết định của bà và bé.",
+  "nguoi_nha": "Bà ngoại Sáu, 67 tuổi, đi cùng. Phần lớn câu hỏi do bà trả lời (nguoi_noi = nguoi_nha); khi bác sĩ hỏi thẳng Diệp hoặc hỏi riêng bé thì Diệp trả lời ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Bà ngoại (bà Sáu)",
+  "ngoai_hinh": {
+   "da": "#f0c8a4",
+   "toc": "#1a1310",
+   "kieuToc": "dai",
+   "ao": "#e8a0b8",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a679",
+    "toc": "#cfcfcf",
+    "kieuToc": "bui",
+    "ao": "#8a6f9e",
+    "aoKieu": "baba",
+    "kinh": true,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé gái 10 tuổi sốt, đau bụng, nôn, đau tai; bà ngoại đưa đi vì nghi ngộ độc nước đá",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái 10 tuổi, 31 kg, bà ngoại đưa đến vì sốt 2 ngày, đau bụng quanh rốn, nôn 2 lần hôm qua, hôm nay kêu đau tai phải. Bà cho biết tối hôm qua đã nhờ người truyền một chai nước ở nhà. Sinh hiệu: nhiệt 38,6 °C, mạch 104 l/p, HA 100/65 mmHg, nhịp thở 22 l/p, SpO₂ 98%. Bé tỉnh, mệt, ngồi cúi đầu, ít nói.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện truyền dịch và theo dõi bụng cho Diệp là quá tay: bé uống được, không có hai dấu hiệu mất nước trở lên (WHO Pocket book 2013 Bảng 12), không dấu hiệu nguy hiểm; không tài liệu đã tải chỉ định truyền dịch cho cảm lạnh, viêm họng (WHO 2013 mục 4.4), và sốt xuất huyết phần lớn điều trị ngoại trú (QĐ 2760/2023 mục IV.A). Bé vừa khóc cả buổi vì lần chích hôm qua, thêm kim truyền và xa bà sẽ sợ hơn, lần sau càng khó đồng ý xét nghiệm.",
+    "chuyen_tuyen": "Chuyển Diệp lên tuyến trên làm siêu âm bụng, xét nghiệm vì sợ viêm ruột thừa là chưa cần: đau âm ỉ quanh rốn, hố chậu phải không đau, không phản ứng thành bụng, nôn đã hết; dấu hiệu quan trọng là đau khu trú kéo dài ở hố chậu phải (WHO Pocket book 2013 mục 9.4.2), bé chưa có. Bà mất một ngày công, bé chịu kim chích và chờ nơi đông bệnh nhân mà điều trị không đổi."
+   },
+   "loi_mo": "Bác sĩ ơi, con Diệp nhà bà sốt hai bữa nay, đau bụng, nôn mấy lần, hồi hôm còn kêu đau tai. Chắc nó uống nước đá ngoài cổng trường bị ngộ độc. Tối qua bà nhờ chị y tá hàng xóm truyền cho nó một chai nước rồi, mà nay vẫn sốt. Bác sĩ khám giùm, truyền thêm chai nữa cho nó khỏe nghen.",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "100/65",
+    "nhiet": "38,6",
+    "nhip_tho": 22,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sốt 2 ngày 38–38,7 °C, đau bụng quanh rốn, nôn 2 lần hôm qua; hôm nay đau tai phải từng cơn. Bà nghĩ bé ngộ độc nước đá, muốn truyền thêm dịch.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "hong",
+     "noi_dung": "Hỏi thẳng Diệp: rát họng nhiều nhất khi nuốt, giọng hơi khàn; nuốt được nước và cháo, không chảy dãi, há miệng bình thường. Bà không kể vì cho là 'đau họng vặt'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau họng, nuốt, giọng; loại trừ áp xe quanh amiđan"
+    },
+    {
+     "id": "ho_mui",
+     "noi_dung": "Ho khan nhẹ, sổ mũi trong từ tối thứ Ba, hắt hơi vài cái; không khó thở, không khò khè. Cả lớp nhiều bạn ho, sổ mũi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu virus (ho, sổ mũi), ho khó thở"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Đau tai phải từng cơn nhẹ, chỉ khi nuốt hoặc ho, vài giây rồi hết; không đau liên tục, không chảy mủ, không nghe kém, không dụi tai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau tai quy chiếu, loại trừ viêm tai giữa"
+    },
+    {
+     "id": "bung_non",
+     "noi_dung": "Đau âm ỉ quanh rốn từ hôm qua, không chuyển xuống hố chậu phải. Nôn 2 lần hôm qua sau cơn ho, thức ăn, không mật; hôm nay không nôn, ăn cháo được nửa chén.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau bụng, nôn: loại trừ bụng ngoại khoa"
+    },
+    {
+     "id": "phan_tieu",
+     "noi_dung": "Không tiêu chảy: phân vàng sệt một lần sáng nay, không máu, không nhầy. Tiểu bình thường, nước tiểu vàng nhạt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ viêm dạ dày ruột do nước không sạch, mất nước"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Bé uống được, không nôn mọi thứ, không co giật, không li bì, không phát ban, không chảy máu mũi hay chân răng, không đau nhức hốc mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm (WHO 2013); dấu hiệu cảnh báo sốt xuất huyết (QĐ 2760/2023)"
+    },
+    {
+     "id": "truyen_dich",
+     "noi_dung": "Tối hôm qua bà nhờ chị y tá hàng xóm truyền một chai dịch đường ở mu bàn tay trái vì bé nôn; chị pha thêm một ống thuốc, bà không biết tên, không giữ vỏ chai. Bé khóc nhiều, chỗ chích còn bầm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc: tự truyền dịch tại nhà"
+    },
+    {
+     "id": "nuoc_khong_sach",
+     "noi_dung": "Thứ Hai bé uống ly nước mía đá ngoài cổng trường; tối thứ Ba mới rát họng, sốt. Nhiều bạn cùng lớp ho, sổ mũi, không bạn nào đau bụng hay tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Yếu tố khởi phát (nước không sạch)"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Bé khỏe, mỗi năm viêm họng 2–3 lần, chưa nằm viện, không dị ứng thuốc, chưa có kinh. Bà nhớ bé 'tiêm đủ'. Khu phố không nghe có ai sốt xuất huyết.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Bà và bé không đồng ý lấy máu (bé nói 'con sợ kim'); bé không cho ngoáy họng vì dễ buồn nôn; bà không muốn chụp X-quang vì 'sợ tia', và bé không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Từ chối xét nghiệm"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Khi hỏi riêng Diệp: 'Thứ Sáu này con thi Toán cuối kỳ, con chưa ôn kịp, con không muốn đi học. Con xin giấy của bác sĩ để cô cho thi bù'. Bé thật sự mệt và rát họng, không giả sốt.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Bà không biết. Chỉ lộ khi bác sĩ mời bà ra ngoài hoặc hỏi riêng Diệp, nhẹ nhàng, về chuyện ở trường hoặc về điều bé lo.",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Lý do thật muốn nghỉ học"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt nhưng nói nhỏ, mệt nhẹ. Môi hồng, lưỡi ẩm, mắt không trũng, khóc có nước mắt, véo da trở lại ngay: không mất nước.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ lan tỏa, thành sau có nhầy trong; amiđan độ II hai bên, đỏ, không xuất tiết, không giả mạc. Niêm mạc mũi phù nhẹ, dịch trong. Ống tai ngoài sạch; màng nhĩ phải hồng nhẹ quanh cán búa, còn tam giác sáng, không phồng; màng nhĩ trái bình thường.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Hạch dưới hàm hai bên nhỏ khoảng 1 cm, di động, không đau; không hạch cổ trước to đau. Cổ mềm, không cứng gáy, há miệng bình thường.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p, đều. Không co lõm lồng ngực, không thở rít. Rì rào phế nang rõ hai bên, phổi không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 22 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim nhanh đều 104 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm. Ấn sâu hơi khó chịu quanh rốn; hố chậu phải không đau khu trú, không phản ứng thành bụng, không co cứng. Gan lách không to, nhu động ruột bình thường.",
+     "k": 1
+    },
+    "da": {
+     "a": "Da ấm, không ban, không chấm xuất huyết, không đỏ da. Mu bàn tay trái có vết chích bầm tím 2 cm, không sưng nóng đỏ, không dây đỏ dọc tĩnh mạch.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "a",
+     "r": "Bà và bé không đồng ý lấy máu (bé sợ kim sau lần chích hôm qua). Không có kết quả.",
+     "n": "Chấp nhận, không bắt buộc: viêm mũi họng cấp không cần xét nghiệm (QĐ 5643, Viêm mũi họng cấp tính mục 3.1.2; AWaRe 2022 tr. 49), nhưng sốt ngày 3 kèm đau bụng, nôn nên đo để loại trừ sốt xuất huyết cũng hợp lý (QĐ 2760/2023 mục II.1). Phương án B: theo dõi, dặn dấu hiệu cảnh báo. Thủ tục ghi nhận từ chối, quyền đồng ý của trẻ dưới 18 tuổi: không có trong tài liệu đã tải."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Không đồng ý lấy máu. Không có kết quả.",
+     "n": "Không cần. Ngưỡng CRP quyết định dùng kháng sinh trong viêm họng: không có trong tài liệu đã tải."
+    },
+    "ns1": {
+     "v": "a",
+     "r": "Không đồng ý lấy máu. Không có kết quả.",
+     "n": "Chấp nhận, không bắt buộc: NS1 làm từ ngày 1 đến ngày 7 (QĐ 2760/2023 mục III.1.1); có ho, sổ mũi, rát họng, không dấu hiệu da, xuất huyết nên ít nghĩ. Phương án B: dặn dấu hiệu cảnh báo, hẹn khám lại."
+    },
+    "test_lien_cau": {
+     "v": "a",
+     "r": "Bé không cho ngoáy họng vì buồn nôn. Không có kết quả.",
+     "n": "Chấp nhận, không bắt buộc: có ho, sổ mũi, khàn giọng nên thường không test (IDSA 2012 khuyến cáo II.4), nhưng đau bụng, nôn, tuổi 5–15 gợi liên cầu (Bảng 4) nên test không bị trừ điểm (khuyến cáo I.1). Centor 1 điểm (AWaRe 2022 tr. 50); McIsaac 2 điểm (IDSA 2025 Bảng 3). Phương án B: test khi amiđan có mủ, hạch cổ trước đau."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Bà không đồng ý chụp ('sợ tia'). Không làm.",
+     "n": "Không cần: bé thở 22 l/p, dưới 30 l/p của trẻ trên 5 tuổi (QĐ 101/2014 mục V.1), không rút lõm, phổi không ran."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Không làm: bụng mềm, không đau khu trú hố chậu phải.",
+     "n": "Chưa cần: viêm ruột thừa dựa vào đau khu trú kéo dài hố chậu phải, siêu âm giúp khi còn nghi ngờ (WHO Pocket book 2013 mục 9.4.2); bé chưa có, khám lại nếu đau thay đổi."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng cấp) nghĩ do virus, ngày bệnh thứ 3, không điển hình (đau bụng, nôn, đau tai quy chiếu), chưa biến chứng, không mất nước",
+     "ok": 1,
+     "n": "Sốt, rát họng, ho, sổ mũi, họng đỏ, hạch dưới hàm nhỏ (QĐ 5643, Viêm mũi họng cấp tính mục 3.1.1); đau lan lên tai khi nuốt là đau quy chiếu (Viêm họng cấp tính mục 3.1.2); ở trẻ em đau đầu, nôn, đau bụng cũng gặp (IDSA 2012 Bảng 4). Virus chiếm 60–80% (QĐ 5643)."
+    },
+    {
+     "t": "Viêm họng do liên cầu nhóm A",
+     "n": "Ít nghĩ, chưa loại hẳn vì bé từ chối test: tuổi 5–15, sốt, nôn, đau bụng gợi liên cầu (IDSA 2012 Bảng 4), nhưng có ho, sổ mũi, khàn giọng (khuyến cáo I.1); Centor 1 điểm (AWaRe 2022 tr. 50). QĐ 5643 (Viêm họng cấp tính mục 4.1) điều trị như liên cầu khi chưa có xét nghiệm: xem sổ mâu thuẫn."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Đau tai chỉ khi nuốt, ho; màng nhĩ không phồng, còn tam giác sáng: chưa đủ tiêu chuẩn (AAP 2013 KAS 1A–1B; QĐ 5643, Viêm tai giữa cấp tính trẻ em mục 3.1.1)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Thở 22 l/p < 30 l/p ở trẻ trên 5 tuổi (QĐ 101/2014 mục V.1), không rút lõm, phổi không ran: 'ho, cảm lạnh' (WHO Pocket book 2013 Bảng 7)."
+    },
+    {
+     "t": "Viêm dạ dày ruột cấp do nước không sạch",
+     "n": "Không tiêu chảy, nôn hết sau 1 ngày, bụng mềm, không mất nước (WHO Pocket book 2013 Bảng 12). Liên quan nước không sạch với viêm họng: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Viêm ruột thừa và bụng ngoại khoa",
+     "n": "Có thể khởi đầu sốt, nôn, đau quanh rốn rồi khu trú hố chậu phải, rất khó ở trẻ (WHO Pocket book 2013 mục 9.4.2). Bé không đau khu trú, không phản ứng thành bụng: chưa nghĩ, dặn quay lại khi đau thay đổi."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Ít nghĩ: có ho, sổ mũi, rát họng, không dấu hiệu da, xuất huyết (QĐ 2760/2023 mục II.1); chưa loại hẳn vì từ chối xét nghiệm, ngày 3–7 là giai đoạn nguy hiểm (mục II.2): dặn dấu hiệu cảnh báo."
+    },
+    {
+     "t": "Viêm tại chỗ truyền dịch (viêm tĩnh mạch, nhiễm trùng) ở mu bàn tay trái",
+     "n": "Chỉ bầm 2 cm, không sưng nóng đỏ, không dây đỏ. Biến chứng của truyền dịch tại nhà: không có trong tài liệu đã tải."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chẩn đoán lâm sàng nhiễm khuẩn hô hấp trên cấp, không dấu hiệu nguy hiểm, không mất nước; cho về chăm sóc tại nhà, hẹn tái khám",
+     "v": "c",
+     "n": "Viêm mũi họng cấp không cần xét nghiệm (QĐ 5643, Viêm mũi họng cấp tính mục 3.1.2); ho, cảm lạnh không có dấu hiệu viêm phổi thì điều trị ngoại trú (WHO Pocket book 2013 mục 4.4, Bảng 7)."
+    },
+    {
+     "t": "Không dùng kháng sinh hôm nay, giải thích bệnh nhiều khả năng do virus, HOẶC amoxicillin uống theo QĐ 5643",
+     "v": "c",
+     "n": "Cách A: WHO Pocket book 2013 mục 4.4; AWaRe 2022 tr. 50 (Centor 0–2 chỉ điều trị triệu chứng); IDSA 2012 khuyến cáo II.4. Cách B: QĐ 5643 (Viêm họng cấp tính mục 4.1, 4.2.1; Viêm mũi họng cấp tính mục 4.3.1), amoxicillin 25 mg/kg (tối đa 500 mg) × 2 lần/ngày hoặc 50 mg/kg (tối đa 1.000 mg) × 1 lần/ngày, 10 ngày (IDSA 2012 Bảng 2), hoặc 500 mg mỗi 8 giờ / 1 g mỗi 12 giờ, 5 ngày nếu nguy cơ thấp tim thấp, 10 ngày nếu cao (AWaRe 2022 tr. 50). Khác nhau vì năm ban hành và bối cảnh (sổ mâu thuẫn); mức lưu hành thấp tim ở Việt Nam: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hỏi riêng Diệp (mời bà ra ngoài hoặc hỏi thẳng, nhẹ nhàng); biết bé thi Toán thứ Sáu và muốn nghỉ học thì giải thích, cấp giấy xác nhận ốm đúng số ngày thực tế, nhờ bà báo cô cho thi bù, không cấp giấy để né thi",
+     "v": "c",
+     "n": "Thân nhân trả lời thay làm mất thông tin của bé. Kỹ thuật hỏi riêng trẻ, thủ tục giấy xác nhận nghỉ học và thi bù: không có trong tài liệu đã tải; ghi trung thực là nhận xét của người viết. Bé đang sốt thật nên nghỉ khi còn sốt là hợp lý."
+    },
+    {
+     "t": "Hỏi và ghi nhận việc truyền dịch tại nhà (loại dịch, thuốc thêm), khám chỗ chích; đề nghị gia đình không tự truyền thêm",
+     "v": "c",
+     "n": "Chỉ định truyền dịch cho viêm họng, cảm lạnh: không có trong tài liệu đã tải (WHO Pocket book 2013 mục 4.4: chăm sóc hỗ trợ, cho dịch theo nhu cầu). Độc tính, biến chứng truyền dịch tại nhà: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Khám bụng kỹ; dặn bà quay lại ngay nếu đau khu trú hố chậu phải, tăng dần hoặc nôn lại nhiều",
+     "v": "c",
+     "n": "Viêm ruột thừa: sốt, nôn, đau quanh rốn rồi khu trú hố chậu phải kéo dài (WHO Pocket book 2013 mục 9.4.2, tr. 282)."
+    },
+    {
+     "t": "Ghi nhận bà và bé từ chối lấy máu, ngoáy họng, chụp phim: giải thích một lần vì sao hôm nay chưa bắt buộc, ghi hồ sơ; phương án B là theo dõi lâm sàng, tái khám, làm xét nghiệm khi có dấu hiệu mới",
+     "v": "c",
+     "n": "QĐ 5643 Viêm mũi họng cấp tính mục 3.1.2 và AWaRe 2022 tr. 49: chưa bắt buộc; cần làm khi nặng kéo dài, amiđan xuất tiết hoặc hạch cổ trước đau (AWaRe tr. 50), hoặc có dấu hiệu cảnh báo sốt xuất huyết (QĐ 2760/2023 mục IV.A.3). Test nhanh âm ở trẻ cần cấy họng xác nhận (IDSA 2012 khuyến cáo I.1)."
+    },
+    {
+     "t": "Paracetamol 400 mg/lần (≈ 13 mg/kg) khi sốt làm bé khó chịu hoặc đau họng nhiều, cách nhau ít nhất 6 giờ, tối đa 4 lần/24 giờ",
+     "v": "c",
+     "n": "AWaRe 2022 tr. 50: 10–15 mg/kg mỗi 6 giờ (31 kg: 310–465 mg), ≥ 30 kg 500 mg–1 g mỗi 4–6 giờ; QĐ 708/2015 (Viêm màng não mủ mục 4.2), QĐ 3312/2015 (Co giật do sốt mục 4.1): không quá 60 mg/kg/24 giờ (1.860 mg). Chọn mức thận trọng 4 × 400 mg. Ngưỡng dùng: WHO 2013 mục 4.4 (≥ 39 °C và khó chịu), QĐ 3312 (≥ 38,5 °C). Chỉ paracetamol đơn chất khi chưa loại trừ sốt xuất huyết (QĐ 2760/2023 mục IV.A.1)."
+    },
+    {
+     "t": "Nghỉ ngơi ở nhà khi còn sốt, uống nước sạch đun sôi từng ngụm nhỏ, ăn lỏng chia nhiều bữa; rửa mũi nước muối sinh lý khi nghẹt mũi",
+     "v": "c",
+     "n": "Uống ngụm nhỏ ít bị nôn hơn, cho dịch cộng thêm khi sốt (WHO Pocket book 2013 mục 4.4); nước muối sinh lý, hút mũi (QĐ 5643, Viêm mũi xoang trẻ em mục 4.2.1). Cách xử lý nước uống: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn tái khám sau 3–5 ngày nếu chưa đỡ; đến ngay nếu thở nhanh, nôn nhiều, không uống được, li bì, co giật, đau bụng nhiều hoặc khu trú hố chậu phải, chảy máu mũi hoặc chân răng, tay chân lạnh, tiểu ít, đau tai liên tục, chảy mủ tai, mảng trắng trong họng",
+     "v": "c",
+     "n": "Ho, cảm lạnh không đỡ tái khám sau 5 ngày (WHO Pocket book 2013 Bảng 7); khám lại ngay khi nôn nhiều, đau bụng nhiều, chảy máu, tay chân lạnh, li bì (QĐ 2760/2023 mục IV.A.3); thở nhanh > 30 l/p (QĐ 101/2014 mục V.1); đau, chảy mủ tai (QĐ 5643, Viêm tai giữa cấp tính trẻ em mục 3.1.1); giả mạc (QĐ 2957/2020 mục 3.1.3); đau hố chậu phải (WHO 2013 mục 9.4.2)."
+    },
+    {
+     "t": "Prednisolon 5 mg hoặc alpha chymotrypsin làm thuốc kháng viêm",
+     "v": "a",
+     "n": "QĐ 5643 (Viêm họng cấp tính mục 4.2.1) nêu prednisolon 5 mg; IDSA 2012 khuyến cáo IV.3 không khuyến cáo corticoid hỗ trợ (yếu, trung bình). Theo sổ mâu thuẫn: chấp nhận, không phải đáp án chính."
+    },
+    {
+     "t": "Truyền dịch thêm (tại phòng khám, tại nhà hay nhập viện) theo mong muốn của bà",
+     "v": "w",
+     "n": "Không có chỉ định: bé uống được, không mất nước, không dấu hiệu nguy hiểm (WHO Pocket book 2013 mục 4.4, Bảng 12); tai biến cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ibuprofen để hạ sốt",
+     "v": "w",
+     "n": "Chưa loại trừ hẳn sốt xuất huyết: chỉ paracetamol đơn chất, không ibuprofen, aspirin, analgin (QĐ 2760/2023 mục IV.A.1); AWaRe 2022 tr. 50 cho phép ibuprofen. Theo sổ mâu thuẫn: chọn bên thận trọng."
+    },
+    {
+     "t": "Aspirin để hạ sốt hoặc giảm đau họng",
+     "v": "h",
+     "n": "IDSA 2012 khuyến cáo IV.2: tránh aspirin ở trẻ em (mạnh, trung bình); QĐ 2760/2023 mục IV.A.1: không aspirin khi chưa loại trừ sốt xuất huyết. QĐ 5643 (Viêm họng cấp tính mục 4.2.1) nêu aspirin không kèm liều trẻ em; theo sổ mâu thuẫn chọn bên thận trọng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng cấp), nghĩ do virus, ngày bệnh thứ 3, trẻ gái 10 tuổi",
+     "Không điển hình: đau bụng quanh rốn, nôn 2 lần, đau tai phải thoáng qua khi nuốt (đau quy chiếu)",
+     "Chưa biến chứng: không viêm tai giữa cấp, không viêm phổi, không mất nước, không dấu hiệu nguy hiểm",
+     "Chưa loại hẳn liên cầu và sốt xuất huyết vì bé từ chối xét nghiệm; bụng chưa có dấu ngoại khoa",
+     "Đã truyền một chai dịch đường kèm thuốc không rõ tại nhà; chỗ chích chỉ bầm"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao là viêm mũi họng do virus: sốt, rát họng, ho, sổ mũi trong, họng đỏ, amiđan không xuất tiết, hạch dưới hàm nhỏ (QĐ 5643, Viêm mũi họng cấp tính mục 3.1.1); có ho, sổ mũi, khàn giọng là dấu hiệu virus rõ (IDSA 2012 khuyến cáo I.1, II.4); cả lớp nhiều bạn ho, sổ mũi.",
+     "Vì sao 'không điển hình' mà vẫn nghĩ tới: bà kể bụng, nôn, đau tai nên dễ nghĩ ngộ độc nước đá hoặc viêm tai giữa. Nhưng ở trẻ em, đau đầu, nôn, đau bụng đi kèm viêm họng là thường (IDSA 2012 Bảng 4), đau họng lan lên tai là đau quy chiếu (QĐ 5643, Viêm họng cấp tính mục 3.1.2). Điều suýt bị bỏ sót: ho, sổ mũi, rát họng mà bà không kể.",
+     "Vì sao chưa nghĩ liên cầu: Centor 1 điểm (AWaRe 2022 tr. 50) nên điều trị triệu chứng; McIsaac 2 điểm là nguy cơ trung gian (IDSA 2025 Bảng 3) nên test chấp nhận được nhưng không bắt buộc. QĐ 5643 (Viêm họng cấp tính mục 4.1) điều trị như liên cầu khi chưa có xét nghiệm: hai cách đều đúng. Bé từ chối nên phải dặn dấu hiệu quay lại.",
+     "Vì sao chưa viêm tai giữa cấp, chưa viêm phổi: màng nhĩ chỉ hồng nhẹ, không phồng (AAP 2013 KAS 1A–1B); thở 22 l/p < 30 l/p, không rút lõm, phổi không ran (QĐ 101/2014 mục V.1; WHO Pocket book 2013 Bảng 7).",
+     "Vì sao nước không sạch không đổi chẩn đoán: không tiêu chảy, nôn 1 ngày, không mất nước (WHO 2013 Bảng 12). Bụng không khu trú hố chậu phải; nghĩ lại nếu đau khu trú kéo dài (WHO 2013 mục 9.4.2). Sốt xuất huyết ít nghĩ vì có ho, sổ mũi, rát họng, không dấu hiệu da (QĐ 2760/2023 mục II.1) nhưng chưa loại hẳn."
+    ],
+    "phan_tich_xu_tri": [
+     "Không kháng sinh (WHO Pocket book 2013 mục 4.4; AWaRe 2022 tr. 50; IDSA 2012 khuyến cáo II.4) HOẶC amoxicillin theo QĐ 5643 (liều IDSA 2012 Bảng 2, AWaRe 2022 tr. 50): cả hai đều đúng, khác nhau vì năm ban hành và bối cảnh (sổ mâu thuẫn).",
+     "Từ chối xét nghiệm: giải thích một lần, tôn trọng, ghi hồ sơ; phương án B là theo dõi lâm sàng, dặn dấu hiệu cảnh báo sốt xuất huyết (QĐ 2760/2023 mục IV.A.3), hẹn tái khám.",
+     "Hạ sốt bằng paracetamol 10–15 mg/kg/lần (AWaRe 2022 tr. 50), chọn 400 mg, tối đa 4 lần/ngày để không quá 60 mg/kg/24 giờ (QĐ 708 mục 4.2; QĐ 3312 mục 4.1). Chưa loại trừ sốt xuất huyết nên không ibuprofen, aspirin (QĐ 2760/2023 mục IV.A.1; IDSA 2012 khuyến cáo IV.2).",
+     "Không truyền dịch: uống được, không mất nước, không tài liệu đã tải chỉ định truyền dịch cho cảm lạnh (WHO 2013 mục 4.4). Giải thích bằng tiêu chí cụ thể vì bà truyền do lo bé mất nước; hỏi tên thuốc đã pha, đề nghị không tự truyền thêm.",
+     "Hỏi riêng bé mở ra nỗi lo thi Toán. Giấy xác nhận ghi đúng số ngày ốm, không cấp để né thi. Tái khám sau 3–5 ngày nếu chưa đỡ (WHO 2013 Bảng 7); dặn trước bệnh thường tự hết trong 3–5 ngày (QĐ 5643, Viêm mũi họng cấp tính mục 5.1), hầu hết trong 14 ngày (WHO 2013 mục 4.4)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (siro hoặc gói bột cho trẻ)",
+      "ham_luong": "Theo dạng sẵn có (ví dụ siro 160 mg/5 mL)",
+      "lieu": "400 mg/lần (≈ 13 mg/kg; 12,5 mL siro 160 mg/5 mL)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt làm bé khó chịu hoặc rát họng nhiều; cách nhau ít nhất 6 giờ",
+      "so_ngay": "Những ngày còn sốt hoặc đau; tối đa 4 lần/24 giờ (1.600 mg, ≈ 52 mg/kg)",
+      "ghi_chu": "AWaRe 2022 tr. 50 (10–15 mg/kg mỗi 6 giờ); QĐ 708/2015 mục 4.2, QĐ 3312/2015 mục 4.1 (không quá 60 mg/kg/24 giờ); đơn chất vì chưa loại trừ sốt xuất huyết (QĐ 2760/2023 mục IV.A.1)."
+     },
+     {
+      "thuoc": "Nước muối sinh lý",
+      "ham_luong": "Natri clorid 0,9%",
+      "lieu": "Nhỏ hoặc rửa mỗi bên mũi, sau đó xì mũi",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Khi nghẹt mũi",
+      "so_ngay": "Trong đợt bệnh",
+      "ghi_chu": "QĐ 5643 (Viêm mũi xoang trẻ em mục 4.2.1). Số lần mỗi ngày: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Amoxicillin (chỉ khi chọn cách B theo QĐ 5643)",
+      "ham_luong": "Viên hoặc gói 500 mg",
+      "lieu": "500 mg/lần × 2 lần/ngày (25 mg/kg, tối đa 500 mg/lần)",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối, sau ăn",
+      "so_ngay": "10 ngày",
+      "ghi_chu": "QĐ 5643 (Viêm mũi họng cấp tính mục 4.1, 4.3.1); liều IDSA 2012 Bảng 2; AWaRe 2022 tr. 50: 5 hoặc 10 ngày. Không bắt buộc."
+     }
+    ],
+    "dan_do": [
+     "Bệnh nhiều khả năng do virus, sốt thường lui sau 3–5 ngày (QĐ 5643), ho và sổ mũi kéo dài hơn, hầu hết hết trong 14 ngày (WHO Pocket book 2013 mục 4.4). Không cần truyền dịch vì bé uống được; đau bụng, nôn không phải do ngộ độc nước đá vì không tiêu chảy.",
+     "Bà đừng tự nhờ truyền dịch hay tiêm thuốc tại nhà; nếu lo, đưa bé đến khám. Nhớ tên thuốc đã pha vào chai hôm qua (mang vỏ chai nếu còn).",
+     "Cho bé uống nước đã đun sôi từng ngụm nhỏ, ăn cháo, súp chia nhiều bữa; rửa mũi nước muối. Không cho aspirin, thuốc ho codein, thuốc nhỏ mũi có hoạt chất (WHO 2013 mục 4.4).",
+     "Paracetamol 400 mg mỗi lần chỉ khi sốt làm bé khó chịu, cách nhau ít nhất 6 giờ, không quá 4 lần/24 giờ (AWaRe 2022 tr. 50; QĐ 708). Không ibuprofen khi chưa chắc không phải sốt xuất huyết (QĐ 2760/2023).",
+     "Hôm nay chưa lấy máu, ngoáy họng, chụp phim vì chưa bắt buộc và bà, bé chưa đồng ý; sẽ làm khi có dấu hiệu mới.",
+     "Đưa bé đến ngay nếu thở nhanh, khó thở, nôn nhiều, không uống được, li bì, co giật, đau bụng nhiều hoặc chuyển xuống hố chậu phải, chảy máu mũi hoặc chân răng, tay chân lạnh, không tiểu trên 6 giờ (QĐ 2760/2023 mục IV.A.3; WHO 2013 mục 9.4.2); đau tai liên tục, chảy mủ tai (QĐ 5643); mảng trắng bám chắc trong họng (QĐ 2957/2020 mục 3.1.3).",
+     "Hẹn tái khám sau 3–5 ngày nếu chưa đỡ (WHO 2013 Bảng 7). Giấy xác nhận ghi đúng số ngày bé ốm; bà báo cô giáo để cô sắp xếp cho bé thi bù."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 4 ngày",
+   "tiep_don": "Tái khám sau 4 ngày (ngày bệnh thứ 7). Bà nói bé 'không đỡ': vẫn sốt về chiều, ho nhiều hơn, đêm qua kêu đau tai phải. Bà đã làm đúng như dặn lần trước. Sinh hiệu: nhiệt 38,3 °C, mạch 100 l/p, HA 100/60 mmHg, nhịp thở 22 l/p, SpO₂ 98%. Bé tỉnh, mệt nhẹ, ăn được cháo.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện vì 'không đỡ' sau 7 ngày là quá tay: bé ăn uống được, thở 22 l/p dưới 30 l/p của trẻ trên 5 tuổi, SpO₂ 98%, phổi không ran (QĐ 101/2014 mục V.1); nhập viện dành cho viêm phổi nặng hoặc dấu hiệu nguy hiểm (WHO Pocket book 2013 Bảng 7), bé không có. Bé xa nhà thêm nhiều ngày, bà bỏ việc nhà để trông, thêm kim chích với đứa trẻ sợ kim, mà điều trị không đổi.",
+    "chuyen_tuyen": "Chuyển ngay sang tai mũi họng hoặc bệnh viện nhi vì bà sợ bé 'đau tai' là chưa cần: màng nhĩ không phồng, nhĩ đồ bình thường, đau chỉ khi nuốt và ho. QĐ 5643 (Viêm họng cấp tính mục 4.2.3) chỉ chuyển chuyên khoa khi thể nặng hoặc có biến chứng. Bà mất cả buổi, bé chờ nơi đông bệnh nhân, chuyên khoa cũng không làm gì khác."
+   },
+   "loi_mo": "Bác sĩ ơi, con Diệp vẫn chưa đỡ. Chiều nào cũng sốt, ho nhiều hơn, đêm qua còn kêu đau tai. Bà làm đúng như bác sĩ dặn, không truyền nữa. Bác sĩ coi có phải cho nó thuốc gì mạnh hơn không?",
+   "sinh_hieu": {
+    "mach": 100,
+    "ha": "100/60",
+    "nhiet": "38,3",
+    "nhip_tho": 22,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "chua_do",
+     "noi_dung": "Ngày bệnh thứ 7. Bé sốt về chiều 38–38,5 °C, sáng hạ; ho nhiều hơn, nhất là ban đêm; đêm qua kêu đau tai phải mấy lần. Hết nôn và đau bụng từ hôm kia, rát họng bớt nhiều.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến sau 4 ngày: không đỡ về sốt, ho, tai"
+    },
+    {
+     "id": "ho_tho",
+     "noi_dung": "Ho khan, thêm chút đờm trong, nhiều về đêm; không khó thở, không thở nhanh, không khò khè, không đau ngực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho, khó thở: loại trừ viêm phổi"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Đau tai phải từng cơn vài giây khi nuốt hoặc ho; đêm qua kêu 3 lần nhưng ngủ lại được. Không đau liên tục, không chảy mủ, không nghe kém, không chóng mặt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau tai: loại trừ viêm tai giữa cấp"
+    },
+    {
+     "id": "mui_xoang",
+     "noi_dung": "Từ thứ Bảy mũi chảy dịch hơi đục, hôm nay ít hơn. Không đau mặt, không ngạt một bên; chưa từng hết sốt rồi sốt lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ viêm mũi xoang do vi khuẩn"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn nửa đến một chén cháo, uống nước tốt, tiểu 4–5 lần/ngày nước vàng nhạt. Không đau bụng, không nôn, không li bì, không phát ban, không chảy máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không mất nước, không dấu hiệu cảnh báo"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Bà làm đúng dặn: không truyền thêm, không mua thuốc ho hay thuốc cảm, cho paracetamol 400 mg khoảng 2 lần/ngày khi sốt trên 38,5 °C (hạ sau 1–2 giờ rồi lên lại), rửa mũi nước muối. Bé chưa dùng kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ điều trị (trong quy trình xét thất bại điều trị)"
+    },
+    {
+     "id": "tu_choi2",
+     "noi_dung": "Bà vẫn không muốn chụp phim, bé vẫn không cho ngoáy họng. Nếu bác sĩ giải thích rõ lý do thì bà đồng ý lấy máu đầu ngón tay một lần vì bé sốt đã lâu; bé khóc nhưng chịu.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Từ chối xét nghiệm, lấy máu khi được giải thích"
+    },
+    {
+     "id": "ly_do2",
+     "noi_dung": "Khi hỏi riêng Diệp: bé đã gặp cô, cô cho thi bù Toán tuần sau nên không còn lo; bé nhớ bạn, muốn đi học lại nhưng bà không cho vì sợ bé còn sốt. Họng bé đỡ nhiều, còn lại là ho và đau tai khi nuốt.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng Diệp hoặc hỏi bé về chuyện đi học, thi cử.",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Lý do thật muốn nghỉ học đã nhẹ đi"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, mệt nhẹ. Môi hồng, niêm mạc ẩm, mắt không trũng, véo da trở lại ngay: không mất nước. Không phát ban, không chấm xuất huyết.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ hơn lần trước, amiđan độ II hai bên, không xuất tiết, không giả mạc. Mũi có dịch nhầy hơi đục, niêm mạc phù, ấn vùng xoang hàm không đau. Màng nhĩ phải hồng nhẹ, bóng, còn cán búa và tam giác sáng, không phồng, di động tốt khi bơm hơi; màng nhĩ trái bình thường; ấn xương chũm không đau.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p, đều. Không co lõm lồng ngực. Rì rào phế nang rõ hai bên, phổi không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 22 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 100 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 100 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, hố chậu phải không đau, gan lách không to.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "a",
+     "r": "BC 8,6 G/L · Neutrophil 55% · Hb 128 g/L · TC 248 G/L",
+     "bang": {
+      "wbc": 8.6,
+      "neu_pct": 55.0,
+      "neu": 4.73,
+      "lym_pct": 35.0,
+      "lym": 3.01,
+      "mono_pct": 7.0,
+      "mono": 0.6,
+      "eos_pct": 2.0,
+      "eos": 0.17,
+      "baso_pct": 1.0,
+      "baso": 0.09,
+      "rbc": 4.5,
+      "hgb": 128,
+      "hct": 0.38,
+      "mcv": 84.4,
+      "mch": 28.4,
+      "mchc": 337,
+      "rdw": 12.8,
+      "plt": 248
+     },
+     "n": "Chấp nhận, không bắt buộc. Bà đồng ý lấy máu đầu ngón tay sau giải thích (bệnh kéo dài thì cần xét nghiệm, QĐ 5643 Viêm mũi họng cấp tính mục 3.1.2). Bạch cầu không tăng, lympho không giảm, tiểu cầu bình thường: hướng virus, không có giảm tiểu cầu của sốt xuất huyết (QĐ 2760/2023 mục II.1–II.2)."
+    },
+    "crp": {
+     "v": "a",
+     "r": "9 mg/L",
+     "ab": 1,
+     "n": "Chấp nhận, không bắt buộc: tăng nhẹ; ngưỡng CRP quyết định kháng sinh: không có trong tài liệu đã tải."
+    },
+    "ns1": {
+     "v": "a",
+     "r": "NS1 âm tính · IgM âm tính · IgG âm tính",
+     "n": "Chấp nhận, không bắt buộc: ngày bệnh thứ 7 là ngày cuối của khoảng làm NS1 (QĐ 2760/2023 mục III.1.1)."
+    },
+    "test_lien_cau": {
+     "v": "a",
+     "r": "Bé vẫn không cho ngoáy họng. Không có kết quả.",
+     "n": "Chấp nhận, không bắt buộc: còn ho, sổ mũi, amiđan không xuất tiết (IDSA 2012 khuyến cáo II.4; Centor 1 điểm, AWaRe 2022 tr. 50). Phương án B: test khi amiđan có mủ, hạch cổ trước đau."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Bà không đồng ý chụp. Không làm.",
+     "n": "Chấp nhận, không bắt buộc: có thể chụp khi không đáp ứng điều trị (WHO Pocket book 2013 mục 4.1, tr. 77) nhưng bé không thở nhanh (22 l/p < 30 l/p, QĐ 101/2014 mục V.1), không rút lõm, phổi không ran, SpO₂ 98%. Phương án B: theo dõi nhịp thở, tái khám 48–72 giờ."
+    },
+    "nhi_luong": {
+     "v": "a",
+     "r": "Nhĩ đồ dạng A hai tai (không phải dạng B hoặc C).",
+     "n": "Chấp nhận, không bắt buộc: nhĩ đồ B hoặc C là tiêu chuẩn chính của viêm tai ứ dịch (QĐ 5643, Viêm tai ứ dịch mục 3.1.2); AAP 2013 KAS 1C: không chẩn đoán viêm tai giữa cấp khi không có dịch tai giữa (soi hơi và/hoặc nhĩ lượng)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng cấp) do virus, ngày bệnh thứ 7, chưa hồi phục nhưng chưa biến chứng; 'không đỡ' do diễn tiến tự nhiên, không phải thất bại điều trị",
+     "ok": 1,
+     "n": "Virus tự khỏi sau 3–5 ngày (QĐ 5643, Viêm mũi họng cấp tính mục 5.1), hầu hết trong 14 ngày (WHO Pocket book 2013 mục 4.4); còn ho, sổ mũi, sốt nhẹ chiều, không dấu nguy hiểm, công thức máu hướng virus."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Đau tai chỉ khi nuốt, ho; màng nhĩ không phồng, còn tam giác sáng, di động tốt, nhĩ đồ A (AAP 2013 KAS 1A–1C; QĐ 5643, Viêm tai giữa cấp tính trẻ em mục 3.1.1). Là biến chứng gần có thể xuất hiện sau (QĐ 5643, Viêm mũi họng cấp tính mục 5.2): cần dặn dấu hiệu."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Thở 22 l/p < 30 l/p, không rút lõm, phổi không ran, SpO₂ 98% (QĐ 101/2014 mục V.1; WHO Pocket book 2013 Bảng 7)."
+    },
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn",
+     "n": "Ngày 7, không đau mặt, chưa đỡ rồi xấu lại: chưa đủ tiêu chuẩn; nghĩ khi xấu đi sau 5–7 ngày hoặc kéo dài hơn 10 ngày (QĐ 5643, Viêm mũi xoang cấp tính mục 3.1.1; IDSA ABRS 2012 khuyến cáo I.1)."
+    },
+    {
+     "t": "Viêm họng do liên cầu nhóm A",
+     "n": "Chưa loại hẳn vì bé từ chối ngoáy họng; Centor 1 điểm, họng đã đỡ (AWaRe 2022 tr. 50). QĐ 5643 (Viêm họng cấp tính mục 4.1) điều trị như liên cầu khi chưa có xét nghiệm: xem sổ mâu thuẫn."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Qua ngày 7, không dấu cảnh báo, tiểu cầu 248 G/L, NS1 và IgM âm tính (QĐ 2760/2023 mục II.1–II.2, III.1.1): loại trừ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Rà lại 'không đỡ' có hệ thống (tuân thủ, họng, tai, phổi, bụng); kết luận vẫn nhiễm khuẩn hô hấp trên cấp chưa biến chứng, ngày 7 còn trong mốc 14 ngày; cho về, hẹn tái khám",
+     "v": "c",
+     "n": "Ho, cảm lạnh không đỡ thì tái khám, hầu hết hết trong 14 ngày (WHO Pocket book 2013 mục 4.4, Bảng 7); biến chứng gần: viêm tai giữa, viêm xoang, viêm phổi (QĐ 5643, Viêm mũi họng cấp tính mục 5.2). Bé không có dấu hiệu các biến chứng đó."
+    },
+    {
+     "t": "Không dùng kháng sinh, giải thích lý do và hẹn lại sau 48–72 giờ, HOẶC amoxicillin theo QĐ 5643",
+     "v": "c",
+     "n": "Cách A: WHO Pocket book 2013 mục 4.4; AWaRe 2022 tr. 50; phòng biến chứng mủ không phải chỉ định kháng sinh cho viêm họng (AWaRe 2022 tr. 51). Cách B: QĐ 5643 (Viêm họng cấp tính mục 4.1; Viêm mũi họng cấp tính mục 4.3.1), liều như lượt 1 (IDSA 2012 Bảng 2; AWaRe 2022 tr. 50). Khác nhau vì năm ban hành và bối cảnh (sổ mâu thuẫn). Hẹn 48–72 giờ: nhận xét của người viết, tương tự theo dõi có hẹn của AAP 2013 KAS 3D."
+    },
+    {
+     "t": "Giải thích vì sao đề nghị lấy máu lần này (sốt đã 7 ngày); chỉ lấy máu đầu ngón tay như bé đồng ý, không ép ngoáy họng hay chụp phim; ghi hồ sơ từ chối",
+     "v": "c",
+     "n": "Bệnh kéo dài thì cần xét nghiệm (QĐ 5643, Viêm mũi họng cấp tính mục 3.1.2); lý do chưa bắt buộc ở lượt 1: AWaRe 2022 tr. 49. Thủ tục ghi nhận từ chối, quyền đồng ý của trẻ dưới 18 tuổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hỏi riêng Diệp về việc đi học, thi cử; cấp giấy xác nhận bé ốm đúng số ngày thực tế; động viên bà cho bé đi học lại khi hết sốt và khỏe hơn",
+     "v": "c",
+     "n": "Thủ tục giấy xác nhận, thời điểm đi học lại sau cảm lạnh: không có trong tài liệu đã tải; ghi trung thực là nhận xét của người viết. Nỗi lo thi đã nhẹ vì cô cho thi bù."
+    },
+    {
+     "t": "Tiếp tục paracetamol 400 mg khi sốt làm bé khó chịu (cách ít nhất 6 giờ, tối đa 4 lần/24 giờ), nước muối sinh lý, uống đủ nước, ăn lỏng",
+     "v": "c",
+     "n": "AWaRe 2022 tr. 50; QĐ 708/2015 mục 4.2, QĐ 3312/2015 mục 4.1 (không quá 60 mg/kg/24 giờ); WHO Pocket book 2013 mục 4.4; QĐ 5643 (Viêm mũi xoang trẻ em mục 4.2.1). Đã loại trừ sốt xuất huyết nên ibuprofen 200–400 mg mỗi 6–8 giờ (≥ 30 kg, AWaRe 2022 tr. 50) chấp nhận thay paracetamol, không dùng cùng lúc."
+    },
+    {
+     "t": "Dặn kỹ dấu hiệu cần quay lại sớm trước hẹn: đau tai dữ dội hoặc liên tục, sốt ≥ 39 °C hoặc sốt lại, chảy mủ tai, nghe kém; thở nhanh, khó thở; đau mặt, sưng quanh mắt; li bì, không uống được",
+     "v": "c",
+     "n": "Đau tai tăng dần, đau sâu, sốt cao, chảy mủ tai: QĐ 5643 (Viêm tai giữa cấp tính trẻ em mục 3.1.1); sốt ≥ 39 °C hoặc đau tai ≥ 48 giờ là dấu hiệu nặng cần kháng sinh (AAP 2013 KAS 3A); thở nhanh > 30 l/p (QĐ 101/2014 mục V.1); xấu đi sau 5–7 ngày hoặc ≥ 10 ngày (QĐ 5643, Viêm mũi xoang cấp tính mục 3.1.1)."
+    },
+    {
+     "t": "Tiêm kháng sinh (ceftriaxone…) cho mau hết sốt vì 'không đỡ'",
+     "v": "w",
+     "n": "AWaRe 2022 tr. 50 và IDSA 2012 Bảng 2 không liệt kê kháng sinh tiêm phổ rộng cho viêm họng; WHO Pocket book 2013 mục 4.4: kháng sinh không hiệu quả với cảm lạnh."
+    },
+    {
+     "t": "Truyền dịch hoặc nhập viện cho khỏe theo mong muốn của bà",
+     "v": "w",
+     "n": "Bé ăn uống được, không mất nước (WHO Pocket book 2013 Bảng 12), không dấu hiệu nguy hiểm; chỉ định truyền dịch cho viêm họng, cảm lạnh: không có trong tài liệu đã tải."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm khuẩn hô hấp trên cấp do virus, ngày bệnh thứ 7, chưa hồi phục (sốt nhẹ chiều, ho, đau tai quy chiếu)",
+     "Chưa biến chứng: không viêm tai giữa cấp (màng nhĩ không phồng, nhĩ đồ A), không viêm phổi, chưa đủ tiêu chuẩn viêm xoang vi khuẩn",
+     "Loại trừ sốt xuất huyết: tiểu cầu 248 G/L, NS1 và IgM âm tính",
+     "Không có thất bại điều trị: bà tuân thủ, thuốc phù hợp",
+     "Vẫn từ chối ngoáy họng, chụp phim; chấp nhận lấy máu đầu ngón tay"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao 'không đỡ' vẫn là nhiễm khuẩn hô hấp trên: sốt, sổ mũi, ho đến ngày 7 còn trong thời gian thường gặp, hầu hết hết trong 14 ngày (WHO Pocket book 2013 mục 4.4), dù QĐ 5643 (Viêm mũi họng cấp tính mục 5.1) nói 3–5 ngày: hai mốc khác nhau (sốt, triệu chứng cấp so với cả đợt kể cả ho, sổ mũi). Bé hết nôn, đau bụng, bớt rát họng nhưng còn sốt chiều, ho, đau tai.",
+     "Quy trình khi không đỡ: (1) Sai chẩn đoán? Rà lại bụng, họng, tai, phổi, công thức máu, NS1: không có gì khác. (2) Sai thuốc? Không kháng sinh vì virus (WHO 2013 mục 4.4); paracetamol đúng liều. (3) Không tuân thủ? Bà làm đúng dặn. (4) Biến chứng? Chưa đủ tiêu chuẩn viêm tai giữa cấp, viêm phổi, viêm xoang. (5) Đề kháng? Không áp dụng vì chưa dùng kháng sinh.",
+     "Vì sao đau tai chưa phải viêm tai giữa cấp: đau thoáng qua vài giây khi nuốt, ho, như đau quy chiếu (QĐ 5643, Viêm họng cấp tính mục 3.1.2); màng nhĩ không phồng, nhĩ đồ A. Viêm tai giữa cấp cần màng nhĩ phồng hoặc có dịch tai giữa (AAP 2013 KAS 1A–1C); thể điển hình đau mỗi ngày một tăng, đau sâu, sốt cao (QĐ 5643, Viêm tai giữa cấp tính trẻ em mục 3.1.1).",
+     "Vì sao chưa viêm phổi, viêm xoang: thở 22 l/p < 30 l/p, phổi không ran, SpO₂ 98% (QĐ 101/2014 mục V.1). Viêm xoang vi khuẩn nghĩ khi xấu đi sau 5–7 ngày hoặc kéo dài hơn 10 ngày (QĐ 5643, Viêm mũi xoang cấp tính mục 3.1.1; IDSA ABRS 2012 khuyến cáo I.1); bé ngày 7, không đau mặt.",
+     "Vì sao loại trừ sốt xuất huyết: giai đoạn nguy hiểm ngày 3–7 (QĐ 2760/2023 mục II.2) nhưng bé không đau bụng, nôn, xuất huyết, tiểu cầu bình thường, NS1 và IgM âm tính (mục III.1.1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Không kháng sinh (WHO 2013 mục 4.4; AWaRe 2022 tr. 50–51) HOẶC amoxicillin theo QĐ 5643 (liều ở lượt 1): hai cách đều đúng. Theo cách A phải có cơ chế theo dõi: hẹn 48–72 giờ và dặn dấu hiệu quay lại sớm.",
+     "Xét nghiệm: bà đồng ý lấy máu đầu ngón tay vì được giải thích rõ lý do; không ép ngoáy họng, chụp phim. Phương án B là theo dõi lâm sàng, nhịp thở, màng nhĩ lúc tái khám; test họng khi amiđan có mủ, hạch cổ trước đau (AWaRe 2022 tr. 50).",
+     "Hạ sốt: paracetamol 400 mg khi bé khó chịu, tối đa 4 lần/ngày (AWaRe 2022 tr. 50; QĐ 708 mục 4.2; QĐ 3312 mục 4.1); đã loại trừ sốt xuất huyết nên có thể thay ibuprofen 200–400 mg mỗi 6–8 giờ (AWaRe 2022 tr. 50), không dùng cùng lúc.",
+     "Bà hỏi 'thuốc gì mạnh hơn': giải thích bệnh do virus, thuốc mạnh hơn không làm nhanh khỏi và dấu hiệu nào sẽ đổi hướng xử trí. Không truyền dịch, tiêm, nhập viện khi bé ăn uống tốt (WHO 2013 Bảng 7, 12).",
+     "Hẹn 48–72 giờ vì 'không đỡ' và bé từ chối nhiều xét nghiệm: cùng nguyên tắc theo dõi có hẹn của AAP 2013 KAS 3D, áp dụng cho ca này là nhận xét của người viết; dấu hiệu cần kháng sinh: sốt ≥ 39 °C hoặc đau tai ≥ 48 giờ (AAP 2013 KAS 3A)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (siro hoặc gói bột cho trẻ)",
+      "ham_luong": "Theo dạng sẵn có (ví dụ siro 160 mg/5 mL)",
+      "lieu": "400 mg/lần (≈ 13 mg/kg; 12,5 mL siro 160 mg/5 mL)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt làm bé khó chịu; cách nhau ít nhất 6 giờ",
+      "so_ngay": "Những ngày còn sốt; tối đa 4 lần/24 giờ (1.600 mg, ≈ 52 mg/kg)",
+      "ghi_chu": "AWaRe 2022 tr. 50; QĐ 708/2015 mục 4.2, QĐ 3312/2015 mục 4.1 (không quá 60 mg/kg/24 giờ)."
+     },
+     {
+      "thuoc": "Nước muối sinh lý",
+      "ham_luong": "Natri clorid 0,9%",
+      "lieu": "Nhỏ hoặc rửa mỗi bên mũi, sau đó xì mũi",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Khi nghẹt mũi",
+      "so_ngay": "Trong đợt bệnh",
+      "ghi_chu": "QĐ 5643 (Viêm mũi xoang trẻ em mục 4.2.1). Số lần mỗi ngày: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Bé vẫn là cảm do virus, chưa thấy biến chứng: ngày 7 còn sốt nhẹ chiều, ho là thường gặp, hầu hết hết trong 14 ngày (WHO Pocket book 2013 mục 4.4); không cần thuốc mạnh hơn, không truyền dịch. Đau tai khi nuốt là đau lan từ họng; tai chưa viêm.",
+     "Công thức máu và xét nghiệm dengue hôm nay không đáng lo. Paracetamol 400 mg khi sốt làm bé khó chịu, cách ít nhất 6 giờ, không quá 4 lần/24 giờ (AWaRe 2022 tr. 50; QĐ 708). Rửa mũi nước muối, uống đủ nước, ăn lỏng; không tự mua thuốc ho, thuốc cảm, không truyền dịch tại nhà (WHO 2013 mục 4.4).",
+     "Đưa bé trở lại ngay, không đợi hẹn, nếu đau tai dữ dội hoặc liên tục, sốt ≥ 39 °C hoặc sốt lại sau khi đã hạ, chảy mủ tai, nghe kém; thở nhanh, khó thở; đau mặt, sưng quanh mắt; li bì, không uống được (QĐ 5643; AAP 2013 KAS 3A; QĐ 101/2014).",
+     "Hẹn tái khám sau 48–72 giờ. Giấy xác nhận ghi đúng số ngày bé ốm; bà báo cô giáo rằng cô đã cho bé thi bù. Bé đi học lại khi hết sốt và khỏe hơn; tiêu chí cụ thể: không có trong tài liệu đã tải."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà làm đúng dặn. Đêm ngày bệnh thứ 8, trước hẹn tái khám, Diệp sốt 39,2 °C, đau tai phải dữ dội, liên tục; bà đưa bé đến ngay vì nhớ dấu hiệu đã dặn. Khám: màng nhĩ phải đỏ, phồng, mất tam giác sáng, không chảy mủ; phổi sạch. Chẩn đoán viêm tai giữa cấp thể nặng, biến chứng gần của viêm mũi họng (QĐ 5643, Viêm mũi họng cấp tính mục 5.2; AAP 2013 KAS 1A, 3A). Bé được amoxicillin 80–90 mg/kg/ngày chia 2 lần, 10 ngày vì thể nặng (AAP 2013 Bảng 5, tr. e985); hết sốt sau 2 ngày, hết đau tai sau 3 ngày. Bà tự trách 'giá hôm đó cho uống kháng sinh'. Bác sĩ giải thích: lúc ấy chưa đủ tiêu chuẩn viêm tai giữa cấp, phòng biến chứng mủ không phải chỉ định kháng sinh cho viêm họng (AWaRe 2022 tr. 51); amoxicillin theo QĐ 5643 cũng là cách đúng, và không có tài liệu đã tải cho biết kháng sinh sớm có ngăn được viêm tai giữa ở bé này hay không. Đánh giá quyết định theo thông tin lúc đó, không theo kết cục.",
+ "nhieu": [
+  "Bà trả lời thay: chỉ kể bụng, nôn, đau tai, bỏ sót ho, sổ mũi, rát họng; hỏi thẳng Diệp mới biết.",
+  "Nước mía đá không sạch dẫn nghĩ tới tiêu hóa, nhưng không tiêu chảy; đau bụng, nôn gợi bụng ngoại khoa và sốt xuất huyết.",
+  "Truyền dịch tại nhà (dịch đường kèm thuốc không rõ): không có chỉ định, là lý do bà đến khám.",
+  "Từ chối xét nghiệm: tôn trọng, ghi hồ sơ, phương án B; lượt 2 bà đồng ý lấy máu đầu ngón tay khi được giải thích. Lý do thật muốn nghỉ học chỉ lộ khi hỏi riêng bé."
+ ],
+ "bai_hoc_bien": [
+  "Thân nhân trả lời thay: tách bệnh nhân ra, hỏi thẳng và hỏi riêng trẻ 10 tuổi; những gì người lớn cho là vặt (ho, sổ mũi, rát họng) lại là chìa khóa chẩn đoán.",
+  "Không điển hình: đau bụng, nôn, đau tai trong nhiễm khuẩn hô hấp trên; nôn, đau bụng cũng gặp ở trẻ viêm họng (IDSA 2012 Bảng 4). Hỏi triệu chứng hô hấp, khám họng, tai, bụng.",
+  "Từ chối xét nghiệm: giải thích một lần, tôn trọng, ghi hồ sơ, có phương án B (theo dõi lâm sàng, mốc tái khám, dấu hiệu quay lại); giải thích rõ lý do giúp lần sau đồng ý (lượt 2).",
+  "Không đỡ: chạy quy trình thất bại điều trị (sai chẩn đoán, sai thuốc, không tuân thủ, biến chứng, đề kháng) trước khi đổi thuốc; không đỡ ở ngày 7 của cảm lạnh chưa phải thất bại điều trị.",
+  "Xử trí đúng nhưng diễn tiến xấu: viêm tai giữa cấp xuất hiện sau khi khám đúng; chống outcome bias. Điều quyết định kết cục tốt là dặn dấu hiệu quay lại và hẹn khám."
+ ],
+ "diem_nho": [
+  "Viêm mũi họng do virus tự khỏi sau 3–5 ngày (QĐ 5643, Viêm mũi họng cấp tính mục 5.1); cảm lạnh hầu hết hết trong 14 ngày, không kháng sinh, không thuốc ho codein, atropin, thuốc long đờm (WHO Pocket book 2013 mục 4.4).",
+  "Có ho, sổ mũi, khàn giọng: thường không test liên cầu (IDSA 2012 khuyến cáo II.4); Centor 0–2 chỉ điều trị triệu chứng (AWaRe 2022 tr. 50).",
+  "Viêm ruột thừa ở trẻ: sốt, nôn, đau quanh rốn rồi khu trú hố chậu phải kéo dài (WHO Pocket book 2013 mục 9.4.2).",
+  "Viêm tai giữa cấp cần màng nhĩ phồng (AAP 2013 KAS 1A–1B); đau tai ≥ 48 giờ hoặc sốt ≥ 39 °C thì kháng sinh (KAS 3A); trẻ ≥ 6 tuổi nhẹ–vừa 5–7 ngày, thể nặng 10 ngày (tr. e985).",
+  "Paracetamol trẻ em: 10–15 mg/kg/lần mỗi 6 giờ (AWaRe 2022 tr. 50), không quá 60 mg/kg/24 giờ (QĐ 708/2015 mục 4.2; QĐ 3312/2015 mục 4.1)."
+ ],
+ "nguon": [
+  "QĐ 5643 – Bộ Y tế, QĐ 5643/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng – TL-0130 – ĐÃ ĐỌC: Viêm mũi họng cấp tính (mục 1–5, tr. 133–136); Viêm họng cấp tính (mục 3–5, tr. 155–158); Viêm tai giữa cấp tính trẻ em (mục 3, tr. 210–213); Viêm tai ứ dịch (mục 3.1.2); Viêm mũi xoang cấp tính (mục 3.1.1, tr. 108); Viêm mũi xoang trẻ em (mục 4.2.1)",
+  "QĐ 2760/2023 – Bộ Y tế, Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue – TL-0029 – ĐÃ ĐỌC: mục II.1–II.2, III.1.1, IV.A.1–3",
+  "QĐ 2957/2020 – Bộ Y tế, Hướng dẫn chẩn đoán, điều trị bệnh bạch hầu – TL-0129 – ĐÃ ĐỌC (qua NH-0206): mục 3.1.3, 4.1, 5.1",
+  "QĐ 101/2014 – Bộ Y tế, QĐ 101/QĐ-KCB, Hướng dẫn xử trí viêm phổi cộng đồng ở trẻ em – TL-0243 – ĐÃ ĐỌC: mục V.1, VI.1",
+  "QĐ 708/2015 – Bộ Y tế, Hướng dẫn sử dụng kháng sinh – TL-0015 – ĐÃ ĐỌC: Viêm màng não mủ mục 4.2 (paracetamol, trần 60 mg/kg/ngày)",
+  "QĐ 3312/2015 – Bộ Y tế, Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em – TL-0037 – ĐÃ ĐỌC (qua NH-0206): Co giật do sốt mục 4.1",
+  "AWaRe 2022 – WHO AWaRe antibiotic book – TL-0018 – ĐÃ ĐỌC: 6. Pharyngitis, trẻ em (tr. 49–51)",
+  "WHO Pocket book 2013 – Pocket book of hospital care for children – TL-0250 – ĐÃ ĐỌC: mục 4.4 (tr. 90–91), Bảng 7 (tr. 81), Bảng 12 (tr. 128), mục 9.4.2 (tr. 282)",
+  "IDSA 2012 – GAS pharyngitis guideline – TL-0158 – ĐÃ ĐỌC: Bảng 2, Bảng 4, khuyến cáo I.1, II.4, IV.2–IV.3; IDSA ABRS 2012 – TL-0159 – khuyến cáo I.1",
+  "IDSA 2025 – GAS pharyngitis update – TL-0140 – ĐÃ ĐỌC (qua NH-0206): Bảng 3",
+  "AAP 2013 – AAP/AAFP The diagnosis and management of acute otitis media – TL-0271 – ĐÃ ĐỌC: KAS 1A–1C, 3A, 3D, Bảng 5, tr. e985",
+  "Không có trong tài liệu đã tải: tai biến của truyền dịch tại nhà; thủ tục ghi nhận từ chối, quyền đồng ý của trẻ dưới 18 tuổi; giấy xác nhận nghỉ học; thời điểm đi học lại; số lần nhỏ mũi nước muối; cách xử lý nước uống; liên quan nước không sạch với viêm họng; mức lưu hành thấp tim ở Việt Nam; ngưỡng CRP quyết định kháng sinh."
+ ],
+ "phien_ban_ca": "1 – viết mới (2026-12-17)",
+ "ghi_chu_bien_tap": [
+  "Bản 1 (17/12/2026): ca 2 lượt, cả hai lượt ve_hen; khoa_cls = null, từ chối xét nghiệm thể hiện ở từng CLS; lượt 2 bà đồng ý lấy máu đầu ngón tay sau giải thích, vẫn từ chối ngoáy họng, X-quang.",
+  "Tài liệu đã đọc: TL-0130 (QĐ 5643) Viêm mũi họng cấp, Viêm họng cấp, Viêm tai giữa cấp trẻ em, Viêm mũi xoang cấp; TL-0029 mục II, III.1.1, IV.A; TL-0018 tr. 46–51; TL-0250 mục 4.4, Bảng 7, 12, 9.4.2; TL-0158; TL-0159; TL-0271; TL-0243. Trích lại từ NH-0206: QĐ 2957, 708, 3312, IDSA 2025. Chỗ thiếu tài liệu: cuối `nguon`.",
+  "Đã tra sổ mâu thuẫn, áp dụng các mục sẵn có (viêm họng đỏ trẻ > 3 tuổi không xét nghiệm, test liên cầu a, corticoid a, aspirin h, trần paracetamol, ibuprofen w khi dengue chưa loại trừ, truyền dịch tại nhà w, cảm lạnh 3–5 so với 14 ngày, viêm xoang > 10 ngày, X-quang trẻ a). Không có mâu thuẫn mới.",
+  "Ngày bệnh: nước mía thứ Hai; sốt tối thứ Ba; nôn, truyền dịch thứ Tư; lượt 1 thứ Năm (ngày 3); lượt 2 thứ Hai (ngày 7); kết cục đêm thứ Ba (ngày 8). Tim 104 và 100 l/p dùng AT-TIM-NHANH-01. Không dùng ảnh da; dải HA-DA-0670–0679 không dùng. Sốt xuất huyết thêm vào chẩn đoán phân biệt vì đau bụng, nôn, sốt ngày 3–7 và bé từ chối công thức máu."
+ ]
+}
