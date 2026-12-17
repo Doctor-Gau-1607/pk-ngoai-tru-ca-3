@@ -1,0 +1,858 @@
+{
+ "ma_ca": "NH-0755",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_sot_xuat_huyet_dengue_tre_em",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Sốt xuất huyết Dengue (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Sốt phát ban virus",
+   "Nhiễm khuẩn huyết",
+   "Sởi"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Sau ngồi máy tính lâu",
+  "thuoc_dang_dung": "Insulin đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy nghỉ ốm",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Võ Anh Kiệt",
+  "tuoi": 4,
+  "gioi": "Nam",
+  "nghe": "Trẻ mẫu giáo",
+  "can_nang": 16,
+  "chieu_cao": 102,
+  "xung_ho": "Bé 4 tuổi, tự xưng 'con', gọi bác sĩ là 'bác sĩ', chỉ nói vài chữ khi được hỏi trực tiếp (vd 'Con nhức mắt'). Mẹ là người kể bệnh chính: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em' với bác sĩ.",
+  "tinh_cach": "Mẹ 33 tuổi, nhân viên ngân hàng, thương con, hay lo xa, đang bị công ty đòi giấy xác nhận con ốm mới cho nghỉ. Bé mệt, bám mẹ, trả lời rất ngắn.",
+  "kieu_nhieu": "Kể lể lộn xộn: mẹ nhảy từ chuyện bé ngồi máy tính, đường huyết lên xuống, bà nội cho uống nước lá, đến chuyện công ty, rồi quay lại chuyện sốt; hỏi một ý thì kể ba ý. Mẹ nói rõ hơn khi bác sĩ ngắt nhẹ, hỏi từng ý ngắn và tóm tắt lại cho mẹ nghe.",
+  "nguoi_nha": "Mẹ bé, chị Ngân, 33 tuổi, đi cùng (nguoi_noi = nguoi_nha). Chỉ khi bác sĩ hỏi thẳng bé (vd 'Kiệt nhức ở đâu?') thì bé trả lời ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Ngân)",
+  "ngoai_hinh": {
+   "da": "#f0c6a2",
+   "toc": "#1a1412",
+   "kieuToc": "tre",
+   "ao": "#7fb7d9",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e6b48f",
+    "toc": "#241a14",
+    "kieuToc": "dai",
+    "ao": "#b86f8a",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé sốt 3 ngày, nhức mắt, ăn kém; mẹ xin giấy nghỉ ốm",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Cơ sở không có máy X-quang. Còn dùng được: xét nghiệm máu và NS1 (có kết quả trong ngày), siêu âm bụng và siêu âm phổi tại giường, máy đo đường huyết mao mạch, que thử nước tiểu. Bệnh viện Nhi tỉnh cách 14 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · ngày bệnh thứ 3",
+   "tiep_don": "Bé trai 4 tuổi, 16 kg, mẹ đưa đến lúc 9 giờ sáng vì sốt 3 ngày, nhức mắt, ăn kém. Sinh hiệu: nhiệt 38,8 °C, mạch 118 l/p, huyết áp 90/58 mmHg, nhịp thở 24 l/p, SpO₂ 98%. Bé tỉnh, mệt, mặt đỏ, bám mẹ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện ngay hôm nay an toàn nhưng chưa bắt buộc với Kiệt: bé chưa có dấu hiệu cảnh báo nào (QĐ 2760/2023, Phụ lục 2), uống được, đường huyết 5,4 mmol/L, ceton niệu âm, nhà cách 2 km, mẹ ở nhà theo dõi; đái tháo đường chỉ là yếu tố để “xem xét” nhập viện (mục IV.A; WHO 2025, mục 2.7). Bé 4 tuổi sợ kim phải nằm viện, chi phí tăng, còn mẹ mất dịp học cách tự canh dấu hiệu nặng ở nhà (Phụ lục 25).",
+    "chuyen_tuyen": "Chuyển ngay lên bệnh viện Nhi tỉnh 14 km là quá tay: QĐ 2760/2023 chỉ chuyển nhanh khi sốc hoặc có dấu hiệu nặng (Phụ lục 21), Kiệt chưa có. Cả nhà mất nửa ngày, bé sốt 38,8 °C ngồi xe máy, lỡ bữa ăn khi đang tiêm insulin là lúc dễ hạ đường huyết (ADA 2026, chương 6, tr. S141–S142), rồi nhận lại đúng lời dặn ngoại trú."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu nhà em đó, thằng Kiệt, nó tiểu đường từ hồi hai tuổi rưỡi, em tiêm insulin cho nó mỗi ngày… mà thôi, chuyện là cuối tuần em cho nó ngồi máy tính chơi game lâu quá, chắc mỏi mắt, rồi nó nóng, nhức đầu, kêu nhức mắt, bà nội cho uống nước lá… Đường nó đo lúc cao lúc thấp em sợ lắm. Mà bác sĩ cho em xin cái giấy nghỉ ốm nha, công ty em bắt có giấy.",
+   "sinh_hieu": {
+    "mach": 118,
+    "ha": "90/58",
+    "nhiet": "38,8",
+    "nhip_tho": 24,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sốt từ chiều thứ Hai, hôm nay thứ Tư là ngày thứ 3. Sốt cao liên tục 38,5–39,5 °C, uống thuốc hạ sốt giảm vài giờ rồi lên lại; bé kêu nhức mắt, nhức đầu, mỏi chân, ăn rất ít. Mẹ xin giấy nghỉ ốm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời gian sốt"
+    },
+    {
+     "id": "dtd",
+     "noi_dung": "Bé bị đái tháo đường typ 1 từ 2 tuổi rưỡi (khoảng 18 tháng nay), tiêm insulin hằng ngày.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Bệnh nền: đái tháo đường typ 1"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Cuối tuần bé ngồi chơi game cả ngày ở máy tính đặt góc nhà gần cửa sau, chân bị muỗi đốt nhiều. Chiều thứ Hai bắt đầu sốt, kêu nhức mắt; mẹ cho là mỏi mắt vì ngồi máy tính lâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau ngồi máy tính lâu, muỗi đốt"
+    },
+    {
+     "id": "nhuc_mat",
+     "noi_dung": "Bé nhức hai bên hốc mắt khi liếc ngang, nhức đầu, mỏi chân tay. Mắt không đỏ, không ghèn; tắt máy tính từ chiều thứ Hai vẫn nhức.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhức hố mắt (không phải mỏi mắt do máy tính)"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Sau nhà có lu nước đậy hờ, có loăng quăng. Một bạn cùng lớp nghỉ học vì sốt xuất huyết, khu phố đang có dịch.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Sáng nay nôn 1 lần sau thìa cháo. Không tiêu chảy. Có kêu đau bụng quanh rốn thoáng qua rồi lại chơi, không đau liên tục, không đau riêng bên phải.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn, đau bụng (dấu hiệu cảnh báo)"
+    },
+    {
+     "id": "nuoc_tieu",
+     "noi_dung": "Hôm qua uống khoảng 600 ml (nước lọc, nước cam, ít sữa); tiểu 4 lần, vàng nhạt; lần cuối 7 giờ sáng nay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng uống, lượng nước tiểu"
+    },
+    {
+     "id": "xuat_huyet",
+     "noi_dung": "Không chảy máu mũi, chân răng, không nôn máu, không phân đen. Sáng nay mẹ thấy vài chấm đỏ nhỏ ở cổ tay, tưởng muỗi đốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xuất huyết"
+    },
+    {
+     "id": "ho_hap",
+     "noi_dung": "Không ho, không sổ mũi, không đỏ mắt, không phát ban. Tiêm chủng đủ, kể cả sởi 9 tháng và sởi–rubella 18 tháng (mẹ mang sổ).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ sởi, sốt phát ban"
+    },
+    {
+     "id": "insulin",
+     "noi_dung": "Mỗi tối 9 giờ tiêm insulin tác dụng kéo dài (glargine) 4 đơn vị; trước ăn tiêm insulin tác dụng nhanh (aspart) 0,5–1,5 đơn vị bằng bút. Mẹ đo đường huyết trước ăn và trước ngủ, có que thử ceton nước tiểu. HbA1c 7,6% (3 tháng trước).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: phác đồ insulin"
+    },
+    {
+     "id": "insulin_giam",
+     "noi_dung": "Từ tối thứ Ba bé ăn rất ít nên mẹ tự bỏ mũi insulin nhanh bữa trưa và bữa tối thứ Ba, vẫn tiêm glargine 4 đơn vị tối thứ Ba. Đêm qua 2 giờ sáng đo 3,8 mmol/L, mẹ cho uống 100 ml nước cam đóng chai; sáng nay 5,6. Mẹ hay cho bé uống nước cam, nước ngọt có ga cho “đỡ mệt”.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể vì sợ bị trách. Chỉ nói khi bác sĩ hỏi cụ thể: hai ngày nay chị tiêm insulin thế nào, bé ăn ít thì chị làm sao, đo đường huyết ra bao nhiêu, cho bé uống gì.",
+     "k": 1,
+     "y": "Cách chỉnh insulin khi ăn kém, hạ đường huyết đêm, nước ngọt"
+    },
+    {
+     "id": "thuoc_sot",
+     "noi_dung": "Cho paracetamol siro 160 mg/5 ml, mỗi lần 5 ml, 3–4 lần/ngày. Ở nhà còn siro ibuprofen, mẹ định đổi sang vì “paracetamol không ăn thua”, chưa cho. Bà nội cho uống một chén nước lá (không rõ loại) hôm qua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc hạ sốt, thuốc tự dùng"
+    },
+    {
+     "id": "hoan_canh",
+     "noi_dung": "Nhà cách phòng khám 2 km, bệnh viện Nhi tỉnh 14 km. Chồng đi công tác đến Chủ nhật; ở nhà có mẹ và bà nội 70 tuổi, có xe máy. Có giấy thì mẹ nghỉ ở nhà được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Điều kiện theo dõi tại nhà"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Công ty chỉ cho nghỉ khi có giấy xác nhận con ốm, trường mẫu giáo cũng đòi giấy; mẹ sợ bị trừ lương, định xin giấy nghỉ 7 ngày cho chắc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Động cơ thật: xin giấy nghỉ ốm"
+    },
+    {
+     "id": "ke_le",
+     "noi_dung": "Mẹ kể lan man chuyện đổi loại insulin năm ngoái, chuyện trưởng phòng, chuyện bé đòi máy tính; khẳng định sốt là do “đường huyết lên xuống” và “mỏi mắt vì máy tính”.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Kể lể lộn xộn"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bé tỉnh, tiếp xúc tốt nhưng mệt, gục lên vai mẹ (AVPU: A). Mặt, cổ, ngực đỏ hồng. Môi hơi khô, niêm mạc miệng còn ẩm, mắt không trũng, khóc có nước mắt. Tay chân ấm, đổ đầy mao mạch dưới 2 giây, mạch quay rõ, hiệu áp 32 mmHg. Thở đều, không sâu, hơi thở không mùi ceton. Không vàng da, không phù.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, không ghèn, đồng tử đều, bé nhìn rõ đồ chơi. Bé nhăn mặt khi liếc ngang và khi ấn nhẹ quanh hốc mắt (nhức hố mắt).",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim nhanh đều 118 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 118 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 24 l/p, không co lõm lồng ngực. Rì rào phế nang rõ hai bên, không ran, không dấu hiệu tràn dịch màng phổi.",
+     "k": 1,
+     "hien": "Nhịp thở 24 l/p, không co lõm.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không phản ứng thành bụng. Ấn thượng vị bé nhăn mặt thoáng qua. Gan sờ được 1,5 cm dưới bờ sườn phải, bờ sắc, mềm; lách không sờ thấy; hố chậu phải không đau.",
+     "k": 1
+    },
+    "da": {
+     "a": "Mặt, cổ, ngực xung huyết đỏ hồng. Vài nốt đỏ có điểm đốt ở cẳng chân (muỗi đốt, ấn kính mất màu). Ba bốn chấm xuất huyết 1 mm ở mặt trước cổ tay phải, ấn kính không mất. Vùng bụng, đùi nơi tiêm insulin không đỏ, không áp xe.",
+     "k": 1
+    },
+    "nghiem_phap_day_that": {
+     "a": "Giữ băng quấn trẻ em ở 74 mmHg (giữa 90 và 58) trong 5 phút, đọc ở nếp khuỷu và cẳng tay: 26 chấm xuất huyết/6,25 cm², ấn kính không mất. Dương tính (trên 20 chấm: QĐ 2760/2023, Phụ lục 22 mục 2.2).",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "ab": 1,
+     "r": "BC 3,4 G/L · Neutrophil 44% · Lymphocyte 46% · Hb 122 g/L · Hct 0,36 · TC 118 G/L",
+     "bang": {
+      "wbc": 3.4,
+      "neu_pct": 44.0,
+      "neu": 1.5,
+      "lym_pct": 46.0,
+      "lym": 1.56,
+      "mono_pct": 8.0,
+      "mono": 0.27,
+      "eos_pct": 1.5,
+      "eos": 0.05,
+      "baso_pct": 0.5,
+      "baso": 0.02,
+      "rbc": 4.6,
+      "hgb": 122,
+      "hct": 0.36,
+      "mcv": 78.3,
+      "mch": 26.5,
+      "mchc": 339,
+      "rdw": 13.1,
+      "plt": 118
+     },
+     "n": "Cần làm: bạch cầu giảm, tiểu cầu giảm dần còn trên 100 G/L là bức tranh giai đoạn sốt (QĐ 2760/2023, mục II.1.2). Hct 36% là mốc nền: cô đặc máu khi tăng trên 20% so với ban đầu (mục II.2.2). Khoảng tham chiếu Hct trẻ 4 tuổi: không có trong tài liệu đã tải. Làm lại mỗi ngày (mục IV.A.3a)."
+    },
+    "ns1": {
+     "v": "e",
+     "ab": 1,
+     "r": "NS1 dương tính (ngày bệnh thứ 3). IgM, IgG âm tính.",
+     "n": "Cần làm: NS1 làm được từ ngày 1 đến ngày 7, ưu tiên 5 ngày đầu (QĐ 2760/2023, mục III.1.1). Dương tính xác định căn nguyên, loại sốt phát ban virus thông thường."
+    },
+    "glu_mm": {
+     "v": "e",
+     "r": "Đường huyết mao mạch 5,4 mmol/L (bé chưa ăn sáng, đã uống nước lọc).",
+     "n": "Cần làm: người đái tháo đường ốm cần đo đường huyết thường xuyên hơn (ADA 2026, chương 6, tr. S142); trẻ nôn kèm đau bụng nên đo đường huyết (ISPAD 2022, Executive summary)."
+    },
+    "que_nt": {
+     "v": "e",
+     "r": "Ceton âm tính, glucose âm tính, tỷ trọng 1.020, không protein, không hồng cầu.",
+     "n": "Cần làm: người đái tháo đường ốm cần theo dõi ceton, nhất là khi đường huyết trên 11,1 mmol/L (ADA 2026, chương 6, tr. S143). Âm tính: chưa nhiễm toan ceton (ISPAD 2022, Executive summary)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan không to, không dịch tự do trong ổ bụng.",
+     "n": "Chấp nhận, không bắt buộc: tìm tràn dịch màng bụng (QĐ 2760/2023, mục II.2.2; Phụ lục 2), thay chỗ X-quang vì cơ sở không có. Bình thường lúc này không loại trừ thoát huyết tương về sau (mục II.2)."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "Hai bên không tràn dịch màng phổi, màng phổi trượt tốt, không đông đặc.",
+     "n": "Chấp nhận: tràn dịch màng phổi là một dấu hiệu cảnh báo (QĐ 2760/2023, Phụ lục 2); siêu âm thay X-quang ngực vì cơ sở không có."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt xuất huyết Dengue chưa có dấu hiệu cảnh báo, ngày bệnh thứ 3, giai đoạn sốt, ở trẻ đái tháo đường typ 1 đang tiêm insulin",
+     "ok": 1,
+     "n": "Sống ở vùng dịch, sốt dưới 7 ngày kèm nôn, nhức hố mắt, dây thắt dương tính, chấm xuất huyết da (QĐ 2760/2023, Phụ lục 2, 22); bạch cầu giảm, tiểu cầu 118 G/L còn trên 100, Hct 36% chưa cô đặc, NS1 dương tính (mục II.1.2, III.1.1). Ủ bệnh 4–10 ngày (WHO 2025, mục 2.2)."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue có dấu hiệu cảnh báo",
+     "n": "Chưa: nôn 1 lần (ngưỡng ≥ 3 lần/1 giờ hoặc ≥ 4 lần/6 giờ), đau bụng thoáng qua, gan 1,5 cm (ngưỡng > 2 cm), không chảy máu niêm mạc, còn tiểu, Hct chưa tăng, siêu âm không dịch (QĐ 2760/2023, Phụ lục 2). Ngày 3 bắt đầu giai đoạn nguy hiểm nên đánh giá lại mỗi ngày."
+    },
+    {
+     "t": "Sốt phát ban do virus",
+     "n": "Ít nghĩ: chưa ban, nhưng không giải thích được nhức hố mắt, tiểu cầu giảm và NS1 dương tính; là chẩn đoán phân biệt cần loại bằng theo dõi (QĐ 2760/2023, mục III.2)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Không: bé tỉnh, tay chân ấm, đổ đầy mao mạch dưới 2 giây, mạch 118 l/p (dưới 140 l/p của trẻ 2–5 tuổi), SpO₂ 98% (NICE NG143 2021, Bảng 1, 2); NS1 dương tính. Vẫn theo dõi sát (QĐ 2760/2023, mục III.2)."
+    },
+    {
+     "t": "Sởi",
+     "n": "Không: tiêm sởi hai mũi, không ho, không sổ mũi, không viêm kết mạc, không hạt Koplik, không phát ban (QĐ 1019/2025, mục 2.1.1, 2.4.2)."
+    },
+    {
+     "t": "Nhiễm toan ceton hoặc hạ đường huyết do đái tháo đường",
+     "n": "Không: đường huyết 5,4 mmol/L, ceton niệu âm, thở không sâu (ISPAD 2022, Executive summary). Nhưng ăn kém, đêm qua đã 3,8 mmol/L nên cần theo dõi (ADA 2026, chương 6, Bảng 6.4)."
+    },
+    {
+     "t": "Mỏi mắt do ngồi máy tính lâu",
+     "n": "Không giải thích được sốt 3 ngày, tiểu cầu giảm, dây thắt dương tính; kết mạc không đỏ. Máy tính chỉ là chỗ muỗi đốt."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Điều trị ngoại trú có điều kiện: mẹ ở nhà theo dõi, tái khám mỗi ngày",
+     "v": "c",
+     "n": "Phần lớn SXHD điều trị ngoại trú, theo dõi để phát hiện sớm sốc (QĐ 2760/2023, mục IV.A). Đái tháo đường chỉ là yếu tố để “xem xét” nhập viện (mục IV.A; WHO 2025, mục 2.7). Bé đủ điều kiện: chưa cảnh báo, uống được, ceton âm, nhà gần, mẹ ở nhà và biết đo đường huyết."
+    },
+    {
+     "t": "Nhập viện theo dõi ngay hôm nay vì có đái tháo đường kèm theo",
+     "v": "a",
+     "n": "Cũng chấp nhận: đái tháo đường thuộc nhóm “xem xét nhập viện” (QĐ 2760/2023, mục IV.A, Phụ lục 3; WHO 2025, mục 2.7); không bắt buộc khi chưa có dấu hiệu cảnh báo."
+    },
+    {
+     "t": "Paracetamol đơn chất 10–15 mg/kg/lần (16 kg: 160–240 mg, chọn 200 mg), cách 4–6 giờ, khi sốt ≥ 38,5 °C hoặc khi bé khó chịu, tối đa 60 mg/kg/24 giờ (960 mg)",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục IV.A.1: sốt ≥ 38,5 °C, cách 4–6 giờ, không quá 60 mg/kg/24 giờ; WHO 2025, mục 4.2.1, Bảng 4-2. NICE NG143, mục 1.6.4–1.6.5: dùng khi trẻ khó chịu, không chỉ để hạ số đo. Hai cách cùng đúng."
+    },
+    {
+     "t": "Ibuprofen hoặc aspirin để hạ sốt (mẹ định đổi sang siro ibuprofen có sẵn)",
+     "v": "w",
+     "n": "Không dùng aspirin, ibuprofen vì có thể gây xuất huyết, toan máu (QĐ 2760/2023, mục IV.A.1); WHO 2025, mục 4.2.3: khuyến cáo mạnh không dùng NSAID."
+    },
+    {
+     "t": "Cho uống nhiều oresol (hoặc nước lọc, nước dừa, nước cháo loãng pha muối), từng ngụm; ghi lượng uống bằng cốc đo; tiểu ít nhất 4–6 lần/ngày; không nước màu nâu, đỏ",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục IV.A.2; WHO 2025, mục 4.1.3 (dùng cốc đo, ghi lượng, tiểu 4–6 lần/ngày). Lượng mL/ngày cho trẻ 16 kg và công dụng nước lá: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Không dùng nước ngọt có ga, nước cam, trà đường để bù dịch; đồ uống có đường chỉ dùng chữa hạ đường huyết khi máy đo thấp",
+     "v": "c",
+     "n": "WHO 2025, mục 4.1.3: tránh đồ uống có đường trên 5% vì làm nặng tăng đường huyết do stress ở người đái tháo đường. Hạ đường huyết dưới 3,9 mmol/L điều trị bằng carbohydrate nhanh, đo lại sau 15 phút (ADA 2026, chương 6, khuyến cáo 6.15, tr. S142)."
+    },
+    {
+     "t": "Giữ nguyên insulin nền (glargine) mỗi tối kể cả khi bé ăn kém; insulin nhanh tiêm theo lượng ăn thật; gọi nhóm nội tiết nhi điều trị bé để chỉnh liều",
+     "v": "c",
+     "n": "ADA 2026, chương 6, tr. S143: người tiêm insulin tích cực không ngừng insulin nền dù không ăn, cần hướng dẫn cụ thể chỉnh liều lúc ốm và nơi gọi hỗ trợ. Liều insulin nhanh cụ thể khi ăn kém cho trẻ 16 kg: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đo đường huyết thường xuyên hơn khi ốm (trước ăn, trước ngủ, ban đêm); thử ceton niệu khi đường huyết trên 11,1 mmol/L hoặc khi bé nôn; xử trí hạ đường huyết (dưới 3,9 mmol/L) bằng glucose, đo lại sau 15 phút",
+     "v": "c",
+     "n": "ADA 2026, chương 6, tr. S141–S143 (Intercurrent illness; khuyến cáo 6.15; đo ceton khi bệnh và đường huyết trên 200 mg/dL). Số lần đo mỗi ngày và lượng glucose cho trẻ 16 kg: không có trong tài liệu đã tải (ADA: 15 g cho đa số người)."
+    },
+    {
+     "t": "Hẹn tái khám sáng mai kèm công thức máu (Hct, tiểu cầu), tiếp tục mỗi ngày đến khi hết sốt 2 ngày hoặc ít nhất đến ngày thứ 7 của bệnh",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục IV.A.3a; Phụ lục 21; Phụ lục 22, mục 3.1 bước 5. Nếu có dấu hiệu cảnh báo thì nhập viện."
+    },
+    {
+     "t": "Dặn đưa bé đến ngay khi: mệt lả, bứt rứt dù sốt giảm; không ăn uống được; nôn nhiều; đau bụng nhiều; tay chân lạnh ẩm; chảy máu mũi, miệng; không tiểu trên 6 giờ; li bì; đường huyết dưới 3,9 mmol/L xử trí mà không lên",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục IV.A.3b; Phụ lục 22, mục 1.3 chú thích. Sốc dễ xảy ra ngày 4–5 (Phụ lục 22, mục 1.1)."
+    },
+    {
+     "t": "Cấp giấy xác nhận bé ốm (cho bé nghỉ học, cho mẹ nghỉ chăm con) theo tình trạng thực, ngắn ngày, đến ngày tái khám",
+     "v": "c",
+     "n": "TT 56/2017/TT-BYT, Điều 3 khoản 1, Điều 20 khoản 1 điểm c (nguồn bổ sung tự tìm, chưa đối chiếu bản hiện hành sau Luật BHXH 2024). Mẹ ở nhà là điều kiện để theo dõi (QĐ 2760/2023, mục IV.A)."
+    },
+    {
+     "t": "Cấp giấy nghỉ khống 7 ngày theo yêu cầu của mẹ",
+     "v": "w",
+     "n": "Giấy phải theo tình trạng thực tế (TT 56/2017/TT-BYT, Điều 20, nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Truyền dịch tĩnh mạch ngay hôm nay",
+     "v": "w",
+     "n": "Chưa có chỉ định: còn uống được, chưa lừ đừ, nôn ít, không mất nước, Hct chưa tăng (QĐ 2760/2023, mục IV.B1.1.4)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt xuất huyết Dengue chưa có dấu hiệu cảnh báo, ngày bệnh thứ 3, giai đoạn sốt (NS1 dương tính)",
+     "Bệnh mạn tính đi kèm: đái tháo đường typ 1 đang tiêm insulin; đường huyết 5,4 mmol/L, ceton niệu âm, chưa nhiễm toan ceton",
+     "Ăn kém, mẹ bỏ insulin nhanh hai bữa, hạ đường huyết 3,8 mmol/L đêm qua",
+     "Đủ điều kiện ngoại trú có điều kiện: nhà cách 2 km, mẹ nghỉ ở nhà, biết đo đường huyết",
+     "Mong muốn thật của mẹ: giấy xác nhận con ốm"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên đi: (1) hỏi ngày sốt, nôn, đau bụng, chảy máu, lượng uống, nước tiểu, dịch tễ, bệnh nền và cách mẹ chỉnh insulin, ngắt lời mẹ bằng câu hỏi ngắn từng ý (QĐ 2760/2023, Phụ lục 22, mục 2.1); (2) khám tri giác, tay chân, bụng, gan, da, dây thắt (mục 2.2); (3) công thức máu, NS1, đường huyết, ceton niệu, siêu âm; (4) phân độ; (5) xử trí có tính đến bệnh nền.",
+     "Vì sao là SXHD: sốt cao liên tục, nhức hố mắt, nôn, da xung huyết, dây thắt dương tính (QĐ 2760/2023, mục II.1.1); bạch cầu 3,4, tiểu cầu 118 G/L, Hct 36% (mục II.1.2); NS1 dương tính (mục III.1.1); muỗi đốt, bạn cùng lớp mắc.",
+     "Vì sao không phải mỏi mắt: nhức hai hố mắt kèm sốt, kết mạc không đỏ, tắt máy vẫn nhức; máy tính chỉ là chỗ muỗi đốt.",
+     "Vì sao chưa có dấu hiệu cảnh báo: nôn 1 lần, đau bụng thoáng qua, gan 1,5 cm, không chảy máu niêm mạc, còn tiểu, Hct chưa tăng, siêu âm không dịch (QĐ 2760/2023, Phụ lục 2). Mạch 118 l/p, huyết áp tâm thu 90 mmHg, hiệu áp 32 mmHg trong giới hạn trẻ 2–5 tuổi: 95–140 l/p và 80–100 mmHg (Phụ lục 22, mục 1.4).",
+     "Vì sao loại sốt phát ban, nhiễm khuẩn huyết, sởi: NS1 dương tính; bé tỉnh, tay chân ấm, đổ đầy mao mạch 2 giây (NICE NG143 2021, Bảng 2); tiêm sởi hai mũi, không ho, không Koplik (QĐ 1019/2025, mục 2.4.2).",
+     "Vì sao đái tháo đường đổi cách theo dõi: ốm làm dễ tăng và dễ hạ đường huyết (ADA 2026, chương 6, tr. S142); nôn kèm đau bụng ở trẻ đái tháo đường phải nghĩ đến DKA (ISPAD 2022). Bé đường huyết 5,4, ceton âm nên chưa phải DKA, nhưng đêm qua đã 3,8 mmol/L."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoại trú vì SXHD chưa dấu hiệu cảnh báo; đái tháo đường chỉ là điều kiện “xem xét nhập viện” (QĐ 2760/2023, mục IV.A; WHO 2025, mục 2.7); nhập viện hôm nay cũng chấp nhận.",
+     "Hạ sốt: chỉ paracetamol đơn chất (QĐ 2760/2023, mục IV.A.1; WHO 2025, mục 4.2.1, 4.2.3); 5 ml siro của mẹ = 10 mg/kg vẫn đúng liều.",
+     "Bù dịch uống bằng oresol, cốc đo, tiểu 4–6 lần/ngày (QĐ 2760/2023, mục IV.A.2; WHO 2025, mục 4.1.3); không dùng nước ngọt, nước cam làm nước bù dịch; đồ uống có đường dành để chữa hạ đường huyết (ADA 2026, khuyến cáo 6.15).",
+     "Insulin: mẹ đã giữ glargine, đúng hướng (ADA 2026, chương 6, tr. S143); bỏ cả hai mũi insulin nhanh khi ăn kém là việc cần chỉnh cùng nhóm nội tiết nhi; liều cụ thể: không có trong tài liệu đã tải.",
+     "Theo dõi: tái khám mỗi ngày kèm Hct, tiểu cầu đến khi hết sốt 2 ngày (QĐ 2760/2023, Phụ lục 21, 22); hết sốt ngày 4–5 chưa phải khỏi (Phụ lục 22, mục 1.1).",
+     "Giấy xác nhận theo tình trạng thực, ngắn ngày (TT 56/2017/TT-BYT, nguồn bổ sung tự tìm). Không truyền dịch: chưa có chỉ định (QĐ 2760/2023, mục IV.B1.1.4)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (siro cho trẻ)",
+      "ham_luong": "160 mg/5 ml (loại mẹ đang có)",
+      "lieu": "6 ml/lần (≈ 192 mg ≈ 12 mg/kg; cho phép 160–240 mg = 5–7,5 ml)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt ≥ 38,5 °C hoặc bé khó chịu, cách nhau 4–6 giờ, không lặp lại sớm hơn 4 giờ",
+      "so_ngay": "Những ngày còn sốt; tối đa 5 lần/24 giờ không quá 60 mg/kg/ngày (960 mg)",
+      "ghi_chu": "QĐ 2760/2023, mục IV.A.1; WHO 2025, mục 4.2.1, Bảng 4-2. Cất siro ibuprofen đi."
+     },
+     {
+      "thuoc": "Oresol",
+      "ham_luong": "Gói pha theo hướng dẫn nhà sản xuất",
+      "lieu": "Uống từng ngụm nhỏ, ghi lượng bằng cốc đo",
+      "duong": "Uống",
+      "thoi_diem": "Cả ngày, uống thường xuyên",
+      "so_ngay": "Đến khi hết sốt và ăn uống lại bình thường",
+      "ghi_chu": "QĐ 2760/2023, mục IV.A.2; WHO 2025, mục 4.1.3. Số mL/ngày cho trẻ 16 kg: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Insulin glargine (đang dùng)",
+      "ham_luong": "Bút tiêm của mẹ",
+      "lieu": "Giữ 4 đơn vị như thường lệ",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "9 giờ tối",
+      "so_ngay": "Hằng ngày, không ngừng khi bé ăn kém",
+      "ghi_chu": "ADA 2026, chương 6, tr. S143: không ngừng insulin nền dù không ăn. Liều insulin nhanh khi ăn kém: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Sốt xuất huyết do muỗi vằn truyền; điều trị chủ yếu là uống nước, hạ sốt, theo dõi (QĐ 2760/2023, mục IV.A). Nhức mắt của bé là do bệnh, không phải vì máy tính.",
+     "Uống oresol, nước lọc, nước dừa, nước cháo loãng pha muối; không nước màu nâu, đỏ, không nước lá (QĐ 2760/2023, mục IV.A.2). Ghi lượng uống bằng cốc đo, bé tiểu ít nhất 4–6 lần/ngày (WHO 2025, mục 4.1.3). Không dùng nước ngọt có ga, nước cam đóng chai thay nước bù dịch.",
+     "Paracetamol 6 ml siro khi sốt từ 38,5 °C, cách 4–6 giờ; không ibuprofen, aspirin (QĐ 2760/2023, mục IV.A.1).",
+     "Giữ insulin nền mỗi tối; đo đường huyết trước ăn, trước ngủ và ban đêm; thử ceton nước tiểu khi nôn hoặc đường huyết trên 11,1 mmol/L (ADA 2026, chương 6). Đường huyết dưới 3,9: cho glucose hoặc nước đường, đo lại sau 15 phút, còn thấp thì cho lần nữa và đưa bé đi khám.",
+     "Gọi bác sĩ nội tiết nhi của bé hôm nay để chỉnh insulin nhanh.",
+     "Đưa bé đến ngay khi: mệt lả, bứt rứt dù sốt giảm; không ăn uống được; nôn nhiều; đau bụng nhiều; tay chân lạnh ẩm; chảy máu mũi, chân răng; không tiểu trên 6 giờ; li bì (QĐ 2760/2023, mục IV.A.3b).",
+     "Tái khám sáng mai làm lại công thức máu, mỗi ngày đến khi hết sốt 2 ngày (QĐ 2760/2023, Phụ lục 21). Mang máy đo, bút insulin, sổ ghi.",
+     "Giấy xác nhận bé ốm đến ngày tái khám; ngủ màn, đậy lu nước, diệt loăng quăng (QĐ 2760/2023, Phụ lục 25, mục 3.4)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · ngày bệnh thứ 4",
+   "tiep_don": "Tái khám 9 giờ sáng theo hẹn, ngày bệnh thứ 4. Mẹ báo bé vẫn sốt cao, mệt hơn, nôn nhiều hơn hôm qua, kêu đau bụng, ăn uống rất ít. Sinh hiệu: nhiệt 39,1 °C, mạch 124 l/p, huyết áp 92/66 mmHg, nhịp thở 26 l/p, SpO₂ 97%.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Cho Kiệt về nhà khi bé còn sốt, nôn 5 lần trong 6 giờ, đau hạ sườn phải liên tục, gan to 3 cm, chảy máu chân răng, Hct 44% (tăng 22%) và tiểu cầu 58 G/L là bỏ sót dấu hiệu cảnh báo (QĐ 2760/2023, Phụ lục 2); sốc thường xảy ra ngày 4–5 (Phụ lục 22, mục 1.1). Bé nôn không uống được nên đường huyết 3,6 mmol/L còn xuống tiếp, mà ban đêm khó phân biệt lừ đừ do hạ đường huyết (ADA 2026, Bảng 6.4) với li bì do sốt xuất huyết (Phụ lục 2), trong khi nhà cách bệnh viện Nhi 14 km.",
+    "theo_doi": "Giữ bé vài giờ ở phòng khám để “xem thêm” là không đủ: sốt xuất huyết có dấu hiệu cảnh báo cần nhập viện, theo dõi mạch, huyết áp, nước tiểu, lượng dịch và Hct mỗi 4–6 giờ (QĐ 2760/2023, mục IV.B1.1.3) và có chỉ định truyền dịch (mục IV.B1.1.4). Phòng khám không có máy theo dõi, không xét nghiệm lặp lại; mỗi giờ chờ là giờ bé chưa được bù dịch, đường huyết còn thấp, ceton niệu dương tính."
+   },
+   "loi_mo": "Bác sĩ ơi, hôm qua em làm đúng như dặn mà nó vẫn sốt cao, nôn dữ lắm, kêu đau bụng, ăn gì cũng ói. Em đo đường sáng nay thấp nữa… hay do em tiêm insulin sai? Mà bác sĩ cho em gia hạn giấy thêm nha, chồng em chưa về.",
+   "sinh_hieu": {
+    "mach": 124,
+    "ha": "92/66",
+    "nhiet": "39,1",
+    "nhip_tho": 26,
+    "spo2": 97,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Vẫn sốt 39–39,5 °C, uống paracetamol giảm 2–3 giờ rồi lên lại. Từ 3 giờ sáng nôn nhiều, kêu đau bụng, gần như không ăn uống được.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám: không đỡ"
+    },
+    {
+     "id": "non",
+     "noi_dung": "Nôn 5 lần từ 3 giờ đến 9 giờ sáng (nước, dịch trong, cháo), không máu, không dịch xanh vàng. Oresol từng ngụm cũng nôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số lần nôn (ngưỡng cảnh báo)"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Đau bụng bên phải phía trên từ khoảng 6 giờ sáng, giờ liên tục; bé nằm co chân, không cho sờ bụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau bụng nhiều và liên tục vùng gan"
+    },
+    {
+     "id": "nuoc_tieu",
+     "noi_dung": "Từ chiều qua uống khoảng 400 ml (oresol, nước lọc, mẹ ghi bằng cốc đo). Tiểu 2 lần từ tối qua, lần cuối khoảng 5 giờ sáng, nước vàng sẫm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng uống, nước tiểu"
+    },
+    {
+     "id": "xuat_huyet",
+     "noi_dung": "Sáng nay chân răng rỉ máu khi lau bông, ngưng sau vài phút; nhiều chấm đỏ hơn ở tay, chân. Không chảy máu mũi, không nôn máu, không phân đen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xuất huyết niêm mạc, da"
+    },
+    {
+     "id": "tri_giac",
+     "noi_dung": "Bé ít nói, chỉ muốn nằm, cáu khi chạm bụng; gọi vẫn trả lời, chưa li bì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tri giác, lừ đừ"
+    },
+    {
+     "id": "duong_huyet",
+     "noi_dung": "Đường huyết hôm qua: trước ăn tối 6,8; trước ngủ 6,1; 3 giờ sáng 4,3 (cho 50 ml sữa); 7 giờ sáng nay 4,0 mmol/L. Tối qua vẫn tiêm glargine 4 đơn vị đúng giờ; insulin nhanh chỉ 0,5 đơn vị sau khi bé ăn được nửa chén cháo; sáng nay chưa tiêm vì bé nôn. Mẹ không cho ibuprofen, không cho nước ngọt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đường huyết, insulin hôm qua tới nay"
+    },
+    {
+     "id": "nuoc_la",
+     "noi_dung": "Tối qua bà nội lại cho bé uống một chén nước lá màu nâu “giải nhiệt”; mẹ ngại nói. Dịch nôn sáng nay trong, hơi vàng, không nâu đỏ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ chỉ nói khi bác sĩ hỏi ngoài thuốc và oresol, bà nội hay mẹ còn cho bé uống gì.",
+     "k": 0
+    },
+    {
+     "id": "hoan_canh",
+     "noi_dung": "Nhà cách bệnh viện Nhi tỉnh 14 km (30 phút xe máy); chồng chưa về; mẹ đồng ý đưa bé đi ngay nếu bác sĩ bảo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Điều kiện đi viện"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Mẹ xin gia hạn giấy thêm 7 ngày. Nghe nhập viện mẹ ngập ngừng vì sợ mất việc, nhẹ nhõm khi biết bệnh viện sẽ có giấy xác nhận.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Động cơ: giấy nghỉ ốm"
+    },
+    {
+     "id": "ke_le",
+     "noi_dung": "Mẹ lại kể lan man: chuyện máy tính, đường huyết tuần trước, hỏi có phải tại em tiêm sai insulin.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bé tỉnh nhưng lừ đừ, nằm yên, hỏi mới đáp, cáu khi bị chạm (AVPU: A). Môi khô, mắt hơi trũng. Tay chân ấm, đổ đầy mao mạch 2 giây, mạch quay rõ nảy tốt, hiệu áp 26 mmHg (không kẹt). Thở đều, không sâu, hơi thở không mùi ceton.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, hơi chướng nhẹ, ấn đau rõ hạ sườn phải, gan 3 cm dưới bờ sườn, bờ sắc. Không phản ứng thành bụng, hố chậu phải không đau, lách không sờ thấy.",
+     "k": 1
+    },
+    "da": {
+     "a": "Da hồng nhạt, hết đỏ bừng. Rải rác khoảng 20–30 chấm xuất huyết 1–2 mm ở mặt trước hai cẳng chân và mặt trong hai cẳng tay, ấn kính không mất; một mảng bầm 1 cm ở nếp khuỷu phải.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Chân răng hàm trên rỉ máu khi chạm bông nhẹ; lưỡi khô, niêm mạc má không loét.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 26 l/p, không co lõm. Rì rào phế nang giảm nhẹ ở đáy phổi phải, gõ đục nhẹ vùng đó (nghi ít dịch màng phổi), không ran.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim nhanh đều 124 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 124 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "nghiem_phap_day_that": {
+     "a": "Không cần làm: bé đã có xuất huyết dưới da và chân răng (QĐ 2760/2023, Phụ lục 24).",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "ab": 1,
+     "r": "BC 2,9 G/L · Neutrophil 36% · Lymphocyte 54% · Hb 149 g/L · Hct 0,44 · TC 58 G/L (hôm qua: Hct 0,36, TC 118)",
+     "bang": {
+      "wbc": 2.9,
+      "neu_pct": 36.0,
+      "neu": 1.04,
+      "lym_pct": 54.0,
+      "lym": 1.57,
+      "mono_pct": 8.0,
+      "mono": 0.23,
+      "eos_pct": 1.5,
+      "eos": 0.04,
+      "baso_pct": 0.5,
+      "baso": 0.01,
+      "rbc": 5.62,
+      "hgb": 149,
+      "hct": 0.44,
+      "mcv": 78.3,
+      "mch": 26.5,
+      "mchc": 339,
+      "rdw": 13.1,
+      "plt": 58
+     },
+     "n": "Cần làm: Hct tăng từ 36% lên 44% (+22%, trên 20%: cô đặc máu, QĐ 2760/2023, mục II.2.2), tiểu cầu giảm 118 xuống 58 G/L (dưới 100 G/L). Hct tăng kèm tiểu cầu giảm nhanh là dấu hiệu cảnh báo (Phụ lục 2); Hct trên 41% báo bác sĩ (Phụ lục 22, mục 3.1)."
+    },
+    "glu_mm": {
+     "v": "e",
+     "r": "Đường huyết mao mạch 3,6 mmol/L (còn nôn, chưa tiêm insulin nhanh sáng nay). Đo lại sau khi uống glucose 15 phút: 5,0 mmol/L.",
+     "n": "Cần làm: 3,6 mmol/L là hạ đường huyết mức 1 (dưới 3,9 và từ 3,0 mmol/L trở lên; ADA 2026, chương 6, Bảng 6.4). Xử trí: khuyến cáo 6.15, tr. S142."
+    },
+    "que_nt": {
+     "v": "e",
+     "r": "Ceton ++, glucose âm tính, tỷ trọng 1.030, không protein, không hồng cầu.",
+     "n": "Cần làm: ceton do nhịn ăn và nôn, tỷ trọng cao do mất nước. Không phải DKA vì đường huyết 3,6 mmol/L, thở không sâu (ISPAD 2022, Executive summary)."
+    },
+    "bicarbonat": {
+     "v": "a",
+     "r": "Bicarbonat 20 mmol/L",
+     "n": "Chấp nhận: trên ngưỡng 18 mmol/L nên chưa đủ tiêu chuẩn DKA (ISPAD 2022, Executive summary)."
+    },
+    "liver": {
+     "v": "a",
+     "ab": 1,
+     "r": "AST 212 U/L · ALT 118 U/L",
+     "n": "Chấp nhận, không bắt buộc: AST/ALT thường tăng (QĐ 2760/2023, mục II.2.2); chưa tới 400 U/L (dấu hiệu cảnh báo) hay 1.000 U/L (suy gan, Phụ lục 2)."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Gan to, ít dịch tự do trong ổ bụng, không giãn đường mật.",
+     "n": "Cần làm: tràn dịch màng bụng là dấu hiệu cảnh báo (QĐ 2760/2023, Phụ lục 2), thay X-quang vì cơ sở không có."
+    },
+    "sa_phoi": {
+     "v": "e",
+     "r": "Ít dịch màng phổi phải, bên trái không dịch, không đông đặc.",
+     "n": "Cần làm: tràn dịch màng phổi là dấu hiệu cảnh báo (QĐ 2760/2023, Phụ lục 2); thay X-quang ngực vì cơ sở không có."
+    },
+    "ns1": {
+     "v": "n",
+     "r": "NS1 hôm qua dương tính.",
+     "n": "Không cần làm lại: đã dương tính hôm qua (QĐ 2760/2023, mục III.1.1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt xuất huyết Dengue có dấu hiệu cảnh báo, ngày bệnh thứ 4, giai đoạn nguy hiểm, chưa sốc, ở trẻ đái tháo đường typ 1",
+     "ok": 1,
+     "n": "Nôn 5 lần/6 giờ, đau hạ sườn phải liên tục, gan to 3 cm, chảy máu chân răng, Hct tăng 22% kèm tiểu cầu 58 G/L, dịch màng phổi, ổ bụng (QĐ 2760/2023, Phụ lục 2). Chưa sốc: mạch quay rõ, hiệu áp 26 mmHg (trên 20), đổ đầy mao mạch 2 giây."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue nặng (sốc, xuất huyết nặng, suy tạng)",
+     "n": "Chưa: không sốc, xuất huyết nhẹ (chấm xuất huyết, rỉ chân răng), AST/ALT dưới 1.000 U/L, tri giác tỉnh (QĐ 2760/2023, Phụ lục 2)."
+    },
+    {
+     "t": "Hạ đường huyết mức 1 (3,6 mmol/L) và nhiễm ceton do nhịn ăn, nôn, trên nền insulin",
+     "ok": 1,
+     "n": "Đường huyết 3,6 mmol/L (ADA 2026, chương 6, Bảng 6.4), ceton niệu ++, bé ăn uống kém, đã tiêm insulin nền. Nhịn ăn, ốm là yếu tố làm hạ đường huyết (tr. S142)."
+    },
+    {
+     "t": "Nhiễm toan ceton đái tháo đường (DKA)",
+     "n": "Không: đường huyết 3,6 mmol/L, bicarbonat 20 mmol/L, thở không sâu (ISPAD 2022, Executive summary: glucose trên 11 mmol/L và pH dưới 7,3 hoặc bicarbonat dưới 18). Nhưng phải theo dõi ceton, đường huyết sát vì ốm nặng làm DKA dễ xảy ra."
+    },
+    {
+     "t": "Bệnh lý ổ bụng cấp (viêm ruột thừa, viêm túi mật…)",
+     "n": "Ít nghĩ: đau hạ sườn phải kèm gan to, không phản ứng thành bụng, hố chậu phải không đau, và NS1 dương tính, Hct tăng, tiểu cầu giảm giải thích được (QĐ 2760/2023, mục II.2.1, III.2)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Không: tỉnh, tay chân ấm, đổ đầy mao mạch 2 giây (NICE NG143 2021, Bảng 2); NS1 dương tính. Bệnh viện vẫn theo dõi (QĐ 2760/2023, mục III.2)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhập viện điều trị ngay hôm nay (bệnh viện Nhi tỉnh, 14 km), ba mẹ hoặc người nhà đưa bằng xe, mang máy đo đường huyết, bút insulin, sổ theo dõi",
+     "v": "c",
+     "n": "SXHD có dấu hiệu cảnh báo ở trẻ em: nhập viện điều trị (QĐ 2760/2023, mục IV.B1.1; Phụ lục 3, 4); WHO 2025, mục 2.7: nhập viện khi có dấu hiệu cảnh báo, không dung nạp đường uống, bệnh nền nguy cơ cao."
+    },
+    {
+     "t": "Xử trí hạ đường huyết 3,6 mmol/L ngay tại phòng khám: cho bé tỉnh uống glucose từng ngụm nhỏ, đo lại sau 15 phút, lặp lại nếu còn dưới 3,9 mmol/L; nếu lừ đừ hoặc không nuốt được thì gọi cấp cứu, dùng glucagon hoặc dextrose tĩnh mạch",
+     "v": "c",
+     "n": "ADA 2026, chương 6, khuyến cáo 6.15, 6.16, Bảng 6.4 (tr. S139), điều trị hạ đường huyết (tr. S141): glucose là lựa chọn cho người còn tỉnh dưới 3,9 mmol/L, đo lại sau 15 phút, không cho uống nếu không tỉnh táo; glucagon cho người không uống được. Liều glucose cho trẻ 16 kg và liều glucagon: không có trong tài liệu đã tải (ADA: 15 g cho đa số người)."
+    },
+    {
+     "t": "Đặt đường truyền, bắt đầu Ringer lactate hoặc NaCl 0,9% 6–7 ml/kg/giờ (≈ 100 ml/giờ) tại phòng khám trong lúc chờ xe",
+     "v": "a",
+     "n": "Chỉ định truyền khi nôn nhiều, đau bụng nhiều, Hct tăng (QĐ 2760/2023, mục IV.B1.1.4); phương thức 6–7 ml/kg/giờ trong 1–3 giờ rồi 5 ml/kg/giờ (mục IV.B1.1.5). Bắt đầu trước chuyển hay chuyển ngay đều chấp nhận."
+    },
+    {
+     "t": "Không ngừng hẳn insulin: giữ insulin nền, để bệnh viện chỉnh insulin nhanh theo đường huyết, ăn uống và ceton",
+     "v": "c",
+     "n": "ADA 2026, chương 6, tr. S143: không ngừng insulin nền dù không ăn; hướng dẫn chỉnh liều lúc ốm do nhóm điều trị. Liều chỉnh cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngừng hẳn mọi insulin vì bé đang hạ đường huyết và nôn",
+     "v": "w",
+     "n": "ADA 2026, chương 6, tr. S143: không ngừng insulin nền dù không ăn; DKA do thiếu insulin (ISPAD 2022, phần Pathophysiology)."
+    },
+    {
+     "t": "Cho về nhà, tái khám sáng mai kèm xét nghiệm",
+     "v": "w",
+     "n": "Đã có dấu hiệu cảnh báo thì phải nhập viện (QĐ 2760/2023, mục IV.A.3a; IV.B1.1); sốc thường xảy ra ngày 4–5 (Phụ lục 22, mục 1.1)."
+    },
+    {
+     "t": "Giữ phòng khám theo dõi vài giờ rồi xem lại",
+     "v": "w",
+     "n": "Phòng khám không theo dõi được mạch, huyết áp, nước tiểu, Hct mỗi 4–6 giờ (QĐ 2760/2023, mục IV.B1.1.3)."
+    },
+    {
+     "t": "Hạ sốt chỉ paracetamol đơn chất 200 mg/lần cách 4–6 giờ trong lúc chờ chuyển; không ibuprofen, aspirin",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục IV.B1.1.1, IV.A.1; WHO 2025, mục 4.2.1, 4.2.3. Thận trọng khi men gan tăng (AST 212, ALT 118 U/L)."
+    },
+    {
+     "t": "Báo trước cho nơi nhận; giấy chuyển ghi ngày bệnh, số lần nôn, giờ tiểu cuối, gan to, chảy máu, sinh hiệu, Hct và tiểu cầu hôm qua và nay, đường huyết, ceton niệu, giờ và liều insulin đã tiêm, siêu âm",
+     "v": "c",
+     "n": "QĐ 2760/2023, Phụ lục 22, mục 2.1–2.2 (nội dung cần hỏi, khám). Quy trình chuyển an toàn: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dọc đường: tay chân lạnh ẩm, mệt lả, li bì không gọi dậy, đường huyết dưới 3,9 mmol/L không lên thì dừng ở cơ sở y tế gần nhất xin cấp cứu",
+     "v": "c",
+     "n": "QĐ 2760/2023, Phụ lục 22, mục 1.3 chú thích; ADA 2026, chương 6, tr. S141 (gọi cấp cứu nếu không tỉnh)."
+    },
+    {
+     "t": "Trả lời mẹ: bé nhập viện là cần thiết; không phải do mẹ tiêm sai insulin; cấp giấy xác nhận bé ốm và nhập viện theo tình trạng thực; bệnh viện sẽ cấp giấy nằm viện",
+     "v": "c",
+     "n": "Mẹ đã giữ glargine và đo đường huyết đúng hướng (ADA 2026, chương 6, tr. S143). Giấy theo tình trạng thực: TT 56/2017/TT-BYT, Điều 20 (nguồn bổ sung tự tìm). Thủ tục giấy ra viện: không có trong tài liệu đã tải."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt xuất huyết Dengue có dấu hiệu cảnh báo, ngày bệnh thứ 4, giai đoạn nguy hiểm, chưa sốc",
+     "Dấu hiệu cảnh báo: nôn nhiều, đau hạ sườn phải liên tục, gan to 3 cm, chảy máu chân răng, Hct 36 lên 44%, tiểu cầu 118 xuống 58 G/L, ít dịch màng phổi và ổ bụng",
+     "Đái tháo đường typ 1: hạ đường huyết mức 1 (3,6 mmol/L), ceton niệu ++ do nhịn ăn và nôn, bicarbonat 20 mmol/L, chưa DKA",
+     "Cần nhập viện; mẹ lo mất lương, cần giấy xác nhận"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên đi: hỏi tiếp từ lượt trước (sốt, nôn, đau bụng, tiểu, chảy máu, đường huyết và insulin từng mũi, mẹ cho uống gì) → khám tri giác, tay chân, bụng, gan, da, chân răng → công thức máu, đường huyết, ceton niệu, siêu âm → phân độ → xử trí (QĐ 2760/2023, Phụ lục 22, mục 2).",
+     "Vì sao không đỡ: giai đoạn nguy hiểm ngày 3–7 (QĐ 2760/2023, mục II.2). Bé còn sốt nhưng nôn 5 lần/6 giờ (ngưỡng ≥ 4), đau hạ sườn phải liên tục, gan 3 cm (ngưỡng > 2 cm), chảy máu chân răng, ít dịch màng phổi (Phụ lục 2).",
+     "Vì sao Hct và tiểu cầu quyết định: Hct tăng 22% so với hôm qua (36 lên 44%) là cô đặc máu (mục II.2.2), tiểu cầu giảm nhanh 118 xuống 58 G/L; Hct tăng kèm tiểu cầu giảm nhanh là dấu hiệu cảnh báo (Phụ lục 2); báo bác sĩ khi Hct trên 41% (Phụ lục 22, mục 3.1 bước 7).",
+     "Vì sao chưa phải sốc: tỉnh, tay chân ấm, đổ đầy mao mạch 2 giây, mạch 124 l/p (95–140), huyết áp tâm thu 92 mmHg (80–100), hiệu áp 26 mmHg; sốc là mạch nhanh, huyết áp tụt hoặc kẹt ≤ 20 mmHg (QĐ 2760/2023, Phụ lục 22, mục 1.2, 1.4).",
+     "Vì sao đau bụng không phải ngoại khoa: đau hạ sườn phải kèm gan to, bụng mềm, hố chậu phải không đau, NS1 dương tính (QĐ 2760/2023, mục II.2.1, III.2).",
+     "Vì sao không phải DKA: đường huyết 3,6 mmol/L, bicarbonat 20, thở không sâu (ISPAD 2022: DKA cần glucose trên 11 mmol/L và pH dưới 7,3 hoặc bicarbonat dưới 18). Ceton ++ do nhịn ăn; 3,6 mmol/L là hạ đường huyết mức 1 (ADA 2026, Bảng 6.4), do ăn uống kém chứ không do mẹ tiêm sai."
+    ],
+    "phan_tich_xu_tri": [
+     "Nhập viện: SXHD có dấu hiệu cảnh báo ở trẻ em (QĐ 2760/2023, mục IV.B1.1), kèm bệnh nền và không dung nạp đường uống (WHO 2025, mục 2.7). Truyền dịch có chỉ định vì nôn nhiều, đau bụng nhiều, Hct tăng (mục IV.B1.1.4); phác đồ 6–7 ml/kg/giờ 1–3 giờ rồi 5 ml/kg/giờ 2–4 giờ (mục IV.B1.1.5).",
+     "Xử trí hạ đường huyết trước khi đi: glucose uống cho bé còn tỉnh, đo lại sau 15 phút (ADA 2026, khuyến cáo 6.15); không nuốt được hoặc lừ đừ thì gọi cấp cứu, glucagon (6.16). Khi truyền dịch phải theo dõi đường huyết (QĐ 2760/2023, mục IV.B1.1.5 ghi “điều trị hạ đường huyết nếu có”).",
+     "Insulin: không ngừng insulin nền; insulin nhanh do nhóm điều trị chỉnh theo đường huyết, ăn uống, ceton (ADA 2026, chương 6, tr. S143).",
+     "Hạ sốt: paracetamol đơn chất, không NSAID (QĐ 2760/2023, mục IV.A.1; WHO 2025, mục 4.2.3). Không cho về, không giữ phòng khám: bỏ lỡ theo dõi Hct 4–6 giờ (mục IV.B1.1.3).",
+     "Giải thích bằng dấu hiệu cụ thể (nôn nhiều, đau bụng, máu cô đặc); xoa dịu nỗi lo “em tiêm sai insulin”: mẹ đã giữ insulin nền và đo đường huyết đúng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (siro cho trẻ)",
+      "ham_luong": "160 mg/5 ml",
+      "lieu": "6 ml/lần (≈ 192 mg ≈ 12 mg/kg; cho phép 160–240 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt ≥ 38,5 °C, cách nhau 4–6 giờ, không lặp lại sớm hơn 4 giờ",
+      "so_ngay": "Đến khi bệnh viện tiếp nhận; tối đa 60 mg/kg/24 giờ (960 mg)",
+      "ghi_chu": "QĐ 2760/2023, mục IV.A.1; WHO 2025, Bảng 4-2. Thận trọng khi men gan tăng."
+     },
+     {
+      "thuoc": "Glucose uống (xử trí hạ đường huyết)",
+      "ham_luong": "Glucose hoặc đường pha nước",
+      "lieu": "Liều cho trẻ 16 kg: không có trong tài liệu đã tải (ADA 2026: 15 g cho đa số người)",
+      "duong": "Uống từng ngụm (chỉ khi bé tỉnh)",
+      "thoi_diem": "Khi đường huyết dưới 3,9 mmol/L; đo lại sau 15 phút",
+      "so_ngay": "Một đợt, trước khi chuyển",
+      "ghi_chu": "ADA 2026, chương 6, khuyến cáo 6.15, tr. S141. Bé không tỉnh táo: gọi cấp cứu, glucagon (khuyến cáo 6.16)."
+     },
+     {
+      "thuoc": "Ringer lactate hoặc NaCl 0,9% (nếu truyền trước chuyển)",
+      "ham_luong": "Chai 500 ml",
+      "lieu": "6–7 ml/kg/giờ (96–112 ml/giờ) trong 1–3 giờ, sau đó 5 ml/kg/giờ (80 ml/giờ) trong 2–4 giờ",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Bắt đầu tại phòng khám nếu có điều kiện, tiếp tục ở bệnh viện",
+      "so_ngay": "Thường không quá 24–48 giờ",
+      "ghi_chu": "QĐ 2760/2023, mục IV.B1.1.5; Hct mỗi 2–4 giờ. Cân thực 16 kg (không béo phì)."
+     },
+     {
+      "thuoc": "Insulin glargine (đang dùng)",
+      "ham_luong": "Bút tiêm",
+      "lieu": "Giữ insulin nền; liều insulin nhanh do bệnh viện chỉnh",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Theo giờ thường lệ, không tự bỏ",
+      "so_ngay": "Hằng ngày",
+      "ghi_chu": "ADA 2026, chương 6, tr. S143. Liều chỉnh cụ thể cho trẻ 16 kg: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Bé cần nằm viện hôm nay vì máu cô đặc, tiểu cầu giảm, nôn và đau bụng nhiều: giai đoạn nguy hiểm của sốt xuất huyết (QĐ 2760/2023, Phụ lục 2); không phải lỗi của mẹ.",
+     "Đưa bé đi ngay. Mang máy đo đường huyết, bút insulin, sổ ghi đường huyết và lượng uống.",
+     "Trên đường đi cho uống từng ngụm oresol nếu uống được; không nước lá, không nước màu nâu đỏ. Báo bác sĩ giờ tiêm insulin và các lần đo đường huyết.",
+     "Nếu tay chân lạnh ẩm, mệt lả, li bì, hoặc đường huyết dưới 3,9 mmol/L không lên sau xử trí thì dừng ở cơ sở y tế gần nhất xin cấp cứu (QĐ 2760/2023, Phụ lục 22; ADA 2026, chương 6).",
+     "Giữ insulin nền, không tự bỏ; để bệnh viện chỉnh insulin nhanh (ADA 2026, chương 6).",
+     "Giấy xác nhận bé ốm và nhập viện cho công ty, trường mẫu giáo cấp theo tình trạng thực; khi ra viện xin giấy ra viện (thủ tục: không có trong tài liệu đã tải)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé nhập viện nhi ngay hôm đó, được truyền dịch theo phác đồ có dấu hiệu cảnh báo, theo dõi đường huyết, ceton, Hct; giữ insulin nền, chỉnh insulin nhanh theo ăn uống. Hct về 38% sau 24 giờ, tiểu cầu thấp nhất 41 G/L ngày thứ 5 rồi tăng; hết sốt ngày thứ 6, không sốc, không xuất huyết nặng, không nhiễm toan ceton. Xuất viện ngày thứ 8; mẹ có giấy nằm viện cho công ty và trường. Tái khám sau hai tuần ổn định.",
+ "nhieu": [
+  "Kể lể lộn xộn: mẹ nhảy từ máy tính sang insulin, nước lá, công ty; bác sĩ tóm tắt và hỏi từng ý ngắn để dựng dòng thời gian.",
+  "Ngồi máy tính lâu: mẹ gán nhức mắt cho mỏi mắt; nhức hố mắt kèm sốt mới là dấu hiệu của sốt xuất huyết. Máy tính để gần cửa sau là chỗ muỗi đốt.",
+  "Không có X-quang: siêu âm phổi, siêu âm bụng thay thế khi tìm tràn dịch (QĐ 2760/2023, mục II.2.2)."
+ ],
+ "bai_hoc_bien": [
+  "Bệnh nền đái tháo đường: SXHD không đổi phân độ nhưng đổi cách theo dõi (đường huyết, ceton, không ngừng insulin nền) và ngưỡng nhập viện (QĐ 2760/2023, mục IV.A; ADA 2026, chương 6).",
+  "Ăn kém, nôn trên nền insulin: hạ đường huyết và nhiễm ceton có thể xảy ra cùng sốt xuất huyết; nôn, đau bụng ở trẻ đái tháo đường cần đo đường huyết và ceton (ISPAD 2022).",
+  "Nước ngọt, nước cam để bù dịch là sai chỗ: oresol là nước chính, đồ uống có đường để chữa hạ đường huyết (WHO 2025, mục 4.1.3; ADA 2026, khuyến cáo 6.15).",
+  "Không đỡ ở ngày 4: nôn nhiều, đau bụng, Hct tăng kèm tiểu cầu giảm nhanh là chỉ định nhập viện, không chờ hết sốt (QĐ 2760/2023, Phụ lục 2).",
+  "Giấy nghỉ ốm là động cơ thật và cũng là điều kiện để mẹ ở nhà canh bé: cấp theo tình trạng thực, ngắn ngày; hứa giấy nằm viện giúp mẹ chấp nhận nhập viện."
+ ],
+ "diem_nho": [
+  "Dấu hiệu cảnh báo: lừ đừ, đau bụng nhiều liên tục, nôn ≥ 3 lần/1 giờ hoặc ≥ 4 lần/6 giờ, xuất huyết niêm mạc, gan > 2 cm, tiểu ít, Hct tăng kèm tiểu cầu giảm nhanh, AST/ALT ≥ 400 U/L, tràn dịch màng phổi hoặc màng bụng (QĐ 2760/2023, Phụ lục 2).",
+  "Ốm ở người đái tháo đường: không ngừng insulin nền, đo đường huyết thường xuyên hơn, ceton khi trên 11,1 mmol/L; dưới 3,9 mmol/L cho glucose, đo lại sau 15 phút (ADA 2026, chương 6)."
+ ],
+ "nguon": [
+  "QĐ 2760/2023 – Bộ Y tế, Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue – TL-0029 – ĐÃ ĐỌC: mục II, III, IV.A, IV.B1.1, Phụ lục 2, 3, 4, 21, 22, 24, 25",
+  "WHO 2025 – Guidelines for clinical management of arboviral diseases: dengue, chikungunya, Zika and yellow fever – TL-0042 – ĐÃ ĐỌC: mục 2.2, 2.7, 4.1.3, 4.2.1 (Bảng 4-2), 4.2.3",
+  "ADA 2026 – Standards of Care in Diabetes, chương 6 (Diabetes Care 2026;49 Suppl 1:S132–S149) – TL-0296 – ĐÃ ĐỌC: Bảng 6.4, khuyến cáo 6.15–6.16, Intercurrent illness (tr. S142), Hyperglycemic crises (tr. S143–S144)",
+  "ISPAD 2022 – Consensus Guidelines: DKA and hyperglycemic hyperosmolar state – TL-0075 – ĐÃ ĐỌC: Executive summary (tiêu chuẩn DKA; đo đường huyết ở trẻ nôn kèm đau bụng), Prevention",
+  "NICE NG143 2021 (bản 2025) – Fever in under 5s – TL-0262 – ĐÃ ĐỌC: Bảng 1, Bảng 2, mục 1.6.2, 1.6.4–1.6.5",
+  "QĐ 1019/2025 – Bộ Y tế, Hướng dẫn chẩn đoán và điều trị bệnh Sởi – TL-0238 – ĐÃ ĐỌC: mục 2.1.1, 2.4",
+  "Giấy nghỉ ốm: TT 56/2017/TT-BYT, Điều 3 khoản 1, Điều 20 khoản 1 điểm c – nguồn bổ sung tự tìm theo sổ mâu thuẫn, CHƯA đối chiếu văn bản gốc và bản hiện hành sau Luật BHXH 2024",
+  "KHÔNG CÓ trong tài liệu đã tải: tham chiếu Hct, bạch cầu trẻ 4 tuổi; lượng oresol mL/ngày; liều glucose, glucagon cho trẻ 16 kg; liều insulin nhanh khi ăn kém; tần suất đo đường huyết khi ốm; thủ tục giấy ra viện; công dụng nước lá"
+ ],
+ "ghi_chu_bien_tap": [
+  "17/12/2026: viết mới theo đặc tả sổ cái NH-0755. Tài liệu đã đọc: TL-0029 (mục II–IV, Phụ lục 2–4, 21, 22, 24, 25); TL-0042 (mục 2.7, 4.1–4.3); TL-0296 chương 6 (Bảng 6.4, khuyến cáo 6.15–6.22, tr. S139–S143); TL-0075 (tiêu chuẩn DKA); TL-0262; TL-0238.",
+  "Tuổi 4 để tránh trùng khoảng mạch, huyết áp 2–5 và 5–12 tuổi (QĐ 2760/2023, Phụ lục 22, mục 1.4). Lượt 1: ngoại trú có điều kiện, nhập viện cũng chấp nhận (a) vì mục IV.A chỉ nói “xem xét” khi có đái tháo đường.",
+  "Không có ảnh da: SCIN không có nhãn chấm xuất huyết phù hợp cho trẻ (chỉ Purpura, người lớn, tổn thương lớn), dùng chữ.",
+  "Mâu thuẫn: theo mục có sẵn (ibuprofen w; paracetamol khi ≥ 38,5 °C hoặc khi khó chịu). Không có mâu thuẫn mới.",
+  "Giấy nghỉ ốm theo mục có sẵn trong sổ (TT 56/2017/TT-BYT), chưa đối chiếu văn bản gốc."
+ ]
+}
