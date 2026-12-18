@@ -1,0 +1,551 @@
+{
+ "ma_ca": "NH-1382",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-18)",
+ "benh": "NH_sot_khong_ro_o_so_sinh",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Sốt không rõ ổ nhiễm (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Nhiễm khuẩn huyết",
+   "SXH",
+   "Nhiễm trùng tiểu"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nam",
+  "co_co_do": "Có",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Trẻ nhũ nhi (sơ sinh 24 ngày tuổi, bú mẹ hoàn toàn)",
+  "yeu_to_khoi_phat": "Tiếp xúc hóa chất (6 ngày trước, gia đình xịt thuốc diệt gián, muỗi và lau sàn bằng nước tẩy chứa clo trong phòng kín khi bé nằm trong phòng; bé hắt hơi, ho nhẹ một ngày rồi hết; mẹ lo hóa chất gây sốt, không phải nguyên nhân)",
+  "thuoc_dang_dung": "Vitamin, thực phẩm chức năng (vitamin D3 nhỏ giọt mỗi ngày từ ngày thứ 10, men vi sinh dạng gói từ ngày thứ 15; thêm amoxicillin tự mua 3 ngày, ngưng cách đây 2 ngày)",
+  "ly_do_that_su_den_kham": "Nghi ngờ tác dụng phụ của thuốc (mẹ cho rằng bé nóng lại là do vitamin và men vi sinh 'nóng trong'; muốn hỏi đổi thuốc bổ)"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Gia Phúc",
+  "tuoi": 0.07,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi (sơ sinh)",
+  "can_nang": 3.85,
+  "chieu_cao": 53,
+  "xung_ho": "Bé trai 24 ngày tuổi, chỉ khóc, ngủ, bú. Mẹ (chị Thúy, 27 tuổi) bế bé và trả lời mọi câu hỏi: gọi bác sĩ là 'bác sĩ', xưng 'em', gọi bé là 'bé' hoặc 'con'.",
+  "tinh_cach": "Chị Thúy: nhân viên văn phòng nghỉ thai sản, con đầu lòng, cẩn thận, hay đọc nhãn thuốc và thành phần, lo xa, ngại bị đánh giá là mẹ 'tự ý cho con uống thuốc'. Khi được hỏi nhẹ nhàng, từng loại thuốc cụ thể thì kể đủ và hợp tác; khi bị hỏi dồn hay có giọng trách thì nói 'dạ chỉ có thuốc bổ thôi ạ'.",
+  "kieu_nhieu": "Tự uống thuốc trước 5 ngày: cách đây 5 ngày bé nóng một ngày, chị ghé nhà thuốc đầu ngõ, được bán gói bột amoxicillin 250 mg và cho bé uống nửa gói hai lần mỗi ngày trong 3 ngày; bé hết nóng nên ngưng. Chị đọc rằng 'sơ sinh không tự cho kháng sinh' nên khi bác sĩ hỏi chung 'có cho thuốc gì không' chị chỉ kể vitamin D và men vi sinh. Chỉ nói ra kháng sinh khi bác sĩ hỏi cụ thể: lần sốt trước, thuốc mua ở nhà thuốc, thuốc bột pha uống, liều, số ngày, ngày ngưng.",
+  "nguoi_nha": "Mẹ bé, chị Thúy, 27 tuổi, đi cùng; chồng đi làm. Mọi câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Mẹ bé (chị Thúy)",
+  "ngoai_hinh": {
+   "da": "#f1cba7",
+   "toc": "#1f1612",
+   "kieuToc": "tre",
+   "ao": "#f3e6c4",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh_thuong",
+   "nguoiNha": {
+    "da": "#e8b590",
+    "toc": "#2b1e17",
+    "kieuToc": "dai",
+    "ao": "#9cc3d5",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Mẹ đưa bé 24 ngày tuổi đi khám vì nóng lại từ chiều qua; lo do thuốc bổ vitamin và men vi sinh mới cho uống, xin hỏi đổi thuốc",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · bé 24 ngày tuổi, nóng lại từ chiều qua, mẹ nghi do thuốc bổ",
+   "tiep_don": "Bé trai 24 ngày tuổi, mẹ bế đến lúc 9 giờ 30. Mẹ nói bé 'nóng lại' từ chiều qua và đang lo vì mới cho uống thuốc bổ. Sáng nay mẹ đo nách ở nhà được 37,5 °C. Bé nằm yên trong lòng mẹ, mặc một lớp áo bông, đã bú lúc 8 giờ. Sinh hiệu lúc tiếp đón: mạch 166 l/p, nhiệt độ nách 37,4 °C, nhịp thở 56 l/p, SpO₂ 98%.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Nếu cho bé Phúc về vì sáng nay 37,4–37,8 °C, còn bú và mẹ nghĩ do thuốc bổ, bé bị bỏ sót đúng nhóm nguy cơ cao: dưới 3 tháng, nách 38,3 °C hôm qua (NICE NG143 2021, mục 1.1.6, 1.2.12), mạch 166 trên 160 (mục 1.2.15), bú giảm, thức chậm (mục 1.2.6). Amoxicillin tự mua có thể đã làm sốt lui tạm, và chọc dò tủy làm muộn sau kháng sinh thì khó diễn giải (AAP 2021 Hình 2 chú thích c). Nếu bé có nhiễm khuẩn huyết hay viêm màng não thì đến khi bú bỏ, li bì đã mất nhiều giờ điều trị.",
+    "theo_doi": "Giữ bé Phúc vài giờ ở phòng khám rồi đo lại nhiệt độ không thay được nhập viện: phòng khám không có điều dưỡng, nhân viên theo dõi sơ sinh liên tục (AAP 2021 KAS 13b). Chọc dò tủy phải làm không trì hoãn và khi có thể trước kháng sinh (NICE mục 1.5.5; WHO 2013 mục 3.8), nên mỗi giờ chờ là một giờ trễ cấy máu, dịch não tủy và kháng sinh tiêm; dưới 3 tháng ngưỡng 38 °C đã đủ xếp nguy cơ cao (NICE mục 1.2.12).",
+    "chuyen_tuyen": "Đưa bé Phúc sang bệnh viện tuyến trên khi bệnh viện này có khoa Nhi–Sơ sinh, cấy máu, thông tiểu và chọc dò tủy làm được ngay là quá tay: thêm đoạn đường và giờ chờ trước khi có bệnh phẩm và kháng sinh tiêm (NICE mục 1.5.5). AAP 2021 KAS 13b chỉ cần cơ sở có điều dưỡng và nhân viên quen chăm sóc sơ sinh; WHO 2013 mục 3.4 dặn tránh tách mẹ con không cần thiết."
+   },
+   "loi_mo": "Chào bác sĩ. Em đưa bé đi khám vì từ chiều qua bé nóng lại, em sợ là do cái vitamin với men vi sinh em mới cho uống, nhãn nói mấy loại này hơi 'nóng trong'. Bác sĩ xem giúp em có phải tại thuốc bổ không, hay đổi sang loại khác cho bé nhé. Sáng nay đo nách bé hết nóng rồi, em nghĩ chắc cũng không có gì to tát đâu bác sĩ.",
+   "sinh_hieu": {
+    "mach": 166,
+    "ha": "Không đo",
+    "nhiet": "37,4 (nách)",
+    "nhip_tho": 56,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "benh_su",
+     "noi_dung": "Chiều qua khoảng 18 giờ mẹ thấy bé nóng người, đo nách bằng nhiệt kế điện tử của nhà được 38,3 °C; lúc 21 giờ đo lại 38,1 °C. Từ đó đến sáng mẹ không cho thuốc hạ sốt. Bé không ho nhiều, không nôn, không co giật; phân vàng sệt 4 lần/ngày như mọi ngày. Sáng nay nách 37,5 °C.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Sốt đã ghi nhận ở nhà (nách điện tử ≥ 38,0 °C) dù hôm nay đo bình thường: lời kể của mẹ về sốt phải được coi là có giá trị (NICE mục 1.1.6)"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Mẹ nói 'vẫn bú'. Khi hỏi cụ thể: từ chiều qua bé bú khoảng 6 cữ thay vì 8–9 cữ, mỗi cữ ngắn, hay ngủ gục giữa cữ, phải búng gót chân mới mút tiếp; tã ướt 5 cái trong 24 giờ (trước là 7–8 cái). Ngủ nhiều hơn mọi ngày, gọi dậy thì khóc to.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú kém, giảm hoạt động, thức chậm, nước tiểu giảm: dấu hiệu nguy cơ trung bình, dấu hiệu nguy hiểm ở sơ sinh (NICE mục 1.2.6; WHO 2013 mục 3.6)"
+    },
+    {
+     "id": "dot_truoc",
+     "noi_dung": "Cách đây 5 ngày (bé 19 ngày tuổi) bé cũng nóng: nách 38,2 °C buổi chiều, quấy, bú ít hơn. Mẹ ghé nhà thuốc đầu ngõ, cô bán thuốc đưa gói bột amoxicillin 250 mg. Mẹ cho bé uống nửa gói (125 mg) pha nước, ngày hai lần, trong 3 ngày liên tiếp; bé hết nóng từ sáng ngày thứ hai nên mẹ ngưng sau ngày thứ ba. Hai ngày không nóng, rồi nóng lại chiều qua. Lần đó mẹ không đưa bé đi khám.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Mẹ trả lời 'dạ chỉ có thuốc bổ thôi ạ' khi hỏi chung. Chỉ kể khi bác sĩ hỏi cụ thể: lần nóng trước, thuốc mua ở nhà thuốc, thuốc kháng sinh hay thuốc bột pha uống, liều, số ngày, ngày ngưng; hoặc hỏi nhẹ nhàng không phán xét.",
+     "y": "Kháng sinh uống tự mua 3 ngày, ngưng 2 ngày trước: sốt tái phát, có thể làm sai lệch bệnh cảnh và kết quả cấy; lần sốt đầu chưa được khám (NICE mục 1.4.9)"
+    },
+    {
+     "id": "vitamin",
+     "noi_dung": "Từ ngày thứ 10 mẹ nhỏ vitamin D3 mỗi ngày 1 lần (nhãn 400 IU, thực phẩm chức năng mua trên mạng, mẹ không nhớ số giọt); từ ngày thứ 15 cho thêm men vi sinh dạng gói pha sữa mẹ vắt, 1 gói mỗi ngày. Nhãn có dòng 'có thể gây nóng người ở trẻ nhạy cảm'. Mẹ nghĩ nóng lại là do hai loại này nên muốn đổi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Lý do thật đến khám: nghi tác dụng phụ của thuốc bổ. Tài liệu đã tải không có vitamin D hay men vi sinh gây sốt ở sơ sinh đủ tháng"
+    },
+    {
+     "id": "hoa_chat",
+     "noi_dung": "Sáu ngày trước (bé 18 ngày tuổi) nhà xịt thuốc diệt gián và muỗi, lau sàn bằng nước tẩy chứa clo, đóng cửa phòng 2 giờ, bé nằm võng trong phòng. Bé hắt hơi, ho nhẹ khoảng một ngày rồi hết, không thở nhanh hay khò khè sau đó. Mẹ lo 'hóa chất làm bé nóng'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Tiếp xúc hóa chất: nhiễu hợp lý, không giải thích sốt; tài liệu đã tải không có sốt do hít hóa chất ở sơ sinh"
+    },
+    {
+     "id": "sinh",
+     "noi_dung": "Sinh thường lúc 39 tuần, nặng 3,2 kg, ối trong, vỡ ối 6 giờ trước khi sinh. Mẹ không sốt lúc chuyển dạ, không có mụn nước hay vết loét ở bộ phận sinh dục, chưa làm xét nghiệm liên cầu nhóm B. Sau sinh tiêm viêm gan B và BCG, chưa tiêm mũi nào khác. Vàng da nhẹ tuần đầu, tự hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử sinh, nguy cơ nhiễm khuẩn và herpes sơ sinh, chưa tiêm chủng gây sốt (AAP 2021 Hình 2 chú thích c; WHO 2013 mục 3.8)"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Không co giật, không tím, không nôn vọt, bụng không chướng, không thở khó, không có mụn nước hay mủ ở da; rốn rụng ngày thứ 7, khô sạch; không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm khác và ổ nhiễm tại chỗ (WHO 2013 mục 3.6, 3.8; NICE mục 1.2.17)"
+    },
+    {
+     "id": "tiep_xuc",
+     "noi_dung": "Bố bị sổ mũi nhẹ 4 ngày nay, bế bé nhiều; ông bà ngoại không ở cùng. Không ai sốt, tiêu chảy hay phát ban; không ai đi vùng dịch hay có ca sốt xuất huyết; bé chưa đi đâu ngoài nhà và phòng khám.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Tiếp xúc người bệnh hô hấp: nhiễu, không loại trừ nhiễm khuẩn nặng (AAP 2021: virus dương tính vẫn nguy cơ nhiễm khuẩn xâm lấn)"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 3,85 kg (sinh 3,2 kg). Nhiệt độ nách 37,4 °C; hậu môn bằng nhiệt kế điện tử 37,8 °C, đo lại sau 15 phút 37,9 °C. Bé nằm yên, mở mắt khi vuốt gót chân sau khoảng 20 giây rồi khóc to, dỗ nín sau 40 giây; hoạt động ít hơn tuổi. Môi hồng, mao mạch hồi sắc 2 giây, tay chân ấm, mạch bẹn rõ, niêm mạc hơi khô, không vàng da.",
+     "k": 1,
+     "hien": "Cân 3,85 kg. Nách 37,4 °C. Nằm yên, mở mắt chậm khi kích thích, rồi khóc to, dỗ nín. Môi hồng."
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng, mềm, đập theo mạch. Cổ mềm, không hạch, không phù nề. Mắt không ghèn.",
+     "k": 1,
+     "hien": "Thóp phẳng, mềm. Cổ mềm."
+    },
+    "hong_tai_mui": {
+     "a": "Mũi ngạt nhẹ, ít dịch trong. Miệng lưỡi hồng, không tưa, không loét. Họng không đỏ. Ống tai nhỏ, màng nhĩ không khám rõ.",
+     "k": 1,
+     "hien": "Mũi ngạt nhẹ. Miệng không loét."
+    },
+    "tim": {
+     "a": "Tim đều nhanh 166 l/p, T1 T2 rõ, không âm thổi. Mạch bẹn hai bên đều, bắt rõ.",
+     "k": 0,
+     "hien": "Tim đều, tần số khoảng 166 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 56 l/p, đều, dưới 60 l/p. Không rút lõm, không rên, không khò khè, không phập phồng cánh mũi. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 56 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không khối, gan bờ sườn 1 cm. Rốn khô, không đỏ, không chảy mủ, da quanh rốn bình thường. Bẹn không khối.",
+     "k": 1,
+     "hien": "Bụng mềm, không chướng. Rốn khô."
+    },
+    "tiet_nieu": {
+     "a": "Bìu cân đối, hai tinh hoàn trong bìu, không đỏ, không sưng; dương vật bình thường, không phimosis chặt, bao quy đầu không đỏ. Không khối vùng hạ vị.",
+     "k": 1,
+     "hien": "Bìu và dương vật bình thường."
+    },
+    "da": {
+     "a": "Da hồng, không vàng, không ban, không chấm xuất huyết, không mụn mủ, không bóng nước (đã kiểm tra da đầu, nếp bẹn, vùng tã), không nổi vân tím. Không đỏ hay bong da vùng người từng tiếp xúc hóa chất.",
+     "k": 1,
+     "hien": "Da hồng, không ban, không bóng nước."
+    },
+    "than_kinh": {
+     "a": "Nhìn theo mặt mẹ khi được kích thích; trương lực hơi giảm nhẹ nhưng tay chân co duỗi đối xứng, phản xạ bú nuốt còn nhưng yếu dần sau vài cữ, Moro đối xứng. Không co giật.",
+     "k": 1,
+     "hien": "Khóc to khi kích thích, tay chân co duỗi đối xứng. Không co giật."
+    },
+    "quan_sat_bu_me": {
+     "a": "Ngậm vú đúng, mút sâu có tiếng nuốt trong 2–3 phút đầu rồi mút thưa, ngủ gục, phải búng gót chân mới mút tiếp; bú khoảng 7 phút thì buông.",
+     "k": 1,
+     "hien": "Ngậm vú đúng, mút khá lúc đầu rồi thưa dần, ngủ gục giữa cữ."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "BC 9,6 G/L (neu 33% = 3,17 G/L, lym 54%) · Hb 142 g/L · TC 392 G/L",
+     "bang": {
+      "wbc": 9.6,
+      "neu_pct": 33.0,
+      "neu": 3.17,
+      "lym_pct": 54.0,
+      "lym": 5.18,
+      "mono_pct": 9.0,
+      "mono": 0.86,
+      "eos_pct": 3.0,
+      "eos": 0.29,
+      "baso_pct": 1.0,
+      "baso": 0.1,
+      "rbc": 4.4,
+      "hgb": 142,
+      "hct": 0.42,
+      "mcv": 96.0,
+      "mch": 32.3,
+      "mchc": 338,
+      "rdw": 15.5,
+      "plt": 392
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn. AAP 2021 coi ANC > 4000–5200/mm³ là bất thường; khoảng tham chiếu sơ sinh: không có trong tài liệu đã tải.",
+     "n": "ANC 3.170/mm³ dưới ngưỡng (AAP 2021 Hình 2 chú thích b). NICE NG143 mục 1.5.3 yêu cầu công thức máu. Bình thường không loại trừ, không bỏ chọc dò tủy hay kháng sinh ở bé có dấu hiệu nguy cơ (NICE mục 1.5.4–1.5.6); ảnh hưởng của amoxicillin uống 3 ngày lên chỉ điểm viêm: không có trong tài liệu đã tải."
+    },
+    "crp": {
+     "v": "u",
+     "r": "CRP 7 mg/L",
+     "bang": {
+      "crp": 7
+     },
+     "n": "Dưới ngưỡng 20 mg/L (AAP 2021 Hình 2 chú thích b); NICE mục 1.5.3 yêu cầu CRP. Không dùng để cho về."
+    },
+    "pct": {
+     "v": "a",
+     "r": "Procalcitonin 0,19 ng/mL",
+     "n": "Dưới ngưỡng 0,5 ng/mL (AAP 2021 Hình 2 chú thích b: nên làm cùng ANC nếu có). NICE không đòi. Chấp nhận, không bắt buộc; không đổi quyết định nhập viện."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Mẫu thông tiểu: bạch cầu esterase âm, nitrit âm, bạch cầu 2/vi trường lớn (ly tâm), không protein.",
+     "bang": {
+      "u_leu": 0,
+      "u_nit": 0,
+      "u_pro": 0
+     },
+     "n": "AAP 2021 KAS 8: mẫu qua thông tiểu hoặc chọc trên xương mu; dương tính khi bạch cầu esterase dương, hoặc > 5 bạch cầu/vi trường lớn (ly tâm), hoặc > 10/mm³ (không ly tâm) (mô tả KAS 1). NICE NG143 mục 1.5.3 yêu cầu xét nghiệm nước tiểu. Âm tính nên không cấy nước tiểu."
+    },
+    "cay_nuoc_tieu": {
+     "v": "n",
+     "r": "Không gửi cấy vì nước tiểu âm tính.",
+     "n": "AAP 2021 KAS 8: chỉ cấy khi xét nghiệm nước tiểu dương tính."
+    },
+    "cay": {
+     "v": "e",
+     "r": "Đã lấy cấy máu (1 chai nhi) trước kháng sinh tiêm. Kết quả cấy: sau 24–48 giờ, chưa có lúc quyết định.",
+     "n": "Cấy máu cho mọi bé 22–28 ngày (AAP 2021 KAS 9; NICE NG143 mục 1.5.3); lấy trước kháng sinh (WHO 2013 mục 3.8). Cấy âm không loại trừ hoàn toàn vì bé đã uống amoxicillin: mức ảnh hưởng không có trong tài liệu đã tải."
+    },
+    "cho_dich_nao_tuy": {
+     "v": "e",
+     "r": "Làm tại khoa Nhi–Sơ sinh trước kháng sinh tiêm: dịch trong, bạch cầu 2/mm³, protein và đường trong giới hạn; Gram không thấy vi khuẩn; cấy chờ 24–48 giờ.",
+     "n": "NICE NG143 mục 1.5.4–1.5.5: dưới 1 tháng chọc dò tủy trừ chống chỉ định, không trì hoãn, khi có thể trước kháng sinh. AAP 2021 KAS 11a–11b (22–28 ngày): có thể làm khi mọi chỉ điểm bình thường, nên làm khi có chỉ điểm bất thường; Hình 2 chú thích c: nên chọc trước kháng sinh vì diễn giải sau kháng sinh khó. Ngưỡng bạch cầu dịch não tủy sơ sinh: không có trong tài liệu đã tải."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "Đường huyết mao mạch 3,9 mmol/L",
+     "n": "Không hạ: ngưỡng điều trị 2,2 mmol/L ở sơ sinh có dấu hiệu nguy hiểm (WHO 2013 mục 3.6, tr. 53). Bé bú giảm, ngủ gà nên đo là hợp lý."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 44 · ALT 17 U/L",
+     "n": "Chấp nhận, không bắt buộc. ALT tăng là dấu gợi ý herpes simplex (AAP 2021 Hình 2 chú thích c); bé không có yếu tố nguy cơ herpes. Tham chiếu men gan sơ sinh: không có trong tài liệu đã tải."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 2,4 mmol/L · Creatinin 40 µmol/L",
+     "bang": {
+      "ure": 2.4,
+      "creat": 40
+     },
+     "n": "Chấp nhận làm mốc trước aminoglycosid nếu khoa dùng gentamicin; tài liệu đã tải không có khuyến cáo đo thường quy, cũng không có khoảng tham chiếu creatinin sơ sinh."
+    },
+    "pcr_entero": {
+     "v": "a",
+     "r": "Enterovirus PCR máu: âm tính",
+     "n": "Chấp nhận, không bắt buộc. AAP 2021 Hình 2 chú thích c, e: gửi enterovirus PCR dịch não tủy khi có tăng bạch cầu hoặc mùa enterovirus; kết quả dương trong dịch não tủy mới cho phép cân nhắc ngưng kháng sinh. Kết quả máu âm không đổi hướng xử trí."
+    },
+    "pcr_ho_hap": {
+     "v": "a",
+     "r": "Âm tính",
+     "n": "Chấp nhận, không bắt buộc. Bố sổ mũi nhẹ gợi virus nhưng AAP 2021 (phần đối tượng, tr. 9) nêu bé dưới 28 ngày virus dương tính vẫn có nguy cơ nhiễm khuẩn xâm lấn; kết quả không đổi hướng xử trí."
+    },
+    "ns1": {
+     "v": "n",
+     "r": "NS1 âm tính · IgM âm tính",
+     "n": "Không cần: mẹ không mắc sốt xuất huyết quanh sinh, nhà không có ca bệnh, bé 24 ngày, không ban hay xuất huyết; nhiễm sốt xuất huyết ở trẻ sinh từ mẹ bệnh (QĐ 2760/2023, mục C.2.6, phần 4). Không có trong quy trình AAP, NICE."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Tim phổi bình thường",
+     "n": "Không cần: không dấu hô hấp (thở 56 l/p, phổi sạch, SpO₂ 98%); NICE NG143 mục 1.5.3 chỉ chụp ngực khi có dấu hô hấp. Hít hóa chất cách 6 ngày, ho đã hết nên không đổi xử trí."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Gan, mật, tụy, lách, thận bình thường",
+     "n": "Không cần: bụng mềm, không khối, nước tiểu âm tính; tài liệu đã tải không có chỉ định siêu âm bụng cho sốt không rõ ổ ở sơ sinh."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt ở sơ sinh 24 ngày tuổi (nách 38,3 °C ghi nhận ở nhà hôm qua), tái phát sau 3 ngày kháng sinh uống tự mua, chưa rõ ổ nhiễm, có dấu hiệu nguy cơ (bú giảm, hoạt động giảm, mạch 166), thuộc nhóm nguy cơ cao của nhiễm khuẩn nặng cho đến khi cấy âm",
+     "ok": 1,
+     "n": "NICE NG143 mục 1.1.6 (lời kể sốt của mẹ có giá trị), 1.2.12 (dưới 3 tháng từ 38 °C là nhóm nguy cơ cao), 1.2.15 (mạch trên 160 ở dưới 12 tháng), 1.2.6 (bú kém, giảm hoạt động, thức chậm, nước tiểu giảm); WHO 2013 mục 3.6 (không bú tốt, chỉ cử động khi kích thích, sốt > 38 °C là dấu hiệu nguy hiểm). AAP 2021 chỉ áp dụng cho bé nhìn khỏe (đối tượng của hướng dẫn); bé có dấu hiệu nguy cơ nên theo NICE, WHO. Khám không thấy ổ nhiễm."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết / viêm màng não mủ (có thể điều trị dở)",
+     "n": "Chưa loại được cho đến khi cấy máu, dịch não tủy âm 24–36 giờ (AAP 2021 KAS 14a). CRP 7, PCT 0,19, ANC 3.170 bình thường không cho phép bỏ qua ở bé có dấu hiệu nguy cơ. Amoxicillin uống 3 ngày có thể làm sốt lui tạm và làm dịch não tủy khó diễn giải (AAP Hình 2 chú thích c). Bú giảm, ngủ gà, sốt > 38 °C là dấu hiệu nguy hiểm (WHO mục 3.6)."
+    },
+    {
+     "t": "Nhiễm trùng tiểu",
+     "n": "Mẫu thông tiểu âm tính (bạch cầu esterase, nitrit, bạch cầu) nên không cấy nước tiểu theo AAP 2021 KAS 8; vẫn nhập viện vì còn nguy cơ nhiễm khuẩn huyết, viêm màng não (NICE mục 1.5.3–1.5.6)."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Mẹ không sốt hay bệnh quanh sinh, nhà không có ca bệnh, không đi vùng dịch; bé 24 ngày, không ban, không chấm xuất huyết, tiểu cầu 392 G/L. Lây từ mẹ ghi nhận ở trẻ sinh từ mẹ SXHD (QĐ 2760/2023, mục C.2.6, phần 4), không áp dụng. NS1 không cần."
+    },
+    {
+     "t": "Sốt do thuốc bổ (vitamin D3, men vi sinh dạng thực phẩm chức năng) – chẩn đoán của mẹ",
+     "n": "Tài liệu đã tải không có vitamin D hay men vi sinh gây sốt ở sơ sinh đủ tháng; WHO 2013 chỉ nêu vitamin D 400 IU cho trẻ nhẹ cân, không nói tác dụng phụ. Nhãn thực phẩm chức năng không phải bằng chứng. Sốt ở bé dưới 3 tháng không được quy cho thuốc bổ khi chưa loại trừ nhiễm khuẩn nặng (NICE mục 1.2.12; mục 1.5.24 chỉ cho cân nhắc lo lắng của cha mẹ khi quyết nhập viện)."
+    },
+    {
+     "t": "Sốt do hít hóa chất (thuốc xịt côn trùng, nước tẩy clo)",
+     "n": "Tiếp xúc cách 6 ngày, hắt hơi ho nhẹ một ngày rồi hết, không thở nhanh, phổi sạch, SpO₂ 98%, da không kích ứng. Tài liệu đã tải không có sốt do hít hóa chất ở sơ sinh; không dùng để dừng tìm nhiễm khuẩn (NICE mục 1.2.17: tìm ổ sốt)."
+    },
+    {
+     "t": "Nhiễm virus hô hấp (lây từ bố) hoặc nhiễm enterovirus",
+     "n": "Bố sổ mũi, bé ngạt mũi nhẹ gợi virus; AAP 2021 (tr. 9): bé dưới 28 ngày virus dương tính vẫn nguy cơ nhiễm khuẩn xâm lấn; enterovirus dương tính trong dịch não tủy mới cho phép cân nhắc ngưng kháng sinh (Hình 2 chú thích e). Chẩn đoán loại trừ sau khi cấy âm."
+    },
+    {
+     "t": "Herpes simplex sơ sinh",
+     "n": "Không mụn nước, loét niêm mạc, co giật, hạ thân nhiệt; mẹ không sốt quanh sinh, không tổn thương sinh dục; ALT 17 U/L (AAP 2021 Hình 2 chú thích c). Không dùng acyclovir tĩnh mạch; xét lại nếu dịch não tủy tăng bạch cầu mà Gram âm."
+    },
+    {
+     "t": "Viêm phổi, nhiễm khuẩn rốn, mất nước, sốt sau tiêm chủng",
+     "n": "Thở 56 l/p dưới 60, không rút lõm, phổi sạch (WHO 2013 mục 3.6); rốn khô; mao mạch hồi sắc 2 giây, cân tăng từ 3,2 lên 3,85 kg (dấu mất nước NICE mục 1.2.16 không đủ); chưa tiêm mũi nào ngoài viêm gan B, BCG nên không phải sốt sau tiêm (NICE mục 1.2.12 chú thích)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tin lời kể sốt của mẹ (nách điện tử 38,3 °C và 38,1 °C hôm qua), đo lại nhiệt độ tại phòng khám (nách bằng nhiệt kế điện tử hoặc hậu môn); không bỏ qua vì sáng nay 37,4–37,8 °C",
+     "v": "c",
+     "n": "Hai cách đo đều đúng: NICE NG143 mục 1.1.2 (dưới 4 tuần đo nách bằng nhiệt kế điện tử), mục 1.1.6 (lời kể sốt của cha mẹ có giá trị), mục 1.2.12 (ngưỡng 38 °C); hoặc AAP 2021 (hậu môn ≥ 38,0 °C ghi nhận ở nhà trong 24 giờ trước hoặc tại cơ sở). Sổ mâu thuẫn 'Đo nhiệt độ ở trẻ dưới 4 tuần'."
+    },
+    {
+     "t": "Hỏi từng loại thuốc, lần sốt trước, thuốc mua ở nhà thuốc (tên, liều, số ngày, ngày ngưng) và thuốc bổ; ghi vào hồ sơ để khoa biết; hỏi không trách",
+     "v": "c",
+     "n": "Kỹ năng khai thác bệnh sử: tài liệu đã tải không có hướng dẫn chi tiết. NICE NG143 mục 1.4.9 (không kê kháng sinh uống cho sốt không rõ ổ) và mục 1.5.24 (cân nhắc lo lắng của cha mẹ khi quyết định nhập viện) là cơ sở để ghi nhận và giải thích."
+    },
+    {
+     "t": "Nhận ra dấu hiệu nguy cơ: bú kém, hoạt động giảm, thức dậy chậm, nước tiểu giảm, mạch 166 l/p, tuổi dưới 1 tháng; xếp nhóm nguy cơ cao, không coi là 'nhìn khỏe'",
+     "v": "c",
+     "n": "NICE NG143 mục 1.2.6, 1.2.12, 1.2.15 (mạch > 160 ở dưới 12 tháng); WHO 2013 mục 3.6 (không bú tốt, chỉ cử động khi kích thích). AAP 2021 chỉ dành cho bé nhìn khỏe."
+    },
+    {
+     "t": "Nhập viện khoa Nhi–Sơ sinh hôm nay, mẹ ở cùng; theo dõi nội viện cho đến khi cấy âm",
+     "v": "c",
+     "n": "NICE NG143 mục 1.5.2 (quan sát và ghi nhiệt độ, mạch, nhịp thở), 1.5.6 (kháng sinh tiêm cho mọi bé dưới 1 tháng có sốt); WHO 2013 mục 3.8 (nhập viện, kháng sinh); AAP 2021 KAS 13b (nhập cơ sở có điều dưỡng và nhân viên quen chăm sóc sơ sinh khi chưa có dịch não tủy). Các nguồn cùng hướng."
+    },
+    {
+     "t": "Lấy trước kháng sinh tiêm, không trì hoãn: nước tiểu bằng thông tiểu hoặc chọc trên xương mu, cấy máu, công thức máu, CRP (± procalcitonin), chọc dò tủy",
+     "v": "c",
+     "n": "NICE NG143 mục 1.5.3 (công thức máu, cấy máu, CRP, nước tiểu), mục 1.5.4–1.5.5 (chọc dò tủy cho mọi bé dưới 1 tháng, không trì hoãn, khi có thể trước kháng sinh) HOẶC AAP 2021 KAS 8–11 (22–28 ngày: nước tiểu, cấy máu, chỉ điểm viêm; chọc dò tủy 'nên' khi chỉ điểm bất thường, 'có thể' khi bình thường) với Hình 2 chú thích c (chọc trước kháng sinh vì diễn giải sau kháng sinh khó; nguy cơ viêm màng não thấp hơn dưới 22 ngày). Sổ mâu thuẫn 'Sốt ở sơ sinh nhìn khỏe 22–28 ngày'. WHO mục 3.8 cùng hướng."
+    },
+    {
+     "t": "Kháng sinh tiêm sau khi lấy bệnh phẩm: ceftriaxone 50 mg/kg/liều mỗi 24 giờ (AAP, 22–28 ngày không rõ ổ), hoặc cephalosporin thế hệ ba cộng ampicillin (NICE), hoặc ampicillin cộng gentamicin (WHO)",
+     "v": "c",
+     "n": "AAP 2021 Bảng 3 (22–28 ngày, không rõ ổ): ceftriaxone 50 mg/kg/liều mỗi 24 giờ. NICE NG143 mục 1.5.7: cephalosporin thế hệ ba (cefotaxim hoặc ceftriaxon) cộng ampicillin hoặc amoxicillin. WHO 2013 mục 3.8, 3.14: ampicillin 50 mg/kg mỗi 8 giờ và gentamicin 7,5 mg/kg một lần/ngày ở tuần 2–4. Sổ mâu thuẫn 'Kháng sinh kinh nghiệm cho sơ sinh sốt và liều gentamicin' (NH-1378). Thời gian 'trong vòng bao lâu': không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Không cho thêm hay đổi kháng sinh uống; ngưng amoxicillin tự mua; ghi tên thuốc và liều vào hồ sơ",
+     "v": "c",
+     "n": "NICE NG143 mục 1.4.9: không kê kháng sinh uống cho trẻ sốt không rõ ổ; mục 1.5.6–1.5.7 dùng kháng sinh tiêm. Liều amoxicillin an toàn cho sơ sinh: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kiểm đường huyết mao mạch vì bé bú giảm, ngủ gà",
+     "v": "c",
+     "n": "WHO 2013 mục 3.6: bé li bì phải kiểm đường huyết; điều trị khi dưới 2,2 mmol/L. Đường huyết 3,9 mmol/L."
+    },
+    {
+     "t": "Trả lời mẹ về thuốc bổ và hóa chất: vitamin D, men vi sinh, hóa chất không giải thích được sốt ở bé dưới 3 tháng; ghi nhận lo lắng của mẹ rồi giải thích vì sao vẫn nhập viện; báo khoa mọi thuốc bé đã dùng",
+     "v": "c",
+     "n": "NICE NG143 mục 1.5.24 (cân nhắc lo lắng cha mẹ), 1.2.12. Tài liệu đã tải không có vitamin D, men vi sinh hay hóa chất gây sốt ở sơ sinh đủ tháng; quyết định tiếp tục hay ngưng thuốc bổ ở khoa: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cho mẹ ở cùng bé, tiếp tục bú mẹ, rửa tay trước khi chạm bé; bố sổ mũi đeo khẩu trang khi đến gần",
+     "v": "c",
+     "n": "WHO 2013 mục 3.4 (tránh tách mẹ con không cần thiết, rửa tay, bú mẹ hoàn toàn); không có khuyến cáo riêng về khẩu trang trong tài liệu đã tải."
+    },
+    {
+     "t": "Làm tại phòng khám PCR virus hô hấp, enterovirus, procalcitonin, men gan, creatinin trước khi lên khoa nếu không làm chậm nhập viện",
+     "v": "a",
+     "n": "AAP 2021 KAS 10 (chỉ điểm viêm; procalcitonin nếu có), Hình 2 chú thích c, e (enterovirus); virus dương tính vẫn làm đủ bộ (AAP tr. 9). Kết quả không đổi hướng xử trí; không dùng làm lý do hoãn nhập viện."
+    },
+    {
+     "t": "Chuyển bé sang bệnh viện Nhi tuyến trên dù bệnh viện này có khoa Nhi–Sơ sinh và làm được cấy máu, chọc dò tủy",
+     "v": "a",
+     "n": "AAP 2021 KAS 13b chỉ cần cơ sở có điều dưỡng, nhân viên quen chăm sóc sơ sinh; chuyển không thêm lợi ích chuyên môn và mất giờ (NICE mục 1.5.5), nhưng không nguồn nào nói gây hại nên chấp nhận."
+    },
+    {
+     "t": "Cho về, hẹn tái khám 24 giờ vì sáng nay hết sốt, bé còn bú, mẹ cho rằng do thuốc bổ; hoặc chỉ đổi thuốc bổ",
+     "v": "w",
+     "n": "NICE NG143 mục 1.2.12, 1.2.6, 1.2.15, 1.5.2–1.5.6; WHO 2013 mục 3.6, 3.8. AAP 2021 KAS 13a chỉ cho theo dõi tại nhà khi nước tiểu, chỉ điểm viêm, dịch não tủy đều đã có và bình thường; bé này chưa có kết quả nào và chưa chọc dò tủy (KAS 13b: phải nhập viện)."
+    },
+    {
+     "t": "Giữ bé quan sát ở phòng khám vài giờ rồi quyết; hoặc cho kháng sinh uống (amoxicillin, cefixim…) rồi về",
+     "v": "w",
+     "n": "AAP 2021 KAS 13b; NICE NG143 mục 1.4.9 (không kê kháng sinh uống), 1.5.5–1.5.7; WHO 2013 mục 3.8. Liều kháng sinh uống cho sơ sinh sốt: không có trong tài liệu đã tải."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt ở sơ sinh 24 ngày tuổi (nách 38,3 °C ghi nhận ở nhà), tái phát sau 3 ngày amoxicillin tự mua, chưa rõ ổ nhiễm; nhóm nguy cơ cao của nhiễm khuẩn nặng (NICE NG143 mục 1.2.12), có dấu hiệu nguy cơ: bú giảm, hoạt động giảm, mạch 166 l/p",
+     "Chưa loại trừ nhiễm khuẩn huyết, viêm màng não (có thể điều trị dở do kháng sinh uống), nhiễm trùng tiểu (mẫu thông tiểu âm tính); sốt xuất huyết không nghĩ (không yếu tố dịch tễ, tiểu cầu 392 G/L)",
+     "Thuốc bổ (vitamin D3, men vi sinh) và hóa chất xịt, nước tẩy là nhiễu hợp lý của mẹ, không giải thích sốt",
+     "Chưa có dấu hiệu nặng đe dọa tính mạng: không li bì, không tím, mao mạch hồi sắc 2 giây, đường huyết 3,9 mmol/L, SpO₂ 98%"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi sốt đo bằng gì, ở đâu, mấy lần; bú, tã, ngủ; tiền sử sinh; lần sốt trước và thuốc ĐÃ CHO (hỏi từng loại, từng ngày); thuốc bổ; tiếp xúc, hóa chất, dịch tễ. Khám: nhiệt độ, tri giác, thóp, họng, tim, phổi, bụng, rốn, bìu, da, thần kinh, quan sát bú. CLS: nước tiểu, cấy máu, chỉ điểm viêm, dịch não tủy, đường huyết.",
+     "Điểm bản lề (không điển hình): hôm nay nách 37,4, hậu môn 37,8 °C dưới 38, bé tỉnh khóc to, còn bú, mẹ nói 'chắc do thuốc bổ'. Nhưng nách 38,3 °C hôm qua là sốt thật (NICE mục 1.1.6), dưới 3 tháng từ 38 °C là nhóm nguy cơ cao (mục 1.2.12), mạch 166 > 160 (mục 1.2.15), bú kém, thức chậm, nước tiểu giảm (mục 1.2.6); WHO mục 3.6 xếp không bú tốt và sốt > 38 °C là dấu hiệu nguy hiểm ở sơ sinh.",
+     "Lần sốt thứ hai sau 3 ngày amoxicillin rồi ngưng 2 ngày: kháng sinh uống che sốt lần đầu, sốt tái phát khi ngưng; bé chưa được đánh giá lần nào. NICE mục 1.4.9: không kê kháng sinh uống cho sốt không rõ ổ; chọc dò tủy sau kháng sinh khó diễn giải (AAP Hình 2 chú thích c). Ảnh hưởng của amoxicillin lên cấy máu, chỉ điểm viêm: không có trong tài liệu đã tải.",
+     "Vì sao theo NICE và WHO thay vì chỉ AAP: AAP 2021 viết cho bé nhìn khỏe 8–60 ngày; bé có bú kém, hoạt động giảm, mạch nhanh nằm ngoài đối tượng. Nếu coi bé nhìn khỏe thì AAP vẫn đòi nước tiểu thông tiểu, cấy máu, chỉ điểm viêm (KAS 8–10) và nhập viện khi chưa có dịch não tủy (KAS 13b): cả hai cách đều nhập viện hôm nay.",
+     "Vì sao chỉ số bình thường không cho về: PCT 0,19, CRP 7, ANC 3.170 đều dưới ngưỡng bất thường (AAP Hình 2 chú thích b) chỉ cho AAP phân tầng ở bé nhìn khỏe; NICE mục 1.5.4–1.5.6 không dùng chỉ điểm để bỏ chọc dò tủy, kháng sinh ở bé dưới 1 tháng.",
+     "Vì sao không làm X-quang ngực, siêu âm bụng, NS1, PCR HSV: không dấu hô hấp (NICE mục 1.5.3), bụng bình thường, không dịch tễ sốt xuất huyết, không yếu tố nguy cơ herpes (AAP Hình 2 chú thích c).",
+     "Ghi nhận phần đúng của mẹ (đã đo nhiệt độ, đã đưa bé đi khám); thuốc bổ và hóa chất không giải thích được sốt ở bé dưới 3 tháng (NICE mục 1.2.12; tài liệu đã tải không có bằng chứng ngược lại)."
+    ],
+    "phan_tich_xu_tri": [
+     "Nhập viện hôm nay trong bệnh viện (khoa Nhi–Sơ sinh): NICE mục 1.5.2, 1.5.6; WHO mục 3.8; AAP KAS 13b. Không cho về, không giữ ở phòng khám, không chuyển tuyến thêm.",
+     "Lấy bệnh phẩm trước kháng sinh nhưng không trì hoãn: nước tiểu bằng thông tiểu (AAP KAS 8; NICE mục 1.5.3), cấy máu (KAS 9), công thức máu, CRP, procalcitonin (KAS 10), chọc dò tủy (NICE mục 1.5.4–1.5.5; AAP KAS 11a–11b 'có thể' hoặc 'nên' tùy chỉ điểm). Ca có dấu hiệu nguy cơ và đã dùng kháng sinh uống nên chọc dò tủy theo NICE; dịch não tủy bình thường thì kháng sinh vẫn tiếp tục chờ cấy (AAP KAS 14a).",
+     "Kháng sinh tiêm, ba cách đều đúng vì khác bối cảnh: ceftriaxone 50 mg/kg/liều mỗi 24 giờ (AAP Bảng 3, 22–28 ngày không rõ ổ); cephalosporin thế hệ ba cộng ampicillin hoặc amoxicillin (NICE mục 1.5.7); ampicillin 50 mg/kg mỗi 8 giờ cộng gentamicin 7,5 mg/kg một lần/ngày (WHO mục 3.8, 3.14, tuần 2–4). NICE chung cho dưới 1 tháng, AAP phân tầng theo tuổi, WHO viết cho nơi nguồn lực hạn chế. Acyclovir không chỉ định (AAP Hình 2 chú thích c).",
+     "Kháng sinh uống: ngưng; không kê thêm (NICE mục 1.4.9). Chưa dùng thuốc hạ sốt: bé không sốt lúc khám, và dưới 3 tháng không dùng thuốc hạ sốt chỉ để hạ số đo (NICE mục 1.6.5; WHO mục 3.10.4).",
+     "Khi cấy âm 24–36 giờ và bé khỏe: ngưng kháng sinh, cho về (AAP KAS 14a). WHO mục 3.8: nhiễm khuẩn nặng điều trị ít nhất 7–10 ngày, nếu 2–3 ngày không đỡ thì đổi kháng sinh hoặc chuyển; không mâu thuẫn vì khác đối tượng (cấy âm, bé khỏe) so với nhiễm khuẩn xác định."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ceftriaxone (cách 1, AAP 2021 22–28 ngày không rõ ổ)",
+      "ham_luong": "Lọ 1 g",
+      "lieu": "50 mg/kg/liều = 190 mg (bé 3,85 kg), mỗi 24 giờ (AAP 2021 Bảng 3)",
+      "duong": "Tiêm tĩnh mạch hoặc tiêm bắp",
+      "thoi_diem": "Liều đầu ngay sau lấy máu, nước tiểu, dịch não tủy",
+      "so_ngay": "Đến khi cấy máu, nước tiểu, dịch não tủy âm 24–36 giờ và bé khỏe thì ngưng (AAP KAS 14a)",
+      "ghi_chu": "Thận trọng ceftriaxone ở sơ sinh (bilirubin, canxi): không có trong tài liệu đã tải, khoa quyết. Nếu viêm màng não: AAP Bảng 3 đổi sang ampicillin 300 mg/kg/ngày chia mỗi 6 giờ cộng ceftazidime 150 mg/kg/ngày chia mỗi 8 giờ."
+     },
+     {
+      "thuoc": "Ampicillin (cách 2 hoặc 3, NICE 2021 và WHO 2013)",
+      "ham_luong": "Lọ 250 mg",
+      "lieu": "50 mg/kg = 190 mg mỗi 8 giờ (WHO 2013 mục 3.14, tr. 69–71, tuần 2–4); NICE mục 1.5.7 không nêu liều",
+      "duong": "Tiêm tĩnh mạch hoặc tiêm bắp",
+      "thoi_diem": "Cùng thời điểm kháng sinh còn lại, sau lấy bệnh phẩm",
+      "so_ngay": "Như ceftriaxone",
+      "ghi_chu": "Nguồn: WHO 2013 mục 3.14 tr. 69–71; NICE mục 1.5.7. Cặp với cefotaxim 50 mg/kg = 190 mg mỗi 6 giờ ở tuần 2–4 (WHO tr. 70) hoặc với gentamicin."
+     },
+     {
+      "thuoc": "Gentamicin (cách 3, WHO 2013)",
+      "ham_luong": "Ống 80 mg/2 mL, pha loãng 10 mg/mL",
+      "lieu": "7,5 mg/kg = 29 mg một lần/ngày (WHO mục 3.14, tr. 71, tuần 2–4)",
+      "duong": "Tiêm tĩnh mạch hoặc tiêm bắp",
+      "thoi_diem": "Cùng thời điểm ampicillin (tiêm riêng)",
+      "so_ngay": "Như ampicillin",
+      "ghi_chu": "AAP 2021 Bảng 3 chỉ dùng gentamicin 4 mg/kg mỗi 24 giờ ở cột 8–21 ngày, không ở cột 22–28 ngày của bé này; con số 4 mg/kg thận trọng hơn về độc tính nhưng không phải liều chuẩn của nhóm tuổi này. Theo dõi creatinin (tham chiếu sơ sinh: không có trong tài liệu đã tải)."
+     },
+     {
+      "thuoc": "Amoxicillin tự mua (gói bột 250 mg, nửa gói × 2 lần/ngày × 3 ngày)",
+      "ham_luong": "Gói 250 mg",
+      "lieu": "NGỪNG",
+      "duong": "Không dùng",
+      "thoi_diem": "Từ nay",
+      "so_ngay": "Không kê kháng sinh uống cho sốt không rõ ổ",
+      "ghi_chu": "NICE NG143 mục 1.4.9. Liều amoxicillin an toàn cho sơ sinh: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Sữa mẹ",
+      "ham_luong": "Sữa mẹ",
+      "lieu": "Tiếp tục cho bú theo nhu cầu; nếu bú kém, bác sĩ khoa quyết định sữa vắt qua ống thông",
+      "duong": "Uống",
+      "thoi_diem": "Trong lúc làm thủ thuật và sau đó",
+      "so_ngay": "Suốt thời gian nằm viện",
+      "ghi_chu": "WHO 2013 mục 3.4, 3.6 (bú mẹ, tránh hạ đường huyết). Đường huyết 3,9 mmol/L. Vitamin D3 và men vi sinh: tiếp tục hay tạm ngưng do khoa quyết, không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Bé 24 ngày mà nách 38,3 °C hôm qua là nhóm nguy cơ cao dù sáng nay hết sốt và còn bú (NICE NG143 mục 1.2.12; WHO mục 3.6). Cần nhập viện hôm nay để lấy máu, nước tiểu, dịch não tủy rồi tiêm kháng sinh; đây là quy trình cho bé tuổi này, kể cả khi xét nghiệm máu bình thường.",
+     "Mẹ đã làm đúng khi đo nhiệt độ và đưa bé đi khám. Điều cần nói ra là kháng sinh tự mua: loại thuốc, liều, số ngày, ngày ngưng; từ nay không tự cho bé thuốc, nhất là kháng sinh, mà phải đưa bé đi khám ngay khi sốt (NICE mục 1.4.9, 1.2.12). Mang theo gói thuốc hoặc vỏ thuốc.",
+     "Vitamin D3 và men vi sinh: tài liệu đã tải không nói chúng gây sốt, và hóa chất xịt phòng cách 6 ngày không giải thích được sốt hôm qua; báo bác sĩ khoa tên sản phẩm, để khoa quyết tiếp tục hay tạm ngưng.",
+     "Mẹ đi cùng, tiếp tục cho bú, rửa tay trước khi chạm bé; bố sổ mũi đeo khẩu trang khi đến gần (WHO mục 3.4).",
+     "Khi kết quả cấy âm sau 24–36 giờ và bé khỏe, bé được cho về (AAP KAS 14a). Sau khi ra viện nếu bé sốt lại, bú bỏ, li bì khó đánh thức, thở nhanh từ 60 l/p, tím, co giật thì quay lại ngay (WHO mục 3.6; NICE mục 1.2.12).",
+     "Từ nay bé dưới 3 tháng nghi bệnh hoặc nách từ 38 °C thì đưa đi khám ngay, kể cả khi đo lại thấy hết, không tự mua thuốc về cho uống (NICE mục 1.2.12, 1.1.6)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé Phúc được nhập khoa Nhi–Sơ sinh ngay trong buổi sáng, mẹ ở cùng. Nước tiểu thông tiểu, cấy máu, chọc dò tủy lấy trước kháng sinh; ceftriaxone tiêm trong giờ đầu sau khi vào khoa. Dịch não tủy và nước tiểu bình thường, chỉ điểm viêm bình thường. Bé không sốt lại trong viện, bú tốt dần từ chiều, cấy máu và dịch não tủy âm sau 36 giờ nên ngưng kháng sinh và cho về ngày thứ ba với chẩn đoán sốt không rõ ổ, nghĩ nhiều do virus; vì đã dùng amoxicillin trước nên cấy âm không loại trừ hoàn toàn, bé được hẹn tái khám 2 ngày. Điểm gãy nằm trước cửa phòng khám: lần sốt đầu không được khám mà mua kháng sinh uống, bé hết nóng 2 ngày rồi tái phát; lời giải thích 'thuốc bổ nóng trong' nghe hợp lý và con số 37,4 °C sáng nay tạo cảm giác hết sốt. Tại phòng khám chuỗi không gãy thêm: tin lời kể sốt, hỏi từng loại thuốc không trách, nhận ra dấu hiệu nguy cơ và nhập viện đúng quy trình.",
+ "nhieu": [
+  "Mẹ tự mua amoxicillin 3 ngày cho lần sốt trước, ngưng 2 ngày: sốt tái phát, che bệnh cảnh, có thể làm kết quả cấy, dịch não tủy khó diễn giải. Mẹ chỉ kể vitamin D và men vi sinh khi hỏi chung; kể kháng sinh khi hỏi cụ thể loại thuốc, liều, số ngày, hỏi không phán xét.",
+  "Mẹ cho rằng bé nóng lại là do thuốc bổ 'nóng trong' (lý do thật đến khám): ghi nhận lo lắng, nhưng không để thuốc bổ thay việc loại trừ nhiễm khuẩn nặng.",
+  "Tiếp xúc hóa chất (xịt côn trùng, nước tẩy clo) cách 6 ngày, bé hắt hơi ho nhẹ rồi hết: nhiễu hợp lý, phổi sạch, SpO₂ 98%; không giải thích sốt.",
+  "Nhiệt độ hôm nay 37,4–37,8 °C và bé khóc to, còn bú làm bé 'nhìn khỏe'; nhưng nách 38,3 °C hôm qua, mạch 166, bú kém, thức chậm là dấu hiệu nguy cơ (NICE mục 1.2.6, 1.2.12, 1.2.15)."
+ ],
+ "bai_hoc_bien": [
+  "Sốt ở sơ sinh không biến mất khi nhiệt độ hôm nay bình thường: lời kể của mẹ về sốt đo ở nhà có giá trị (NICE NG143 mục 1.1.6), dưới 3 tháng từ 38 °C là nhóm nguy cơ cao (mục 1.2.12). Ca không điển hình ở chỗ khám không thấy sốt, bé khóc to, còn bú.",
+  "Kháng sinh uống tự mua che sốt và làm khó diễn giải cấy, dịch não tủy (AAP 2021 Hình 2 chú thích c); hỏi từng loại thuốc, lần sốt trước, liều, ngày ngưng; không kê kháng sinh uống cho sốt không rõ ổ (NICE mục 1.4.9).",
+  "Chọn hướng dẫn đúng đối tượng: AAP 2021 dành cho bé nhìn khỏe; bé bú kém, hoạt động giảm, mạch > 160 nằm trong NICE, WHO. Cả hai dẫn đến nhập viện, cấy máu, nước tiểu thông tiểu, dịch não tủy, kháng sinh tiêm.",
+  "Lý do thật (nghi tác dụng phụ thuốc bổ) và hóa chất không thay đánh giá lâm sàng: ghi nhận lo lắng của mẹ rồi giải thích vì sao vẫn nhập viện. Tái phát sau khi che bằng kháng sinh uống là dấu hiệu bệnh chưa được chẩn đoán: lần sốt đầu cần khám ngay."
+ ],
+ "diem_nho": [
+  "Sốt ở sơ sinh: nách điện tử dưới 4 tuần (NICE mục 1.1.2) hoặc hậu môn ≥ 38,0 °C (AAP 2021); dưới 3 tháng từ 38 °C là nguy cơ cao (mục 1.2.12); mạch > 160 ở dưới 12 tháng (mục 1.2.15); sốt > 38 °C, không bú tốt là dấu hiệu nguy hiểm (WHO mục 3.6).",
+  "22–28 ngày (AAP): nước tiểu thông tiểu (KAS 8), cấy máu (9), chỉ điểm viêm (10; PCT > 0,5, CRP > 20, ANC > 4000–5200), chọc dò tủy 'có thể' hoặc 'nên' (11a–b), ngưng kháng sinh sau 24–36 giờ cấy âm khi bé khỏe (14a). NICE mục 1.5.3–1.5.6: dưới 1 tháng chọc dò tủy và kháng sinh tiêm.",
+  "Kháng sinh: ceftriaxone 50 mg/kg/liều mỗi 24 giờ (AAP Bảng 3); hoặc cephalosporin thế hệ ba cộng ampicillin (NICE mục 1.5.7); hoặc ampicillin 50 mg/kg mỗi 8 giờ cộng gentamicin 7,5 mg/kg/ngày (WHO mục 3.14). Không kê kháng sinh uống cho sốt không rõ ổ (NICE mục 1.4.9).",
+  "Không cần X-quang ngực khi không có dấu hô hấp (NICE mục 1.5.3); không cần siêu âm bụng, NS1 khi không có chỉ định; báo khoa mọi thuốc đã cho, kể cả thuốc bổ."
+ ],
+ "nguon": [
+  "AAP 2021 – Pantell RH et al., Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old. Pediatrics 2021;148(2):e2021052228 – TL-0261 – ĐÃ ĐỌC: phần đối tượng (tr. 9), Bảng 1 (KAS 8–14), Hình 2 và chú thích b–e, Bảng 3 (cột 22–28 ngày), mô tả KAS 1 (định nghĩa nước tiểu dương tính).",
+  "NICE NG143 2021 (cập nhật 2025) – Fever in under 5s – TL-0262 – ĐÃ ĐỌC: mục 1.1.1–1.1.2, 1.1.6, 1.2.5–1.2.6, 1.2.12, 1.2.15–1.2.17, 1.4.9, 1.5.2–1.5.7, 1.5.15, 1.5.24, 1.6.5.",
+  "WHO 2013 – Pocket book of hospital care for children, ấn bản 2 – TL-0250 – ĐÃ ĐỌC: mục 3.4, 3.6 (tr. 52–53), 3.8 (tr. 54–55), 3.10.4 (tr. 58), 3.14 (tr. 69–71).",
+  "QĐ 2760/QĐ-BYT 2023 – Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue – TL-0029 – ĐÃ ĐỌC: mục C.2.6, phần 4 'Trẻ sinh từ mẹ bị SXHD'.",
+  "Không có trong tài liệu đã tải: liều amoxicillin, paracetamol an toàn cho sơ sinh; ảnh hưởng của kháng sinh uống lên cấy máu và chỉ điểm viêm; vitamin D, men vi sinh, hóa chất xịt gây sốt ở sơ sinh đủ tháng; khoảng tham chiếu bạch cầu, creatinin, men gan, dịch não tủy sơ sinh; ngưỡng bạch cầu dịch não tủy; biểu đồ tăng trưởng; thận trọng ceftriaxone ở sơ sinh. Diễn tiến tại bệnh viện trong ket_cuc là hư cấu hợp lý, không trích nguồn."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-18 – viết: Sonnet. Bản 1. Sơ sinh nam 24 ngày, 1 lượt, nguồn lực đầy đủ (khoa_cls null; nhập viện ngay trong bệnh viện có khoa Nhi–Sơ sinh), không điển hình (nhiệt hôm nay dưới 38 °C, bé khóc to, còn bú; dấu hiệu nguy cơ kín đáo), nhiễu 'tự uống thuốc trước 5 ngày' (amoxicillin mua ở nhà thuốc 3 ngày), khởi phát tiếp xúc hóa chất (nhiễu hợp lý), thuốc đang dùng vitamin D3, men vi sinh, lý do thật nghi tác dụng phụ thuốc bổ, kết cục tái phát (sốt tái phát sau khi che bằng kháng sinh uống).",
+  "Tài liệu đã đọc: TL-0261, TL-0262, TL-0250, TL-0029 (chi tiết mục ở trường nguon).",
+  "Mâu thuẫn: áp dụng các mục có sẵn trong sổ (đo nhiệt độ dưới 4 tuần – NH-0217; sốt 22–28 ngày NICE hay AAP – NH-0217; kháng sinh kinh nghiệm – NH-1378). Không có mục mới (xem NH-1382_mau_thuan.md).",
+  "Chỗ thiếu tài liệu: liều amoxicillin, paracetamol sơ sinh; tác động kháng sinh uống lên cấy; vitamin D, men vi sinh, hóa chất gây sốt; tham chiếu xét nghiệm sơ sinh. Diễn tiến nội viện trong ket_cuc là hư cấu hợp lý. Không dùng ảnh da (không có tổn thương da then chốt)."
+ ]
+}
