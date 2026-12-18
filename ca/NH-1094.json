@@ -1,0 +1,678 @@
+{
+ "ma_ca": "NH-1094",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới, đối chiếu kho tài liệu (2026-12-18)",
+ "benh": "NH_tao_bon_chuc_nang",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Táo bón chức năng (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Phình đại tràng bẩm sinh (Hirschsprung)",
+   "Suy giáp"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Mất ngủ kéo dài",
+  "thuoc_dang_dung": "Thuốc nam không rõ loại",
+  "ly_do_that_su_den_kham": "Muốn được truyền dịch",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ"
+ },
+ "benh_nhan": {
+  "ten": "Vũ Minh Châu",
+  "tuoi": 13,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 8",
+  "can_nang": 38,
+  "chieu_cao": 148,
+  "xung_ho": "Bé 13 tuổi, xưng “con”, gọi bác sĩ là “bác sĩ”, trả lời ngắn, xấu hổ khi nói chuyện đi ngoài và quần lót; trả lời được khi được hỏi riêng nhẹ nhàng. Mẹ nói thay phần lớn: bác sĩ gọi mẹ là “chị”, mẹ xưng “em” với bác sĩ.",
+  "tinh_cach": "Mẹ 41 tuổi, kế toán, tháo vát nhưng lo lắng, nói nhanh, hay ngắt lời con. Mẹ tin “truyền nước kèm vitamin” bồi bổ cho con thi, nghe theo người quen và quầy thuốc nam ngoài chợ. Bé học khá, cầu toàn, sợ điểm kém, sợ kim tiêm, ngại nhà vệ sinh trường.",
+  "kieu_nhieu": "Mẹ tự cho bé uống gói thuốc nam 5 ngày trước và coi đó “không phải thuốc, chỉ là lá cho mát”: hỏi chung “bé đã uống thuốc gì” thì đáp “chưa ạ”; chỉ kể khi bác sĩ hỏi cụ thể thuốc nam, lá, thuốc đông y, thực phẩm chức năng. Không nhớ tên, đã vứt bao, chỉ nhớ vị đắng, nấu ngày 2 lần.",
+  "nguoi_nha": "Mẹ bé, chị Quyên, 41 tuổi, đi cùng. Hầu hết câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha). Chỉ khi bác sĩ hỏi thẳng bé hoặc hỏi riêng (vd “Châu có bị dính phân ra quần không?”) thì bé trả lời ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Quyên)",
+  "ngoai_hinh": {
+   "da": "#e3b896",
+   "toc": "#1d1512",
+   "kieuToc": "dai",
+   "ao": "#9bb7d4",
+   "aoKieu": "thun",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a67d",
+    "toc": "#2b1e17",
+    "kieuToc": "ngan",
+    "ao": "#b5656b",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 5 ngày chưa đi ngoài, đau bụng quanh rốn, mẹ xin truyền nước",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái 13 tuổi, 38 kg, mẹ đưa đến vì 5 ngày chưa đi ngoài, đau bụng quanh rốn từng cơn, mệt, ăn kém. Mẹ xin cho bé truyền nước vì sắp thi học kỳ. Sinh hiệu: nhiệt 36,8 °C, mạch 84 l/p, HA 104/64 mmHg, nhịp thở 18 l/p, SpO₂ 99%. Bé tỉnh, hơi mệt.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho Châu nhập viện truyền dịch theo ý mẹ là không có chỉ định: bé uống được, niêm mạc ẩm, mạch 84 l/p, tiểu bình thường, không mất nước. Điều trị táo bón chức năng trong tài liệu đã tải gồm giải thích, làm sạch phân ứ bằng PEG uống hoặc thụt, thuốc duy trì, ăn uống và tập đi ngoài, không có truyền dịch (QĐ 3312 mục 5; ESPGHAN 2014 khuyến cáo 22, 31–35). Bé nằm viện, tốn tiền, mất thêm ngày học sát kỳ thi, khối phân vẫn nằm trong trực tràng nên đau bụng vẫn còn, còn mẹ càng tin “truyền nước” mới là thuốc.",
+    "chuyen_tuyen": "Gửi Châu ngay lên bác sĩ tiêu hóa nhi để đo áp lực hậu môn – trực tràng hoặc sinh thiết trực tràng là quá tay: bé không có dấu báo động nào (ESPGHAN 2014 Bảng 5), chưa điều trị đủ tối ưu, còn ERNICA 2020 Bảng 1 chỉ cân nhắc sinh thiết có điều kiện ở trẻ lớn táo bón dai dẳng. Bé sợ kim và thủ tục, càng ngại đi vệ sinh, gia đình tốn công đi xa, trong khi khối phân ứ chưa được làm sạch bằng PEG nên đau bụng và són phân vẫn còn."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu nhà em 5 ngày nay chưa đi ngoài được, đau bụng, mệt lả, ăn không vô. Cháu sắp thi học kỳ rồi, bác sĩ truyền nước cho cháu lại sức giùm em nha.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "104/64",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "5 ngày nay Châu chưa đi ngoài được, đau bụng quặn quanh rốn từng cơn, mệt, ăn ít. Mẹ xin bác sĩ cho bé truyền nước cho lại sức vì sắp thi học kỳ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "tan_suat_phan",
+     "noi_dung": "Khoảng 3 tháng nay bé chỉ đi ngoài 2 lần mỗi tuần, cách 3–4 ngày một lần. Phân cứng, to, rặn lâu và đau; có hai lần phân to làm tắc bồn cầu phải xả nhiều lần. Lần gần nhất 5 ngày trước, ra ít phân cứng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số lần đi ngoài, tính chất phân, phân to tắc bồn cầu (tiêu chuẩn Rome III)"
+    },
+    {
+     "id": "nin_nhin",
+     "noi_dung": "Ở trường bé nhịn không đi vì nhà vệ sinh bẩn, ngại bạn bè; sáng hay dậy muộn, vội đi học nên bỏ cữ đi. Khi buồn đi mà không tiện bé bắt chéo chân, gồng người cho cơn buồn qua. Từ tuần thứ hai trở lại đây đau bụng quặn tăng lên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hành vi nín nhịn đi ngoài"
+    },
+    {
+     "id": "son_phan",
+     "noi_dung": "Mỗi tuần 1–2 lần bé thấy vài vệt phân lỏng dính quần lót, tự giặt, không dám nói với mẹ vì xấu hổ. Mẹ chưa hề biết.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Bé không tự kể. Chỉ nói khi bác sĩ hỏi riêng bé, nhẹ nhàng, về quần lót dính phân hoặc són phân. Mẹ hỏi chung thì bé lắc đầu.",
+     "k": 1,
+     "y": "Són phân (ít nhất 1 lần/tuần) – tiêu chuẩn Rome III, dễ nhầm tiêu chảy"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Hồi nhỏ bé đi ngoài đều mỗi ngày. Táo bón từng đợt từ đầu năm lớp 8, nặng dần 3 tháng nay. Hai tuần nay bé ôn thi học kỳ, thức đến 1–2 giờ sáng, ngủ 4–5 giờ mỗi đêm, bỏ bữa sáng, uống ít nước; đợt này bụng đau và bón rõ nặng hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời điểm khởi phát, yếu tố thúc đẩy (mất ngủ kéo dài, ôn thi)",
+     "nhieu": 1
+    },
+    {
+     "id": "phan_su",
+     "noi_dung": "Bé sinh đủ tháng, bú tốt. Mẹ nhớ bé ra phân su ngay trong ngày đầu và hồi nhỏ không bón, không chướng bụng, không nôn mật, không có chuyện phải thụt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân su, khởi phát muộn (loại trừ Hirschsprung)"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Đau quặn từng cơn quanh rốn và bên trái bụng dưới, đỡ sau khi trung tiện hoặc đi ngoài. Không đau thượng vị, không đau cố định hố chậu phải, không sốt, không nôn, vẫn trung tiện được, tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm đau bụng, loại trừ bụng ngoại khoa"
+    },
+    {
+     "id": "thuoc_nam",
+     "noi_dung": "5 ngày trước mẹ mua ở quầy thuốc nam ngoài chợ một liều gói lá khô, nấu uống ngày 2 lần, vị đắng, người bán nói “mát ruột, thông tiện”. Bé uống 5 ngày. Ngày thứ 2–3 bé đau quặn rồi đi 2 lần phân sệt, rất ít; từ ngày thứ 4 không đi nữa và đau tăng. Mẹ đã vứt bao, không nhớ tên, không rõ thành phần.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung “bé đã uống thuốc gì chưa” mẹ đáp “chưa ạ, chỉ cho uống ít lá cho mát”. Chỉ kể khi bác sĩ hỏi cụ thể: thuốc nam, lá, thuốc đông y, thực phẩm chức năng, hoặc “mẹ đã cho bé uống gì để đi ngoài”.",
+     "k": 1,
+     "y": "Thuốc tự dùng 5 ngày trước (thuốc nam không rõ loại)",
+     "nhieu": 1
+    },
+    {
+     "id": "tang_truong",
+     "noi_dung": "Bé cao đều: theo sổ khám sức khỏe học đường, 6 tháng trước 144 cm, nay 148 cm. Cân nặng 38 kg, không sụt cân. Bé có kinh lần đầu lúc 12 tuổi, chu kỳ đều. Không phù, không rụng tóc, không đổi giọng, học khá, tính tình như cũ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng trưởng, dậy thì, triệu chứng gợi ý suy giáp"
+    },
+    {
+     "id": "met_lanh",
+     "noi_dung": "Bé hay buồn ngủ ban ngày, lạnh tay, da khô hơn mấy tuần nay. Mẹ nghĩ do bé thức khuya: cuối tuần ngủ bù 9–10 giờ thì tỉnh táo, tay hết lạnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mệt, lạnh, da khô: giải thích bằng thiếu ngủ, không phải suy giáp",
+     "nhieu": 1
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Bé uống khoảng 700–800 mL nước mỗi ngày, hay uống trà sữa, ăn mì gói, bánh; ít rau trái. Không dị ứng sữa, không đau bụng sau bữa ăn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống, nước"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không sốt, không nôn mật, không có máu trong phân, không phân dẹt như sợi mì, không chướng bụng rõ, không đái dầm hay đái són, không yếu chân, không có đau lưng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu báo động (ESPGHAN Bảng 5)"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không bệnh mạn tính, không phẫu thuật bụng, không dị ứng thuốc, không dùng thuốc thường xuyên. Trong nhà không ai có bệnh giáp, bệnh Hirschsprung, bệnh celiac.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử bản thân và gia đình"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Bé sợ kim tiêm, năm lớp 4 từng ngất khi lấy máu nên nhất định không cho thử máu. Mẹ cũng không muốn chụp phim vì “sợ tia xạ”, và nói bé không có thời gian: thứ Hai tuần sau thi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bé và mẹ từ chối xét nghiệm, chụp phim",
+     "nhieu": 1
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Mẹ thấy con xanh xao, thức khuya mệt lả, sắp thi. Có người quen kể con được truyền nước kèm vitamin xong khỏe lại đi thi ngay, nên mẹ tin truyền nước mới “bồi bổ lại sức”. Mẹ cũng sợ con kiệt sức vì 5 ngày không đi ngoài mà vẫn phải học.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ đã nói muốn truyền nước ngay từ đầu, nhưng chỉ nói lý do (tin truyền nước bồi bổ để thi, sợ con kiệt sức) khi bác sĩ hỏi vì sao mẹ nghĩ cần truyền hoặc mẹ mong gì hôm nay.",
+     "k": 1,
+     "y": "Lý do thật đến khám (muốn truyền dịch)",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, hơi mệt, quầng thâm nhẹ quanh mắt, da hơi khô. Cân nặng 38 kg, chiều cao 148 cm, thể trạng cân đối. Niêm mạc ẩm, mắt không trũng, véo da trở lại nhanh, tiểu bình thường: không mất nước. Không phù.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 38 kg, chiều cao 148 cm. Sổ khám sức khỏe học đường: 6 tháng trước 144 cm, tăng đều, không chậm lớn. Tìm biểu đồ tăng trưởng chuẩn: không có trong tài liệu đã tải.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Mặt cân đối, không phù. Tuyến giáp không to, không nhân, không đau. Tóc bình thường, không hạch cổ.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p, không co lõm lồng ngực. Rì rào phế nang rõ hai bên, phổi không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng không chướng, di động theo nhịp thở, không sẹo mổ. Bụng mềm, sờ thấy khối chắc, ranh giới rõ, ấn lõm ở hố chậu trái và trên xương mu (khối phân). Ấn quanh rốn hơi khó chịu, không phản ứng thành bụng; hố chậu phải không đau, điểm McBurney không đau. Gan lách không to. Nhu động ruột nghe được.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Quan sát: hậu môn đúng vị trí, không nứt kẽ, không lỗ dò, không sẹo, quần lót có vệt phân loãng. Bé xấu hổ nhưng không sợ hãi quá mức. Thăm trực tràng (đã giải thích, có mẹ và điều dưỡng Linh bên cạnh, bé đồng ý): cơ thắt trương lực bình thường, không hẹp, bóng trực tràng giãn đầy khối phân cứng; rút ngón tay không có phân hay hơi phun thành tia, không máu.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Dáng đi bình thường, đi kiễng và gót được. Trương lực và sức cơ hai chân bình thường, phản xạ gân gối, gân gót bình thường. Có phản xạ co hậu môn. Cột sống thắt lưng – cùng cân đối, không lõm da, không búi lông, rãnh liên mông thẳng.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "Bé sợ kim và nhất quyết không cho lấy máu (mẹ cũng không muốn). Không có kết quả.",
+     "n": "Không cần: táo bón chức năng chẩn đoán bằng hỏi bệnh và khám (QĐ 3312 Táo bón mục 4, tr. 332; ESPGHAN 2014 khuyến cáo 2, tr. 262); bé không sốt, không nôn mật, không đi ngoài ra máu. Từ chối: tôn trọng, giải thích một lần, ghi vào hồ sơ."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "Bé sợ kim và nhất quyết không cho lấy máu (mẹ cũng không muốn). Không có kết quả.",
+     "n": "Chấp nhận, không bắt buộc: ESPGHAN 2014 khuyến cáo 13 (tr. 266) không làm thường quy khi không có dấu báo động; QĐ 3312 (mục 3.2.4, tr. 332) chỉ làm T4, TSH khi nghi nguyên nhân thực thể; ESPGHAN Hình 2 (ô 19–21, tr. 261) cân nhắc TSH, T4 khi nghi ngờ chẩn đoán hoặc có dấu báo động. Ca này tăng trưởng đều, tuyến giáp không to, tim 84 l/p, mệt và lạnh tay hết khi ngủ bù: chưa có chỉ định. Phương án B khi bé từ chối: theo dõi chiều cao, cân nặng, và làm TSH, FT4 nếu có dấu hiệu mới hoặc không đáp ứng điều trị."
+    },
+    "canxi": {
+     "v": "n",
+     "r": "Bé sợ kim và nhất quyết không cho lấy máu (mẹ cũng không muốn). Không có kết quả.",
+     "n": "Không cần: ESPGHAN 2014 khuyến cáo 13 (tr. 266), như TSH. Bé không khát nhiều, không đái nhiều, không nôn."
+    },
+    "celiac": {
+     "v": "n",
+     "r": "Bé sợ kim và nhất quyết không cho lấy máu (mẹ cũng không muốn). Không có kết quả.",
+     "n": "Không cần: ESPGHAN 2014 khuyến cáo 13 (tr. 266): không xét nghiệm thường quy tìm celiac khi không có dấu báo động; bé tăng trưởng đều, không tiêu chảy, không sụt cân."
+    },
+    "xq_bung": {
+     "v": "n",
+     "r": "Mẹ không đồng ý chụp phim (sợ tia xạ). Không có kết quả.",
+     "n": "Không cần: ESPGHAN 2014 khuyến cáo 6–7 (tr. 265): không dùng thường quy, chỉ khi nghi ứ phân mà khám không đáng tin cậy; QĐ 3312 (mục 3.2.1, tr. 331): chỉ khi không thăm khám được hậu môn trực tràng. Ở bé khám bụng và thăm trực tràng đã thấy khối phân."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Táo bón chức năng ở trẻ 13 tuổi, có ứ phân trong trực tràng, nín nhịn đi ngoài và són phân tràn; nặng lên sau 2 tuần thức khuya, uống ít nước và dùng thuốc nam không rõ loại",
+     "ok": 1,
+     "n": "Đủ ít nhất 2/6 tiêu chuẩn Rome III trong hơn 2 tháng (bé > 4 tuổi): ít hơn 3 lần/tuần, són phân ≥ 1 lần/tuần, nín nhịn, đi ngoài đau, phân to tắc bồn cầu, khối phân lớn trong trực tràng (QĐ 3312 mục 4.1, tr. 332; ESPGHAN Bảng 2, tr. 261). Hai nguồn khác mốc thời gian (QĐ 3312: 2 tháng với trẻ > 4 tuổi; ESPGHAN Bảng 2: 1 tháng): bé 3 tháng nên đủ cả hai. Rome V (2026) xếp H2a Functional constipation (Bảng 2, tr. 1085); tiêu chuẩn chi tiết cho trẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Bệnh Hirschsprung (phình đại tràng bẩm sinh)",
+     "n": "Ít nghĩ: ra phân su ngày đầu, hồi nhỏ không bón, khởi phát muộn, có nín nhịn và són phân, tăng trưởng đều, bóng trực tràng đầy phân cứng, không phân phun thành tia (ESPGHAN Bảng 4–5, tr. 264–265; QĐ 3312 mục 4.3, tr. 333). ERNICA 2020 Bảng 1 (tr. 2–3): bộ ba kinh điển là chậm phân su > 24 giờ, chướng bụng, nôn mật; sinh thiết chỉ cân nhắc ở trẻ lớn táo bón dai dẳng. Bé chưa điều trị đủ."
+    },
+    {
+     "t": "Suy giáp",
+     "n": "Ít nghĩ nhưng chưa loại hẳn bằng xét nghiệm vì bé từ chối. Mệt, lạnh tay, da khô, táo bón nằm trong danh sách triệu chứng suy giáp nhưng kém nhạy, kém đặc hiệu (ATA 2014, câu hỏi 1c, tr. 1678, hướng dẫn người lớn); bé tăng trưởng đều, dậy thì và kinh nguyệt bình thường, không phù, tuyến giáp không to, mạch 84 l/p, tỉnh táo khi ngủ bù. Tiêu chuẩn suy giáp mắc phải ở trẻ lớn: không có trong tài liệu đã tải (QĐ 3312 chỉ có suy giáp trạng bẩm sinh, mục 3.1, tr. 641). Phương án B: theo dõi, TSH, FT4 khi có dấu hiệu mới."
+    },
+    {
+     "t": "Bụng ngoại khoa (viêm ruột thừa, tắc ruột)",
+     "n": "Không đau khu trú hố chậu phải, McBurney không đau, không phản ứng thành bụng, không sốt, không nôn mật, vẫn trung tiện, bụng không chướng (ESPGHAN Bảng 5 nêu nôn mật, chướng bụng nặng, sốt là dấu báo động). Khối chắc ở hố chậu trái là khối phân."
+    },
+    {
+     "t": "Táo bón và đau quặn bụng chỉ do thuốc nam không rõ loại",
+     "n": "Không đủ: bé đã bón từ 3 tháng trước khi dùng thuốc, thuốc mới 5 ngày. Thuốc nam có thể làm đau quặn và ra phân sệt rồi bón lại nhưng thành phần không xác định; tài liệu đã tải không nêu thuốc nam liên quan táo bón. ESPGHAN 2014 (tr. 262) yêu cầu hỏi cả thuốc thảo dược."
+    },
+    {
+     "t": "Đau bụng chức năng, hội chứng ruột kích thích",
+     "n": "Ít nghĩ: đau quặn đi kèm khối phân ở trực tràng, không đi ngoài thì đau, đỡ khi đi (QĐ 3312 mục 3.1.1, 4.2, tr. 331–332). Rome V xếp hội chứng ruột kích thích ở nhóm H1a, tiêu chuẩn: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Celiac, tăng canxi máu, hạ kali máu, dị ứng đạm sữa, tổn thương tủy",
+     "n": "Nằm trong chẩn đoán phân biệt (ESPGHAN Bảng 3, tr. 263) nhưng bé không có dấu báo động; ESPGHAN khuyến cáo 13 (tr. 266) không xét nghiệm thường quy. Không yếu chân, không rối loạn tiểu, thần kinh bình thường."
+    },
+    {
+     "t": "Mất nước cần truyền dịch",
+     "n": "Không: uống được, niêm mạc ẩm, mắt không trũng, véo da trở lại nhanh, mạch 84 l/p, tiểu bình thường. Tài liệu đã tải không nêu truyền dịch trong điều trị táo bón chức năng (QĐ 3312 mục 5; ESPGHAN khuyến cáo 21–38)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích cho mẹ và bé: phân cứng ứ lại do nhịn đi ngoài và ít nước, thức khuya làm nặng thêm; không phải bệnh nặng, không cần truyền nước; giải thích để bé bớt xấu hổ chuyện són phân",
+     "v": "c",
+     "n": "QĐ 3312 (mục 5.2a, tr. 333): tư vấn cho cha mẹ và trẻ; ESPGHAN 2014 khuyến cáo 27 (tr. 268): giải thích, gỡ bỏ nỗi sợ, hướng dẫn tập đi ngoài ở trẻ từ 4 tuổi; Hình 2 ô 4–5 (tr. 261)."
+    },
+    {
+     "t": "Ngưng thuốc thảo dược, thuốc nam không rõ thành phần; mang gói còn lại (nếu có) đến xem; không dùng thêm thuốc “thông tiện” tự mua",
+     "v": "c",
+     "n": "Thành phần không xác định, tài liệu đã tải không nêu thuốc nam trong táo bón. ESPGHAN 2014 khuyến cáo 30 (tr. 268): không khuyến cáo điều trị thay thế (mục 6.9 liệt kê châm cứu, vi lượng đồng căn; thuốc nam không nêu riêng). Chưa dùng được kết quả để quyết định thêm."
+    },
+    {
+     "t": "Làm sạch phân ứ bằng PEG uống 1–1,5 g/kg/ngày: bé 38 kg là 38–57 g/ngày (chọn 40 g/ngày chia 2 lần) trong 3 ngày (QĐ 3312) hoặc 3–6 ngày (ESPGHAN, tối đa 6 ngày liên tiếp); báo trước có thể són phân trong lúc làm sạch",
+     "v": "c",
+     "n": "QĐ 3312 (mục 5.2b, tr. 333): 1–1,5 g/kg/ngày × 3 ngày. ESPGHAN 2014 khuyến cáo 31 (tr. 269) và Bảng 6: 1–1,5 g/kg/ngày × 3–6 ngày, tối đa 6 ngày; lời bàn (tr. 269): PEG liều cao gây són phân nhiều hơn thụt. Hai nguồn khác thời gian: một mục, ghi cả hai (sổ mâu thuẫn, mục “Thời gian PEG làm sạch phân ứ ở trẻ”)."
+    },
+    {
+     "t": "Thụt hậu môn (natri phosphat 2,5 mL/kg, tối đa 133 mL/lần; hoặc thụt mỗi ngày 3–6 ngày) thay PEG nếu không có PEG hoặc bé không uống được",
+     "v": "a",
+     "n": "ESPGHAN 2014 khuyến cáo 32 (tr. 269) và Bảng 6: thụt khi không có PEG; PEG và thụt hiệu quả ngang nhau (tr. 269). QĐ 3312 (mục 5.2b, tr. 333): natri phosphat cho trẻ > 2 tuổi. Bé 13 tuổi rất ngại, nên chọn uống trước."
+    },
+    {
+     "t": "Duy trì ngay sau làm sạch bằng PEG 0,4 g/kg/ngày (bé 38 kg: khoảng 15 g/ngày), chỉnh theo đáp ứng trong khoảng 0,2–0,8 g/kg/ngày (7,6–30 g/ngày), hoặc theo QĐ 3312 PEG 3350 1 g/kg/ngày (38 g/ngày)",
+     "v": "c",
+     "n": "ESPGHAN 2014 khuyến cáo 33 (tr. 270) và Bảng 6 (tr. 269): khởi đầu 0,4 g/kg/ngày, chỉnh theo đáp ứng; QĐ 3312 (mục 5.2c, tr. 334): PEG 3350 không điện giải 1 g/kg/ngày. 38 g vượt cận trên 30 g của ESPGHAN; 0,4 g/kg/ngày thận trọng hơn. Khác năm, 1 g/kg/ngày ESPGHAN chỉ dành cho làm sạch phân ứ (sổ mâu thuẫn, ca NH-1091)."
+    },
+    {
+     "t": "Duy trì ít nhất 2 tháng; chỉ giảm dần khi hết mọi triệu chứng ít nhất 1 tháng; không tự ngưng đột ngột",
+     "v": "c",
+     "n": "ESPGHAN 2014 khuyến cáo 37 (tr. 270). QĐ 3312 không nêu thời gian: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Lactulose thay PEG khi không có PEG (1–2 g/kg 1 hoặc 2 lần/ngày theo ESPGHAN, hoặc 1–3 mL/kg/ngày chia 2 lần theo QĐ 3312)",
+     "v": "a",
+     "n": "ESPGHAN 2014 khuyến cáo 35 (tr. 270), Bảng 6 (tr. 269); QĐ 3312 (mục 5.2c, tr. 334). Lactulose chỉ là lựa chọn khi không có PEG; hai nguồn khác đơn vị (g và mL) nên không so được (sổ mâu thuẫn, ca NH-1074)."
+    },
+    {
+     "t": "Thêm nhuận tràng kích thích (bisacodyl 5–10 mg/ngày, hoặc senna) ngay lần đầu",
+     "v": "a",
+     "n": "ESPGHAN 2014 khuyến cáo 36 (tr. 270): điều trị thêm hoặc hàng hai; QĐ 3312 (mục 5.2c, tr. 334): bisacodyl từ 2 tuổi. Không cần khi chưa thử PEG."
+    },
+    {
+     "t": "Ăn đủ rau, trái cây, ngũ cốc nguyên hạt; uống nước đều trong ngày, kể cả ở trường; vận động bình thường; bỏ thói quen bỏ bữa sáng",
+     "v": "c",
+     "n": "ESPGHAN 2014 khuyến cáo 21–23 (tr. 268): chất xơ, dịch, vận động ở mức bình thường. QĐ 3312 (mục 5.2c, tr. 334): tăng dịch, carbohydrate, chất xơ, thực phẩm giàu xơ. Hai nguồn khác mức nhấn mạnh, không trái an toàn: ghi cả hai (sổ mâu thuẫn, ca NH-1091). Số lít nước và số gam xơ mỗi ngày cho bé 13 tuổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tập đi ngoài: đi khi buồn kể cả ở trường, ngồi bồn cầu đều đặn mỗi ngày (ưu tiên buổi sáng, không bỏ vì vội); ghi nhật ký đi ngoài và thuốc",
+     "v": "c",
+     "n": "ESPGHAN 2014 khuyến cáo 27 (tr. 268), Hình 2 (nhật ký, tập đi ngoài, tr. 261); QĐ 3312 (mục 5.2c, tr. 334): huấn luyện đi ngoài. Giờ ngồi cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ghi nhận bé và mẹ từ chối lấy máu, chụp phim: tôn trọng, giải thích một lần vì sao hôm nay chưa bắt buộc, ghi vào hồ sơ; phương án B là điều trị theo lâm sàng, theo dõi chiều cao, cân nặng, và làm TSH, FT4 nếu có dấu hiệu mới hoặc không đáp ứng điều trị",
+     "v": "c",
+     "n": "Xét nghiệm không bắt buộc: ESPGHAN 2014 khuyến cáo 2, 6, 13 (tr. 262, 265–266); QĐ 3312 mục 3.2, 4 (tr. 331–332). Dấu hiệu cần làm thêm: ESPGHAN Bảng 5 (tr. 265), Hình 2 ô 19–21. Thủ tục ghi nhận từ chối ở trẻ dưới 18 tuổi: không có trong tài liệu đã tải; ca theo nguyên tắc tôn trọng quyền tự quyết của đặc tả."
+    },
+    {
+     "t": "Về nhà, hẹn đánh giá lại sau 2 tuần (gọi hoặc đến khám); đến ngay khi nôn mật, sốt, đi ngoài ra máu, bụng chướng to, đau bụng dữ dội cố định hố chậu phải",
+     "v": "c",
+     "n": "ESPGHAN 2014 Hình 2 (ô 10: đánh giá lại sau 2 tuần, tr. 261); Bảng 5 (tr. 265): sốt, nôn mật, máu trong phân khi không nứt kẽ, chướng bụng nặng. Dấu hiệu đau hố chậu phải là bổ sung của người viết ca vì viêm ruột thừa nằm trong chẩn đoán phân biệt (nguồn riêng: không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Cho bé nhập viện hoặc truyền dịch theo yêu cầu của mẹ",
+     "v": "w",
+     "n": "Bé không mất nước, uống được; tài liệu đã tải không nêu truyền dịch trong táo bón chức năng (QĐ 3312 mục 5; ESPGHAN khuyến cáo 21–38). Truyền không giải quyết khối phân ứ, tốn kém và mất học (sổ mâu thuẫn: truyền dịch theo yêu cầu chấm w)."
+    },
+    {
+     "t": "Ép hoặc thuyết phục mạnh để lấy máu, chụp phim sau khi bé và mẹ đã từ chối",
+     "v": "w",
+     "n": "Xét nghiệm không có chỉ định hôm nay (ESPGHAN khuyến cáo 6, 13); ép buộc làm bé thêm sợ, sợ cả việc khám và nhịn đi ngoài nhiều hơn. Quy định đồng ý của trẻ dưới 18 tuổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chuyển ngay bác sĩ tiêu hóa nhi để đo áp lực hậu môn – trực tràng hoặc sinh thiết trực tràng",
+     "v": "w",
+     "n": "Bé không có dấu báo động, chưa điều trị đủ: ESPGHAN Hình 2 (ô 3, 26–33, tr. 261) chỉ chuyển khi có dấu báo động hoặc táo bón kháng trị (không đáp ứng điều trị tối ưu ≥ 3 tháng, tr. 262). ERNICA 2020 Bảng 1: sinh thiết chỉ cân nhắc ở trẻ lớn táo bón dai dẳng (khuyến cáo có điều kiện)."
+    },
+    {
+     "t": "Kê thêm thuốc thảo dược, “thuốc mát gan nhuận tràng”, men vi sinh cho bé",
+     "v": "w",
+     "n": "ESPGHAN 2014 khuyến cáo 24–25, 30 (tr. 268): không khuyến cáo thường quy prebiotic, probiotic, điều trị thay thế."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Táo bón chức năng ở trẻ 13 tuổi (Rome III), có ứ phân trong trực tràng, nín nhịn đi ngoài, són phân tràn",
+     "Yếu tố thúc đẩy: mất ngủ 2 tuần, bỏ bữa sáng, uống ít nước, nhà vệ sinh trường; thuốc nam không rõ loại 5 ngày làm đau quặn rồi bón lại",
+     "Không có dấu báo động: chưa gợi ý Hirschsprung, suy giáp, bụng ngoại khoa",
+     "Không mất nước, không có chỉ định truyền dịch",
+     "Bé và mẹ từ chối xét nghiệm, chụp phim: ghi nhận, không cần cho chẩn đoán và điều trị hôm nay"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi bệnh: mẹ mở đầu bằng “5 ngày chưa đi ngoài”, nên phải đi ngược về trước: một tuần đi mấy lần, phân cứng hay mềm, to cỡ nào, có tắc bồn cầu không, có đau hay són phân không (QĐ 3312 mục 3.1.1, tr. 330–331; ESPGHAN tr. 262). Hỏi riêng bé để biết són phân. Hỏi cụ thể thuốc nam, lá, thuốc đông y vì mẹ không xem là thuốc. Hỏi khởi phát, phân su, thức khuya, ăn uống, trường lớp, tăng trưởng, dậy thì, tiền sử gia đình.",
+     "Vì sao là táo bón chức năng: 3 tháng, 2 lần/tuần, phân cứng to, đau, nín nhịn, són phân, bóng trực tràng đầy khối phân (QĐ 3312 mục 4.1, tr. 332; ESPGHAN Bảng 2, tr. 261). Chẩn đoán dựa vào hỏi bệnh và khám (ESPGHAN khuyến cáo 2, tr. 262; QĐ 3312 mục 4, tr. 332). Thuốc nam 5 ngày chỉ làm bệnh cảnh “mới bón 5 ngày” và có phân sệt, nên phải truy về 3 tháng.",
+     "Vì sao loại Hirschsprung: ra phân su ngày đầu, khởi phát muộn, có nín nhịn và són, không chướng bụng hay nôn mật, tăng trưởng đều, không phân phun thành tia khi rút tay (ESPGHAN Bảng 4–5; QĐ 3312 mục 4.3, tr. 333; ERNICA 2020 Bảng 1). Ngưỡng chậm phân su ESPGHAN 48 giờ, ERNICA 24 giờ: bé ra phân su trong ngày đầu nên đạt cả hai (sổ mâu thuẫn, ca NH-1091).",
+     "Vì sao chưa nghĩ suy giáp nhưng không đóng kín: mệt, lạnh tay, da khô, táo bón nằm trong triệu chứng suy giáp nhưng kém nhạy, kém đặc hiệu (ATA 2014 câu 1c, tr. 1678; người lớn); bé lớn đều, dậy thì và kinh nguyệt bình thường, tuyến giáp không to, mạch 84 l/p, ngủ bù là hết. Bé từ chối thử máu nên phương án B là theo dõi, làm TSH, FT4 khi có dấu hiệu mới hoặc không đáp ứng điều trị (ESPGHAN Hình 2 ô 19–21).",
+     "Vì sao không phải bụng ngoại khoa và không mất nước: đau quặn đỡ khi đi ngoài, hố chậu phải không đau, không sốt, không nôn mật, trung tiện được (ESPGHAN Bảng 5). Mất nước: niêm mạc ẩm, mắt không trũng, tiểu bình thường; ngưỡng mất nước theo tuổi: không có trong tài liệu đã tải cho ca này.",
+     "Về từ chối xét nghiệm: máu, X-quang bụng không bắt buộc cho chẩn đoán và điều trị hôm nay (ESPGHAN khuyến cáo 6, 13), nên việc từ chối không làm hỏng ca. Cần: tôn trọng, giải thích một lần, ghi vào hồ sơ, nêu phương án B."
+    ],
+    "phan_tich_xu_tri": [
+     "Làm sạch phân ứ trước, rồi mới duy trì: PEG 1–1,5 g/kg/ngày, 3 ngày (QĐ 3312 mục 5.2b) hoặc 3–6 ngày (ESPGHAN khuyến cáo 31); PEG hay thụt hiệu quả ngang nhau, ESPGHAN ưu tiên PEG vì uống được (tr. 269). Nói trước với bé có thể són phân trong lúc làm sạch (tr. 269).",
+     "Duy trì: PEG 0,4 g/kg/ngày chỉnh theo đáp ứng (ESPGHAN khuyến cáo 33) hoặc 1 g/kg/ngày (QĐ 3312 mục 5.2c); ≥ 2 tháng, hết triệu chứng ≥ 1 tháng mới giảm dần (khuyến cáo 37). Lactulose khi không có PEG (khuyến cáo 35); nhuận tràng kích thích là điều trị thêm (khuyến cáo 36); thuốc xổ không dùng kèm PEG kéo dài (khuyến cáo 34).",
+     "Ngưng thuốc nam: không rõ thành phần; ESPGHAN không khuyến cáo điều trị thay thế (khuyến cáo 30). Ăn uống, nước, vận động bình thường (khuyến cáo 21–23), tập đi ngoài (khuyến cáo 27; QĐ 3312 mục 5.2c).",
+     "Không truyền dịch: bé không mất nước; giải thích bằng tiêu chí cụ thể (uống được, niêm mạc ẩm, tiểu bình thường). Với mẹ lo cho kỳ thi: nói đau bụng và bón sẽ đỡ sau làm sạch phân ứ, trước thứ Hai tuần sau.",
+     "Sức khỏe tâm thần, giấc ngủ: ESPGHAN nêu chuyển chuyên gia tâm thần khi có rối loạn hành vi (tr. 268), bé không có. Số giờ ngủ cần thiết: không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "PEG (polyethylene glycol) 3350 hoặc 4000, gói bột pha nước, có hoặc không điện giải",
+      "ham_luong": "Theo gói có sẵn tại cơ sở (hàm lượng mỗi gói: không có trong tài liệu đã tải)",
+      "lieu": "Làm sạch phân ứ: 40 g/ngày (≈ 1,05 g/kg; khoảng cho phép 38–57 g/ngày), chia 2 lần",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối, pha đủ nước, uống từ từ",
+      "so_ngay": "3 ngày (QĐ 3312) hoặc 3–6 ngày (ESPGHAN, tối đa 6 ngày liên tiếp); dừng khi ra phân lỏng trong, hết đau",
+      "ghi_chu": "QĐ 3312 (mục 5.2b, tr. 333); ESPGHAN 2014 khuyến cáo 31 (tr. 269), Bảng 6. Có thể són phân trong lúc làm sạch. Thụt hậu môn thay thế khi không có PEG (khuyến cáo 32)."
+     },
+     {
+      "thuoc": "PEG 3350 hoặc 4000 (cùng loại) – duy trì",
+      "ham_luong": "Như trên",
+      "lieu": "15 g/ngày (0,4 g/kg/ngày), chỉnh trong khoảng 7,6–30 g/ngày theo phân mềm mỗi ngày hoặc cách ngày, không đau; QĐ 3312 ghi 1 g/kg/ngày (38 g/ngày), vượt cận trên ESPGHAN",
+      "duong": "Uống",
+      "thoi_diem": "1 lần mỗi sáng sau ăn (cách chia lần trong ngày: không có trong tài liệu đã tải; người viết ca đề xuất)",
+      "so_ngay": "Ít nhất 2 tháng; giảm dần khi hết triệu chứng ≥ 1 tháng",
+      "ghi_chu": "ESPGHAN 2014 khuyến cáo 33, 37 (tr. 270), Bảng 6 (tr. 269); QĐ 3312 (mục 5.2c, tr. 334). Không dùng chung với thuốc nam; không thụt kèm PEG kéo dài (khuyến cáo 34)."
+     }
+    ],
+    "dan_do": [
+     "Táo bón là do phân cứng ứ lại vì nhịn đi ngoài, ít nước, thức khuya; không phải bệnh nặng và không cần truyền nước.",
+     "Đi vệ sinh ngay khi buồn kể cả ở trường; mỗi sáng ngồi bồn cầu, không bỏ vì vội; ghi nhật ký ngày đi, loại phân, thuốc đã uống.",
+     "Uống nước đều trong ngày, ăn rau trái, không bỏ bữa sáng; bớt trà sữa, mì gói. Số lượng cụ thể: không có trong tài liệu đã tải.",
+     "Ngưng gói thuốc nam; không tự mua thuốc thông tiện, thuốc nhuận tràng khác. Cần cho bác sĩ biết mọi thứ bé uống.",
+     "Uống PEG theo đơn, đúng ngày; đang làm sạch có thể són phân, không phải bệnh nặng thêm.",
+     "Bé và mẹ chưa muốn thử máu, chụp phim: đã ghi vào hồ sơ; nếu bé chậm lớn, mệt nhiều, không đỡ sau điều trị đủ thì cần làm TSH, FT4.",
+     "Đánh giá lại sau 2 tuần (ESPGHAN 2014 Hình 2, tr. 261); đến ngay khi sốt, nôn mật, đi ngoài ra máu, bụng chướng to (ESPGHAN 2014 Bảng 5, tr. 265) hoặc đau dữ dội một chỗ ở hố chậu phải."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 9 tuần",
+   "tiep_don": "Tái khám sau 9 tuần (đã làm sạch phân ứ và duy trì PEG). Bé hết đau bụng, đi ngoài đều. Mẹ hỏi có ngưng thuốc được chưa và có cần xét nghiệm kiểm tra không. Sinh hiệu: nhiệt 36,7 °C, mạch 78 l/p, HA 102/64 mmHg, nhịp thở 18 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi Châu đi khám tiêu hóa nhi, làm TSH, X-quang bụng hoặc đo áp lực hậu môn cho chắc khi bé đã khỏi là quá tay: bé đi 6–7 lần/tuần, hết đau, tăng cân, không dấu báo động (ESPGHAN 2014 Bảng 5; khuyến cáo 6, 13; Hình 2 ô 19–21). Bé vốn sợ kim và thủ tục nên càng ngại khám, mẹ tốn công, trong khi kết quả không đổi cách xử trí.",
+    "theo_doi": "Giữ Châu khám hằng tuần và duy trì PEG liều đầy đủ không giảm dù đã hết triệu chứng hơn 1 tháng là chậm bước: ESPGHAN 2014 khuyến cáo 37 (tr. 270) cho giảm dần khi đủ điều kiện. Mẹ và bé thêm mệt vì phải đến khám, bé lo nghĩ mình còn bệnh nặng và có thể tự ngưng thuốc đột ngột khi chán, nguy cơ tái phát (gần một nửa trẻ tái phát trong 5 năm, tr. 271)."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu hết đau bụng, đi ngoài mỗi ngày rồi. Em hỏi giờ ngưng thuốc luôn được chưa, với có cần thử máu chụp bụng cho chắc không ạ?",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "102/64",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Làm sạch phân ứ xong, bé đi ngoài ra nhiều phân, rồi từ tuần thứ 2–3 đi ngoài mỗi ngày hoặc cách ngày, phân mềm thành khuôn, không đau. Hết đau bụng. Từ tuần thứ 4 không còn són phân, không còn nhịn đi ở trường. Mẹ vui vì bé ăn ngon, ngủ đủ sau kỳ thi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến sau điều trị"
+    },
+    {
+     "id": "nhat_ky",
+     "noi_dung": "Nhật ký bé tự ghi: đi 6–7 lần mỗi tuần, không đau, không són, không tắc bồn cầu, liên tục hơn 5 tuần nay. Bé ngồi bồn cầu mỗi sáng và dám đi ở trường khi buồn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu chí xác nhận khỏi (hết mọi triệu chứng ≥ 1 tháng)"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Bé uống PEG 15 g mỗi sáng đều, thỉnh thoảng quên 1 ngày cuối tuần. Không dùng lại thuốc nam, không thuốc gì khác. Không nôn, không chướng bụng, không đau bụng do thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, tác dụng phụ, thuốc nam đã ngưng"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Bé uống nước khoảng 1,2–1,5 lít mỗi ngày, ăn rau trái nhiều hơn, vẫn thích trà sữa vài lần/tuần. Ngủ 7–8 giờ sau khi thi xong. Tăng 1 kg, cao thêm khoảng 0,5 cm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống, ngủ, tăng trưởng"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không sốt, không nôn mật, không có máu trong phân, không chướng bụng, không đau hố chậu phải, không mệt lạnh nữa, tay hết lạnh, da bớt khô.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu báo động, triệu chứng gợi ý suy giáp"
+    },
+    {
+     "id": "muon_ngung",
+     "noi_dung": "Mẹ hỏi ngưng hẳn PEG luôn được không vì “khỏi rồi, uống hoài sợ lờn thuốc”; bé cũng ngại pha thuốc. Mẹ cũng hỏi có nên làm xét nghiệm máu, chụp bụng kiểm tra “cho chắc, vì cô bạn nói trẻ bón lâu phải thử tuyến giáp”.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mong muốn của mẹ: ngưng thuốc, xét nghiệm kiểm tra",
+     "nhieu": 1
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Hỏi bé có chịu lấy máu không: bé vẫn sợ kim, lắc đầu; mẹ nói “thôi, nếu bác sĩ bảo không cần thì thôi”.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "sap_toi",
+     "noi_dung": "Sáu tuần nữa bé sẽ vào đợt ôn thi giữa kỳ II; lần trước đợt thi làm bé thức khuya và bón nặng.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi, da hồng, không khô. Cân nặng 39 kg (tăng 1 kg), chiều cao 148,5 cm. Niêm mạc ẩm.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không nhân. Mặt không phù, không hạch cổ.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không còn khối phân ở hố chậu trái và trên xương mu. Không điểm đau.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Không cần cho bé hôm nay vì đã hết triệu chứng và không có dấu báo động. Nếu làm (bé đồng ý, có mẹ): hậu môn bình thường, bóng trực tràng không còn đầy phân cứng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "Bé vẫn sợ kim, không đồng ý lấy máu. Không có kết quả.",
+     "n": "Không cần: đã khỏi, không dấu báo động (ESPGHAN 2014 khuyến cáo 2, 13, tr. 262, 266)."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "Bé vẫn sợ kim, không đồng ý lấy máu. Không có kết quả.",
+     "n": "Không cần hôm nay: bé đáp ứng đủ với PEG, tăng trưởng đều, mệt và lạnh tay đã hết (ESPGHAN 2014 khuyến cáo 13, tr. 266). TSH, FT4 chỉ khi có dấu báo động, nghi ngờ chẩn đoán hoặc táo bón không đáp ứng điều trị tối ưu (Hình 2 ô 19–21, tr. 261). Tôn trọng việc bé vẫn từ chối; ghi hồ sơ."
+    },
+    "xq_bung": {
+     "v": "n",
+     "r": "Mẹ không đồng ý chụp phim. Không có kết quả.",
+     "n": "Không cần: ESPGHAN 2014 khuyến cáo 6 (tr. 265) không dùng thường quy; khám bụng đã hết khối phân."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Táo bón chức năng đã đáp ứng điều trị, hết mọi triệu chứng hơn 1 tháng, đang duy trì PEG",
+     "ok": 1,
+     "n": "Không còn thỏa tiêu chuẩn Rome III: đi ngoài 6–7 lần/tuần, không són, không đau, không tắc bồn cầu, không còn khối phân ở bụng (QĐ 3312 mục 4.1, tr. 332; ESPGHAN Bảng 2, tr. 261); hết mọi triệu chứng > 1 tháng, đủ điều kiện giảm dần (ESPGHAN khuyến cáo 37, tr. 270)."
+    },
+    {
+     "t": "Hirschsprung hoặc suy giáp bị bỏ sót",
+     "n": "Không: bé đáp ứng với PEG, lớn tăng cân, hết mệt và lạnh tay, tuyến giáp bình thường, không dấu báo động (ESPGHAN Bảng 5, Hình 2 ô 19–21). Bé vẫn chưa có TSH vì không đồng ý; chưa cần khi đã khỏi và tăng trưởng đều."
+    },
+    {
+     "t": "Táo bón chưa khỏi hẳn hoặc còn ứ phân tồn dư",
+     "n": "Không: bụng không còn khối, nhật ký bình thường > 5 tuần (ESPGHAN khuyến cáo 37, tr. 270)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận bé đã khỏi bằng nhật ký và khám: không còn tiêu chuẩn Rome III, hết mọi triệu chứng ≥ 1 tháng, bụng không còn khối phân",
+     "v": "c",
+     "n": "ESPGHAN 2014 khuyến cáo 37 (tr. 270); QĐ 3312 (mục 4.1, tr. 332). Tiêu chuẩn Rome V cho trẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giảm dần PEG từng bước theo đáp ứng, không ngưng đột ngột; nếu phân cứng trở lại thì tăng lại liều trước đó và giữ thêm",
+     "v": "c",
+     "n": "ESPGHAN 2014 khuyến cáo 37 (tr. 270): giảm dần, chỉ ngưng khi hết triệu chứng ≥ 1 tháng; tr. 271: gần một nửa trẻ tái phát ít nhất một lần trong 5 năm, cần dùng lại thuốc sớm. Lịch giảm cụ thể (bao nhiêu mỗi bước, mỗi bước bao lâu): không có trong tài liệu đã tải; do bác sĩ quyết."
+    },
+    {
+     "t": "Tiếp tục thói quen: đi vệ sinh đúng lúc, ngồi bồn cầu mỗi sáng, ăn rau trái, uống nước, vận động; ghi nhật ký tiếp, nhất là sắp ôn thi",
+     "v": "c",
+     "n": "ESPGHAN 2014 khuyến cáo 21–23, 27 (tr. 268); QĐ 3312 (mục 5.2c, tr. 334); khuyến cáo theo dõi sát và dùng lại thuốc sớm (tr. 271)."
+    },
+    {
+     "t": "Không làm xét nghiệm máu, X-quang kiểm tra khi đã khỏi và không có dấu báo động; giải thích cho mẹ vì sao không cần; TSH, FT4 chỉ khi dấu báo động, chậm lớn, hoặc không đáp ứng điều trị tối ưu",
+     "v": "c",
+     "n": "ESPGHAN 2014 khuyến cáo 6, 13 (tr. 265–266); Hình 2 ô 19–21 (tr. 261). Tôn trọng việc bé vẫn từ chối: không ép."
+    },
+    {
+     "t": "Dặn tái phát: ngay khi phân cứng, đau khi đi, ba ngày không đi thì dùng lại PEG và liên hệ; tái khám khi đã giảm hết thuốc hoặc sớm hơn nếu tái phát; đến ngay khi sốt, nôn mật, ra máu, bụng chướng",
+     "v": "c",
+     "n": "ESPGHAN 2014 (tr. 271) và Bảng 5 (tr. 265). Mốc “ba ngày không đi” do người viết ca đề xuất, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng hẳn PEG ngay hôm nay",
+     "v": "w",
+     "n": "ESPGHAN 2014 khuyến cáo 37 (tr. 270): phải giảm dần, không ngưng đột ngột; gần một nửa trẻ tái phát (tr. 271)."
+    },
+    {
+     "t": "Chuyển bác sĩ tiêu hóa nhi hoặc làm TSH, X-quang, đo áp lực hậu môn kiểm tra cho chắc",
+     "v": "w",
+     "n": "Bé đã khỏi, không dấu báo động: ESPGHAN Hình 2 (ô 3, 19–21) và khuyến cáo 6, 13 không chỉ định; tốn kém, gây sợ hãi."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Táo bón chức năng đã khỏi: hết mọi triệu chứng hơn 1 tháng sau 2 tháng duy trì PEG",
+     "Không có dấu báo động, tăng trưởng đều; chưa có TSH vì bé vẫn từ chối, chưa có chỉ định",
+     "Giai đoạn giảm dần thuốc và dự phòng tái phát (sắp ôn thi giữa kỳ)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi nhật ký (số lần/tuần, độ cứng, đau, són phân, nín nhịn), tuân thủ thuốc và thuốc nam đã ngưng, ăn uống, ngủ; khám cân, cao, bụng, tuyến giáp (không bắt buộc thăm trực tràng).",
+     "Tiêu chí xác nhận khỏi: không còn đủ 2/6 tiêu chuẩn Rome III, hết mọi triệu chứng ≥ 1 tháng, bụng không còn khối phân (ESPGHAN khuyến cáo 37; QĐ 3312 mục 4.1). Nhật ký bé: 6–7 lần/tuần, > 5 tuần.",
+     "Vì sao không cần xét nghiệm hay chụp kiểm tra: bé đáp ứng điều trị, không dấu báo động, tăng trưởng đều (ESPGHAN khuyến cáo 6, 13; Hình 2 ô 19–21). Hỏi lại về từ chối: bé vẫn sợ kim, không ép. TSH, FT4 sẽ làm nếu có dấu hiệu mới hoặc tái phát nặng không đáp ứng.",
+     "Vì sao Hirschsprung, suy giáp không còn đặt ra: đáp ứng với PEG, tăng cân và chiều cao, hết mệt, lạnh tay (ATA 2014 câu 1c; ESPGHAN Bảng 5)."
+    ],
+    "phan_tich_xu_tri": [
+     "Không ngưng đột ngột: giảm dần khi hết triệu chứng ≥ 1 tháng (ESPGHAN khuyến cáo 37). Gần một nửa trẻ tái phát ít nhất một lần trong 5 năm, theo dõi sát và dùng lại thuốc sớm (tr. 271). Lịch giảm cụ thể: không có trong tài liệu đã tải.",
+     "Giải thích cho mẹ nỗi lo “lờn thuốc”: tài liệu đã tải không nêu hiện tượng lờn hoặc phụ thuộc PEG; điều cần là giảm dần và dùng lại sớm khi tái phát.",
+     "Duy trì thói quen: nước, rau trái, vận động (khuyến cáo 21–23), tập đi ngoài, nhật ký (khuyến cáo 27), nhất là khi ôn thi lại. Số giờ ngủ khuyến nghị: không có trong tài liệu đã tải.",
+     "Không xét nghiệm, không chuyển tuyến: không có chỉ định; tôn trọng quyền từ chối của bé."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "PEG 3350 hoặc 4000, gói bột (giảm dần)",
+      "ham_luong": "Theo gói có sẵn (hàm lượng: không có trong tài liệu đã tải)",
+      "lieu": "Giảm từng bước từ 15 g/ngày xuống liều thấp hơn (ví dụ 7,5 g/ngày), mỗi bước theo dõi phân mềm mỗi ngày hoặc cách ngày; nếu phân cứng trở lại thì lên lại liều trước",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi sáng sau ăn",
+      "so_ngay": "Giảm dần cho đến khi ngưng; số tuần mỗi bước và tổng thời gian: không có trong tài liệu đã tải, do bác sĩ quyết",
+      "ghi_chu": "ESPGHAN 2014 khuyến cáo 37 (tr. 270): giảm dần, chỉ ngưng khi hết triệu chứng ≥ 1 tháng; liều 7,5 g chỉ là ví dụ của người viết, không có trong tài liệu."
+     }
+    ],
+    "dan_do": [
+     "Bé đã khỏi nhưng chưa ngưng thuốc ngay; giảm PEG dần theo hướng dẫn, ghi nhật ký tiếp.",
+     "Không tự ngưng đột ngột hoặc tự mua thuốc nam, thuốc thông tiện.",
+     "Dặn tái phát: ba ngày không đi, phân cứng hoặc đau khi đi thì dùng lại PEG liều đang dùng trước đó và liên hệ phòng khám.",
+     "Giữ thói quen: ngồi bồn cầu mỗi sáng, đi khi buồn kể cả ở trường, uống nước, ăn rau trái, vận động; ngủ đủ giấc, nhất là đợt ôn thi giữa kỳ.",
+     "Chưa cần xét nghiệm hay chụp; nếu bé chậm lớn, mệt, lạnh, da khô trở lại hoặc táo bón không đáp ứng thì quay lại sớm để làm TSH, FT4.",
+     "Đến ngay khi sốt, nôn mật, đi ngoài ra máu, bụng chướng to, đau bụng dữ dội."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Châu làm sạch phân ứ ba ngày, rồi uống PEG 15 g mỗi sáng. Từ tuần thứ 3–4 bé đi ngoài mỗi ngày hoặc cách ngày, phân mềm, hết đau, không són. Sau 9 tuần bé giảm PEG từng bước và ngưng, vẫn ghi nhật ký. Hai tháng sau, đợt ôn thi giữa kỳ, bé có một lần phân cứng; mẹ cho uống lại PEG sớm như đã dặn, ba ngày sau phân mềm trở lại, không phải đi khám. Bé không phải làm xét nghiệm máu hay chụp phim nào, và mẹ không còn nhắc đến truyền nước.",
+ "nhieu": [
+  "Tự uống thuốc trước 5 ngày: gói thuốc nam không rõ loại làm bệnh cảnh “mới bón 5 ngày”, có hai lần phân sệt rồi bón lại; hỏi chung mẹ nói “chưa”. Phải hỏi cụ thể thuốc nam, lá, đông y và truy về 3 tháng.",
+  "Muốn được truyền dịch: mẹ tin truyền nước bồi bổ để thi; đáp án đúng là không truyền, giải thích bằng tiêu chí cụ thể (uống được, không mất nước) và nói điều mẹ lo (đau bụng đỡ sau làm sạch phân ứ).",
+  "Mệt, lạnh tay, da khô khi thiếu ngủ giống triệu chứng suy giáp nhưng hết khi ngủ bù; bé lớn đều, tuyến giáp bình thường."
+ ],
+ "bai_hoc_bien": [
+  "Điển hình nhưng chặt chẽ: chẩn đoán bằng hỏi bệnh và khám theo Rome III, loại trừ Hirschsprung và suy giáp bằng lâm sàng (ESPGHAN 2014 khuyến cáo 2, 13; Bảng 4–5).",
+  "Bệnh nhân từ chối xét nghiệm: tôn trọng, giải thích một lần, ghi hồ sơ, nêu phương án B; ở ca này xét nghiệm vốn không bắt buộc nên việc từ chối không làm hỏng ca. Không ép lấy máu.",
+  "Tự uống thuốc: hỏi cụ thể thuốc nam, lá, đông y; thuốc không rõ thành phần thì ngưng; truy về thời điểm khởi phát thật.",
+  "Lý do thật (muốn truyền dịch): hỏi “vì sao mẹ nghĩ cần truyền nước”; từ chối kèm giải thích, không chê niềm tin của mẹ.",
+  "Lượt tái khám khi đã khỏi: xác nhận bằng nhật ký (hết mọi triệu chứng ≥ 1 tháng), giảm PEG dần chứ không ngưng đột ngột, không xét nghiệm hay chụp kiểm tra, dặn dùng lại thuốc sớm khi tái phát (ESPGHAN khuyến cáo 37; tr. 271).",
+  "Mất ngủ làm nặng táo bón: tài liệu đã tải không nêu mối liên quan giấc ngủ với táo bón; ca dùng yếu tố thúc đẩy (đổi nếp sinh hoạt, vào trường, ESPGHAN Bảng 4) và hành vi bỏ bữa sáng, nhịn đi vệ sinh.",
+  "Són phân tràn dễ nhầm tiêu chảy và bé giấu vì xấu hổ: hỏi riêng bé, nhẹ nhàng, về quần lót dính phân."
+ ],
+ "diem_nho": [
+  "Rome III cho trẻ > 4 tuổi: ≥ 2/6 tiêu chuẩn trong ≥ 2 tháng (QĐ 3312 mục 4.1) hoặc ≥ 1 tháng (ESPGHAN Bảng 2). Rome V (2026): H2a Functional constipation; tiêu chuẩn chi tiết cho trẻ không có trong tài liệu đã tải.",
+  "Dấu báo động: khởi phát < 1 tháng, phân su > 48 giờ (ESPGHAN) hoặc > 24 giờ (ERNICA), máu trong phân khi không nứt kẽ, chậm lớn, sốt, nôn mật, chướng bụng nặng, tuyến giáp bất thường, bất thường cột sống thắt lưng – cùng (ESPGHAN Bảng 5).",
+  "Làm sạch phân ứ: PEG 1–1,5 g/kg/ngày × 3 ngày (QĐ 3312) hoặc 3–6 ngày (ESPGHAN, tối đa 6). Duy trì PEG 0,4 g/kg/ngày chỉnh 0,2–0,8 (ESPGHAN) hoặc 1 g/kg/ngày (QĐ 3312); ≥ 2 tháng; giảm dần khi hết triệu chứng ≥ 1 tháng (khuyến cáo 37).",
+  "Khoảng 50% trẻ tái phát ít nhất một lần trong 5 năm đầu (ESPGHAN tr. 271): dặn dùng lại thuốc sớm.",
+  "Không truyền dịch trong táo bón chức năng khi không mất nước; tài liệu đã tải không nêu."
+ ],
+ "nguon": [
+  "QĐ 3312 – Bộ Y tế, QĐ 3312/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em – TL-0037 – ĐÃ ĐỌC: Táo bón (mục 1–5, tr. 330–334); Suy giáp trạng bẩm sinh (mục 3.1, tr. 641)",
+  "ESPGHAN/NASPGHAN 2014 – Tabbers MM et al, Evaluation and treatment of functional constipation in infants and children, J Pediatr Gastroenterol Nutr 2014;58(2):258–274 – TL-0269 – ĐÃ ĐỌC: Hình 2 (tr. 261); Bảng 2–6; khuyến cáo 1–13, 21–38; phần tiên lượng (tr. 261–271)",
+  "Rome V 2026 – Drossman DA et al, Rome V: Disorders of Gut-Brain Interaction and the Rome V Process, Gastroenterology 2026;170(6):1083–1098 – TL-0252 – ĐÃ ĐỌC: Bảng 2 (tr. 1085), phân loại H2a. Tiêu chuẩn chẩn đoán nhi chi tiết: không có trong tài liệu đã tải",
+  "ERNICA 2020 – Kyrklund K et al, ERNICA guidelines for the management of rectosigmoid Hirschsprung's disease, Orphanet J Rare Dis 2020;15:164 – TL-0264 – ĐÃ ĐỌC: Bảng 1 (tr. 2–3)",
+  "ATA 2014 – Jonklaas J et al, Guidelines for the treatment of hypothyroidism, Thyroid 2014;24(12):1670–1751 – TL-0326 – ĐÃ ĐỌC: câu hỏi 1c, phần Discussion (tr. 1678), hướng dẫn người lớn dùng cho triệu chứng suy giáp"
+ ],
+ "ghi_chu_bien_tap": [
+  "18/12/2026 – bản 1, viết mới. Đã tra tai-lieu/mau_thuan.md (rg: táo bón, PEG, lactulose, truyền dịch, thuốc nam, từ chối) và áp dụng đúng các mục cũ: liều PEG duy trì (NH-1091 số 1), nước và chất xơ (NH-1091 số 2), ngưỡng chậm phân su (NH-1091 số 3), Rome V nhi thiếu tài liệu (NH-1091 số 4), lactulose (NH-1074 số 1), thời gian PEG làm sạch (NH-1070), truyền dịch theo yêu cầu chấm w, từ chối xét nghiệm (NH-0470, TH-0379).",
+  "Thiết kế ca: bé 13 tuổi bón từ 3 tháng (đủ mốc 2 tháng Rome III), đợt nặng sau 2 tuần ôn thi thức khuya; thuốc nam là chi tiết giấu (nhiễu), kết quả phân sệt rồi bón lại là do người viết đặt, không có trong tài liệu. Từ chối xét nghiệm nằm trong lời thoại (bé sợ kim, mẹ sợ tia xạ) và chấm điểm (TSH mức a, xét nghiệm khác n, ép buộc w). Khối phân ở hố chậu trái, vệt phân quần lót, nhật ký 6–7 lần/tuần, cân chiều cao, ngày sinh hoạt, tên nhân vật là do người viết ca đặt.",
+  "Chỗ thiếu tài liệu: tiêu chuẩn Rome V cho trẻ; tiêu chuẩn suy giáp mắc phải ở trẻ lớn (chỉ có suy giáp bẩm sinh trong QĐ 3312; ATA 2014 cho người lớn); thuốc nam và táo bón; mối liên quan giấc ngủ với táo bón; lịch giảm dần PEG; hàm lượng mỗi gói PEG tại Việt Nam; số lít nước và gam chất xơ mỗi ngày; biểu đồ tăng trưởng chuẩn; thủ tục ghi nhận từ chối của trẻ dưới 18 tuổi; hậu quả của truyền dịch không cần thiết (tả theo chung, không nguồn riêng).",
+  "Âm thanh: phổi AT-PHOI-BT-NL-01; tim mạch 84 và 78 l/p để chữ, không gắn tệp. Không có ảnh da. Lượt 2 theo xử trí chuẩn lượt 1.",
+  "Tài liệu đã đọc: TL-0037 (Táo bón; Suy giáp trạng bẩm sinh), TL-0269 (Bảng 2–6, Hình 2, khuyến cáo 1–38), TL-0252 (Bảng 2), TL-0264 (Bảng 1), TL-0326 (câu 1c)."
+ ]
+}
