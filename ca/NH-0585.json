@@ -1,0 +1,871 @@
+{
+ "ma_ca": "NH-0585",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_viem_tieu_phe_quan",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Viêm tiểu phế quản",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Hen",
+   "Tim bẩm sinh"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng",
+  "ly_do_that_su_den_kham": "Sợ mắc ung thư",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Mạc Tuệ Mẫn",
+  "tuoi": 0.05,
+  "gioi": "Nữ",
+  "nghe": "Trẻ sơ sinh (17 ngày tuổi ở lượt đầu), bú mẹ",
+  "can_nang": 3.35,
+  "chieu_cao": 51,
+  "xung_ho": "Bé gái sơ sinh, người lớn kể bệnh thay. Mẹ (chị Nhạn): bác sĩ gọi 'chị', mẹ xưng 'em', gọi con là 'cháu' hoặc 'con Mẫn'. Bà nội (bà Thìn) xưng 'bà', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Mẹ 23 tuổi, công nhân giày da, con đầu lòng, thiếu ngủ, lo nhiều mà nói vòng, đêm hay lên mạng tra bệnh. Bà nội 60 tuổi, nhanh miệng, tin kinh nghiệm nuôi ba đứa con, hay trả lời thay mẹ.",
+  "kieu_nhieu": "Kể lể lộn xộn: hai mẹ con chen lời, đang nói ho thì nhảy sang chuyện tắm, chuyện gió mùa, chuyện hàng xóm, không theo thứ tự ngày; hỏi chung thì được câu trả lời chung ('nó vẫn bú', 'cũng bình thường'). Gỡ được khi bác sĩ xin kể lại từng ngày, hỏi từng con số, hỏi riêng mẹ, rồi tóm lại cho cả hai xác nhận.",
+  "nguoi_nha": "Mẹ bế bé, bà nội đi cùng; bố (anh Tuyển) làm phụ hồ, đang ho sổ mũi, ở nhà.",
+  "ten_nguoi_nha": "Mẹ bé (chị Nhạn)",
+  "ngoai_hinh": {
+   "da": "#f2c4a2",
+   "toc": "#1d1512",
+   "kieuToc": "tre",
+   "ao": "#f3d9dd",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e6b48c",
+    "toc": "#1f1714",
+    "kieuToc": "dai",
+    "ao": "#6f8fb0",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé ho, nghẹt mũi, thở khò khè",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · ngày bệnh 3, bé 17 ngày tuổi",
+   "tiep_don": "Sáng rét, mẹ và bà nội bế bé gái 17 ngày tuổi, 3,35 kg, đến Phòng khám ngoại trú của bệnh viện đa khoa khu vực (khoa Nhi ở tầng trên) vì ho, nghẹt mũi, khò khè. Sinh hiệu: nhiệt (nách) 37,1 °C, mạch 156 l/p, nhịp thở 58 l/p, SpO₂ 94% (khí trời). Bé được quấn kín, đang thiu thiu, môi hồng.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Cho bé Mẫn về với ít thuốc ho là để một bé 17 ngày tuổi đang bú kém ở lại nhà cách viện 9 km khi bệnh còn đang lên, đỉnh thường ở ngày 3–5 (NICE NG9 mục 1.1.2). Trẻ dưới 6 tuần có thể ngưng thở mà không có dấu hiệu khác (mục 1.1.5). Đêm xuống, bà vẫn tin cháu 'bú suốt', có thể pha tiếp gói bột chưa rõ thành phần và nặn tiếp ngực cháu.",
+    "theo_doi": "Giữ lại phòng khám vài giờ rồi tính không thêm được gì: cữ bú đã hỏng ngay sau khi làm thông mũi, và đó đã là tiêu chí vào viện (NICE NG9 mục 1.3.2; WHO 2013 mục 3.6). Một con số SpO₂ đẹp lúc nằm yên dễ làm cả nhà xin về buổi trưa. Bé còn phải nằm chờ giữa phòng khám đông, không có người chăm cữ ăn.",
+    "chuyen_tuyen": "Chuyển lên bệnh viện tỉnh khi khoa Nhi ngay tại đây có đơn nguyên sơ sinh là bắt bé đi xa trong rét, chậm việc cho ăn và theo dõi. Bé chưa có ngưng thở, suy hô hấp nặng hay tím (NICE NG9 mục 1.2.1). Gia đình tốn thêm chi phí và dễ bỏ về giữa đường.",
+    "cap_cuu": "Gọi cấp cứu, đưa vào phòng hồi sức là quá mức: không ngưng thở, không rên, thở 58 l/p, SpO₂ 94% (NICE NG9 mục 1.2.1, ngưỡng trên 70 l/p). Cảnh đó làm người mẹ đang sợ ung thư càng hoảng, bà càng nghi bác sĩ định làm nhiều thứ trên cháu."
+   },
+   "loi_mo": "Bác sĩ ơi, từ hôm gió mùa về ấy, à không, từ hôm bố nó đi làm về ho sù sụ. Bà bảo tại tắm muộn. Cháu nó khụt khịt, đêm qua cứ khè khè, mà bú thì... nó vẫn bú. Bác sĩ cho cháu ít thuốc ho là được phải không ạ?",
+   "sinh_hieu": {
+    "mach": 156,
+    "ha": "Không đo",
+    "nhiet": "37,1",
+    "nhip_tho": 58,
+    "spo2": 94,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé khụt khịt, ho, thở khò khè; mẹ xin ít thuốc ho về cho uống.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do nói ra"
+    },
+    {
+     "id": "chen",
+     "noi_dung": "Hai người kể chen nhau: gió mùa về, bà bảo tại hôm kia tắm muộn, mẹ bảo tại bố đi làm về bế con; hàng xóm khuyên hơ lá trầu; bé thỉnh thoảng trớ chút sữa; bà bảo mẹ ăn rau cải lạnh nên con ho.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Kể lộn xộn, nhiều chi tiết không giúp chẩn đoán"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Gió mùa đông bắc về 5 ngày trước. Hôm kia (ngày 1) bé hắt hơi, nghẹt mũi, chảy mũi trong. Hôm qua ho từng tiếng, ngủ không yên. Từ đêm qua (ngày 3) khò khè, thở nhanh, ngực lõm nhẹ. Đây là lần đầu bé ốm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Viêm long rồi xuống đường hô hấp dưới (NICE NG9 mục 1.1.3)"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Bú mẹ hoàn toàn. Mọi ngày 10 cữ, mỗi cữ 15–20 phút. 24 giờ qua còn 8 cữ, mỗi cữ 5–7 phút là nhả vú để thở rồi ngủ thiếp; mẹ ước được 'hơn nửa một chút', khoảng 60%. Vú mẹ vẫn căng sau cữ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'cháu bú được không' thì bà đáp 'bú suốt, cứ khóc là đòi', mẹ gật. Chỉ ra con số khi hỏi số cữ, mỗi cữ bao lâu, so với mọi ngày, vú mẹ sau cữ thế nào.",
+     "k": 1,
+     "y": "Bú kém: dấu hiệu nguy hiểm ở sơ sinh"
+    },
+    {
+     "id": "ta",
+     "noi_dung": "24 giờ qua thay 4 tã ướt, mọi ngày 7–8 tã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng vào giảm thật"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Chưa lần nào ngưng thở, tím môi, co giật hay thở rên. Ngủ nhiều hơn một chút nhưng lay nhẹ là dậy, khóc được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm (NICE NG9 mục 1.2.1; WHO 2013 mục 3.6)"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Mẹ cặp nách tối qua và sáng nay 36,8–37,2 °C. Bà sờ tay chân thấy mát nên quấn ba lớp. Chưa cho thuốc hạ sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không sốt, không hạ thân nhiệt"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Bà mua ở quầy thuốc gần chợ 5 gói bột trắng 'thuốc ho trẻ con', không nhãn, người bán không nói tên. Pha với ít nước đút thìa: hôm qua 2 gói, sáng nay 1 gói; còn 2 gói trong túi áo bà. Ngoài ra chưa uống gì.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi đã cho bé uống hay bôi bất cứ thứ gì chưa: thuốc gói, siro, lá, thuốc mua ở quầy. Hỏi 'có đơn thuốc nào không' thì đáp 'không có đơn'.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Thuốc không rõ loại"
+    },
+    {
+     "id": "sinh",
+     "noi_dung": "Đẻ thường đủ 39 tuần, nặng 3,2 kg, khóc ngay, mẹ con ra viện ngày thứ 2. Đã tiêm lao và viêm gan B. Siêu âm thai không ghi bất thường tim, phổi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử chu sinh, yếu tố nguy cơ"
+    },
+    {
+     "id": "tim",
+     "noi_dung": "Trước đợt này bé bú liền một mạch, không vã mồ hôi trán, không tím khi bú hay khóc, lên cân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú kém mới xuất hiện, không gợi ý tim bẩm sinh"
+    },
+    {
+     "id": "lay",
+     "noi_dung": "Bố đi công trình về ho, sổ mũi 4 ngày nay, tối vẫn bế và hôn con. Tuần trước nhà đông người đến thăm cháu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguồn lây trong nhà"
+    },
+    {
+     "id": "khoi",
+     "noi_dung": "Ông nội hút thuốc lào ở gian trong, mấy hôm rét đóng kín cửa; bé nằm ngay buồng bên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khói thuốc (AAP 2014 KAS 12a)"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Bác ruột của bé (anh trai bố) bị hen; bà bảo 'chắc cháu giống bác, xin cái thuốc phun'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Tiền sử gia đình, không đủ để gọi là hen"
+    },
+    {
+     "id": "vu",
+     "noi_dung": "Dưới hai núm vú bé có cục cứng, núm phải rỉ ít nước đục như sữa. Thấy từ khi bé khoảng 5 ngày tuổi. Bà bảo 'cục sữa', hai hôm nay nặn cho ra hết.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi còn thấy gì lạ trên người cháu, hỏi mẹ còn lo gì, hoặc khi cởi áo khám ngực.",
+     "k": 1,
+     "y": "Mô vú sơ sinh đang bị nặn"
+    },
+    {
+     "id": "ung_thu",
+     "noi_dung": "Chị gái của mẹ vừa mổ ung thư vú tháng trước, lúc đầu cũng 'chỉ là cục nhỏ dưới núm'. Đêm qua mẹ tra mạng rồi khóc, sợ con bị ung thư. Đây là lý do mẹ quyết bế con đi ngay sáng nay, không chờ bà chữa thêm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị lo nhất điều gì, vì sao hôm nay mới đi, hoặc nhận ra chị ngập ngừng khi nói tới cục ở ngực và hỏi nhẹ nhàng.",
+     "k": 1,
+     "y": "Lý do thật: sợ ung thư"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Khi nghe lấy máu hay chụp phim: bà gạt đi 'cháu có tí máu', mẹ nói 'chiếu tia từ bé sau này ung thư, em không cho'. Hai người vẫn đồng ý cho khám, đo SpO₂, làm thông mũi và nằm viện theo dõi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm, gắn với nỗi sợ ung thư"
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Nhà cách bệnh viện 9 km đường đê, đi xe máy; đêm chỉ có mẹ và bà thức trông, bố đang ốm. Mẹ chưa biết đếm nhịp thở.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Khả năng theo dõi ở nhà (NICE NG9 mục 1.2.4)"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bé thiu thiu, lay thì dậy, khóc được nhưng mau mệt. Môi hồng, thóp phẳng, niêm mạc miệng hơi dính, mao mạch 2 giây, không vàng da. Đo nách 37,1 °C.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 3,35 kg (lúc đẻ 3,2 kg), dài 51 cm, vòng đầu 35 cm.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Hai hốc mũi đầy dịch nhầy trong, thở khụt khịt, cánh mũi phập phồng nhẹ khi bú. Họng hồng, không giả mạc.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Đếm trọn 1 phút lúc nằm yên: nhịp thở 58 l/p. Rút lõm hạ sườn mức vừa, không rút lõm nặng, không thở rên, không tím. Ran rít và ran nổ nhỏ hạt rải rác cả hai phổi, không khu trú. SpO₂ 94%.",
+     "k": 1,
+     "hien": "Nhịp thở 58 l/p. Rút lõm hạ sườn; không thở rên, không tím.",
+     "media": [
+      {
+       "vi_tri": "Vùng giữa phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít rải rác."
+      },
+      {
+       "vi_tri": "Vùng giữa phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít rải rác."
+      },
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 156 l/p, T1 T2 rõ, không âm thổi, không tiếng ngựa phi, mỏm tim không lệch, lồng ngực trước tim không đập mạnh.",
+     "k": 1,
+     "hien": "Tim đều, tần số 156 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch bẹn hai bên rõ, ngang mạch cánh tay. Không phù.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, rốn khô; gan dưới bờ sườn phải 1,5 cm, bờ mềm; lách không sờ thấy.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Trương lực cơ tốt, phản xạ Moro đối xứng, phản xạ mút có nhưng nhanh mỏi.",
+     "k": 0
+    },
+    "quan_sat_bu_me": {
+     "a": "Làm thông mũi xong rồi cho bú: bé ngậm bắt vú đúng, mút từng đợt ngắn, nhả vú nhiều lần để thở, khoảng 5 phút thì thiếp đi, đánh thức cũng không bú thêm. SpO₂ lúc bú 93–95%.",
+     "k": 1
+    },
+    "vu": {
+     "a": "Hai bên có mô tuyến chắc đàn hồi ngay dưới quầng vú, đường kính khoảng 1,5 cm (trái nhỉnh hơn), di động. Da trên không đỏ, không nóng, bé không khóc thét khi sờ; núm phải ẩm dịch trắng đục. Hạch nách không sờ thấy.",
+     "k": 1
+    },
+    "da": {
+     "a": "Da hồng, không ban, không mụn mủ, không vàng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "(Mẹ và bà không đồng ý lấy máu. Đã ghi nhận từ chối.)",
+     "n": "Không làm thường quy trong viêm tiểu phế quản (NICE NG9 2021 mục 1.3.6; AAP 2014 KAS 1c; Australasian 2025 Q4a). QĐ 3312/2015 (Viêm tiểu phế quản cấp mục 3.2) có liệt kê. Từ chối thì không đổi quyết định hôm nay."
+    },
+    "crp": {
+     "v": "n",
+     "r": "(Mẹ và bà không đồng ý lấy máu. Đã ghi nhận từ chối.)",
+     "n": "Không cần thường quy (NICE NG9 mục 1.3.6; Australasian 2025 Q4a)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch 4,2 mmol/L (mẹ đồng ý vì chỉ một giọt máu gót).",
+     "n": "Nên cân nhắc khi bú kém (Australasian 2025 Q4a(ii)); ngưỡng hạ đường huyết của WHO 2013 mục 3.6 là dưới 2,2 mmol/L. Phương án B hợp lý khi gia đình không cho lấy máu tĩnh mạch."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "(Mẹ không đồng ý chụp phim: 'tia gây ung thư'. Đã ghi nhận từ chối.)",
+     "n": "Không chụp thường quy (NICE NG9 mục 1.3.7; AAP 2014 KAS 1c; Australasian 2025 Q3a); QĐ 3312 mục 3.2 có nêu X-quang. Cân nhắc lại khi xấu đi bất ngờ (Australasian Q3b)."
+    },
+    "pcr_ho_hap": {
+     "v": "n",
+     "r": "(Mẹ không đồng ý ngoáy mũi lấy bệnh phẩm. Đã ghi nhận từ chối.)",
+     "n": "Không xét nghiệm virus thường quy (Australasian 2025 Q5; AAP 2014 KAS 1c)."
+    },
+    "echo": {
+     "v": "n",
+     "r": "(Chưa có chỉ định; mẹ cũng không muốn làm thêm.)",
+     "n": "Không âm thổi, mạch bẹn rõ, trước ốm bú khỏe: chưa có lý do làm. Bú kém vẫn phải nhớ tim bẩm sinh (WHO 2013 Bảng 6, viết cho trẻ 2 tháng–5 tuổi)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tiểu phế quản cấp ngày 3 ở trẻ sơ sinh 17 ngày tuổi, có bú kém (dấu hiệu nguy hiểm), chưa cần oxy; kèm mô vú to sinh lý sơ sinh đang bị nặn",
+     "ok": 1,
+     "n": "Viêm long rồi ho, rút lõm, ran rít, ran nổ (NICE NG9 mục 1.1.3; QĐ 3312 mục 3.1). Bú còn khoảng 60% (NICE mục 1.3.2; WHO 2013 mục 3.6). Mô vú hai bên, không viêm (nguồn bổ sung tự tìm: MedlinePlus, Seattle Children's)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Ít nghĩ: không sốt trên 39 °C, ran lan tỏa không khu trú (NICE NG9 mục 1.1.6); 58 l/p dưới ngưỡng thở nhanh dưới 2 tháng (≥ 60: QĐ 3312 Viêm phổi do vi khuẩn mục 1, WHO 3.6; > 60: QĐ 101/2014 mục V.1). Vẫn theo dõi vì tuổi này dấu hiệu kín."
+    },
+    {
+     "t": "Hen",
+     "n": "Đợt khò khè đầu tiên dưới 12 tháng thường là tiểu phế quản, có ran nổ (GINA 2026 mục 10; NICE NG9 mục 1.1.7). Bác bị hen không đủ."
+    },
+    {
+     "t": "Tim bẩm sinh",
+     "n": "Ít nghĩ: không tím, không âm thổi, mạch bẹn rõ, không vã mồ hôi khi bú, gan không to rõ (WHO 2013 Bảng 6, mục 4.8; suy rộng từ trẻ 2 tháng–5 tuổi)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết sơ sinh",
+     "n": "Chưa có sốt, hạ thân nhiệt hay li bì, nhưng bú kém là một dấu hiệu có thể của nhiễm khuẩn nặng (WHO 2013 mục 3.6, 3.8): chưa gạt hẳn, phải theo dõi nội trú."
+    },
+    {
+     "t": "Tác dụng của gói bột không rõ thành phần",
+     "n": "Không loại trừ được việc thuốc góp phần làm bé ngủ nhiều, bú kém; thành phần không biết nên không kết luận."
+    },
+    {
+     "t": "Ho gà",
+     "n": "Chưa nghĩ: không ho thành cơn, không ngưng thở, không tím; trẻ nhỏ có thể không rít (WHO 2013 mục 4.7.1)."
+    },
+    {
+     "t": "U vú, viêm vú hoặc áp xe vú",
+     "n": "Không: hai bên, di động, không đỏ, không nóng, không đau. Một bên sưng đỏ nóng mới nghĩ viêm vú (nguồn bổ sung tự tìm: Đại học Southampton, sổ tay sơ sinh)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhập khoa Nhi (đơn nguyên sơ sinh) ngay hôm nay, có nhân viên y tế đưa lên, giữ ấm trên đường",
+     "v": "c",
+     "n": "Bú còn 50–75% là tiêu chí nhập viện, tuổi dưới 3 tháng là yếu tố nguy cơ (NICE NG9 2021 mục 1.3.2–1.3.3; mục 1.2.2 ở tuyến đầu ghi 'cân nhắc chuyển'). Sơ sinh bú kém là dấu hiệu nguy hiểm, phải nhập viện hoặc chuyển gấp (WHO 2013 mục 3.6; QĐ 2341/2024 mục 2.2.2)."
+    },
+    {
+     "t": "Theo dõi nhịp thở, rút lõm, SpO₂, cơn ngưng thở, lượng bú; cho oxy khi SpO₂ kéo dài dưới 92% HOẶC khi ≤ 90%",
+     "v": "c",
+     "n": "Trẻ dưới 6 tuần: NICE NG9 mục 1.4.4 lấy 92% (thận trọng hơn); WHO 2013 mục 3.10.3 lấy ≤ 90%. Lúc này 94% nên chưa cần oxy. Theo dõi sát vì dưới 6 tuần có thể ngưng thở đơn độc (NICE mục 1.1.5; Australasian 2025 Q13)."
+    },
+    {
+     "t": "Làm thông mũi trước mỗi cữ bú: nhỏ nước muối 0,9% hoặc lau bằng khăn xoắn bấc; hút nông, nhẹ khi dịch cản bú",
+     "v": "c",
+     "n": "NICE NG9 mục 1.4.6–1.4.7; WHO 2013 mục 4.4; Australasian 2025 Q16a(ii), Q17(ii). Không hút sâu (Q16b)."
+    },
+    {
+     "t": "Tiếp tục sữa mẹ, chia cữ nhỏ; không đủ thì vắt sữa cho ăn thìa hoặc ống thông dạ dày, không truyền dịch thường quy",
+     "v": "c",
+     "n": "NICE NG9 mục 1.4.11–1.4.12; AAP 2014 KAS 9; Australasian 2025 Q20a; WHO 2013 mục 4.5.1."
+    },
+    {
+     "t": "Không khí dung thuốc giãn phế quản thường quy HOẶC khí dung salbutamol khi có thở rít, co thắt (theo dõi đáp ứng)",
+     "v": "c",
+     "n": "NICE NG9 mục 1.4.3 và AAP 2014 KAS 2: không salbutamol. QĐ 3312/2015 mục 5.2: salbutamol 150 µg/kg/lần khi có thở rít. Bé đang có ran rít nên cả hai cách đều hợp lệ."
+    },
+    {
+     "t": "Không kháng sinh HOẶC tiêm liều đầu ampicillin + gentamicin tại khoa vì sơ sinh có dấu hiệu nguy hiểm",
+     "v": "c",
+     "n": "NICE NG9 mục 1.4.3, AAP 2014 KAS 8: không kháng sinh nếu không có hay không nghi mạnh nhiễm khuẩn kèm. WHO 2013 mục 3.6, 3.14: sơ sinh có dấu hiệu nguy hiểm thì cho ampicillin + gentamicin. Khác nhau vì WHO viết chung cho nơi khó loại trừ nhiễm khuẩn huyết."
+    },
+    {
+     "t": "Ngưng gói bột không nhãn; xin hai gói còn lại, ghi vào hồ sơ số gói đã uống, giờ uống, bàn giao cho khoa Nhi",
+     "v": "c",
+     "n": "Thành phần không biết nên không loại được chất có hại; chế phẩm ho có atropin, codein, cồn có thể gây hại (WHO 2013 mục 4.4, viết cho trẻ lớn hơn, suy rộng)."
+    },
+    {
+     "t": "Tôn trọng việc từ chối xét nghiệm: giải thích lợi, hại; nói rõ khi nào sẽ đề nghị lại; ghi hồ sơ, cha mẹ ký",
+     "v": "c",
+     "n": "Xét nghiệm không làm thường quy (NICE NG9 mục 1.3.6–1.3.7). Luật KBCB 2023 Điều 13 (từ chối sau khi được tư vấn phải cam kết bằng văn bản), Điều 15 khoản 3 (người chưa thành niên do người đại diện quyết); áp cho từ chối xét nghiệm là suy rộng."
+    },
+    {
+     "t": "Khám ngực, trả lời thẳng nỗi sợ ung thư; dặn không nặn, không đắp lá; quay lại nếu sưng một bên, đỏ, nóng, chảy mủ",
+     "v": "c",
+     "n": "Mô vú to do nội tiết của mẹ, nặn dễ gây nhiễm khuẩn, áp xe (nguồn bổ sung tự tìm: medlineplus.gov/ency/article/001911.htm; seattlechildrens.org, Breast Symptoms – Child)."
+    },
+    {
+     "t": "Phòng lây và khói thuốc: rửa tay, bố đang ho đeo khẩu trang và không hôn con, không hút thuốc trong nhà",
+     "v": "c",
+     "n": "AAP 2014 KAS 11a, 12a–12b; NICE NG9 mục 1.6.1; QĐ 3312/2015 mục 6."
+    },
+    {
+     "t": "Vỗ rung, hút đờm",
+     "v": "a",
+     "n": "QĐ 3312/2015 mục 5.2 có nêu; NICE NG9 mục 1.4.1, AAP 2014 KAS 7, Australasian 2025 Q15 không làm ở trẻ không bệnh nền. Không bắt buộc."
+    },
+    {
+     "t": "Cho về kèm thuốc ho, hẹn vài ngày nữa",
+     "v": "h",
+     "n": "Bỏ qua dấu hiệu nguy hiểm ở sơ sinh đang trước đỉnh bệnh (WHO 2013 mục 3.6; NICE NG9 mục 1.1.2); thuốc ho có thể gây hại (WHO mục 4.4)."
+    },
+    {
+     "t": "Nặn tiếp hoặc đắp lá lên cục ở ngực",
+     "v": "h",
+     "n": "Nguy cơ viêm vú, áp xe (nguồn bổ sung tự tìm: seattlechildrens.org; medlineplus.gov 001911)."
+    },
+    {
+     "t": "Corticoid uống, tiêm hoặc khí dung",
+     "v": "w",
+     "n": "NICE NG9 mục 1.4.3; AAP 2014 KAS 5; Australasian 2025 Q11a. QĐ 3312 mục 5.1 chỉ nêu cân nhắc methylprednisolon ở thể nặng suy hô hấp."
+    },
+    {
+     "t": "Nhỏ mũi naphazolin hay thuốc co mạch khác cho đỡ nghẹt",
+     "v": "w",
+     "n": "QĐ 5643/2015, Ngạt mũi mục 4.1: naphazolin không dùng cho trẻ sơ sinh; WHO 2013 mục 4.4: không thuốc nhỏ mũi có hoạt chất."
+    },
+    {
+     "t": "Ép gia đình làm xét nghiệm, hoặc không nhận điều trị nếu họ không cho lấy máu",
+     "v": "w",
+     "n": "Chẩn đoán là lâm sàng (AAP 2014 KAS 1a; NICE NG9 mục 1.1.3); ép chỉ làm mất bé khỏi chỗ cần theo dõi. Luật KBCB 2023 Điều 10 khoản 4: không bị ép buộc khám chữa bệnh."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tiểu phế quản cấp, ngày bệnh 3, trẻ sơ sinh 17 ngày tuổi",
+     "Nặng ở điểm bú kém (khoảng 60%, 4 tã ướt): đủ tiêu chí nhập viện; chưa suy hô hấp nặng (58 l/p, SpO₂ 94%)",
+     "Yếu tố nguy cơ: dưới 6 tuần, khói thuốc lào, người ốm trong nhà",
+     "Đang uống thuốc bột không rõ loại",
+     "Mô vú to sinh lý hai bên, đang bị nặn; mẹ sợ con ung thư",
+     "Gia đình từ chối lấy máu, chụp phim"
+    ],
+    "phan_tich_chan_doan": [
+     "Gỡ lời kể lộn xộn: để hai người nói một lượt, rồi xin phép 'kể lại từng ngày từ hôm cháu hắt hơi đầu tiên'. Hỏi mẹ trước, bà bổ sung sau. Mỗi ý đóng bằng con số (cữ, phút, tã, nhiệt độ), rồi đọc lại cho cả hai xác nhận.",
+     "Thứ tự hỏi: diễn biến theo ngày → bú và tã → ngưng thở, tím, li bì → nhiệt độ đo thật → đã uống, bôi gì → sinh đẻ, tim → ai ốm, ai hút thuốc → chị còn lo gì. Khám: nhìn bé lúc yên, đếm thở trọn phút, rút lõm, phổi, tim, mạch bẹn, gan, xem một cữ bú, cởi áo nhìn toàn thân (NICE NG9 mục 1.1.3, 1.1.8).",
+     "Cận lâm sàng: SpO₂ là số đo cần nhất (NICE mục 1.1.8). Máu, phim, virus không làm thường quy (mục 1.3.6–1.3.7; AAP 2014 KAS 1c), nên lời từ chối không cản chẩn đoán. Chỉ nên đo đường huyết gót vì bé bú kém.",
+     "Dừng lại trước khi chốt: bú kém ở sơ sinh còn có thể là nhiễm khuẩn huyết, viêm phổi, tim bẩm sinh, hoặc do thuốc đã uống. Lâm sàng nghiêng về tiểu phế quản, nhưng ba khả năng kia là lý do phải để bé ở lại viện."
+    ],
+    "phan_tich_xu_tri": [
+     "Vì sao nhập viện dù số đo chưa 'đỏ': 58 l/p, SpO₂ 94%, không sốt dễ làm người khám cho về. Quyết định nằm ở cữ bú. Hai ngưỡng sơ sinh khác nhau: WHO 2013 mục 3.6 chỉ cần 'bú không tốt', thở ≥ 60 là dấu hiệu nguy hiểm; NICE NG9 lượng hóa bú 50–75% (mục 1.3.2), thở trên 60 mới cân nhắc chuyển, trên 70 là cấp cứu (mục 1.2.1–1.2.2). Cả hai đều đưa bé này vào viện.",
+     "Nói với gia đình: 'Cháu đang bị viêm các phế quản nhỏ do virus. Điều em lo là cháu bú chỉ còn hơn nửa, mới 17 ngày tuổi, mà bệnh này còn có thể nặng thêm vài hôm. Nằm viện là để đếm thở, đo ôxy và giúp cháu ăn, không phải để chích lấy máu.' (đỉnh bệnh ngày 3–5: NICE NG9 mục 1.1.2)",
+     "Từ chối xét nghiệm: hỏi bà và mẹ sợ điều gì, không tranh cãi. 'Hôm nay không có xét nghiệm nào bắt buộc, chị từ chối em vẫn chăm cháu đầy đủ, em ghi vào hồ sơ và anh chị ký. Nếu cháu sốt từ 38 độ (NICE NG143 mục 1.2.12; WHO 3.6) hoặc nặng lên bất thường (Australasian Q3b, Q4b), em sẽ xin làm lại và giải thích vì sao lúc đó cần.'",
+     "Gói bột: không mắng bà. 'Bà thương cháu nên mua, nhưng không ai biết trong gói có gì, bà đưa con giữ để bác sĩ biết cháu đã uống gì.'",
+     "Nỗi sợ ung thư: 'Cục hai bên ở ngực là tuyến vú phồng do nội tiết của mẹ còn trong người cháu, gặp ở cả bé trai lẫn bé gái, thường tự xẹp. Đây là thay đổi hay gặp ở trẻ mới đẻ, không giống cái cục của chị gái chị. Đừng nặn.' Rồi hỏi mẹ còn muốn hỏi gì; người mẹ yên tâm mới nghe được lời dặn về hô hấp."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Nước muối sinh lý",
+      "ham_luong": "Natri clorid 0,9%",
+      "lieu": "Nhỏ mỗi bên mũi rồi lau (số giọt: không có trong tài liệu đã tải)",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Trước cữ bú khi mũi tắc",
+      "so_ngay": "Đến khi hết nghẹt",
+      "ghi_chu": "WHO 2013 mục 4.4; Australasian 2025 Q17(ii)."
+     },
+     {
+      "thuoc": "Sữa mẹ (bú trực tiếp hoặc vắt)",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Cữ nhỏ, nhiều lần; khoa Nhi tính lượng nếu ăn qua ống thông",
+      "duong": "Đường miệng hoặc ống thông dạ dày",
+      "thoi_diem": "Cả ngày đêm",
+      "so_ngay": "Suốt đợt bệnh",
+      "ghi_chu": "NICE NG9 mục 1.4.11; AAP 2014 KAS 9, 13."
+     },
+     {
+      "thuoc": "Salbutamol khí dung (không bắt buộc)",
+      "ham_luong": "Dung dịch khí dung",
+      "lieu": "150 µg/kg/lần, khoảng 0,5 mg cho bé 3,35 kg",
+      "duong": "Khí dung",
+      "thoi_diem": "Khi còn ran rít, bác sĩ khoa Nhi quyết",
+      "so_ngay": "Ngưng nếu không đáp ứng",
+      "ghi_chu": "QĐ 3312/2015 mục 5.2. Cách kia: không dùng (NICE NG9 mục 1.4.3; AAP 2014 KAS 2)."
+     },
+     {
+      "thuoc": "Ampicillin (không bắt buộc)",
+      "ham_luong": "Lọ tiêm",
+      "lieu": "50 mg/kg/lần, khoảng 170 mg",
+      "duong": "Tiêm bắp hoặc tĩnh mạch",
+      "thoi_diem": "Mỗi 8 giờ (tuần tuổi 2–4)",
+      "so_ngay": "Liều đầu tại khoa; tiếp hay ngưng do khoa Nhi",
+      "ghi_chu": "WHO 2013 mục 3.6, 3.14. Cách kia: không kháng sinh (NICE NG9 mục 1.4.3; AAP 2014 KAS 8)."
+     },
+     {
+      "thuoc": "Gentamicin (không bắt buộc)",
+      "ham_luong": "Ống tiêm",
+      "lieu": "7,5 mg/kg, khoảng 25 mg",
+      "duong": "Tiêm bắp hoặc tĩnh mạch",
+      "thoi_diem": "1 lần/ngày (tuần tuổi 2–4)",
+      "so_ngay": "Đi cùng ampicillin",
+      "ghi_chu": "WHO 2013 mục 3.14. Cách kia: không kháng sinh (NICE, AAP)."
+     },
+     {
+      "thuoc": "Gói bột 'thuốc ho' không nhãn",
+      "ham_luong": "Không rõ",
+      "lieu": "NGƯNG",
+      "duong": "Ngưng",
+      "thoi_diem": "Từ bây giờ",
+      "so_ngay": "Ngưng hẳn",
+      "ghi_chu": "Không rõ thành phần; không cho chế phẩm ho có thể gây hại (WHO 2013 mục 4.4)."
+     }
+    ],
+    "dan_do": [
+     "Báo điều dưỡng ngay nếu bé ngưng thở, tím môi, thở rên, rút lõm sâu, bỏ bú, khó đánh thức (NICE NG9 mục 1.2.1; WHO 2013 mục 3.6).",
+     "Ghi mỗi cữ bú và tã ướt để bác sĩ buồng xem.",
+     "Không cho uống gì ngoài sữa mẹ và thuốc của bệnh viện; không nặn, không đắp lá lên ngực bé.",
+     "Người đang ho, sổ mũi đeo khẩu trang, rửa tay, không hôn bé; ông hút thuốc ngoài sân (AAP 2014 KAS 11a, 12b).",
+     "Muốn đổi ý về xét nghiệm, hoặc lo thêm điều gì, cứ hỏi lại bác sĩ."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám ngày bệnh 24, bé 38 ngày tuổi",
+   "tiep_don": "Hai tuần sau ra viện, mẹ và bà nội bế bé gái 38 ngày tuổi, 3,85 kg, đến tái khám. Giấy ra viện: viêm tiểu phế quản, nằm khoa Nhi 7 ngày; ngày bệnh 5 SpO₂ còn 90%, thở oxy gọng mũi và ăn qua ống thông 2 ngày; không lấy máu, không chụp phim (gia đình từ chối, đã ký); ra viện ngày bệnh 10 khi tự thở ổn, bú đủ. Sinh hiệu: nhiệt (nách) 36,8 °C, mạch 142 l/p, nhịp thở 44 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho nhập viện lại để 'kiểm tra vì lâu khỏi' không có chỉ định: thở 44 l/p, SpO₂ 98%, bú đủ, lên cân (NICE NG9 mục 1.3.2). Bé vừa khỏi lại nằm cạnh trẻ đang nhiễm virus, nguy cơ lây chéo (WHO 2013 mục 4.5.1), và mẹ càng tin con mang bệnh nặng.",
+    "chuyen_tuyen": "Gửi tuyến trên chụp phim phổi, siêu âm ngực hay khám ung bướu cho một bé đã hết triệu chứng là đi xa không đổi được xử trí; X-quang không làm thường quy (NICE NG9 mục 1.3.7). Tờ giấy chuyển tuyến đủ để người mẹ tin đúng là 'u'."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu hết ho rồi, mà sao lâu thế, người ta bảo năm hôm là về... À cái cục thì nó bé đi. Bà bảo cứ chụp cho nó tấm phim, mà em thì em sợ...",
+   "sinh_hieu": {
+    "mach": 142,
+    "ha": "Không đo",
+    "nhiet": "36,8",
+    "nhip_tho": 44,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến tái khám theo giấy hẹn: cháu hết ho, bú tốt; mẹ than 'sao lâu khỏi thế'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ hoàn toàn"
+    },
+    {
+     "id": "chen",
+     "noi_dung": "Bà và mẹ lại chen nhau: chuyện giường bệnh đông, chuyện bố nghỉ làm, chuyện cháu hay vặn mình, chuyện người ta bảo năm hôm là được về.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Kể lộn xộn"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Trong viện khò khè hết dần quanh ngày bệnh 9–10. Về nhà còn ho vài tiếng mỗi ngày, thưa dần; tiếng ho cuối cùng ở ngày bệnh 22, hai hôm nay không ho. Không ho thành cơn, không rít, không nôn sau ho, không tím.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Quỹ đạo chậm nhưng một chiều đi xuống"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Bú 9–10 cữ, mỗi cữ 15–20 phút, 7–8 tã ướt. Không vã mồ hôi, không tím khi bú.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú đã trở lại như trước"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Từ khi ra viện không sốt (cặp nách 36,7–37,0 °C), không ngưng thở, không li bì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "lo_phoi",
+     "noi_dung": "Mẹ sợ ho hơn ba tuần là trong phổi 'có u', 'ung thư phổi'. Bà thì muốn chụp một phim 'cho chắc' vì cháu lâu khỏi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ lộ khi bác sĩ hỏi mẹ còn lo gì, hỏi vì sao thấy 'lâu', hoặc hỏi bà muốn khám thêm gì.",
+     "k": 1,
+     "y": "Nỗi sợ ung thư đổi chỗ sang phổi"
+    },
+    {
+     "id": "vu",
+     "noi_dung": "Cục ở ngực nhỏ đi nhiều, hết rỉ nước; bà đã thôi nặn từ hôm được dặn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mô vú đang thoái lui"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Hiện không uống thuốc gì. Bà vừa mua lại 3 gói bột ở quầy cũ, cất sẵn 'phòng khi cháu ho lại'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi nhà còn thuốc gì, nếu cháu ho lại thì định làm thế nào, hoặc hỏi thẳng về gói bột.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Nguy cơ tự dùng lại"
+    },
+    {
+     "id": "khoi",
+     "noi_dung": "Bố đã khỏi ho. Ông nội phần lớn hút ngoài sân, tối rét vẫn hút trong gian trong.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Khói thuốc còn sót"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Bà hỏi cháu khò khè một lần rồi thì có thành hen giống bác không.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Lo về hen"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bé tỉnh, hồng, khóc to, thức dậy đòi bú. Thóp phẳng, niêm mạc ẩm, không vàng da. Đo nách 36,8 °C.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 3,85 kg (lúc vào viện 3,35 kg), dài 52,5 cm, vòng đầu 36,5 cm.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Mũi thông, còn ít vảy khô. Họng không đỏ.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 44 l/p, không rút lõm, không thở rên. Phổi thông khí đều hai bên, không ran rít, không ran nổ. SpO₂ 98%.",
+     "k": 1,
+     "hien": "Nhịp thở 44 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 142 l/p, T1 T2 rõ, không âm thổi, mỏm tim đúng chỗ.",
+     "k": 1,
+     "hien": "Tim đều, tần số 142 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch bẹn hai bên rõ.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, gan 1 cm dưới bờ sườn.",
+     "k": 0
+    },
+    "quan_sat_bu_me": {
+     "a": "Bú liền mạch hơn 10 phút, nuốt đều, không nhả để thở, không ho sặc.",
+     "k": 1
+    },
+    "vu": {
+     "a": "Mô tuyến dưới quầng vú hai bên còn khoảng 0,7 cm, mềm hơn, không đỏ, không tiết dịch.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "n",
+     "r": "(Không chụp: mẹ vẫn không đồng ý, và không có chỉ định.)",
+     "n": "Bé đã khỏi, phổi sạch; X-quang không làm thường quy, hình ảnh dễ lẫn viêm phổi (NICE NG9 mục 1.3.7). Chỉ cân nhắc khi xấu đi bất ngờ hoặc diễn tiến không giống tiểu phế quản (Australasian 2025 Q3b)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "(Gia đình không đồng ý lấy máu; cũng không có chỉ định.)",
+     "n": "Xét nghiệm không đổi xử trí ở bé đã khỏi (NICE NG9 mục 1.3.6; AAP 2014 KAS 1c)."
+    },
+    "sa_mo_mem": {
+     "v": "n",
+     "r": "(Chưa có chỉ định.)",
+     "n": "Mô vú hai bên đang nhỏ lại, không dấu hiệu ổ mủ; theo dõi bằng khám."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tiểu phế quản đã khỏi hoàn toàn, hồi phục chậm hơn thường gặp nhưng không biến chứng; mô vú sơ sinh đang thoái lui",
+     "ok": 1,
+     "n": "Hai ngày không ho, thở 44 l/p, SpO₂ 98%, phổi sạch, bú đủ, lên cân. 90% trẻ hết ho trong 3 tuần (NICE NG9 mục 1.1.2), bé này 22 ngày."
+    },
+    {
+     "t": "Viêm phổi bội nhiễm",
+     "n": "Không: không sốt, phổi không còn ran, bú đủ (NICE NG9 mục 1.1.6)."
+    },
+    {
+     "t": "Ho gà",
+     "n": "Cần hỏi vì ho quá 14 ngày: không ho thành cơn, không ngưng thở, không tím, ho tự thưa rồi dứt (WHO 2013 mục 4.7, 4.7.1)."
+    },
+    {
+     "t": "Hen",
+     "n": "Một đợt khò khè đầu tiên ở tuổi này không phải hen (GINA 2026 mục 10)."
+    },
+    {
+     "t": "Tim bẩm sinh",
+     "n": "Không gợi ý: không âm thổi, bú không mệt, không vã mồ hôi, tăng cân (WHO 2013 Bảng 6)."
+    },
+    {
+     "t": "U phổi, ung thư",
+     "n": "Không có cơ sở lâm sàng: triệu chứng đã hết hẳn, khám bình thường; diễn tiến khớp một đợt nhiễm virus."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận khỏi bằng lâm sàng (hết ho, thở, SpO₂, phổi, cữ bú, cân); không chụp phim, không xét nghiệm kiểm tra",
+     "v": "c",
+     "n": "NICE NG9 mục 1.3.6–1.3.7; AAP 2014 KAS 1c; Australasian 2025 Q3a–b, Q4a."
+    },
+    {
+     "t": "Không kê thêm thuốc; không khí dung 'phòng hen', không kháng sinh 'cho sạch phổi'",
+     "v": "c",
+     "n": "NICE NG9 mục 1.4.3; AAP 2014 KAS 2, 5, 8; WHO 2013 mục 4.5.1 (khỏe, không sốt, bú tốt thì không cần kháng sinh)."
+    },
+    {
+     "t": "Giải thích quỹ đạo ho và trả lời thẳng nỗi sợ 'u phổi'",
+     "v": "c",
+     "n": "Đỉnh ngày 3–5, 90% hết ho trong 3 tuần (NICE NG9 mục 1.1.2); số còn lại chậm hơn. Bé đã hết, khám bình thường."
+    },
+    {
+     "t": "Dặn mốc khám lại: ho trở lại kéo quá 14 ngày HOẶC quá 3 tuần, ho thành cơn, khò khè tái nhiều đợt, chậm lên cân",
+     "v": "c",
+     "n": "Ho ≥ 14 ngày là ho mạn cần tìm nguyên nhân (WHO 2013 mục 4.7); mốc 3 tuần của tiểu phế quản (NICE NG9 mục 1.1.2; WHO mục 4.5.1). Khò khè có thể tái vài tháng (WHO mục 4.5.1)."
+    },
+    {
+     "t": "Bỏ 3 gói bột mới mua; hỏi bác sĩ trước khi cho bé uống bất cứ thứ gì",
+     "v": "c",
+     "n": "Không rõ thành phần; không chế phẩm ho có thể gây hại (WHO 2013 mục 4.4)."
+    },
+    {
+     "t": "Theo dõi mô vú ở các lần khám định kỳ, không nặn; khám sớm nếu to lên, đỏ, đau hoặc còn sau 6 tháng",
+     "v": "c",
+     "n": "Nguồn bổ sung tự tìm ghi hai mốc: quanh tuần thứ hai (medlineplus.gov 001911) HOẶC 2–4 tuần, bé bú mẹ có thể tới 6 tháng (seattlechildrens.org). QĐ 3312/2015, Dậy thì sớm mục 4.3: phát triển tuyến vú đơn độc thì theo dõi mỗi 6 tháng."
+    },
+    {
+     "t": "Nhắc dấu hiệu đỏ và ngưỡng sốt của trẻ dưới 3 tháng",
+     "v": "c",
+     "n": "NICE NG9 mục 1.6.1; NICE NG143 mục 1.2.12 (từ 38 °C là nguy cơ cao)."
+    },
+    {
+     "t": "Bú mẹ hoàn toàn đến 6 tháng, nhà không khói thuốc, rửa tay trước khi bế",
+     "v": "c",
+     "n": "AAP 2014 KAS 11a, 12b, 13; QĐ 3312/2015 mục 6."
+    },
+    {
+     "t": "Chụp X-quang theo ý bà 'cho chắc'",
+     "v": "w",
+     "n": "NICE NG9 mục 1.3.7: không thường quy, hình ảnh dễ lẫn viêm phổi, kéo theo kháng sinh không cần."
+    },
+    {
+     "t": "Siêu âm, xét nghiệm nội tiết hoặc gửi khám ung bướu vì cục ở ngực",
+     "v": "w",
+     "n": "Mô vú đang nhỏ lại, không dấu hiệu bất thường; chỉ củng cố nỗi sợ (nguồn bổ sung tự tìm: seattlechildrens.org)."
+    },
+    {
+     "t": "Cho giữ gói bột hoặc kê siro ho dự phòng",
+     "v": "h",
+     "n": "WHO 2013 mục 4.4: chế phẩm ho có thể gây hại; thuốc không nhãn thì không ai kiểm soát được liều."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tiểu phế quản đã khỏi hoàn toàn, không biến chứng",
+     "Hồi phục chậm hơn thường gặp (ho 22 ngày)",
+     "Mô vú sơ sinh đang thoái lui",
+     "Còn hai việc phải giải quyết: nỗi sợ ung thư và gói bột mới mua"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: đọc giấy ra viện → từ lúc về đến nay cái gì hết, hết ngày nào → bú, tã, cân → dấu hiệu nguy hiểm → đã hay định cho uống gì → còn lo gì. Khám: đếm thở, SpO₂, phổi, tim, cân, xem bú, ngực.",
+     "Tiêu chí khỏi: hết triệu chứng, thở bình thường không rút lõm, SpO₂ 98%, phổi sạch, bú như trước, tăng cân. Đủ cả thì không cần phim hay máu (NICE NG9 mục 1.3.6–1.3.7).",
+     "Chậm hay bất thường: ho thưa dần rồi dứt là chậm. Bất thường là ho dữ dội dần, thành cơn, sốt, bỏ bú, chậm cân, thở nhanh lại; khi đó mới mở lại chẩn đoán (ho gà, dị vật, lao, tim; WHO 2013 mục 4.7)."
+    ],
+    "phan_tich_xu_tri": [
+     "Đỡ hoàn toàn vẫn còn việc: khép đợt bệnh bằng lời giải thích, gỡ gói bột, hẹn mốc.",
+     "Nói với mẹ: 'Lâu hơn người ta hẹn làm chị sợ là phải. Chín trong mười bé hết ho trong ba tuần, cháu hơn một chút. Phổi cháu giờ sạch, ôxy 98, lên cân; em không thấy dấu hiệu nào của khối u. Chụp phim hôm nay không cho chị biết thêm điều gì tốt hơn những gì em vừa khám.'",
+     "Nói với bà: 'Con biết bà muốn có sẵn thuốc cho đỡ lo. Bà đưa con mấy gói, cháu ho lại thì bế đến, bất kể giờ nào.'",
+     "Câu hỏi về hen: một đợt ở tuổi này chưa nói được gì (GINA 2026 mục 10); ghi lại những lần khò khè sau này."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "Đã khỏi (NICE NG9 mục 1.4.3; WHO 2013 mục 4.5.1)."
+     },
+     {
+      "thuoc": "Sữa mẹ",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Theo nhu cầu",
+      "duong": "Bú mẹ",
+      "thoi_diem": "Cả ngày đêm",
+      "so_ngay": "Hoàn toàn đến 6 tháng",
+      "ghi_chu": "AAP 2014 KAS 13."
+     }
+    ],
+    "dan_do": [
+     "Đến ngay nếu ngưng thở, tím, thở rên, rút lõm, bú còn 50–75%, 12 giờ không ướt tã, li bì (NICE NG9 mục 1.6.1) hoặc sốt từ 38 °C (NICE NG143 mục 1.2.12).",
+     "Ho trở lại kéo quá 14 ngày (WHO 2013 mục 4.7) hoặc quá 3 tuần (NICE NG9 mục 1.1.2), ho từng cơn, khò khè tái lại: khám.",
+     "Không nặn ngực bé; sưng đỏ một bên thì đi khám trong ngày (nguồn bổ sung tự tìm: seattlechildrens.org).",
+     "Không dùng thuốc không nhãn; ông hút thuốc ngoài sân kể cả đêm rét (AAP 2014 KAS 12b)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé Mẫn nằm khoa Nhi 7 ngày, có 2 ngày cần oxy và ăn qua ống thông, không biến chứng. Ho dứt ở ngày bệnh 22, lâu hơn mức gia đình chờ đợi; tái khám ngày 24 đã khỏi hoàn toàn. Mô vú xẹp dần và hết khi bé gần 3 tháng. Bà đưa nộp ba gói bột; mẹ thôi tra mạng ban đêm về 'cục ở vú' sau khi được giải thích đến nơi.",
+ "nhieu": [
+  "Hai người lớn kể chen nhau, nhảy từ gió mùa sang chuyện tắm, chuyện mẹ ăn rau lạnh, chuyện trớ sữa.",
+  "Bà khẳng định 'bú suốt' trong khi mỗi cữ chỉ còn 5–7 phút.",
+  "Gói bột 'thuốc ho' không nhãn, sau còn mua thêm.",
+  "Bác ruột bị hen, bà muốn thuốc phun.",
+  "Lý do thật: bác gái vừa mổ ung thư vú, mẹ sợ cục ở ngực con là ung thư; nỗi sợ ấy cũng khiến mẹ từ chối chụp phim."
+ ],
+ "bai_hoc_bien": [
+  "Kể lể lộn xộn: cho kể một lượt, rồi tự dựng lại theo ngày, đóng từng ý bằng con số và đọc lại để xác nhận; hỏi chung chỉ nhận được câu trả lời chung.",
+  "Sơ sinh: bú kém một mình đã đủ đổi nơi điều trị (WHO 2013 mục 3.6; QĐ 2341/2024 mục 2.2.2); phải xem tận mắt một cữ bú.",
+  "Từ chối xét nghiệm: xét nghiệm không bắt buộc thì tôn trọng, ghi nhận, nêu rõ điều kiện đề nghị lại; đừng để chuyện lấy máu làm hỏng việc nhập viện.",
+  "Thuốc không rõ loại: xin xem, giữ lại, ghi số lần uống; không đoán thành phần.",
+  "Khỏi chậm hơn dự kiến: chậm nhưng một chiều đi xuống khác với xấu đi; xác nhận khỏi bằng lâm sàng, không phải bằng phim."
+ ],
+ "diem_nho": [
+  "Chẩn đoán lâm sàng: viêm long 1–3 ngày rồi ho dai, thở nhanh hoặc rút lõm, khò khè hoặc ran nổ; 90% hết ho trong 3 tuần (NICE NG9 mục 1.1.2–1.1.3).",
+  "Nhập viện: ngưng thở; SpO₂ kéo dài dưới 92% (dưới 6 tuần); bú còn 50–75%; suy hô hấp nặng kéo dài (NICE NG9 mục 1.3.2).",
+  "Dấu hiệu nguy hiểm sơ sinh: bú không tốt, co giật, li bì, thở ≥ 60, rên, rút lõm nặng, trên 38 °C, dưới 35,5 °C, tím trung ương (WHO 2013 mục 3.6).",
+  "Không thường quy: máu, X-quang, virus, kháng sinh, corticoid, adrenalin, nước muối ưu trương (NICE mục 1.3.6–1.3.7, 1.4.3).",
+  "Cục hai bên dưới núm vú ở sơ sinh thường do nội tiết mẹ: không nặn (nguồn bổ sung tự tìm: medlineplus.gov/ency/article/001911.htm)."
+ ],
+ "nguon": [
+  "NICE NG9 2021 – Bronchiolitis in children – TL-0260 – ĐÃ ĐỌC: mục 1.1.1–1.1.10, 1.2.1–1.2.4, 1.3.1–1.3.9, 1.4.1–1.4.12, 1.5.1, 1.6.1",
+  "WHO 2013 – Pocket book of hospital care for children – TL-0250 – ĐÃ ĐỌC: mục 3.6, 3.10.3, 3.14, 4.4, 4.5.1, 4.7, 4.7.1, 4.8, Bảng 6",
+  "QĐ 3312/QĐ-BYT 2015 – TL-0037 – ĐÃ ĐỌC: Viêm tiểu phế quản cấp mục 1–6; Viêm phổi do vi khuẩn mục 1; Dậy thì sớm trung ương mục 4.3",
+  "QĐ 2341/QĐ-BYT 2024 – Xử trí lồng ghép bệnh trẻ em – kho tltk-10000-ca – ĐÃ ĐỌC: mục 2.2.2",
+  "AAP 2014 – Bronchiolitis – TL-0267 – ĐÃ ĐỌC: KAS 1a–1c, 2, 5, 7–9, 11a, 12a–12b, 13",
+  "Australasian 2025 – Bronchiolitis guideline update (kho tltk-10000-ca) – ĐÃ ĐỌC: Bảng 1: Q1–Q5, Q7, Q11, Q13, Q15–Q17, Q19, Q20",
+  "QĐ 101/QĐ-BYT 2014 – TL-0243 – ĐÃ ĐỌC: mục V.1",
+  "GINA 2026 – TL-0137 – ĐÃ ĐỌC: mục 10",
+  "NICE NG143 2021 – TL-0262 – ĐÃ ĐỌC: mục 1.1.2, 1.2.12",
+  "QĐ 5643/QĐ-BYT 2015 – TL-0130 – ĐÃ ĐỌC: Ngạt mũi mục 4.1",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 – TL-0007 – ĐÃ ĐỌC: Điều 8, 10, 13, 15",
+  "Nguồn bổ sung tự tìm – MedlinePlus, Hormonal effects in newborns: https://medlineplus.gov/ency/article/001911.htm",
+  "Nguồn bổ sung tự tìm – Seattle Children's, Breast Symptoms – Child: https://www.seattlechildrens.org/conditions/a-z/breast-symptoms-child/",
+  "Nguồn bổ sung tự tìm – University of Southampton, sổ tay sơ sinh (mô vú): https://med-lamp-prd.soton.ac.uk/public/neonatal/AN-55921CD8-00FB-F776-65C8-2D5A1C0C5A0B.html"
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (23/12/2026, Sonnet). 2 lượt: ngày bệnh 3 (bé 17 ngày, nhập viện) và ngày 24 (38 ngày, khỏi hẳn). Cố ý khác NH-0576: nhập viện vì bú kém, không theo dõi rồi về.",
+  "Biến sổ cái: không khí lạnh; gói bột không nhãn; từ chối lấy máu, chụp phim; lý do thật sợ ung thư (vú, rồi phổi); khỏi chậm (7 ngày nội trú, ho 22 ngày). 4 trường chữ tự do viết lại có dấu.",
+  "Chi tiết dựng, không từ tài liệu: tên, hoàn cảnh, sinh hiệu, cân nặng, đường huyết, diễn biến nội trú, thời điểm mô vú xẹp.",
+  "Mâu thuẫn ghi cả hai: salbutamol; kháng sinh ở sơ sinh có dấu hiệu nguy hiểm; ngưỡng SpO₂ cho oxy; ngưỡng thở nhanh; mốc ho kéo dài; thời gian mô vú to.",
+  "WHO 2013 chương 4 viết cho trẻ 2 tháng–5 tuổi: dùng cho sơ sinh là suy rộng. Thiếu trong tài liệu đã tải: số giọt nước muối; thành phần thuốc bột; chăm sóc mô vú sơ sinh (đã tìm nguồn bổ sung)."
+ ]
+}
