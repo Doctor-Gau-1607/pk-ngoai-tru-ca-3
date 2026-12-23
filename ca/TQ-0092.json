@@ -1,0 +1,911 @@
+{
+ "ma_ca": "TQ-0092",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TQ_thua_can_beo_phi",
+ "so_cai": {
+  "chuyen_khoa": "Tư vấn kết quả khám tổng quát",
+  "chan_doan_dich": "Thừa cân / béo phì phát hiện qua khám",
+  "chan_doan_phai_loai_tru": [
+   "Nguyên nhân nội tiết"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao"
+ },
+ "benh_nhan": {
+  "ten": "Tăng Thị Diệu",
+  "tuoi": 77,
+  "gioi": "Nữ",
+  "nghe": "Buôn bán nhỏ (bán xôi, bánh bò, chè đậu ở đầu cầu)",
+  "can_nang": 62,
+  "chieu_cao": 150,
+  "xung_ho": "Bác sĩ gọi bà là 'bà'. Bà xưng 'tui', gọi bác sĩ là 'bác sĩ', gọi con gái là 'con Duyên'. Chị Duyên xưng 'em', gọi bà là 'má'.",
+  "tinh_cach": "Xởi lởi nhưng cứng đầu, quen tự lo, tiếc buổi bán. Sợ kim và sợ 'lấy máu mất sức'. Hay đùa để gạt chuyện bệnh: 'mập thì có gì lạ'.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: hỏi chung ('bà có đau ngực, khó thở, mệt không?') thì gạt 'không, tại mập, già vậy thôi'. Chỉ kể thật khi hỏi theo việc cụ thể (đẩy xe lên dốc, leo cầu thang, xách nồi xôi, sáng lạnh đi bán) hoặc khi mời chị Duyên nói. Thuốc liều chỉ kể khi hỏi thuốc gói, thuốc tự mua, hoặc đau gối, cảm thì uống gì.",
+  "nguoi_nha": "Con gái út, chị Lý Thị Duyên, 49 tuổi, may gia công tại nhà, đưa mẹ đi và giữ phiếu khám. Để ý mẹ hay đứng nghỉ giữa dốc.",
+  "ten_nguoi_nha": "Chị Duyên (con gái)",
+  "ngoai_hinh": {
+   "da": "#c89b74",
+   "toc": "#cfccc6",
+   "kieuToc": "bui",
+   "ao": "#7a4f63",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#d5a982",
+    "toc": "#1f1a18",
+    "kieuToc": "buoc",
+    "ao": "#3f6b5a",
+    "aoKieu": "so_mi",
+    "kinh": true,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Con gái đưa đến vì phiếu khám sức khỏe ghi 'thừa cân, béo bụng'; bà chỉ muốn xin thuốc đau gối",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 – Tư vấn kết quả khám",
+   "tiep_don": "Bà Tăng Thị Diệu, 77 tuổi, bán xôi và chè ở đầu cầu, đến cùng con gái là chị Duyên, mang phiếu khám sức khỏe người cao tuổi của phường ghi 'thừa cân, béo bụng'. Sinh hiệu: mạch 76 l/p, HA 128/78 mmHg, nhiệt 36,6°C, nhịp thở 18 l/p, SpO₂ 96%. Cân nặng 62 kg, cao 150 cm.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bà Diệu, 77 tuổi, về với lời dặn ăn kiêng, đi bộ leo cầu và hẹn tái khám béo phì, còn cơn tức ngực khi đẩy xe không ai đánh giá. Bà sẽ tiếp tục gắng sức trong lạnh, không biết rằng đau lúc nghỉ, kéo dài là dấu hiệu đau thắt ngực không ổn định hay nhồi máu (QĐ 2248 mục 2.1.1). Người lớn tuổi cần thăm dò tim trước khi vào chương trình vận động (QĐ 2892 mục 6.2.2a).",
+    "theo_doi": "Giữ bà theo dõi vài giờ tại phòng khám trong khi bà không đau, sinh hiệu ổn, điện tim không biến đổi cấp: ngồi chờ không cho biết mạch vành có hẹp hay không, vì điện tim lúc nghỉ bình thường không loại trừ (QĐ 2248 mục 2.3.1b). Bà mất buổi bán, về vẫn chưa có hẹn khám tim và vẫn đẩy xe lên dốc như cũ.",
+    "nhap_vien": "Nhập viện một người 77 tuổi có cơn theo gắng sức ổn định nửa năm, không đau lúc nghỉ, là quá mức: đánh giá mạch vành làm được theo hẹn ở chuyên khoa (QĐ 2248 mục 3). Bà phải bỏ bán, con gái nghỉ may, và bà dễ xin về khi bị đòi lấy máu, rồi không quay lại.",
+    "cap_cuu": "Gọi xe cấp cứu lúc bà đang ngồi nói cười, không đau, điện tim không ST chênh là quá tay; cấp cứu dành cho đau lúc nghỉ, kéo dài hoặc kèm khó thở, vã mồ hôi (QĐ 2248 mục 2.1.1). Bà hoảng, tốn kém, và lần sau có cơn thật lại giấu vì sợ bị đưa đi."
+   },
+   "loi_mo": "Chào bác sĩ. Con Duyên nó bắt tui đi, chớ tờ giấy ghi mập thì tui biết rồi, mập bụng. Bác sĩ cho tui xin ít thuốc đau gối để còn đi bán, mà nói trước là tui không lấy máu đâu nghen.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "128/78",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Con gái đưa đi vì tờ phiếu khám sức khỏe ở phường ghi 'thừa cân, béo bụng'. Bà bảo mập thì biết rồi, chỉ muốn xin thuốc đau gối.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (lời khai)"
+    },
+    {
+     "id": "phieu",
+     "noi_dung": "Phiếu khám người cao tuổi ở trạm y tế phường 2 tuần trước: cao 150 cm, nặng 62 kg, BMI 27,6, vòng bụng 92 cm, huyết áp 128/76. Không có xét nghiệm máu (bà bỏ về trước giờ lấy máu). Ghi: 'Thừa cân, béo bụng. Ăn kiêng, tăng vận động'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số liệu phát hiện qua khám"
+    },
+    {
+     "id": "can_nang",
+     "noi_dung": "Hồi 60 tuổi còn gánh hàng đi bán, nặng khoảng 50 kg. Hơn mười năm nay ngồi bán một chỗ, tăng dần: ba năm trước trạm cân 59 kg, trước đợt rét cân ở nhà 61 kg. Quần chật dần ở bụng. Hồi trẻ cao 153 cm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng cân từ từ nhiều năm, có trước thuốc liều"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Sáng ly cà phê sữa đặc và gói xôi; trưa cơm nhiều, cá kho ít; chiều bánh bò, chè còn ế thì ăn cho hết vì bỏ uổng, ngày nào cũng 1–2 chén. Ít rau, ít thịt cá trứng. Uống ít nước vì ngại đi tiểu ở chợ. Không rượu, không hút thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn nhiều đường, ít đạm"
+    },
+    {
+     "id": "van_dong",
+     "noi_dung": "Năm giờ sáng đẩy xe xôi khoảng 500 m, đoạn cuối dốc lên chân cầu. Ngồi ghế thấp bán tới gần trưa, chiều ngồi gói bánh. Không tập gì thêm. Tự tắm rửa, đi chợ, tính tiền; một năm nay không té.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ít vận động, còn tự lập"
+    },
+    {
+     "id": "thuoc_lieu",
+     "noi_dung": "Đợt rét ba tuần trước bà cảm và nhức hai gối, ra quầy thuốc đầu hẻm mua 'thuốc liều': mỗi liều 5 viên đủ màu cắt sẵn, không tên. Uống ngày 2 liều trong 5 ngày đầu, sau đó nhức thì uống, chừng 3–4 ngày mỗi tuần; sáng nay còn uống 1 liều. Thấy ăn ngon, gối đỡ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'bà đang uống thuốc gì' thì đáp 'có mấy viên cảm'. Kể rõ khi hỏi thuốc gói/thuốc liều, thuốc tự mua ở quầy, hoặc hỏi đau gối, bị cảm thì uống gì.",
+     "k": 1,
+     "y": "Thuốc không rõ thành phần, khoảng 3 tuần"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Trước đợt rét không uống thuốc gì thường xuyên: không thuốc bắc, thuốc nam, thuốc tiêm khớp, thuốc nội tiết, thuốc ngủ; không bôi kem gì lâu ngày. Chỉ xức dầu gió.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có nguồn glucocorticoid dài ngày khác"
+    },
+    {
+     "id": "gang_suc",
+     "noi_dung": "Khoảng nửa năm nay, đẩy xe lên đoạn dốc chân cầu thì tức nặng giữa ngực và hụt hơi, phải đứng lại vài phút mới đi tiếp; nghỉ là hết. Tuần bảy ngày thì ba bốn ngày bị; sáng lạnh dễ bị hơn. Mức dốc, xe chở nặng như cũ. Chưa nói với ai vì nghĩ tại mập, tại già.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi hỏi việc cụ thể (đẩy xe lên dốc, leo cầu thang, xách nặng có phải dừng không, ngực ra sao) hoặc khi mời chị Duyên nói. Hỏi 'có đau ngực không' thì đáp 'không, đau gì đâu'.",
+     "k": 1,
+     "y": "Cờ đỏ: tức ngực gắng sức bị gạt đi"
+    },
+    {
+     "id": "co_do_am",
+     "noi_dung": "Không tức ngực lúc ngồi nghỉ hay ban đêm, chưa cơn nào quá 5 phút, không vã mồ hôi lạnh, không ngất. Nằm một gối ngủ được, không thức dậy vì ngộp, chân không phù.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu hiệu không ổn định hay suy tim"
+    },
+    {
+     "id": "lam_theo",
+     "noi_dung": "Từ hôm khám ở trạm, bà bỏ bữa tối cho mau xuống cân và ráng đẩy xe lên dốc thật nhanh 'cho đổ mồ hôi'. Được 4 ngày, một sáng lạnh đang đẩy nhanh thì tức ngực như mọi khi, thêm hoa mắt, run tay, phải ngồi xuống lề đường chừng 5 phút. Từ đó ăn tối lại, đi chậm như cũ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Kể khi hỏi từ hôm khám về bà đã ăn kiêng, tập ra sao, có chuyện gì không.",
+     "k": 1,
+     "y": "Suýt xảy ra biến cố khi làm theo lời khuyên chưa sàng lọc"
+    },
+    {
+     "id": "noi_tiet_am",
+     "noi_dung": "Không dễ bầm tím, không rạn da tím, không thấy yếu đùi khi lên bậc, mặt không đổi nhiều. Sáng rét đi bán thì lạnh run như mọi người; không sợ lạnh bất thường, không táo bón, không khàn giọng, không phù mặt, không buồn ngủ ban ngày, không ngáy to.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không gợi ý Cushing hay suy giáp"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa ai nói bà bị tiểu đường, mỡ máu, cao huyết áp hay bệnh tim; chưa thử mỡ máu, đường máu nhiều năm. Mãn kinh khoảng 50 tuổi. Em trai đặt stent mạch vành năm 68 tuổi. Không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ, gia đình có bệnh mạch vành"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Không cho lấy máu, kể cả chích đầu ngón: 'già máu quý, rút là mệt cả tuần, tui sợ kim'. Chịu đo điện tim, thử nước tiểu, khám. Được giải thích không bị ép thì nói 'lần sau tính'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm máu"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Tuần trước bà Tư bán nước cạnh xe xôi phải đi cấp cứu vì tim. Bà thật ra muốn được coi tổng quát xem tim gan có sao không, còn bán được tới Tết không; ngại nói vì sợ con bắt nghỉ bán và sợ bị lấy máu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Kể khi bác sĩ hỏi bà lo nhất điều gì, hoặc bà muốn hôm nay được coi cái gì.",
+     "k": 0,
+     "y": "Lý do thật: muốn kiểm tra tổng quát"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm hồng, không phù. Nặng 62 kg, cao 150 cm, BMI 27,6 kg/m². Vòng bụng 93 cm, mỡ tập trung ở bụng. Mặt đầy nhưng không đỏ, không có đệm mỡ sau gáy hay hố trên đòn.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không rạn da tím, không bầm tím tự nhiên, da không mỏng bất thường, không khô dày, không gai đen.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không sờ thấy nhân; tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1 T2 rõ, không âm thổi, không T3, mỏm tim khó sờ do thành ngực dày.",
+     "k": 1,
+     "hien": "Tim đều, tần số 76 l/p. Mỏm tim khó sờ.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi thông khí đều, không ran ẩm ở đáy, không ran rít.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng to mềm, thành bụng nhiều mỡ, không điểm đau, không sờ thấy khối hay gan lách to (khám hạn chế do thành bụng dày).",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù hai cổ chân, mạch mu chân và chày sau bắt rõ, không đau bắp chân.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo khi gấp duỗi, ấn đau khe khớp trong, không sưng nóng đỏ, không tràn dịch.",
+     "k": 0
+    },
+    "suc_co": {
+     "a": "Sức cơ gốc và ngọn chi 5/5. Đứng lên ngồi xuống ghế 5 lần không chống tay: 15 giây, chậm vì đau gối.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi chậm, hơi lạch bạch do đau gối, quay người vững, không cần người đỡ.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú; phản xạ gân xương bình thường, pha giãn phản xạ gót không kéo dài.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 128/78 mmHg, mạch 74; đứng 1 và 3 phút 124/76 mmHg, mạch 80, không choáng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang đều 76 l/p, trục trung gian, không ST chênh, không sóng Q bệnh lý, không block nhánh.",
+     "n": "Tức ngực gắng sức: làm điện tim lúc nghỉ cho mọi người nghi hội chứng mạch vành mạn (QĐ 2248 mục 2.3.1b). Hơn 60% vẫn bình thường nên không loại trừ được bệnh."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Glucose âm tính, protein âm tính, ceton âm tính, bạch cầu và nitrit âm tính.",
+     "n": "Bà chấp nhận; không thay được đường máu."
+    },
+    "glu": {
+     "v": "e",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả.",
+     "n": "Chỉ định: tầm soát đái tháo đường từ 45 tuổi (QĐ 3087 mục 3.1.3), đánh giá người thừa mỡ (Lancet 2025 mệnh đề 19). Ghi nhận từ chối, mời lại."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "Bà rụt tay lại, không cho chích đầu ngón: không có kết quả.",
+     "n": "Phương án ít xâm lấn để đề nghị; chỉ để sàng lọc."
+    },
+    "lipid": {
+     "v": "e",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả.",
+     "n": "Bộ mỡ máu là xét nghiệm cơ bản khi nghi bệnh mạch vành (QĐ 2248 mục 2.3.1a) và khi béo phì (Lancet 2025 mệnh đề 19)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả.",
+     "n": "QĐ 2248 mục 2.3.1a; cần trước khi quyết thuốc ở người 77 tuổi vừa dùng thuốc kháng viêm."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả."
+    },
+    "hba1c": {
+     "v": "u",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả."
+    },
+    "liver": {
+     "v": "u",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả.",
+     "n": "Chỉ cần khi lâm sàng nghi tuyến giáp (QĐ 2248 mục 2.3.1a; Lancet 2025 mệnh đề 20). Hiện không có dấu gợi ý."
+    },
+    "cortisol_sang": {
+     "v": "n",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả.",
+     "n": "Đang dùng thuốc nghi có glucocorticoid: phải loại trừ nguồn ngoại sinh trước khi thử, không tầm soát rộng (Endocrine Society 2008 KC 3.1, 3.3)."
+    },
+    "dst_1mg": {
+     "v": "n",
+     "r": "Bà từ chối lấy máu: không thực hiện được.",
+     "n": "Không có đặc điểm phân biệt của Cushing; không tầm soát rộng (Endocrine Society 2008 KC 3.3)."
+    },
+    "trop": {
+     "v": "a",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả.",
+     "n": "QĐ 2248 mục 2.3.1a nêu troponin để loại trừ hội chứng vành cấp; hiện không có dấu không ổn định. Nếu nghi cấp thì chuyển cấp cứu."
+    },
+    "echo": {
+     "v": "u",
+     "r": "Chức năng tâm thu thất trái bảo tồn (EF 63%), không rối loạn vận động vùng, không bệnh van đáng kể.",
+     "n": "Thuộc đánh giá cơ bản khi nghi bệnh mạch vành (QĐ 2248 mục 2.3.1d); thường làm tại chuyên khoa tim."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Bóng tim không to, không ứ huyết phổi, không tổn thương nhu mô.",
+     "n": "Khi đau ngực không điển hình, nghi suy tim hay bệnh phổi (QĐ 2248 mục 2.3.1c)."
+    },
+    "xq_khop": {
+     "v": "a",
+     "r": "Hai gối: gai xương rìa khớp, hẹp nhẹ khe đùi–chày trong.",
+     "n": "Chẩn đoán thoái hóa khớp gối (QĐ 361 bài Thoái hóa khớp gối, mục 3.1); không gấp."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, mật, thận và thượng thận chưa thấy bất thường; thành bụng nhiều mỡ.",
+     "n": "Không bắt buộc cho quyết định hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Béo phì độ I (BMI 27,6, vòng bụng 93 cm) do lối sống, phát hiện qua khám; kèm tức ngực khi gắng sức nghi hội chứng mạch vành mạn cần đánh giá, đang dùng thuốc liều không rõ thành phần, đau gối nghi thoái hóa",
+     "ok": 1,
+     "n": "Tăng cân chậm nhiều năm, ăn nhiều đường, ít vận động. Tức ngực–hụt hơi khi đẩy xe lên dốc, nghỉ là hết, nửa năm không đổi (QĐ 2248 mục 2.1)."
+    },
+    {
+     "t": "Béo phì do glucocorticoid trong thuốc liều (hội chứng Cushing do thuốc)",
+     "n": "Loại: tăng cân có từ hơn mười năm, thuốc liều mới khoảng 3 tuần; không bầm tím, rạn da tím, yếu cơ gốc chi. Vẫn phải ngưng thuốc liều."
+    },
+    {
+     "t": "Hội chứng Cushing nội sinh",
+     "n": "Không có đặc điểm phân biệt (dễ bầm, rạn tím, yếu gốc chi); không tầm soát rộng (Endocrine Society 2008 KC 3.3)."
+    },
+    {
+     "t": "Béo phì do suy giáp",
+     "n": "Lạnh run chỉ lúc sáng rét, không táo bón, khàn giọng, phù; mạch 76, phản xạ bình thường. Chưa đo được TSH: theo dõi, mời thử lại."
+    },
+    {
+     "t": "Tăng cân do giữ nước (suy tim, bệnh thận, thuốc kháng viêm)",
+     "n": "Không phù, không khó thở khi nằm, phổi trong, nước tiểu không có protein; phần tăng chủ yếu có từ nhiều năm."
+    },
+    {
+     "t": "Đau thắt ngực không ổn định hoặc nhồi máu cơ tim",
+     "n": "Không đau lúc nghỉ, không cơn kéo dài, mức gắng sức gây đau không đổi (QĐ 2248 mục 2.1.1); điện tim không biến đổi cấp. Đổi tính chất thì phải cấp cứu."
+    },
+    {
+     "t": "Hụt hơi, tức ngực đơn thuần do béo phì và kém thể lực",
+     "n": "Chỉ được kết luận sau khi tim đã được đánh giá; người 77 tuổi, em trai đặt stent, cơn theo gắng sức và lạnh."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Gửi khám chuyên khoa tim mạch sớm (không cấp cứu) để đánh giá tức ngực gắng sức, kèm điện tim, bệnh sử, danh sách thuốc",
+     "v": "c",
+     "n": "Nghi hội chứng mạch vành mạn cần siêu âm tim và thăm dò chuyên sâu (QĐ 2248 mục 2.3, mục 3); viết giấy giới thiệu, phòng khám vẫn quản lý cân nặng. Điện tim bình thường không loại trừ. Hạn 1–2 tuần là mốc chọn, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn đi cấp cứu (gọi 115) khi đau tức ngực lúc nghỉ, kéo dài, hoặc kèm khó thở, vã mồ hôi, ngất",
+     "v": "c",
+     "n": "Đau kéo dài hơn mức thường (quá 20 phút) và xuất hiện cả khi nghỉ: nghĩ đau thắt ngực không ổn định hoặc nhồi máu (QĐ 2248 mục 2.1.1). Đừng đợi đủ 20 phút mới gọi (lời dặn thận trọng)."
+    },
+    {
+     "t": "Chưa cho tập gắng sức hay đẩy xe nhanh lên dốc cho đến khi tim được đánh giá; nhờ người đẩy phụ, giữ ấm sáng lạnh, đi chậm trên đường bằng, tức ngực thì dừng",
+     "v": "c",
+     "n": "Cần thăm dò tim mạch trước chương trình vận động, nhất là người lớn tuổi (QĐ 2892 mục 6.2.2a); đau ngực trong tháng qua phải có chương trình tập cá thể hóa (ICOPE 2025 Hộp 6.1). Lạnh là hoàn cảnh khởi phát (QĐ 2248 mục 2.1.1)."
+    },
+    {
+     "t": "Nói rõ kết quả: béo phì độ I theo Bộ Y tế, béo bụng; đặt mục tiêu chức năng (giảm vòng bụng, giữ sức cơ, giữ hoặc giảm cân chậm), không giảm cân gấp",
+     "v": "c",
+     "n": "Xác nhận thừa mỡ bằng BMI kèm vòng bụng (QĐ 2892 mục 4; ADA 2026 KC 8.2a). Ở người cao tuổi phải cân lợi ích giảm cân với mất cơ, gãy xương (ICOPE 2025 mục 7.3.3)."
+    },
+    {
+     "t": "Ăn đủ 3 bữa, không nhịn bữa tối; bớt sữa đặc, chè, bánh ngọt ế; mỗi bữa có đạm (cá, trứng, đậu hũ); thêm rau, uống đủ nước",
+     "v": "c",
+     "n": "Hạn chế đường hấp thu nhanh, 3 bữa (QĐ 2892 mục 6.2.1); người cao tuổi thừa cân bớt đường tự do, chất béo, ăn đủ đạm, rau quả, uống 1,6–2 L/ngày nếu không có chống chỉ định (ICOPE 2025 chương 3, chương 7)."
+    },
+    {
+     "t": "Ngưng thuốc liều từ hôm nay, mang phần còn lại đến; nói rõ có thể chứa thuốc kháng viêm, corticoid; dặn quay lại nếu mệt lả, chán ăn, buồn nôn, choáng",
+     "v": "c",
+     "n": "Thoái hóa khớp không có chỉ định corticoid toàn thân (QĐ 361, mục 4.2.2). Dùng dưới 3–4 tuần: ngưng được ngay, không cần thử (ESE/ES 2024 R 2.1). NSAID uống kèm corticoid ở người cao tuổi dễ chảy máu dạ dày (AGS Beers 2023 Bảng 2)."
+    },
+    {
+     "t": "Giảm đau gối bằng paracetamol khi cần và gel diclofenac bôi tại khớp",
+     "v": "c",
+     "n": "Paracetamol 1–2 g/ngày, gel bôi 2–3 lần/ngày (QĐ 361, Thoái hóa khớp gối mục 4.2.2); người cao tuổi dưới 3 g/ngày, tránh NSAID uống nếu có thể (QĐ 361 Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Tôn trọng việc từ chối lấy máu: giải thích xét nghiệm nào để làm gì, ghi hồ sơ, làm phần bà chấp nhận (điện tim, nước tiểu), mời lại lần sau",
+     "v": "c",
+     "n": "Người bệnh chọn sau khi được giải thích đầy đủ (Luật Khám bệnh, chữa bệnh 2023 Điều 11 khoản 1); từ chối khám chữa bệnh thì cam kết bằng văn bản sau tư vấn (Điều 13 khoản 1, áp cho từng xét nghiệm là suy rộng)."
+    },
+    {
+     "t": "Trả lời mong muốn được kiểm tra tổng quát: gom những gì làm được hôm nay, nói rõ phần còn thiếu vì chưa có máu; hẹn tái khám mang giấy của tim mạch và thuốc",
+     "v": "c",
+     "n": "Người thừa mỡ nên được đánh giá bằng bệnh sử, khám và xét nghiệm cơ bản (Lancet 2025 mệnh đề 18, 19). Hẹn 4–6 tuần là mốc chọn để có kết quả tim mạch."
+    },
+    {
+     "t": "Kê nitroglycerin ngậm hoặc xịt dưới lưỡi trong khi chờ khám tim",
+     "v": "a",
+     "n": "Nitrat tác dụng ngắn cắt cơn, dự phòng cơn khi gắng sức hoặc lạnh (QĐ 2248 mục 4.3.2; ESC 2024 lớp I mức B). Chẩn đoán chưa xác lập: có thể để bác sĩ tim mạch kê."
+    },
+    {
+     "t": "Đặt mục tiêu giảm 2–3 kg/tháng, khẩu phần tính theo cân nặng lý tưởng 49,5 kg",
+     "v": "a",
+     "n": "Công thức và mốc của QĐ 2892 mục 6.2.1 dành cho người lớn nói chung; ở 77 tuổi dễ quá ngặt (ICOPE 2025 mục 7.3.3)."
+    },
+    {
+     "t": "Chụp X-quang hai khớp gối",
+     "v": "a",
+     "n": "Giúp xác nhận thoái hóa (QĐ 361); không thay đổi việc hôm nay."
+    },
+    {
+     "t": "Khuyên nhịn bữa tối hoặc ăn kiêng khắc nghiệt cho mau xuống cân",
+     "v": "h",
+     "n": "Mất cơ, nặng thêm thiểu cơ, tăng nguy cơ gãy xương (ICOPE 2025 mục 7.3.3); bà đã từng hoa mắt phải ngồi bệt giữa đường."
+    },
+    {
+     "t": "Khuyên leo dốc, đi nhanh, tập nặng ngay để giảm cân",
+     "v": "h",
+     "n": "Tăng gắng sức khi có tức ngực chưa đánh giá (QĐ 2892 mục 6.2.2a; ICOPE 2025 Hộp 6.1)."
+    },
+    {
+     "t": "Kê thuốc giảm cân (orlistat, liraglutide) ngay",
+     "v": "w",
+     "n": "Thuốc chỉ xét khi can thiệp lối sống 3 tháng không giảm được 5% (QĐ 2892 mục 6.1.2); dữ liệu cho tuổi này rất ít, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê aspirin phòng ngừa khi chưa xác định bệnh mạch vành",
+     "v": "w",
+     "n": "Tránh khởi aspirin phòng ngừa tiên phát ở người cao tuổi (AGS Beers 2023 Bảng 2); bà vừa dùng thuốc nghi có NSAID và corticoid."
+    },
+    {
+     "t": "Làm nghiệm pháp tìm Cushing ngay, hoặc ép lấy máu mới tư vấn",
+     "v": "w",
+     "n": "Phải loại glucocorticoid ngoại sinh trước, không tầm soát rộng (Endocrine Society 2008 KC 3.1, 3.3); ép buộc trái quyền lựa chọn (Luật 2023 Điều 11)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Béo phì độ I theo QĐ 2892 (BMI 27,6; WHO chung gọi là thừa cân), béo bụng (vòng bụng 93 cm)",
+     "Nguyên phát do ăn uống và ít vận động; chưa thấy dấu gợi ý nguyên nhân nội tiết (chưa thử máu)",
+     "Tức ngực–hụt hơi khi gắng sức, ổn định: nghi hội chứng mạch vành mạn, cần đánh giá",
+     "Đang dùng thuốc liều không rõ thành phần khoảng 3 tuần (nghi có glucocorticoid, NSAID)",
+     "Đau hai gối nghi thoái hóa khớp; từ chối xét nghiệm máu"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự: đọc phiếu → hỏi cân nặng theo thời gian, ăn uống, vận động → hỏi thuốc gây tăng cân (QĐ 2892 mục 2.5: có hormon steroid) → hỏi triệu chứng theo việc làm cụ thể → khám đo BMI, vòng bụng, sức cơ, tim phổi, dấu Cushing và tuyến giáp → điện tim, nước tiểu.",
+     "Phân loại: Bộ Y tế (QĐ 2892/2022 Bảng 4.1, chuẩn châu Á) BMI 25–29,9 là béo phì độ I; vòng bụng nữ ≥ 80 cm là béo bụng (mục 4.2). WHO chung và ADA 2026 gọi 25–29,9 là thừa cân. WHO 2004 cho người châu Á: từ 27,5 là mức nguy cơ cao. Ba cách khác đối tượng, ghi theo Bộ Y tế cho người Việt.",
+     "BMI chỉ để sàng lọc, cần thêm ít nhất một chỉ số nhân trắc (Lancet 2025 mệnh đề 14, 17). Ở người cao tuổi còn lún đốt sống làm giảm chiều cao (bà từ 153 còn 150 cm) và khối cơ có thể giảm trong khi mỡ tăng (ICOPE 2025 chương 7).",
+     "Nguyên nhân nội tiết: QĐ 2892 mục 2.3 nêu suy giáp, cường thượng thận. Với Cushing, hỏi thuốc trước khi xét nghiệm, kể cả thuốc bổ, thuốc đông dược, thuốc tiêm khớp; dấu phân biệt tốt là dễ bầm, yếu cơ gốc chi, rạn da tím (Endocrine Society 2008 KC 3.1, 3.2). Bà không có; thuốc liều mới 3 tuần không giải thích được mười năm tăng cân.",
+     "Cờ đỏ: tức nặng ngực, hụt hơi khi gắng sức, đỡ khi nghỉ, nặng hơn khi lạnh là bệnh cảnh cần nghĩ bệnh mạch vành (QĐ 2248 mục 2.1). Người cao tuổi hay biểu hiện không điển hình (ESC 2024 mục 5.3.1). Đừng quy cho béo phì. Phủ nhận được gỡ bằng câu hỏi chức năng: 'đoạn dốc đó bà có phải đứng lại không?'.",
+     "Sức cơ: đứng lên từ ghế 5 lần mất 15 giây, quá mốc sàng lọc 14 giây (ICOPE 2025 mục 3.1); đau gối góp phần, nhưng đủ để không khuyên ăn kiêng khi chưa có bài giữ cơ.",
+     "Điểm dừng chẩn đoán: cái gì không giải thích được bằng béo phì? Cơn tức ngực theo gắng sức. Cái gì không được bỏ sót? Bệnh mạch vành, thuốc không rõ thành phần, và lần suýt ngã do nhịn ăn."
+    ],
+    "phan_tich_xu_tri": [
+     "Thứ tự ưu tiên hôm nay: an toàn tim (điện tim, gửi chuyên khoa, dặn cấp cứu, tạm hoãn gắng sức) → ngưng thuốc liều, đổi giảm đau → tư vấn béo phì → hẹn lại. Giảm cân không gấp, tim thì gấp hơn.",
+     "Vì sao chuyển chuyên khoa mà không nhập viện: cơn theo gắng sức, ổn định nửa năm, không đau lúc nghỉ, điện tim không biến đổi cấp. Phòng khám không làm được trọn các bước thăm dò của QĐ 2248 mục 3, nhất là khi chưa có máu.",
+     "Lưu ý áp dụng cho người ≥ 75 tuổi: phần lớn khuyến cáo giảm cân và thuốc dựa trên người trẻ hơn, người cao tuổi ít được đưa vào thử nghiệm (ESC 2024 mục 5.3.1 cho bệnh mạch vành; ICOPE 2025 mục 7.3.3 cho giảm cân). Ngưỡng BMI, vòng bụng và tốc độ giảm cân riêng cho tuổi này: không có trong tài liệu đã tải.",
+     "Từ chối xét nghiệm không phải là kết thúc: tách phần cần máu (đường, mỡ, creatinin, công thức máu) khỏi phần không cần (BMI, vòng bụng, sức cơ, điện tim, nước tiểu), ghi rõ điều chưa biết và mời lại. Không có LDL-C, đường máu thì chưa phân tầng được nguy cơ, chưa quyết statin.",
+     "Gần như mắc bẫy trước đó: phiếu ghi 'ăn kiêng, tăng vận động' không hỏi tim; bà nhịn tối, đẩy xe nhanh và suýt ngã. Lời khuyên lối sống cũng là một y lệnh, cần sàng lọc trước."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1 viên/lần khi đau, tối đa 4 viên (2 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau gối, giữa hai lần cách ít nhất 6 giờ (mốc chọn)",
+      "so_ngay": "Khi cần, đánh giá lại ở lần tái khám",
+      "ghi_chu": "QĐ 361, Thoái hóa khớp gối mục 4.2.2 (1–2 g/ngày); người cao tuổi dưới 3 g/ngày (Phụ lục NSAID mục 3.3). Không uống chung gói cảm có paracetamol (lời dặn thận trọng, không có trong tài liệu đã tải)."
+     },
+     {
+      "thuoc": "Diclofenac gel (như Voltaren Emulgel)",
+      "ham_luong": "Gel bôi ngoài da",
+      "lieu": "Lớp mỏng tại khớp gối đau, 2–3 lần/ngày",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Sáng, chiều, tối khi đau",
+      "so_ngay": "Khi còn đau",
+      "ghi_chu": "QĐ 361, Thoái hóa khớp gối mục 4.2.2."
+     },
+     {
+      "thuoc": "Không kê thuốc giảm cân, aspirin, NSAID uống, corticoid; ngưng thuốc liều",
+      "ham_luong": "–",
+      "lieu": "–",
+      "duong": "–",
+      "thoi_diem": "–",
+      "so_ngay": "–",
+      "ghi_chu": "QĐ 2892 mục 6.1.2; QĐ 361 mục 4.2.2; AGS Beers 2023 Bảng 2; ESE/ES 2024 R 2.1."
+     }
+    ],
+    "dan_do": [
+     "Đau tức ngực lúc nghỉ, kéo dài, hoặc kèm khó thở, vã mồ hôi, ngất: gọi 115, không tự đi xe (QĐ 2248 mục 2.1.1).",
+     "Đi khám tim mạch trong 1–2 tuần (mốc chọn); trước đó đi chậm, có người đẩy phụ lên dốc, mặc ấm sáng lạnh (QĐ 2248 mục 2.1.1; QĐ 2892 mục 6.2.2a).",
+     "Bỏ thuốc liều; mang gói còn lại và giấy khám đến. Mệt lả, chán ăn, buồn nôn, choáng khi đứng, đau thượng vị, đi phân đen: khám ngay (dấu suy thượng thận dặn thận trọng vì chưa rõ liều, ESE/ES 2024 R 2.10; chảy máu dạ dày, AGS Beers 2023 Bảng 2).",
+     "Ăn đủ 3 bữa, có cá, trứng, đậu; bớt sữa đặc, chè ế; không tự mua trà hay thuốc giảm cân (QĐ 2892 mục 1, 6.2.1; ICOPE 2025 chương 3).",
+     "Khi nào chịu thử máu thì nói: một lần lấy là đủ cho đường, mỡ, thận, công thức máu (QĐ 3087 mục 3.1.3; QĐ 2248 mục 2.3.1a)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 – Tái khám sau 6 tuần",
+   "tiep_don": "Bà Diệu trở lại cùng chị Duyên, mang giấy của khoa Tim mạch. Sinh hiệu: mạch 74 l/p, HA 126/76 mmHg, nhiệt 36,5°C, nhịp thở 18 l/p, SpO₂ 97%. Cân nặng 61 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Giữ bà theo dõi trong ngày vì còn cơn tức ngực không đem lại gì: cơn hiện theo gắng sức, hết khi nghỉ, chuyên khoa đã khám và hẹn lại (QĐ 2248 mục 2.1.1). Bà mất buổi bán, dễ nghĩ đi khám là bị giữ và bỏ lần hẹn béo phì sau.",
+    "chuyen_tuyen": "Chuyển đi 'tầm soát Cushing' hay sang trung tâm béo phì khi chưa hề có dấu phân biệt của Cushing và bà vừa dùng glucocorticoid ngoại sinh là trái khuyến cáo (Endocrine Society 2008 KC 3.1, 3.3). Bà không chịu lấy máu nên đi cũng không làm được, tốn tiền và mất lòng tin.",
+    "nhap_vien": "Nhập viện khi không có đau lúc nghỉ, sinh hiệu ổn, điện tim không đổi là quá mức (QĐ 2248 mục 2.1.1). Người 77 tuổi nằm viện dễ mất nhịp đi lại, ăn ngủ; bà lại sợ lấy máu nên nhiều khả năng xin về.",
+    "cap_cuu": "Đưa cấp cứu vì một cơn mỗi tuần hết sau vài phút nghỉ là quá tay và làm bà giấu triệu chứng lần sau. Chỉ gọi 115 khi đau lúc nghỉ, kéo dài, không đỡ với thuốc, hay kèm khó thở, vã mồ hôi (QĐ 2248 mục 2.1.1)."
+   },
+   "loi_mo": "Tui đi khám tim rồi nghen bác sĩ, giấy đây. Đỡ nhiều rồi, gối bớt nhức, ngực gần hết. Máu thì tui vẫn chưa chịu lấy đâu.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "126/76",
+    "nhiet": "36,5",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám theo hẹn, mang giấy của khoa Tim mạch và túi thuốc. Bà bảo đỡ nhiều: gối bớt nhức, ngực 'gần như hết', muốn khỏi phải uống gì.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lời khai lượt 2"
+    },
+    {
+     "id": "giay_tim",
+     "noi_dung": "Khoa Tim mạch khám 10 ngày sau lượt trước: điện tim không biến đổi, siêu âm tim EF 63%, không rối loạn vận động vùng. Kết luận 'nghi hội chứng mạch vành mạn, chưa loại trừ'. Bà từ chối thử máu, chụp cắt lớp mạch vành và siêu âm tim gắng sức có tiêm, đã ký giấy. Được kê nitroglycerin xịt dưới lưỡi khi tức ngực, dặn dấu hiệu cấp cứu, hẹn lại sau 3 tháng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả chuyên khoa: chưa loại trừ"
+    },
+    {
+     "id": "nguc",
+     "noi_dung": "Cháu ngoại đẩy phụ xe lên dốc nên đỡ. Hai tuần nay hôm nào đẩy một mình hoặc lên cầu thang nhanh vẫn tức ngực, khoảng 1 lần mỗi tuần, đứng nghỉ 2–3 phút là hết. Mới xịt thuốc 1 lần, thấy nhức đầu nên ngại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Kể khi hỏi theo việc (đẩy một mình, lên cầu thang) hoặc hỏi đã xịt thuốc mấy lần. Hỏi 'còn đau ngực không' thì đáp 'hết rồi'.",
+     "k": 1,
+     "y": "Đỡ một phần, chưa hết"
+    },
+    {
+     "id": "co_do_am2",
+     "noi_dung": "Không cơn nào lúc nghỉ hay ban đêm, không kéo dài, không ngất, không khó thở khi nằm, không phù. Không đau thượng vị, phân vàng, không đen. Sau khi bỏ thuốc liều không mệt lả, ăn vẫn được, đứng dậy không choáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu cảnh báo tim, tiêu hóa, thượng thận"
+    },
+    {
+     "id": "thuoc_lieu2",
+     "noi_dung": "Bỏ thuốc liều được hơn bốn tuần. Tuần trước rét lại, gối nhức, bà mua 2 liều uống trong 1 ngày rồi thôi. Chị Duyên đem gói đến quầy hỏi: người bán nói trong đó có viên dexamethason 0,5 mg, meloxicam và chlorpheniramin.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Kể khi hỏi có uống lại thuốc liều không, hoặc mời chị Duyên nói về thuốc.",
+     "k": 1,
+     "y": "Thành phần: có glucocorticoid, NSAID, kháng histamin thế hệ 1"
+    },
+    {
+     "id": "an_uong2",
+     "noi_dung": "Cà phê đen ít đường thay cà phê sữa; ăn tối đủ bữa; thêm trứng, cá, đậu hũ. Bánh, chè ế còn ăn chừng 3–4 chén mỗi tuần (trước ngày nào cũng ăn).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thay đổi được một phần"
+    },
+    {
+     "id": "van_dong2",
+     "noi_dung": "Chiều đi bộ đường bằng 15 phút, 3 buổi mỗi tuần, ngồi gói bánh thì thỉnh thoảng đứng lên ngồi xuống mấy cái. Sáng rét thì bỏ. Không té.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vận động nhẹ, chưa đều"
+    },
+    {
+     "id": "can2",
+     "noi_dung": "Cân ở nhà tuần này 61 kg. Lưng quần nới được một chút.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tu_choi2",
+     "noi_dung": "Vẫn không cho rút máu ở tay: 'một ống cũng không'. Lần này thấy chị Duyên chích thử đường thì chịu chích đầu ngón. Sáng nay chưa ăn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chấp nhận một phần phương án B"
+    },
+    {
+     "id": "lo2",
+     "noi_dung": "Sợ bị nói 'bệnh tim' rồi con cấm bán. Muốn được dặn rõ việc nào làm được, việc nào không.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Kể khi bác sĩ hỏi bà còn lo gì.",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Nặng 61 kg, BMI 27,1 kg/m², vòng bụng 91 cm (lượt trước 93 cm). Không phù, mặt không đổi.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không rạn da tím, không bầm tím mới.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p, T1 T2 rõ, không âm thổi, không T3, mỏm tim khó sờ do thành ngực dày.",
+     "k": 1,
+     "hien": "Tim đều, tần số 74 l/p. Mỏm tim khó sờ.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi thông khí đều, không ran ẩm ở đáy, không ran rít.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù, mạch chân rõ.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau thượng vị.",
+     "k": 0
+    },
+    "suc_co": {
+     "a": "Đứng lên ngồi xuống ghế 5 lần: 13 giây (lượt trước 15 giây).",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối còn lạo xạo, bớt đau, không sưng.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 126/76, đứng 3 phút 122/74 mmHg, không choáng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "u",
+     "r": "Đường huyết mao mạch lúc đói 5,9 mmol/L.",
+     "n": "Từ 5,6 mmol/L là nghi ngờ, không phải bình thường; đường mao mạch không dùng để chẩn đoán, cần glucose huyết tương tĩnh mạch (QĐ 5904 Phần 2 Bước 3, Bước 4 mục A.2)."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang đều 74 l/p, không đổi so với lần trước.",
+     "n": "Chuyên khoa vừa làm; làm lại nếu triệu chứng đổi."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Glucose âm tính, protein âm tính."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả."
+    },
+    "lipid": {
+     "v": "e",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả.",
+     "n": "Cần để phân tầng nguy cơ và quyết thuốc (QĐ 2248 mục 2.3.1a); ghi nhận từ chối, mời lại."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả."
+    },
+    "hba1c": {
+     "v": "u",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả.",
+     "n": "Không xuất hiện dấu gợi ý suy giáp."
+    },
+    "cortisol_sang": {
+     "v": "n",
+     "r": "Bà từ chối lấy máu sau khi được giải thích: không có kết quả.",
+     "n": "Không có triệu chứng suy thượng thận hay hình dạng Cushing; glucocorticoid dùng ngắn (ESE/ES 2024 R 2.1)."
+    },
+    "echo": {
+     "v": "a",
+     "r": "Giấy khoa Tim mạch: EF 63%, không rối loạn vận động vùng.",
+     "n": "Vừa làm, không lặp lại."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Béo phì độ I đỡ một phần (BMI 27,1, vòng bụng 91 cm) sau 6 tuần; nghi hội chứng mạch vành mạn chưa loại trừ, còn cơn khi gắng sức; đường mao mạch đói 5,9 chưa xác định; vừa dùng lại thuốc liều có dexamethason và meloxicam; đau gối giảm",
+     "ok": 1,
+     "n": "Cân, vòng bụng, sức đứng ghế đều cải thiện nhưng còn thói quen ăn ngọt, tập chưa đều, cơn ngực chưa hết."
+    },
+    {
+     "t": "Hội chứng Cushing do thuốc",
+     "n": "Thuốc liều có dexamethason nhưng dùng ngắt quãng khoảng 3 tuần và thêm 1 ngày; không hình dạng Cushing. Cần dừng hẳn để không thành dùng kéo dài."
+    },
+    {
+     "t": "Suy thượng thận do glucocorticoid",
+     "n": "Không mệt lả, chán ăn, choáng, HA tư thế ổn; dùng dưới 3–4 tuần (ESE/ES 2024 R 2.1). Vẫn dặn dấu hiệu."
+    },
+    {
+     "t": "Đau thắt ngực không ổn định",
+     "n": "Cơn ít hơn, vẫn theo gắng sức, hết khi nghỉ, không đau lúc nghỉ (QĐ 2248 mục 2.1.1)."
+    },
+    {
+     "t": "Điều trị béo phì thất bại, cần thuốc giảm cân",
+     "n": "Mới 6 tuần, có cải thiện; mốc đánh giá lối sống là 3 tháng (QĐ 2892 mục 6.1.2)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ghi nhận phần đã làm được và chỉnh tiếp: còn bánh chè ế 3–4 chén/tuần thì giảm dần, giữ đạm mỗi bữa; mục tiêu vòng bụng và sức cơ, không ép số cân",
+     "v": "c",
+     "n": "Giảm được 1 kg, 2 cm vòng bụng trong 6 tuần: đúng hướng. Giữ cơ khi giảm năng lượng ở người cao tuổi (ICOPE 2025 mục 7.3.3)."
+    },
+    {
+     "t": "Tập theo mức triệu chứng: đi bộ đường bằng, tăng dần; đứng lên ngồi xuống ghế; tức ngực thì dừng; chưa leo dốc nhanh",
+     "v": "c",
+     "n": "Tập sức cơ kiểu đứng lên từ ghế phù hợp người cao tuổi; đau ngực trong tháng qua cần chương trình cá thể hóa (ICOPE 2025 chương 6, Hộp 6.1; QĐ 2892 mục 6.2.2a)."
+    },
+    {
+     "t": "Dặn lại cách dùng nitroglycerin và khi nào gọi 115; giải thích nhức đầu là lý do báo bác sĩ, không tự bỏ; giữ hẹn tim mạch 3 tháng",
+     "v": "c",
+     "n": "Nitrat tác dụng ngắn dùng khi có cơn (QĐ 2248 mục 4.3.2). Đau lúc nghỉ, kéo dài: nghĩ không ổn định, nhồi máu (mục 2.1.1)."
+    },
+    {
+     "t": "Nói thẳng gói thuốc có dexamethason, meloxicam, chlorpheniramin; dừng hẳn; đau gối dùng paracetamol và gel",
+     "v": "c",
+     "n": "Không chỉ định corticoid toàn thân cho thoái hóa khớp (QĐ 361 mục 4.2.2); NSAID uống cùng corticoid và kháng histamin thế hệ 1 đều nên tránh ở người cao tuổi (AGS Beers 2023 Bảng 2)."
+    },
+    {
+     "t": "Chích đường mao mạch theo sự đồng ý, ghi việc từ chối lấy máu tĩnh mạch, nói rõ điều còn chưa biết và mời lại",
+     "v": "c",
+     "n": "Người bệnh được lựa chọn sau giải thích (Luật 2023 Điều 11 khoản 1). Đường mao mạch không đủ để chẩn đoán hay loại trừ đái tháo đường."
+    },
+    {
+     "t": "Nói rõ đường đầu ngón 5,9 mmol/L lúc đói chưa phải bình thường, chưa đủ kết luận tiểu đường; mời lấy một ống máu làm glucose, HbA1c kèm mỡ, thận",
+     "v": "c",
+     "n": "Đường mao mạch đói từ 5,6 mmol/L cần làm xét nghiệm chẩn đoán trên máu tĩnh mạch (QĐ 5904 Phần 2 Bước 4 mục A.2); dexamethason mới dùng có thể làm đường tăng (lời giải thích thận trọng, chưa định lượng được)."
+    },
+    {
+     "t": "Trả lời nỗi lo: vẫn bán được nếu có người phụ đoạn dốc, giữ ấm, nghỉ khi tức ngực, mang thuốc xịt theo",
+     "v": "c",
+     "n": "Đau thắt ngực dễ xuất hiện khi gắng sức, gặp lạnh (QĐ 2248 mục 2.1.1). Tôn trọng việc làm và tự lập của người cao tuổi."
+    },
+    {
+     "t": "Hẹn tái khám béo phì sau khoảng 3 tháng, đo cân, vòng bụng, sức cơ; sớm hơn khi có triệu chứng",
+     "v": "c",
+     "n": "Đang quản lý cân nặng tích cực: theo dõi ít nhất 3 tháng/lần (ADA 2026 KC 8.2b)."
+    },
+    {
+     "t": "Gợi ý chuyên gia dinh dưỡng nếu bà chịu đi",
+     "v": "a",
+     "n": "Người cao tuổi thừa cân: chuyển chuyên gia dinh dưỡng nếu có (ICOPE 2025 mục 7.3.3)."
+    },
+    {
+     "t": "Khởi thuốc giảm cân vì giảm chậm",
+     "v": "w",
+     "n": "Chưa đủ 3 tháng can thiệp lối sống (QĐ 2892 mục 6.1.2); người 77 tuổi nghi bệnh mạch vành, chưa có xét nghiệm."
+    },
+    {
+     "t": "Cho đi bộ leo dốc nhanh để giảm cân nhanh hơn vì tim đã 'siêu âm bình thường'",
+     "v": "h",
+     "n": "Siêu âm lúc nghỉ bình thường không loại trừ bệnh mạch vành; chuyên khoa ghi chưa loại trừ (QĐ 2248 mục 2.3; QĐ 2892 mục 6.2.2a)."
+    },
+    {
+     "t": "Ép lấy máu, hoặc từ chối tiếp tục theo dõi vì bà không chịu thử",
+     "v": "w",
+     "n": "Từ chối một xét nghiệm không chấm dứt trách nhiệm chăm sóc (Luật 2023 Điều 11, Điều 13)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Béo phì độ I, đáp ứng một phần sau 6 tuần (BMI 27,1; vòng bụng 91 cm; sức cơ tốt hơn)",
+     "Nghi hội chứng mạch vành mạn chưa loại trừ, còn cơn gắng sức, không dấu không ổn định",
+     "Tái dùng thuốc liều chứa dexamethason, meloxicam, chlorpheniramin; chưa có dấu Cushing hay suy thượng thận",
+     "Đường huyết mao mạch đói 5,9 mmol/L: nghi rối loạn đường huyết, chưa chẩn đoán được",
+     "Đau gối giảm; vẫn từ chối lấy máu tĩnh mạch"
+    ],
+    "phan_tich_chan_doan": [
+     "Đỡ một phần hay thất bại? So cùng thước đo: cân 62 → 61 kg, vòng bụng 93 → 91 cm, đứng ghế 15 → 13 giây (đã trong mốc 14 giây của ICOPE 2025 mục 3.1), cơn ngực từ 3–4 lần/tuần còn khoảng 1 lần. Hướng đúng, chưa xong. Một phần cân giảm có thể do bỏ thuốc liều giữ nước (suy luận).",
+     "Hỏi lại theo việc làm vì bà vẫn gạt đi: 'đẩy một mình thì sao', 'xịt thuốc mấy lần'. Siêu âm tim bình thường lúc nghỉ không đồng nghĩa hết bệnh mạch vành.",
+     "Thành phần thuốc liều đã rõ (theo người bán, chưa kiểm chứng): dexamethason là glucocorticoid tác dụng dài (ESE/ES 2024 R 2.5). Tổng thời gian ngắn nên chưa cần thử trục; nếu thành thói quen thì nguy cơ Cushing và suy thượng thận là thật (R 2.10)."
+    ],
+    "phan_tich_xu_tri": [
+     "Tiếp tục ngoại trú: không có dấu cần cấp cứu hay nhập viện, đã có hẹn tim mạch. Việc của phòng khám: giữ mạch liên lạc, quản lý cân nặng – sức cơ, gỡ thuốc liều.",
+     "Chưa đổi sang thuốc giảm cân: QĐ 2892 mục 6.1.2 đặt mốc 3 tháng lối sống và mức giảm 5%; mức 5–15% trong 6 tháng (mục 6.1.1) hay 5–7% (ADA 2026 KC 8.5) viết cho người lớn nói chung. Ở bà, giữ cơ quan trọng hơn con số (ICOPE 2025 mục 7.3.3).",
+     "Kết quả 5,9 mmol/L ở đầu ngón dễ bị đọc là ổn: từ 5,6 đã cần xét nghiệm tĩnh mạch, và mao mạch không dùng để chẩn đoán (QĐ 5904 Phần 2 Bước 3, 4).",
+     "Vẫn thiếu máu: chưa biết LDL-C, đường huyết tương, eGFR; vì vậy chưa quyết statin, chưa đánh giá thận sau NSAID. Ghi vào hồ sơ để người khám sau không tưởng là đã bình thường."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1 viên/lần khi đau, tối đa 4 viên (2 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau gối",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361, Thoái hóa khớp gối mục 4.2.2; giữ nguyên."
+     },
+     {
+      "thuoc": "Diclofenac gel",
+      "ham_luong": "Gel bôi ngoài da",
+      "lieu": "Bôi khớp đau 2–3 lần/ngày",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Khi còn đau",
+      "ghi_chu": "QĐ 361 mục 4.2.2; giữ nguyên."
+     },
+     {
+      "thuoc": "Nitroglycerin xịt hoặc ngậm dưới lưỡi (đơn của khoa Tim mạch)",
+      "ham_luong": "Theo chế phẩm được cấp",
+      "lieu": "0,3–0,6 mg mỗi 5 phút khi có cơn, tối đa 1,2 mg trong 15 phút",
+      "duong": "Dưới lưỡi",
+      "thoi_diem": "Khi tức ngực; có thể trước gắng sức, lúc lạnh",
+      "so_ngay": "Mang theo người",
+      "ghi_chu": "QĐ 2248 mục 4.3.2. Ngồi xuống khi dùng để tránh choáng ngã (lời dặn thận trọng, không có trong tài liệu đã tải). Dùng tối đa mà còn đau: gọi 115."
+     }
+    ],
+    "dan_do": [
+     "Tức ngực lúc nghỉ, kéo dài hơn mọi khi, không đỡ sau khi nghỉ và xịt thuốc, kèm khó thở, vã mồ hôi, ngất: gọi 115 (QĐ 2248 mục 2.1.1, 4.3.2).",
+     "Không mua lại thuốc liều; đau nhiều hơn thì đến khám. Mệt lả, chán ăn, choáng, đi phân đen: khám ngay (ESE/ES 2024 R 2.10; AGS Beers 2023 Bảng 2).",
+     "Đi bộ đường bằng, tăng dần theo sức; đứng lên ngồi xuống ghế vài lượt mỗi ngày; chưa leo dốc nhanh (ICOPE 2025 chương 6).",
+     "Ba tháng nữa tái khám cân, vòng bụng, sức cơ (ADA 2026 KC 8.2b); giữ hẹn tim mạch và báo khi chịu thử máu."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Xử trí ẩu nhưng may mắn không sao. Cái ẩu nằm trước khi đến phòng khám: quầy thuốc bán thuốc liều không tên có dexamethason và meloxicam cho một người 77 tuổi; phiếu khám ghi 'ăn kiêng, tăng vận động' mà không hỏi ngực, không hỏi thuốc, không dặn cách làm. Bà nhịn bữa tối, đẩy xe lên dốc thật nhanh trong trời lạnh và phải ngồi xuống lề vì tức ngực, hoa mắt. Lần đó không ngã gãy xương, không nhồi máu, không chảy máu dạ dày, không suy thượng thận: đó là may mắn, không phải bằng chứng cách làm ấy an toàn. Sau hai lượt: cân và vòng bụng giảm nhẹ, sức đứng ghế tốt hơn, cơn ngực thưa dần; bệnh mạch vành vẫn chưa được loại trừ, còn phải theo dõi với chuyên khoa.",
+ "nhieu": [
+  "Đau gối và xin thuốc: lý do nói ra, dễ làm bác sĩ kê giảm đau rồi cho về.",
+  "Lạnh run sáng sớm sau đợt rét: nghe như suy giáp nhưng không kèm dấu nào khác.",
+  "Mặt đầy, ăn ngon từ khi uống thuốc liều: gợi Cushing, nhưng tăng cân đã có từ hơn mười năm.",
+  "'Tại mập, tại già': lời giải thích sẵn làm cơn tức ngực bị bỏ qua."
+ ],
+ "bai_hoc_bien": [
+  "Phủ nhận triệu chứng: hỏi việc làm cụ thể (đoạn dốc, cầu thang, xách nồi), không hỏi 'có đau không'; mời người nhà.",
+  "Rất cao tuổi: BMI kém chính xác, giảm cân phải cân với mất cơ; đo sức cơ trước khi khuyên ăn kiêng; bằng chứng ít người ≥ 75 tuổi.",
+  "Từ chối xét nghiệm: giải thích, chia nhỏ (điện tim, nước tiểu, chích đầu ngón), ghi hồ sơ, mời lại; không ép, không bỏ rơi.",
+  "Lời khuyên 'vận động nhiều lên' cũng cần sàng lọc tim trước (QĐ 2892 mục 6.2.2a).",
+  "May mắn không sao không hợp thức hóa quy trình: ghi lại điểm suýt xảy ra và sửa."
+ ],
+ "diem_nho": [
+  "BMI châu Á theo Bộ Y tế: 23–24,9 thừa cân; 25–29,9 béo phì độ I; ≥ 30 độ II. Béo bụng: nam ≥ 90, nữ ≥ 80 cm (QĐ 2892 Bảng 4.1, mục 4.2).",
+  "Thuốc gây tăng cân: hormon steroid, chống trầm cảm cổ điển, benzodiazepin, lithium, chống loạn thần (QĐ 2892 mục 2.5).",
+  "Nghi Cushing: khai thác thuốc trước, chỉ thử khi có nhiều dấu tiến triển hoặc đặc điểm bất thường theo tuổi (Endocrine Society 2008 KC 3.1–3.3).",
+  "Glucocorticoid dưới 3–4 tuần: ngưng được không cần giảm liều (ESE/ES 2024 R 2.1).",
+  "Cơn đau theo gắng sức, gặp lạnh, hết khi nghỉ: nghĩ mạch vành; đau lúc nghỉ, kéo dài: cấp cứu (QĐ 2248 mục 2.1.1).",
+  "Người cao tuổi béo phì: giảm cân kèm giữ cơ, xương (ICOPE 2025 mục 7.3.3).",
+  "Đường mao mạch không dùng chẩn đoán; đói từ 5,6 mmol/L cần glucose huyết tương tĩnh mạch (QĐ 5904 Phần 2 Bước 3, 4)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 2892/QĐ-BYT 2022, Hướng dẫn chẩn đoán và điều trị bệnh béo phì (TL-0281): mục 1, 2.3, 2.5, 4.1 (Bảng 4.1), 4.2, 6.1, 6.2.",
+  "Bộ Y tế – QĐ 2248/QĐ-BYT 2023, Hội chứng mạch vành mạn: mục 2.1, 2.3, 3, 4.3.2.",
+  "Bộ Y tế – QĐ 3087/QĐ-BYT 2020, Tiền đái tháo đường: mục 3.1.3.",
+  "Bộ Y tế – QĐ 361/QĐ-BYT 2014, Bệnh cơ xương khớp (TL-0286): Thoái hóa khớp gối mục 3.1, 4.2.2; Phụ lục NSAID mục 3.3.",
+  "Bộ Y tế – QĐ 5904/QĐ-BYT 2019, bệnh không lây nhiễm tại trạm y tế xã (TL-0284): Phần 2 (Đái tháo đường) Bước 3, Bước 4 mục A.2.",
+  "Luật Khám bệnh, chữa bệnh 2023 (TL-0007): Điều 11, Điều 13.",
+  "WHO Expert Consultation 2004, Lancet 363:157 (TL-0291).",
+  "Lancet Diabetes & Endocrinology Commission 2025 (TL-0299): mệnh đề 14, 17–20.",
+  "WHO ICOPE 2025 (TL-0016): chương 3, chương 6 (Hộp 6.1), chương 7 (mục 7.3.3).",
+  "ADA Standards of Care 2026, mục 8: KC 8.2a, 8.2b, 8.5.",
+  "ESC 2024 Hội chứng mạch vành mạn (TL-0304): mục 5.3.1, khuyến cáo nitrat tác dụng ngắn.",
+  "Endocrine Society 2008, Chẩn đoán hội chứng Cushing (TL-0331): KC 3.1–3.3.",
+  "ESE/Endocrine Society 2024, Suy thượng thận do glucocorticoid (TL-0063): R 2.1, 2.5, 2.10.",
+  "AGS Beers Criteria 2023 (TL-0022): Bảng 2."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-23: viết bản 1. Đã đọc QĐ 2892/2022, QĐ 2248/2023, QĐ 3087/2020, QĐ 361/2014, QĐ 5904/2019, Luật KBCB 2023, WHO 2004, Lancet 2025, ICOPE 2025, ADA 2026 mục 8, ESC 2024 CCS, Endocrine Society 2008, ESE/ES 2024, AGS Beers 2023.",
+  "Mâu thuẫn: theo hai mục sổ của TQ-0088 (phân loại BMI; mục tiêu giảm cân ở ≥ 75 tuổi) và ghi nhận của MT-0981 (đau thắt ngực mới: chuyển tuyến hay ngoại trú kèm giấy giới thiệu tim mạch là khác tuyến). Không có mâu thuẫn mới.",
+  "Không có trong tài liệu đã tải: ngưỡng BMI, vòng bụng, tốc độ giảm cân riêng cho ≥ 75 tuổi; hạn thời gian gửi khám tim mạch; mốc hẹn 4–6 tuần; khoảng cách giữa các liều paracetamol; lượng đạm cho người cao tuổi không suy dinh dưỡng; thận trọng tư thế khi dùng nitroglycerin.",
+  "Số liệu, nhân vật, thành phần thuốc liều, kết quả khoa Tim mạch là hư cấu. Sổ cái: khởi phát sau đợt rét (thuốc liều, cơn ngực rõ hơn khi lạnh), từ chối lấy máu (không khóa nhóm CLS), không dùng ảnh da."
+ ]
+}
