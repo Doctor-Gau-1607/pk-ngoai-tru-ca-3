@@ -1,0 +1,925 @@
+{
+ "ma_ca": "NH-0127",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "NH_nhiem_khuan_ho_hap_tren_cap",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Nhiễm khuẩn hô hấp trên cấp (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Viêm tai giữa cấp"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Sau ngồi máy tính lâu (tối xem hoạt hình trên máy tính xách tay đến gần 11 giờ)",
+  "thuoc_dang_dung": "Insulin đang dùng (glargine buổi tối, aspart trước bữa ăn)",
+  "ly_do_that_su_den_kham": "Sợ nhồi máu cơ tim (ông nội mới mất, bé kêu đau ngực khi ho)",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Quách Tấn Phát",
+  "tuoi": 4,
+  "gioi": "Nam",
+  "nghe": "Trẻ mẫu giáo",
+  "can_nang": 16,
+  "chieu_cao": 102,
+  "xung_ho": "Bé 4 tuổi, xưng 'con', gọi bác sĩ là 'bác sĩ', chỉ nói vài chữ khi được hỏi. Mẹ kể bệnh: bác sĩ gọi 'chị', mẹ xưng 'em'.",
+  "tinh_cach": "Mẹ là chị Duyên, 28 tuổi, làm nương và bán tạp hóa nhỏ, thật thà, chu đáo tiêm insulin nhưng ít đọc giấy tờ; đang buồn vì bố chồng vừa mất. Bé Phát hiền, sợ kim, hay ôm ngực khi ho.",
+  "kieu_nhieu": "Ở xa, vội chuyến xe về: trả lời ngắn, liên tục xin thuốc đủ dùng và kháng sinh mang về. Đường huyết, ceton, tờ kế hoạch ngày ốm chỉ nói khi được hỏi cụ thể; nỗi sợ tim chỉ nói khi được hỏi mẹ lo gì. Lượt tái khám không tự kể chuyện bà nhỏ thuốc mắt.",
+  "nguoi_nha": "Mẹ bé, chị Duyên, đi cùng và trả lời hầu hết (nguoi_noi = nguoi_nha); bé chỉ đáp khi hỏi thẳng (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Duyên)",
+  "ngoai_hinh": {
+   "da": "#d9a57e",
+   "toc": "#161210",
+   "kieuToc": "tre",
+   "ao": "#e07a5f",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#c99470",
+    "toc": "#1b1411",
+    "kieuToc": "dai",
+    "ao": "#4f6d5e",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé sốt, sổ mũi, ho; nhà xa, mẹ muốn khám cho chắc",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Cơ sở không có máy X-quang."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai 4 tuổi, 16 kg, mẹ đưa đến sáng thứ Hai vì sốt, sổ mũi, ho. Mẹ khai bé đái tháo đường típ 1, đang tiêm insulin. Sinh hiệu: nhiệt 38,2 °C, mạch 122 l/p, nhịp thở 28 l/p, SpO₂ 98%, HA 95/60 mmHg. Bé tỉnh, hơi mệt, ngồi trong lòng mẹ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé Phát tỉnh, uống được, không nôn, thở 28 l/p, SpO₂ 98%, ceton niệu mới ở mức vết. Nằm viện lúc này không thêm điều trị gì cho đợt cảm, mà chị Duyên phải ở lại cách nhà hơn 40 km, bé thêm nguy cơ lây bệnh trong khoa và bị chích kim. Trẻ đã biết đái tháo đường, cha mẹ được hướng dẫn, tăng đường và ceton mà không nôn, không mất nước nặng thì xử trí được ngoại trú khi có đội nhiều kinh nghiệm theo sát (ISPAD 2022 toan ceton, mục 6.2).",
+    "chuyen_tuyen": "Chuyển lên tỉnh vì bé kêu đau ngực và ông nội vừa mất do nhồi máu là chuyến đi đường đèo không cần thiết: đau chỉ khi ho, ấn đúng chỗ đau, không liên quan gắng sức, không ngất. Ở trẻ đến cấp cứu vì đau ngực, nguyên nhân tim chỉ khoảng 0,6% (Drossner 2011, Am J Emerg Med). Việc chuyển còn làm mẹ tin chắc con bị bệnh tim, trong khi điều bé cần ngay hôm nay là kế hoạch đường huyết ngày ốm."
+   },
+   "loi_mo": "Bác sĩ ơi, bé nhà em sốt, sổ mũi, ho. Nhà em xa lắm, đi xe đò từ sáng sớm, hai giờ chiều là chuyến về cuối. Bác sĩ khám kỹ rồi cho thuốc đủ dùng giúp em, chứ xuống lại khó lắm.",
+   "sinh_hieu": {
+    "mach": 122,
+    "ha": "95/60",
+    "nhiet": "38,2",
+    "nhip_tho": 28,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé sốt, sổ mũi, nghẹt mũi, ho, ăn kém hơn. Nhà xa, mẹ muốn khám một lần cho chắc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "moc",
+     "noi_dung": "Thứ Bảy bé hắt hơi, sổ mũi nước trong. Chiều Chủ nhật sốt 38,3 °C, bắt đầu ho; đêm qua 38,5 °C. Hôm nay là ngày bệnh thứ 3.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Trục thời gian"
+    },
+    {
+     "id": "ho_tho",
+     "noi_dung": "Ho khan, ít đờm, nhiều về đêm. Không khò khè, không thở rít, không thở nhanh hay rút lõm mẹ thấy được, không tím. Không có cơn sặc khi ăn hay chơi đồ nhỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho, khó thở, dị vật"
+    },
+    {
+     "id": "dau_nguc",
+     "noi_dung": "Bé chỉ hai bên xương ức, đau khi ho hoặc vặn người. Lúc chơi, chạy không kêu đau; không ngất, không xỉu, không kêu tim đập nhanh, không tím, không mệt bất thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất đau ngực"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Bé không kêu đau tai, không kéo tai, không chảy mủ tai, gọi vẫn nghe tốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tai"
+    },
+    {
+     "id": "toan_trang",
+     "noi_dung": "Bé uống được, không nôn, không co giật, không li bì, hạ sốt thì vẫn chơi. Ăn cháo, uống sữa được khoảng hai phần ba ngày thường. Đi tiểu hơi nhiều hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm, mất nước, toan ceton"
+    },
+    {
+     "id": "dtd",
+     "noi_dung": "Chẩn đoán đái tháo đường típ 1 lúc 3 tuổi (11 tháng trước), lần đó toan ceton, nằm bệnh viện sản nhi tỉnh 8 ngày. Glargine 5 đơn vị lúc 21 giờ; aspart 2 đơn vị trước 3 bữa chính. HbA1c 2 tháng trước 7,8%. Trước đợt này đường huyết thường 5–9 mmol/L.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nền, liều insulin"
+    },
+    {
+     "id": "duong_om",
+     "noi_dung": "Đêm qua và sáng nay mẹ vẫn tiêm đủ liều. Đường huyết: hôm qua 6 giờ 10,8, 17 giờ 14,2; sáng nay 6 giờ 12,9 mmol/L. Chưa thử ceton lần nào. Ở nhà còn hộp que thử ceton nước tiểu chưa mở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đường huyết và ceton khi ốm"
+    },
+    {
+     "id": "ke_hoach",
+     "noi_dung": "Bệnh viện từng phát tờ 'kế hoạch ngày ốm' và số điện thoại phòng nội tiết; mẹ cất trong túi hồ sơ (có mang theo), chưa đọc lại từ hôm ra viện.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kế hoạch ngày ốm, đội nội tiết"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Cho uống 2 gói paracetamol 150 mg (tối qua, sáng nay) và siro ho thảo dược ngọt mua ở tiệm tạp hóa, 3 lần từ thứ Bảy. Không kháng sinh. Không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc tự mua"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Ông nội bé mất 3 tuần trước vì nhồi máu cơ tim, 67 tuổi, hút thuốc và tăng huyết áp nhiều năm. Trong họ không ai mất đột ngột khi còn trẻ, không ai bệnh tim bẩm sinh hay bệnh cơ tim.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử gia đình"
+    },
+    {
+     "id": "so_tim",
+     "noi_dung": "Mấy đêm nay bé ôm ngực nói 'con đau giống ông nội'. Mẹ nghe người ta nói tiểu đường dễ bị tim, mẹ sợ con cũng nhồi máu cơ tim như ông; đó là lý do mẹ bỏ buổi nương đưa con xuống ngay.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi mẹ lo nhất điều gì, hỏi kỹ về đau ngực, hoặc hỏi về người thân mới bệnh/mất.",
+     "k": 1,
+     "y": "Nỗi sợ thật của người nhà"
+    },
+    {
+     "id": "may_tinh",
+     "noi_dung": "Tối thứ Sáu anh họ (đang sổ mũi) lên chơi, hai anh em nằm xem hoạt hình trên máy tính xách tay đến gần 11 giờ, quạt thổi thẳng. Mẹ tin 'ngồi máy tính lâu nên cảm'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Yếu tố khởi phát, nguồn lây"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Lớp mẫu giáo điểm thôn có vài bạn ho, sổ mũi. Trong thôn không nghe ai bị sởi, ho gà; nhà không ai ho kéo dài. Sổ tiêm đủ lịch, có 2 mũi chứa sởi; chưa tiêm cúm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Dịch tễ, tiêm chủng"
+    },
+    {
+     "id": "o_xa",
+     "noi_dung": "Nhà ở xã vùng cao cách phòng khám hơn 40 km đường đèo, mỗi ngày một chuyến xe, sóng điện thoại chập chờn; trạm y tế xã cách nhà 3 km. Mẹ xin kê sẵn kháng sinh mang về 'phòng khi nặng'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Ở xa, khó tái khám"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, mệt nhẹ, chơi với điện thoại của mẹ. Môi hồng, niêm mạc ẩm, khóc có nước mắt, đổ đầy mao mạch dưới 2 giây. Hơi thở không mùi lạ, không thở sâu.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi phù nề, dịch nhầy trong hơi đục. Họng đỏ nhẹ, amidan không to, không mủ, không giả mạc; nhầy trong chảy thành sau. Miệng không loét, không hạt Koplik. Màng nhĩ hai bên bóng, rõ cán búa, không phồng, không đỏ rực, không mức dịch, di động tốt.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 28 l/p (đếm đủ 1 phút khi bé nằm yên). Không rút lõm lồng ngực, không thở rít, không thở rên. Rì rào phế nang đều hai bên, không ran, không vùng giảm thông khí.",
+     "k": 1,
+     "hien": "Nhịp thở 28 l/p, đếm đủ 1 phút. Không rút lõm lồng ngực, không thở rít khi nằm yên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 122 l/p, T1 T2 rõ, không âm thổi, không tiếng cọ màng tim, không T3. Gan không to, chân không phù.",
+     "k": 1,
+     "hien": "Tim đều, 122 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Ấn dọc hai bờ xương ức và cơ liên sườn hai bên bé nhăn mặt, nói 'đau chỗ này', đúng chỗ đau khi ho. Không sưng, không nóng đỏ.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, gan lách không to.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Vài hạch cổ nhỏ, mềm, di động, không đau. Cổ mềm.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết. Chỗ tiêm insulin ở đùi và bụng không u mỡ, không sưng đỏ.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, không kích thích, không li bì, cổ mềm.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 16 kg, cao 102 cm (mẹ cho biết không sụt cân so với lần khám nội tiết 2 tháng trước).",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "13,6 mmol/L (9 giờ, sau ăn sáng khoảng 2 giờ)",
+     "ab": 1,
+     "n": "Bắt buộc ở trẻ đái tháo đường đang sốt (ADA 2026 mục 6; ISPAD 2022 ngày ốm mục 2)."
+    },
+    "que_nt": {
+     "v": "e",
+     "r": "Glucose 3+, ceton vết (±), protein âm, nitrit âm, bạch cầu âm, hồng cầu âm; tỷ trọng 1,025.",
+     "ab": 1,
+     "n": "Ceton khi có bệnh cấp và glucose > 11,1 mmol/L (ADA 2026 mục 6, tr. S143). ISPAD ưu tiên ceton máu; chưa có thì thử nước tiểu."
+    },
+    "flu": {
+     "v": "u",
+     "r": "Âm tính (cúm A, cúm B, SARS-CoV-2)",
+     "n": "Bé dưới 5 tuổi và có đái tháo đường là nhóm nguy cơ cúm nặng; người có yếu tố nguy cơ nên được test nhanh (QĐ 1840/2025 mục II.2.1, II.2.3). Âm tính không loại trừ cúm (CDC 2026)."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 122 l/p, trục bình thường theo tuổi, không ST chênh, không PR chênh xuống, khoảng QT bình thường.",
+     "n": "Không bắt buộc khi đau ngực chỉ khi ho, ấn đau, khám tim bình thường; làm được và giúp mẹ yên tâm (Drossner 2011: điện tâm đồ cùng hỏi khám hữu ích nhất để phát hiện nguyên nhân tim)."
+    },
+    "trop": {
+     "v": "n",
+     "r": "< 6 ng/L (không tăng)",
+     "n": "Không chỉ định: không có bằng chứng lâm sàng của bệnh cơ tim hay thiếu máu cơ tim."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Hb 122 g/L · BC 8,4 G/L (Neu 45%, Lym 46%) · TC 286 G/L",
+     "n": "Viêm mũi họng cấp thường không cần xét nghiệm (QĐ 5643, Viêm mũi họng cấp tính mục 3.1.2)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "7 mg/L",
+     "n": "Như công thức máu."
+    },
+    "glu": {
+     "v": "n",
+     "r": "13,4 mmol/L (lấy lúc đã ăn sáng)",
+     "ab": 1
+    },
+    "hba1c": {
+     "v": "n",
+     "r": "7,9%",
+     "ab": 1,
+     "n": "Không cần lặp trong bệnh cấp; theo dõi tại phòng nội tiết."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 135 · K 4,2 · Cl 101 mmol/L",
+     "n": "Chưa cần khi không nôn, không mất nước."
+    },
+    "bicarbonat": {
+     "v": "a",
+     "r": "22 mmol/L",
+     "n": "Bình thường; chưa cần khi ceton mới ở mức vết."
+    },
+    "abg": {
+     "v": "n",
+     "r": "pH 7,39 · PaCO₂ 38 mmHg · HCO₃⁻ 22 mmol/L",
+     "n": "Không có dấu hiệu toan; không lấy khí máu."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Glucose 3+, ceton vết, không trụ, bạch cầu và nitrit âm."
+    },
+    "test_lien_cau": {
+     "v": "n",
+     "r": "Âm tính",
+     "n": "Có ho, sổ mũi: thường không test liên cầu (IDSA 2012 khuyến cáo I.4)."
+    },
+    "sa_phoi": {
+     "v": "n",
+     "r": "Trượt màng phổi tốt, đường A hai bên, không đông đặc.",
+     "n": "Không nghi viêm phổi trên lâm sàng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm khuẩn hô hấp trên cấp do virus (viêm mũi họng cấp), ngày 3, ở trẻ đái tháo đường típ 1 đang tăng đường huyết do ốm, chưa toan ceton; đau thành ngực do ho",
+     "ok": 1,
+     "n": "Sổ mũi rồi sốt, ho, họng đỏ nhẹ, không mủ; phổi và màng nhĩ bình thường; đường 13,6 mmol/L, ceton niệu vết, không nôn."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Loại: thở 28 l/p < 40 l/p ở trẻ 1–5 tuổi, không rút lõm, không ran, SpO₂ 98% (QĐ 101/2014 mục V; WHO 2013 Bảng 7)."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Loại: không đau tai, màng nhĩ không phồng, không chảy mủ, di động tốt (AAP 2013, khuyến cáo 1A–1C)."
+    },
+    {
+     "t": "Cúm",
+     "n": "Ít nghĩ: khởi phát từ từ bằng sổ mũi, không đau mỏi, test âm tính; vẫn để ngỏ nếu diễn tiến khác (test nhanh âm không loại trừ, CDC 2026)."
+    },
+    {
+     "t": "Toan ceton do đái tháo đường",
+     "n": "Chưa có: không nôn, không đau bụng, không thở sâu, ceton niệu vết; phải theo dõi sát vì bệnh cấp là yếu tố khởi phát (ISPAD 2022 toan ceton mục 3)."
+    },
+    {
+     "t": "Nhồi máu cơ tim / bệnh tim",
+     "n": "Không phù hợp: đau chỉ khi ho, ấn đau thành ngực, không đau khi gắng sức, không ngất, tim bình thường."
+    },
+    {
+     "t": "Viêm họng do liên cầu nhóm A",
+     "n": "Ít nghĩ: có ho, sổ mũi, amidan không mủ (IDSA 2012 khuyến cáo I.4; AWaRe 2022 thang Centor)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không dùng kháng sinh, giải thích bệnh do virus; HOẶC kháng sinh theo QĐ 5643 (penicillin V hoặc amoxicillin 10 ngày)",
+     "v": "c",
+     "n": "Cách 1: WHO 2013 mục 4.4 (ho, cảm lạnh không dùng kháng sinh, không phòng được viêm phổi); NICE NG120 2019 mục 1.1.8; QĐ 5643 Viêm V.A cấp mục 4.1. Cách 2: QĐ 5643 Viêm mũi họng cấp tính mục 4.1, 4.3.1 (điều trị viêm mũi họng đỏ cấp như liên cầu khi chưa xét nghiệm)."
+    },
+    {
+     "t": "Nhỏ, rửa mũi nước muối sinh lý và làm sạch mũi; uống nước từng ít một, ăn lỏng nhiều bữa",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4; QĐ 5643 Viêm V.A cấp mục 4.2."
+    },
+    {
+     "t": "Paracetamol 200 mg/lần (16 kg), cách ít nhất 6 giờ, khi bé khó chịu vì sốt hoặc sốt từ 38,5 °C",
+     "v": "c",
+     "n": "AWaRe 2022 Bảng 4.2: 10–15 mg/kg mỗi 6 giờ, 15–< 20 kg 200 mg; ≤ 60 mg/kg/ngày (QĐ 708/2015, Viêm màng não mủ mục 4.2). Thời điểm: NICE NG143 mục 1.6.4–1.6.5 (khi trẻ khó chịu) hoặc QĐ 3312 (từ 38,5 °C)."
+    },
+    {
+     "t": "Ngưng siro ho ngọt; không thuốc ho, kháng histamin, thuốc co mạch mũi",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4 (không dùng thuốc chứa atropin, codein, cồn, thuốc long đờm, thuốc nhỏ mũi có hoạt chất); NICE NG120 mục 1.2.2 (kháng histamin, thuốc thông mũi, codein không giúp ho). Siro ngọt còn làm khó đọc đường huyết."
+    },
+    {
+     "t": "Tiếp tục đủ insulin nền (glargine 5 đơn vị), không ngưng dù bé ăn ít",
+     "v": "c",
+     "n": "ADA 2026 mục 6 (tr. S143): không ngừng, không giữ insulin nền kể cả khi không ăn; ISPAD 2022 ngày ốm: không bao giờ ngưng hẳn insulin."
+    },
+    {
+     "t": "Đo đường huyết mỗi 1–2 giờ, thử ceton lặp lại (mỗi 2–4 giờ khi bệnh nhẹ); đường < 14 mmol/L uống dịch có đường, ≥ 14 uống nước không đường",
+     "v": "c",
+     "n": "ISPAD 2022 ngày ốm mục 2, 6.4, 8.2: đích đường 3,9–10 mmol/L, ceton máu < 0,6 mmol/L. Mục 2 ghi đo cả hai ít nhất mỗi 1–2 giờ; mục 6.4 cho phép ceton mỗi 2–4 giờ khi bệnh nhẹ."
+    },
+    {
+     "t": "Gọi phòng nội tiết nhi ngay trong buổi khám: đọc kế hoạch ngày ốm cùng mẹ, lấy liều insulin nhanh bổ sung và ngưỡng gọi lại",
+     "v": "c",
+     "n": "ADA 2026 mục 6 (cần hướng dẫn cụ thể chỉnh liều khi ốm và có đội hỗ trợ); ISPAD 2022 ngày ốm mục 2: trẻ dưới 5 tuổi nên được nhân viên y tế đánh giá. Liều bổ sung do đội nội tiết quyết."
+    },
+    {
+     "t": "Làm test nhanh cúm (bé thuộc nhóm nguy cơ cúm nặng)",
+     "v": "a",
+     "n": "QĐ 1840/2025 mục II.2.1, II.2.3 (trẻ < 5 tuổi, đái tháo đường); CDC 2026 Bảng 2. Lâm sàng ít nghĩ cúm nên không bắt buộc; làm là hợp lý."
+    },
+    {
+     "t": "Cho oseltamivir 45 mg × 2 lần/ngày × 5 ngày dù test âm tính (nếu bác sĩ vẫn nghi cúm)",
+     "v": "a",
+     "n": "QĐ 1840/2025 mục III.2.1: nghi cúm ở người có yếu tố nguy cơ thì dùng càng sớm càng tốt, trẻ 15–23 kg 45 mg × 2; CDC 2026: không chờ xét nghiệm. Ở bé này lâm sàng ít nghĩ cúm."
+    },
+    {
+     "t": "Giải thích đau ngực là đau thành ngực do ho, không phải nhồi máu cơ tim; nói rõ dấu hiệu nào mới cần lo cho tim",
+     "v": "c",
+     "n": "Đau khi ho, ấn đau, tim bình thường. Ở trẻ đến cấp cứu vì đau ngực, tim chỉ khoảng 0,6%, cơ xương 56% (Drossner 2011). Cần khám lại nếu đau khi gắng sức, ngất, hồi hộp, mệt hoặc khó thở tăng."
+    },
+    {
+     "t": "Đo điện tâm đồ",
+     "v": "a",
+     "n": "Không bắt buộc; hữu ích để mẹ yên tâm (Drossner 2011)."
+    },
+    {
+     "t": "Giải thích cảm lạnh do virus (lây từ người bệnh), không do máy tính; hạn chế màn hình không quá 1 giờ/ngày",
+     "v": "a",
+     "n": "WHO 2019 (trẻ 3–4 tuổi: thời gian ngồi xem màn hình không quá 1 giờ/ngày, càng ít càng tốt)."
+    },
+    {
+     "t": "Kế hoạch ở xa: viết ra giấy, ghi số phòng nội tiết và trạm y tế xã; trạm xã khám lại trong 1–2 ngày; hẹn khám lại sau 5 ngày nếu chưa đỡ",
+     "v": "c",
+     "n": "WHO 2013 Bảng 7 (khám lại sau 5 ngày nếu không đỡ); ISPAD 2022 ngày ốm mục 5.2–5.3 (kế hoạch ngày ốm ghi cách liên lạc đội, hỗ trợ qua điện thoại). Mốc trạm xã 1–2 ngày: chọn theo nguy cơ toan ceton, không có con số trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu đi cấp cứu: phổi (thở ≥ 40 l/p, rút lõm, không uống được, li bì, co giật) và đường huyết (nôn kéo dài > 2 giờ, đau bụng nhiều, thở sâu, hơi thở mùi trái cây, lơ mơ, ceton máu > 1,5 mmol/L hoặc ceton niệu nhiều dù đã tiêm thêm, đường < 3,9 không nâng được)",
+     "v": "c",
+     "n": "QĐ 101/2014 mục V; ISPAD 2022 ngày ốm mục 2, 7."
+    },
+    {
+     "t": "Mật ong pha ấm làm dịu ho",
+     "v": "a",
+     "n": "NICE NG120 mục 1.2.1 (trẻ trên 1 tuổi, chứng cứ hạn chế). Mật ong là đường: phải tính vào khẩu phần và theo dõi đường huyết."
+    },
+    {
+     "t": "Kê sẵn kháng sinh mang về 'phòng khi nặng'",
+     "v": "w",
+     "n": "NICE NG120 mục 1.1.8: không cho kháng sinh cho ho do nhiễm khuẩn hô hấp trên ở người không nặng. Nặng lên phải được khám, không tự uống."
+    },
+    {
+     "t": "Corticoid uống cho bớt ho, mau hết sốt",
+     "v": "w",
+     "n": "NICE NG120 mục 1.1.6 (không dùng corticoid cho ho cấp do nhiễm khuẩn hô hấp trên); corticoid có thể khởi phát tăng áp lực thẩm thấu do tăng đường huyết (ISPAD 2022 toan ceton)."
+    },
+    {
+     "t": "Ngưng hoặc giảm mạnh insulin nền vì bé ăn ít",
+     "v": "h",
+     "n": "ADA 2026 mục 6 (tr. S143); ISPAD 2022 toan ceton mục 3: bỏ hoặc giảm mạnh insulin khi bệnh cấp dẫn tới toan ceton."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm khuẩn hô hấp trên cấp do virus (viêm mũi họng), ngày 3, chưa biến chứng",
+     "Không viêm phổi, không viêm tai giữa cấp, không dấu hiệu nguy hiểm, không mất nước",
+     "Đái tháo đường típ 1 (insulin nền – trước ăn) tăng đường huyết do bệnh cấp, ceton niệu vết, chưa toan ceton",
+     "Đau thành ngực do ho",
+     "Nỗi sợ thật của mẹ: con bị nhồi máu cơ tim như ông nội mới mất"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi trục thời gian, ho – thở, tai, ăn uống – nôn – tri giác, bệnh nền và liều insulin, đường huyết – ceton, thuốc tự mua, gia đình và điều mẹ lo nhất; đếm nhịp thở đủ 1 phút lúc bé yên, soi hai màng nhĩ, khám phổi, tim, ấn thành ngực; đường huyết mao mạch, ceton; rồi mới kết luận.",
+     "Vì sao là nhiễm khuẩn hô hấp trên do virus: sổ mũi mở đầu, rồi sốt, ho; họng đỏ nhẹ, không mủ; có người lây (anh họ). Ho, sổ mũi là đặc điểm virus rõ (IDSA 2012 khuyến cáo I.4).",
+     "Loại viêm phổi bằng lâm sàng, không cần X-quang: trẻ 1–5 tuổi thở nhanh khi ≥ 40 l/p; viêm phổi khi ho, sốt kèm thở nhanh, rút lõm hoặc phổi bất thường (QĐ 101/2014 mục V; WHO 2013 Bảng 7). Bé thở 28 l/p, không rút lõm, không ran, SpO₂ 98% (NICE NG143 Bảng 2: ≤ 95% là nguy cơ trung bình).",
+     "Loại viêm tai giữa cấp: AAP 2013 chỉ chẩn đoán khi màng nhĩ phồng vừa – nặng, chảy mủ mới, hoặc phồng nhẹ kèm đau tai mới hay đỏ rực; không có dịch tai giữa thì không chẩn đoán (khuyến cáo 1A–1C).",
+     "Đau ngực: khu trú hai bên xương ức, xuất hiện khi ho, ấn lại đúng chỗ, không liên quan gắng sức: đau thành ngực. Ông mất ở tuổi 67 có thuốc lá và tăng huyết áp, không phải tiền sử gia đình mất đột ngột khi trẻ.",
+     "Đái tháo đường: bệnh cấp có sốt làm thiếu insulin tương đối dù vẫn tiêm đủ (ISPAD 2022 toan ceton mục 3); đường 13,6 mmol/L và ceton vết là lúc can thiệp sớm, chưa phải toan ceton."
+    ],
+    "phan_tich_xu_tri": [
+     "Phần hô hấp: điều trị triệu chứng. Kháng sinh: WHO 2013, NICE NG120 và bài Viêm V.A cấp của QĐ 5643 không dùng; bài Viêm mũi họng cấp tính của QĐ 5643 (2015) dùng penicillin V hoặc amoxicillin 10 ngày khi chưa xét nghiệm. Hai cách đều được chấp nhận, khác nhau do mức chứng cứ và cách tiếp cận phòng biến chứng liên cầu.",
+     "Hạ sốt: NICE NG143 dùng khi trẻ khó chịu, không lau ấm; QĐ 3312 dùng từ 38,5 °C, kèm lau nước ấm. Cả hai cách đều ghi được; không dùng aspirin cho trẻ.",
+     "Phần đường huyết quan trọng hơn phần cảm: giữ insulin nền, đo dày hơn, thử ceton, đủ dịch, và gọi đội nội tiết để lấy liều bổ sung. ISPAD 2022 ngày ốm mục 8.3 nêu nhiều cách tính liều bổ sung khi có ceton; không tự đặt liều khi không theo dõi bé thường xuyên.",
+     "Sợ nhồi máu cơ tim: trả lời thẳng bằng dữ kiện khám của chính bé, ghi nhận nỗi buồn mất ông, và cho mẹ một danh sách ngắn dấu hiệu cần khám lại; chỉ nói 'không sao' thì mẹ vẫn sợ.",
+     "Ở xa: trao đủ trong một lần – tờ giấy kế hoạch, que ceton, số điện thoại, điểm khám gần nhà. Kháng sinh dự trữ không thay được việc khám khi nặng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (gói bột hoặc siro)",
+      "ham_luong": "Theo dạng sẵn có (vd siro 120 mg/5 mL)",
+      "lieu": "200 mg/lần (≈ 12,5 mg/kg; khoảng cho phép 160–240 mg). Siro 120 mg/5 mL khoảng 8 mL.",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt làm bé khó chịu hoặc từ 38,5 °C; cách ít nhất 6 giờ",
+      "so_ngay": "Những ngày còn sốt; tối đa 4 lần/24 giờ (≤ 960 mg)",
+      "ghi_chu": "AWaRe 2022 Bảng 4.2; QĐ 708/2015 (≤ 60 mg/kg/ngày); NICE NG143 mục 1.6.4–1.6.6; QĐ 3312. Số mL tính từ liều."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% nhỏ mũi",
+      "ham_luong": "0,9%",
+      "lieu": "Nhỏ mỗi bên rồi làm sạch mũi",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Khi nghẹt mũi, trước ăn và trước ngủ",
+      "so_ngay": "Trong đợt bệnh",
+      "ghi_chu": "WHO 2013 mục 4.4 (làm sạch mũi); QĐ 5643 Viêm V.A mục 4.2."
+     },
+     {
+      "thuoc": "Insulin glargine (đang dùng)",
+      "ham_luong": "100 đơn vị/mL",
+      "lieu": "5 đơn vị, giữ nguyên",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "21 giờ, kể cả khi ăn ít",
+      "so_ngay": "Liên tục",
+      "ghi_chu": "Liều đang dùng do phòng nội tiết kê; ADA 2026 mục 6 (tr. S143): không ngừng insulin nền."
+     },
+     {
+      "thuoc": "Insulin aspart (đang dùng) và liều bổ sung ngày ốm",
+      "ham_luong": "100 đơn vị/mL",
+      "lieu": "Liều trước ăn 2 đơn vị như đang dùng, điều chỉnh và bổ sung theo lời đội nội tiết qua điện thoại",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Trước bữa chính; bổ sung theo đường huyết và ceton",
+      "so_ngay": "Đến khi hết bệnh và đường huyết về mức thường",
+      "ghi_chu": "Đang dùng; ISPAD 2022 ngày ốm mục 6.2, 8.3. Không tự đặt số đơn vị bổ sung."
+     }
+    ],
+    "dan_do": [
+     "Bé bị cảm do virus; sốt thường hết sau vài ngày nhưng ho có thể kéo dài tới 3–4 tuần (NICE NG120 mục 1.1.5).",
+     "Không ngưng insulin. Đo đường mỗi 1–2 giờ, thử ceton mỗi 2–4 giờ, ghi sổ; đường dưới 14 mmol/L cho uống nước có đường, từ 14 trở lên uống nước lọc; uống từng ngụm nhỏ liên tục (ISPAD 2022 ngày ốm).",
+     "Đường dưới 3,9 mmol/L: cho uống ngay nước đường và gọi đội nội tiết; không lên được thì đến trạm y tế/cấp cứu ngay (ISPAD 2022 ngày ốm mục 2).",
+     "Đi cấp cứu ngay nếu: thở từ 40 lần/phút trở lên, rút lõm ngực, thở rít lúc nằm yên, không uống được, co giật, li bì (QĐ 101/2014; WHO 2013 Bảng 7, mục 4.4); nôn kéo dài quá 2 giờ, đau bụng nhiều, thở sâu, hơi thở mùi trái cây, lơ mơ, ceton tăng dù đã tiêm thêm (ISPAD 2022).",
+     "Khám lại nếu sốt từ 5 ngày (NICE NG143 mục 1.7.3), đau tai, chảy mủ tai, đau ngực khi chạy chơi, ngất, hoặc chị thấy bé yếu hơn.",
+     "Trạm y tế xã khám lại trong 1–2 ngày; chưa đỡ thì khám lại sau 5 ngày (WHO 2013 Bảng 7). Nghỉ lớp khi còn sốt (NICE NG143 mục 1.7.2)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Thứ Bảy, 5 ngày sau lần khám đầu (ngày bệnh thứ 8). Mẹ đưa bé quay lại. Sinh hiệu: nhiệt 36,8 °C, mạch 104 l/p, nhịp thở 26 l/p, SpO₂ 98%, HA 95/60 mmHg, cân 16 kg. Bé tỉnh, đi lại chơi trong phòng.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé hết sốt, ăn lại được, đường 8,4 mmol/L, không ceton, thở 26 l/p, SpO₂ 98%: không có gì cần nằm viện. Đưa một trẻ đang đau mắt đỏ rất dễ lây vào khoa còn làm lây cho bệnh nhi khác (AAO 2018, viêm kết mạc adenovirus), và chị Duyên lại phải ở xa nhà, bỏ bé nhỏ.",
+    "chuyen_tuyen": "Chuyển chuyên khoa mắt lúc này chưa có chỉ định: bé không giảm thị lực, không đau mắt vừa – nặng, không mủ đặc, giác mạc trong (AAO 2018 liệt kê các trường hợp đó mới cần chuyển nhanh). Chuyến đi đường đèo tốn kém mà điều trị vẫn là chăm sóc hỗ trợ làm được ở nhà."
+   },
+   "loi_mo": "Bác sĩ ơi, bé hết sốt rồi mà mấy hôm nay mắt đỏ, sáng dậy ghèn dính cả mi, mũi thì đặc vàng, đêm vẫn ho. Hay là nặng thêm rồi? Bác sĩ cho kháng sinh luôn đi, nhà em xa, xuống hoài không được.",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "95/60",
+    "nhiet": "36,8",
+    "nhip_tho": 26,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "moc2",
+     "noi_dung": "Hết sốt từ thứ Tư (ngày 5). Từ thứ Năm mắt phải đỏ, hôm sau cả hai mắt, ghèn trắng đục ít, sáng dính mi. Mũi đặc hơn, vàng; ho còn về đêm và sáng nhưng thưa hơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng mới, diễn tiến"
+    },
+    {
+     "id": "mat_hoi",
+     "noi_dung": "Mắt cộm, bé hay dụi; không đau nhức, không sợ sáng, vẫn xem tranh, nhặt đồ nhỏ bình thường. Không bị gì bắn hay chọc vào mắt. Không mủ vàng đặc trào liên tục.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nặng ở mắt"
+    },
+    {
+     "id": "tai2",
+     "noi_dung": "Không đau tai, ngủ không quấy vì tai, không chảy mủ tai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết mạc kèm viêm tai giữa"
+    },
+    {
+     "id": "tho2",
+     "noi_dung": "Không thở nhanh, không rút lõm, không khò khè, không sốt lại, không nổi ban. Thứ Tư trạm y tế xã khám lại, ghi nhịp thở bình thường, phổi không ran.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Viêm phổi, sởi"
+    },
+    {
+     "id": "duong2",
+     "noi_dung": "Đội nội tiết hướng dẫn tiêm bổ sung aspart trong 2 ngày đầu rồi dừng. Từ thứ Tư ceton âm, đường 6–11 mmol/L; bé ăn gần như cũ. Glargine vẫn 5 đơn vị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đường huyết sau đợt ốm"
+    },
+    {
+     "id": "nho_mat",
+     "noi_dung": "Tối qua và sáng nay bà nội nhỏ cho bé lọ thuốc nhỏ mắt còn thừa của ông nội (trên vỏ ghi tobramycin – dexamethason), 2 lần.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi đã nhỏ hay bôi gì vào mắt, lấy thuốc ở đâu, của ai.",
+     "k": 1,
+     "y": "Tự dùng thuốc nhỏ mắt có corticoid"
+    },
+    {
+     "id": "em_gai",
+     "noi_dung": "Nhà có em gái 14 tháng ngủ chung giường, chưa đỏ mắt; hai anh em dùng chung khăn mặt.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Phòng lây"
+    },
+    {
+     "id": "nguc2",
+     "noi_dung": "Đau ngực chỉ còn khi ho mạnh, bé không còn nói 'đau giống ông'. Mẹ đỡ lo tim nhưng vẫn hỏi lại cho chắc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Theo dõi nỗi lo tim"
+    },
+    {
+     "id": "xin_ks",
+     "noi_dung": "Chị Duyên nghĩ mũi vàng là 'có mủ' nên cần kháng sinh, và sợ nếu nặng thì không xuống kịp.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Áp lực kê đơn vì ở xa"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, chơi, niêm mạc ẩm, không mùi ceton, không thở sâu.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc hai mắt cương tụ, phù nhẹ, tiết tố trắng trong đến đục ít ở góc mắt và bờ mi; không giả mạc. Giác mạc trong, đồng tử đều, phản xạ tốt; không sợ ánh đèn; bé nhìn theo và nhặt vật nhỏ bình thường. Mi không sưng nóng đỏ, nhãn cầu vận động đủ.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Hạch trước tai phải nhỏ, hơi đau. Vài hạch cổ nhỏ mềm. Cổ mềm.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Mũi nhiều dịch đặc vàng nhạt, không hôi, một bên không trội. Họng đỏ nhẹ, không mủ; không loét, không hạt Koplik. Màng nhĩ hai bên hơi hồng, bóng, không phồng, di động tốt, không mức dịch.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 26 l/p. Không rút lõm, không thở rít. Rì rào phế nang đều, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 26 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 104 l/p, T1 T2 rõ, không âm thổi, không tiếng cọ.",
+     "k": 0,
+     "hien": "Tim đều, 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Ấn hai bờ xương ức không còn đau rõ.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban ở mặt, sau tai, thân mình. Chỗ tiêm insulin bình thường.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "8,4 mmol/L (sau ăn khoảng 2 giờ)",
+     "n": "Vẫn cần theo dõi cho đến khi hết hẳn đợt bệnh."
+    },
+    "que_nt": {
+     "v": "u",
+     "r": "Glucose 1+, ceton âm tính, các chỉ số khác âm tính."
+    },
+    "test_adeno": {
+     "v": "a",
+     "r": "Âm tính",
+     "n": "Không bắt buộc; âm tính không loại trừ virus khác, không đổi xử trí."
+    },
+    "phet_ket_mac": {
+     "v": "n",
+     "r": "Nhuộm Gram: ít bạch cầu, không thấy song cầu khuẩn.",
+     "n": "Không cần khi tiết tố loãng; nhuộm Gram dùng cho thể tiết tố mủ (QĐ 40/2015, Viêm kết mạc cấp mục 3)."
+    },
+    "flu": {
+     "v": "n",
+     "r": "Âm tính (cúm A, cúm B, SARS-CoV-2)"
+    },
+    "igm_soi": {
+     "v": "n",
+     "r": "Chưa chỉ định lấy mẫu.",
+     "n": "Không sốt, không ban, đã tiêm 2 mũi sởi; mắt đỏ xuất hiện sau khi hết sốt, không phải giai đoạn viêm long sởi (QĐ 1019/QĐ-BYT 2025 – sởi, mục 2.1.1)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Hb 123 g/L · BC 7,6 G/L (Neu 38%, Lym 52%) · TC 310 G/L"
+    },
+    "crp": {
+     "v": "n",
+     "r": "4 mg/L"
+    },
+    "glu": {
+     "v": "n",
+     "r": "8,2 mmol/L (không đói)"
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 104 l/p, không bất thường ST–T, QT bình thường."
+    },
+    "sa_phoi": {
+     "v": "n",
+     "r": "Không đông đặc, không dịch màng phổi."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm khuẩn hô hấp trên cấp do virus đang hồi phục chậm, kèm viêm kết mạc cấp hai mắt do virus; đái tháo đường típ 1 đã ổn định lại; vừa tự nhỏ thuốc có corticoid",
+     "ok": 1,
+     "n": "Hết sốt, phổi và tai bình thường; mắt đỏ tiết tố loãng, hạch trước tai, sau đợt viêm long: cùng một đợt virus (QĐ 40/2015, viêm kết mạc do virus thường kèm biểu hiện cảm cúm, hạch trước tai)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Loại: không sốt lại, thở 26 l/p, không rút lõm, không ran, SpO₂ 98%."
+    },
+    {
+     "t": "Viêm tai giữa cấp (hội chứng kết mạc – tai giữa)",
+     "n": "Phải soi lại màng nhĩ: viêm kết mạc mủ kèm viêm tai giữa hay do H. influenzae không định típ (AAP 2013). Màng nhĩ không phồng, di động tốt: loại."
+    },
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn",
+     "n": "Chưa đủ: mới 8 ngày, đang đỡ, không sốt cao kèm mủ mũi 3–4 ngày liền, không 'nặng lại' sau khi đỡ (IDSA 2012 khuyến cáo 1)."
+    },
+    {
+     "t": "Sởi",
+     "n": "Ít nghĩ: viêm long sởi là sốt cao kèm viêm kết mạc; bé đã hết sốt, không Koplik, không ban, đã tiêm (QĐ 1019/2025 – sởi, mục 2.1.1, 2.4)."
+    },
+    {
+     "t": "Viêm kết mạc do vi khuẩn (lậu, bạch hầu)",
+     "n": "Không: không mủ đặc trào, không giả mạc, mi không sưng căng (QĐ 40/2015)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng ngay lọ thuốc nhỏ mắt tobramycin – dexamethason của ông; không tự nhỏ thuốc có corticoid, không dùng chung thuốc",
+     "v": "c",
+     "n": "AAO 2018: thuốc nhỏ phối hợp kháng sinh – corticoid chống chỉ định trong viêm kết mạc cấp; tránh corticoid tùy tiện (chỉ cân nhắc ở thể nặng, có theo dõi sát). QĐ 40/2015 mục 4b: thận trọng corticoid."
+    },
+    {
+     "t": "Rửa mắt nước muối sinh lý, chườm mát, nước mắt nhân tạo; không kháng sinh nhỏ mắt HOẶC tra tobramycin đơn thuần theo QĐ 40",
+     "v": "c",
+     "n": "Cách 1: AAO 2018 (viêm kết mạc adenovirus: tránh kháng sinh, hỗ trợ bằng nước mắt nhân tạo, chườm lạnh). Cách 2: QĐ 40/2015, Viêm kết mạc cấp mục 4b (rửa NaCl 0,9%, tra aminoglycosid)."
+    },
+    {
+     "t": "Phòng lây: rửa tay xà phòng, khăn mặt riêng, không dụi mắt, tránh tiếp xúc gần em và nghỉ lớp khoảng 10–14 ngày từ khi mắt thứ hai đỏ",
+     "v": "c",
+     "n": "AAO 2018: tránh tiếp xúc 10–14 ngày; nhiều người lấy 7 ngày là thời gian lây (nghỉ 7 ngày cũng chấp nhận được)."
+    },
+    {
+     "t": "Không kê kháng sinh uống cho mũi vàng, ho còn",
+     "v": "c",
+     "n": "IDSA 2012 (viêm xoang vi khuẩn cần kéo dài ≥ 10 ngày không đỡ, khởi phát nặng, hoặc nặng lại); NICE NG120 mục 1.1.8; WHO 2013 mục 4.4."
+    },
+    {
+     "t": "Tiếp tục làm sạch mũi, uống đủ; paracetamol chỉ khi sốt lại làm bé khó chịu",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4; NICE NG143 mục 1.6.4–1.6.5."
+    },
+    {
+     "t": "Đái tháo đường: trở lại liều thường theo đội nội tiết, vẫn đo đường dày hơn đến khi hết triệu chứng, báo phòng nội tiết kết quả đợt ốm",
+     "v": "c",
+     "n": "ADA 2026 mục 6 (đánh giá lại điều trị trong bệnh cấp); ISPAD 2022 ngày ốm mục 2."
+    },
+    {
+     "t": "Giải thích ho có thể kéo đến 3–4 tuần; nếu đủ 14 ngày còn ho thì đến trạm y tế/phòng khám để đánh giá lao, hen, ho gà",
+     "v": "c",
+     "n": "NICE NG120 mục 1.1.5; WHO 2013 mục 4.4, 4.7 (ho ≥ 14 ngày cần tìm nguyên nhân). Khác nhau ở bối cảnh: WHO dành cho nơi lao còn phổ biến."
+    },
+    {
+     "t": "Dặn đến ngay nếu đau mắt nhiều, sợ sáng, nhìn kém, mủ đặc trào nhiều, giác mạc mờ đục; hoặc sốt lại, thở nhanh, đau tai, ban",
+     "v": "c",
+     "n": "AAO 2018 (giảm thị lực, đau vừa – nặng, mủ nặng, tổn thương giác mạc cần bác sĩ mắt); NICE NG143 mục 1.7.3; QĐ 101/2014."
+    },
+    {
+     "t": "Khi hết đợt bệnh, tiêm vắc xin cúm và tiếp tục mỗi năm",
+     "v": "a",
+     "n": "ADA 2026 (mọi người đái tháo đường được khuyên tiêm cúm hằng năm)."
+    },
+    {
+     "t": "Kê amoxicillin vì mũi vàng và nhà xa",
+     "v": "w",
+     "n": "Mũi đổi màu đơn thuần không đủ tiêu chuẩn viêm xoang vi khuẩn (IDSA 2012); thêm tác dụng phụ, kháng thuốc (NICE NG120 mục 1.1.8)."
+    },
+    {
+     "t": "Kê thuốc nhỏ mắt phối hợp kháng sinh – corticoid cho mau hết đỏ",
+     "v": "w",
+     "n": "AAO 2018: chống chỉ định trong viêm kết mạc cấp; corticoid có thể làm virus thải kéo dài."
+    },
+    {
+     "t": "Chuyển tuyến chụp X-quang phổi vì còn ho",
+     "v": "w",
+     "n": "Không dấu hiệu viêm phổi; chẩn đoán viêm phổi trẻ em chủ yếu bằng lâm sàng (QĐ 101/2014 mục V)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm khuẩn hô hấp trên cấp do virus, ngày 8, hồi phục chậm",
+     "Viêm kết mạc cấp hai mắt do virus (triệu chứng mới cùng đợt bệnh)",
+     "Không viêm phổi, không viêm tai giữa cấp, chưa phải viêm xoang vi khuẩn",
+     "Đái tháo đường típ 1 ổn định trở lại, ceton âm",
+     "Vừa nhỏ thuốc mắt có dexamethason không theo đơn"
+    ],
+    "phan_tich_chan_doan": [
+     "Triệu chứng mới là dữ kiện phải giải thích riêng: hỏi mắt (đau, sợ sáng, nhìn, chấn thương), đã nhỏ gì; rồi soi lại màng nhĩ, khám phổi, tìm ban, Koplik.",
+     "Mắt đỏ tiết tố loãng, hai bên lần lượt, hạch trước tai, sau viêm long: hợp viêm kết mạc do virus (QĐ 40/2015). Kết mạc mủ kèm viêm tai giữa thường do H. influenzae (AAP 2013) nên phải soi tai.",
+     "Mũi đặc vàng không đủ để gọi là viêm xoang vi khuẩn (IDSA 2012 khuyến cáo 1).",
+     "Ho ngày 8 còn trong diễn tiến thường gặp (NICE NG120: tới 3–4 tuần); mốc 14 ngày của WHO là lúc đánh giá thêm.",
+     "Khỏi chậm không có nghĩa là xử trí sai: sốt đã hết, ăn lại, đường huyết về mức thường; quỹ đạo đang đi lên."
+    ],
+    "phan_tich_xu_tri": [
+     "Việc đầu tiên là ngưng lọ thuốc có corticoid; giải thích cho cả bà nội qua mẹ, không trách.",
+     "Kháng sinh nhỏ mắt: AAO 2018 không dùng cho viêm kết mạc virus; QĐ 40/2015 có phác đồ chung gồm tra aminoglycosid. Khác nhau do năm và do QĐ 40 gộp các thể. Cả hai cách được chấp nhận; fluoroquinolon đường toàn thân chống chỉ định dưới 16 tuổi (QĐ 40).",
+     "Không kháng sinh uống: chưa có chỉ định. Ở xa được giải quyết bằng mốc theo dõi và dấu hiệu rõ ràng, không bằng đơn dự phòng.",
+     "Đường huyết đã ổn: trả lại kế hoạch thường cho đội nội tiết, không tự đổi liều."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% rửa mắt và nhỏ mũi",
+      "ham_luong": "0,9%",
+      "lieu": "Rửa sạch ghèn mỗi mắt, gạc riêng từng bên",
+      "duong": "Nhỏ mắt, nhỏ mũi",
+      "thoi_diem": "Khi có ghèn, khi nghẹt mũi",
+      "so_ngay": "Đến khi hết",
+      "ghi_chu": "QĐ 40/2015 mục 4b; WHO 2013 mục 4.4."
+     },
+     {
+      "thuoc": "Nước mắt nhân tạo",
+      "ham_luong": "Theo chế phẩm sẵn có",
+      "lieu": "1 giọt mỗi mắt khi cộm",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "Vài lần mỗi ngày khi khó chịu",
+      "so_ngay": "Đến khi hết cộm",
+      "ghi_chu": "AAO 2018 (hỗ trợ triệu chứng viêm kết mạc adenovirus); số giọt, số lần không có con số trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Insulin glargine và aspart (đang dùng)",
+      "ham_luong": "100 đơn vị/mL",
+      "lieu": "Glargine 5 đơn vị; aspart trước ăn theo phác đồ thường",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Như trước khi ốm",
+      "so_ngay": "Liên tục",
+      "ghi_chu": "Đang dùng, do phòng nội tiết kê; không đổi."
+     }
+    ],
+    "dan_do": [
+     "Đau mắt đỏ lần này do virus cảm, thường khỏi trong 5–10 ngày (QĐ 40/2015); rửa ghèn bằng nước muối, chườm mát.",
+     "Bỏ lọ thuốc nhỏ mắt cũ của ông; không nhỏ thuốc người khác cho bé.",
+     "Khăn mặt, gối riêng; rửa tay bằng xà phòng sau khi lau mắt; tránh cho em gái tiếp xúc mắt, mũi của anh; nghỉ lớp khoảng 10–14 ngày (AAO 2018).",
+     "Đến ngay nếu mắt đau nhiều, nhìn kém, mủ đặc nhiều (AAO 2018), hoặc sợ sáng; sốt lại, thở nhanh từ 40 lần/phút, rút lõm, đau tai, nổi ban (QĐ 101/2014; NICE NG143).",
+     "Còn ho khi đủ 14 ngày (từ thứ Bảy bắt đầu bệnh) thì đến trạm y tế xã khám lại (WHO 2013 mục 4.4).",
+     "Tiếp tục đo đường huyết, gọi phòng nội tiết nếu đường cao kéo dài hay ceton dương trở lại; tiêm cúm khi khỏe (ADA 2026)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Mẹ bỏ lọ thuốc mắt, rửa ghèn bằng nước muối; mắt bé hết đỏ sau khoảng 6 ngày, em gái không lây. Ho giảm dần nhưng đến ngày 14 vẫn còn vài tiếng về đêm: trạm y tế xã khám thấy phổi không ran, không sốt, không sụt cân, không tiếp xúc người lao hay ho gà, tiếp tục theo dõi. Ho hết hẳn khoảng ngày 20, lâu hơn mẹ mong nhưng trong khoảng 3–4 tuần. Đường huyết trở về mức trước ốm; phòng nội tiết hẹn dạy lại quy tắc ngày ốm. Bé không đau ngực lại.",
+ "nhieu": [
+  "Ông nội mất vì nhồi máu cơ tim: làm mẹ nhìn mọi cơn đau ngực của bé thành bệnh tim.",
+  "Ngồi máy tính lâu: mẹ tưởng là nguyên nhân; thực ra người ngồi cạnh đang sổ mũi mới là nguồn lây.",
+  "Mũi vàng đặc: không đồng nghĩa nhiễm khuẩn.",
+  "Không có X-quang: không cần để trả lời câu hỏi viêm phổi ở bé này."
+ ],
+ "bai_hoc_bien": [
+  "Trẻ đái tháo đường típ 1 bị cảm: phần khó là đường huyết – giữ insulin nền, đo ceton, gọi đội nội tiết.",
+  "Ở xa, khó tái khám: trao kế hoạch trọn gói bằng giấy, số điện thoại, điểm khám gần nhà; không thay bằng kháng sinh dự trữ.",
+  "Sợ nhồi máu cơ tim: hỏi ra người thân mới mất, khám thành ngực trước mặt mẹ, giải thích bằng dữ kiện và nêu dấu hiệu tim thật sự.",
+  "Triệu chứng mới khi tái khám: khám lại từ đầu những gì loại trừ lần trước (tai, phổi) và hỏi thuốc người nhà tự nhỏ.",
+  "Khỏi chậm: biết mốc ho bình thường và mốc phải tìm nguyên nhân."
+ ],
+ "diem_nho": [
+  "Trẻ 1–5 tuổi thở nhanh khi ≥ 40 l/p; đếm đủ 1 phút lúc trẻ yên (QĐ 101/2014; WHO 2013 Bảng 7).",
+  "Viêm tai giữa cấp cần màng nhĩ phồng hoặc chảy mủ mới; không có dịch tai giữa thì không chẩn đoán (AAP 2013).",
+  "Không bao giờ ngưng insulin nền khi trẻ ốm, kể cả ăn ít (ADA 2026 mục 6; ISPAD 2022).",
+  "Đường > 11,1 mmol/L khi ốm: thử ceton (ADA 2026 mục 6).",
+  "Đau ngực ở trẻ hiếm khi do tim (khoảng 0,6% ở khoa cấp cứu nhi – Drossner 2011).",
+  "Không dùng thuốc nhỏ mắt phối hợp kháng sinh – corticoid cho viêm kết mạc cấp (AAO 2018)."
+ ],
+ "nguon": [
+  "WHO 2013 – Pocket book of hospital care for children (TL-0250): mục 4.4 (tr. 90–91), Bảng 7 (tr. 81), mục 4.7.",
+  "QĐ 101/QĐ-BYT 2014 – Xử trí viêm phổi cộng đồng ở trẻ em (TL-0243): mục V (chẩn đoán viêm phổi).",
+  "QĐ 5643/QĐ-BYT 2015 – Tai Mũi Họng (TL-0130): Viêm mũi họng cấp tính mục 3–5; Viêm V.A cấp mục 4.",
+  "QĐ 3312/QĐ-BYT 2015 – Bệnh thường gặp ở trẻ em (TL-0037): hạ sốt (bài Viêm phổi do vi khuẩn mục 2.2).",
+  "QĐ 708/QĐ-BYT 2015 – Sử dụng kháng sinh (TL-0015): Viêm màng não mủ mục 4.2 (trần paracetamol).",
+  "AWaRe 2022 – WHO AWaRe antibiotic book (TL-0018): chương 4 Viêm phế quản, Bảng 4.2.",
+  "NICE NG120 2019 – Cough (acute) (kho tltk-10000-ca): mục 1.1.1–1.1.8, 1.2.",
+  "NICE NG143 2021 – Fever in under 5s (TL-0262): mục 1.2.14–1.2.15, 1.6, 1.7, Bảng 2.",
+  "AAP 2013 – Acute otitis media (TL-0271): khuyến cáo 1A–1C; kết mạc – tai giữa.",
+  "IDSA 2012 – GAS pharyngitis (TL-0158): khuyến cáo I.4.",
+  "IDSA 2012 – Acute bacterial rhinosinusitis (TL-0159): khuyến cáo 1.",
+  "ADA 2026 – Standards of Care in Diabetes (TL-0296): mục 6 (tr. S142–S143); tiêm cúm.",
+  "ISPAD 2022 – Diabetic ketoacidosis and HHS (TL-0075): mục 3, 6.2.",
+  "ISPAD 2022 – Sick day management (Phelan et al., Pediatr Diabetes 23:912–925) – nguồn bổ sung tự tìm: https://doi.org/10.1111/pedi.13415 ; bản đọc: https://endodiab.barnlakarforeningen.se/wp-content/uploads/sites/9/2024/10/Ch_13_Pediatric_Diabetes_-_2.pdf",
+  "QĐ 1840/QĐ-BYT 2025 – Cúm mùa (TL-0122): mục II.2, III.2.",
+  "CDC 2026 – Influenza antiviral summary for clinicians (TL-0139): Bảng 2, phần xét nghiệm.",
+  "QĐ 40/QĐ-BYT 2015 – Bệnh về mắt (TL-0242): Viêm kết mạc cấp.",
+  "AAO 2018 – Conjunctivitis PPP (TL-0266): viêm kết mạc adenovirus, tiêu chí chuyển.",
+  "QĐ 1019/QĐ-BYT 2025 – Chẩn đoán và điều trị bệnh sởi (TL-0238): mục 2.1.1, 2.4.",
+  "Drossner DM và cộng sự. Am J Emerg Med 2011;29:632–8 (PubMed) – nguồn bổ sung tự tìm: https://doi.org/10.1016/j.ajem.2010.01.011",
+  "WHO 2019 – Physical activity, sedentary behaviour and sleep for children under 5 – nguồn bổ sung tự tìm: https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 23/12/2026. Đã đọc: TL-0250 (4.4, Bảng 7), TL-0243 (mục V), TL-0130, TL-0271 (KAS 1), TL-0262, NG120, TL-0296 (mục 6), TL-0075, TL-0122, TL-0139, TL-0242, TL-0266, TL-0238, TL-0159, TL-0018 (Bảng 4.2). ISPAD 2022 ngày ốm, Drossner 2011, WHO 2019 lấy ngoài kho (ISPAD đọc qua công cụ tải trang, chưa đối chiếu bản PDF gốc của nhà xuất bản).",
+  "Thiếu trong tài liệu đã tải: số đơn vị insulin bổ sung cho bé (do đội nội tiết), mốc trạm y tế khám lại 1–2 ngày, số lần nhỏ nước mắt nhân tạo."
+ ]
+}
