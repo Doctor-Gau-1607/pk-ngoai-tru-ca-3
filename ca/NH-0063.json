@@ -1,0 +1,603 @@
+{
+ "ma_ca": "NH-0063",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_nhiem_khuan_ho_hap_tren_cap",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Nhiễm khuẩn hô hấp trên cấp (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Viêm tai giữa cấp"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Đáp án là không làm gì",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Có",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Sau ngồi máy tính lâu",
+  "thuoc_dang_dung": "Insulin đang dùng (đái tháo đường típ 1: insulin degludec buổi tối, insulin aspart trước bữa ăn)",
+  "ly_do_that_su_den_kham": "Nghi ngờ tác dụng phụ của thuốc"
+ },
+ "benh_nhan": {
+  "ten": "Đỗ Minh Trí",
+  "tuoi": 3,
+  "gioi": "Nam",
+  "nghe": "Trẻ mẫu giáo",
+  "can_nang": 15,
+  "chieu_cao": 97,
+  "xung_ho": "Bé 3 tuổi, xưng 'con', gọi bác sĩ là 'bác', chỉ nói câu ngắn. Người đưa đi là mẹ, chị Nguyễn Mỹ Duyên, 31 tuổi (bác sĩ gọi 'chị', chị xưng 'em', gọi 'bác sĩ').",
+  "tinh_cach": "Bé ngoan, hơi mệt, mũi chảy, vẫn nghịch cái xe đồ chơi trên bàn khám. Chị Duyên làm kế toán, cẩn thận, ghi sổ đường huyết rất đều; từ hôm con bị tiểu đường thì hay mất ngủ, gặp chuyện lạ là nghĩ tới điều xấu nhất.",
+  "kieu_nhieu": "Sợ hãi quá mức: nói dồn, mắt đỏ, hỏi một lúc nhiều câu ('có phải nhập viện không, có phải chụp phổi không'), xin làm hết mọi xét nghiệm và cho kháng sinh mạnh. Được gọi tên đúng nỗi lo và cho xem kết quả từng bước thì chị dịu lại, kể rõ ràng; bị gạt đi ('cảm thường thôi, đừng lo') thì chị càng đòi chuyển viện và giấu dự định về mũi tiêm tối nay.",
+  "nguoi_nha": "Mẹ kể toàn bộ bệnh sử. Bé chỉ trả lời khi được hỏi thẳng, bằng vài chữ. Bố đi công trình xa, cuối tuần mới về.",
+  "ten_nguoi_nha": "Mẹ bé (chị Duyên)",
+  "ngoai_hinh": {
+   "da": "#e9b992",
+   "toc": "#1d1410",
+   "kieuToc": "tre",
+   "ao": "#f2b134",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e3b08a",
+    "toc": "#1a120e",
+    "kieuToc": "dai",
+    "ao": "#7a9e7e",
+    "aoKieu": "so_mi",
+    "kinh": true,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé sổ mũi, ho, sốt nhẹ; mẹ xin chụp phổi và kháng sinh cho chắc",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang; muốn chụp phải sang bệnh viện cách khoảng 40 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai 3 tuổi, mẹ bế vào lúc 8 giờ sáng thứ Ba vì sổ mũi, ho, sốt. Linh cân được 15 kg. Sinh hiệu: nhiệt 37,9 °C, mạch 112 l/p, nhịp thở 28 l/p, huyết áp 92/58 mmHg, SpO₂ 98%. Sổ khám ghi: đái tháo đường típ 1, đang tiêm insulin. Mẹ đứng không yên, mắt đỏ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Trí tỉnh, uống được, thở bình thường, đường 9,6 và không ceton: chưa có lý do nằm viện (ISPAD 2022 Ngày ốm mục 2 chỉ yêu cầu đánh giá cấp cứu khi nôn kéo dài, ceton cao dai dẳng, thở sâu, lơ mơ). Chị Duyên sẽ tin rằng thuốc mới đã làm con 'nặng tới mức phải nằm viện'; câu hỏi về mũi tiêm vẫn chưa ai trả lời, và ở giường bệnh chị có thể tự tiêm hoặc tự bỏ mà không báo. Gia đình thêm viện phí, nghỉ làm, bé thêm kim lấy máu.",
+    "chuyen_tuyen": "Đi 40 km chỉ để chụp phổi cho một trẻ không thở nhanh, không rút lõm, SpO₂ 98% thì phim không đổi được điều trị (QĐ 101/2014 mục V: chẩn đoán viêm phổi chủ yếu bằng lâm sàng). Bé ăn trễ trên đường trong khi đã tiêm insulin bữa sáng, chiều về muộn dễ lỡ giờ mũi nền. Mẹ rời phòng khám với niềm tin rằng phổi con có vấn đề và vẫn giữ ý định ngưng thuốc.",
+    "cap_cuu": "Không có dấu hiệu nguy hiểm toàn thân, không suy hô hấp, không toan ceton, không phản vệ. Gọi xe cấp cứu biến một đợt cảm thành biến cố làm mẹ hoảng hơn, bé bị chích truyền và có thể nhận kháng sinh tĩnh mạch không cần thiết; lần sau sốt chị sẽ lại đòi làm như vậy thay vì làm theo kế hoạch ngày ốm (ISPAD 2022 Ngày ốm mục 5.1)."
+   },
+   "loi_mo": "Bác sĩ ơi, con em bị tiểu đường mà giờ sốt, chảy mũi, ho nữa. Em sợ lắm, cả đêm không ngủ được. Hồi chiều Chủ nhật nó ngồi coi máy tính lâu trong phòng lạnh, tối bắt đầu hắt hơi. Bác sĩ cho chụp phổi, xét nghiệm máu hết đi, rồi cho nó thuốc kháng sinh loại mạnh được không? Có phải nhập viện không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "92/58",
+    "nhiet": "37,9",
+    "nhip_tho": 28,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám",
+     "noi_dung": "Bé sổ mũi, ho, sốt nhẹ từ tối Chủ nhật. Con em bị tiểu đường nên em sợ lắm, bác sĩ cho chụp phổi, xét nghiệm máu với kháng sinh cho chắc."
+    },
+    {
+     "id": "dien_tien",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mốc khởi phát, diễn tiến, chuyện ngồi máy tính",
+     "noi_dung": "Chiều Chủ nhật em làm sổ sách, nó ngồi coi hoạt hình trên máy tính của em trong phòng máy lạnh gần ba tiếng. Tối đó hắt hơi, chảy mũi nước trong. Tối thứ Hai sốt 38,3 độ (cặp nách), ho vài tiếng. Sáng nay thứ Ba còn sốt nhẹ, mũi hơi đục."
+    },
+    {
+     "id": "ho_tho",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho, thở, hóc sặc",
+     "noi_dung": "Ho khan ít, nhiều lúc nằm. Không khò khè, không thở rít, em vạch áo coi thì không thấy thở nhanh hay lõm ngực, môi không tím. Không có lần nào đang ăn, đang chơi mà sặc ho dữ dội."
+    },
+    {
+     "id": "tai",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tai",
+     "noi_dung": "Không kêu đau tai, không kéo tai, không chảy mủ, gọi vẫn quay lại ngay."
+    },
+    {
+     "id": "toan_trang",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Toàn trạng, ăn uống, tiểu, dấu hiệu nguy hiểm",
+     "noi_dung": "Vẫn chơi, đỡ sốt là chạy lại liền. Uống được, ăn chừng hai phần ba. Không nôn, không đau bụng, không co giật, không li bì. Đi tiểu như mọi ngày, không khát nhiều hơn."
+    },
+    {
+     "id": "insulin",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nền, insulin đang dùng, lần đổi thuốc",
+     "noi_dung": "Trí bị tiểu đường típ 1 từ lúc 2 tuổi. Từ thứ Năm tuần trước nữa, tức 12 ngày nay, khoa Nội tiết bệnh viện nhi đổi mũi nền từ glargine 5 đơn vị sang degludec 4 đơn vị lúc 8 giờ tối, vì trước đó có hai lần hạ đường gần sáng. Trước ba bữa chính chích aspart 1,5–2 đơn vị tùy ăn. Tối qua em vẫn chích đủ. Cây bút glargine dùng dở còn trong tủ lạnh. Nhà có gel đường, chưa có glucagon."
+    },
+    {
+     "id": "duong_nha",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đường huyết và ceton ở nhà",
+     "noi_dung": "Hôm qua đường từ 8,1 đến 12,6, sáng nay 6 giờ 9,8. Ở nhà còn hộp que thử ceton nước tiểu chưa mở, em tưởng đường trên 15 mới phải thử. HbA1c tháng trước 7,6%."
+    },
+    {
+     "id": "di_ung",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu dị ứng insulin",
+     "noi_dung": "Không nổi mề đay, không ngứa toàn thân, không sưng môi, sưng mắt. Chỗ chích không đỏ, không sưng. Chích xong mũi nào cũng bình thường; chín, mười ngày đầu dùng thuốc mới không có gì lạ. Trước giờ không dị ứng thuốc."
+    },
+    {
+     "id": "thuoc_khac",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đã cho uống",
+     "noi_dung": "Tối qua em cho một gói paracetamol 150 mg. Chưa cho kháng sinh, thuốc ho hay thuốc cảm; em định khám xong ghé tiệm mua siro."
+    },
+    {
+     "id": "dich_te",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ, tiêm chủng",
+     "noi_dung": "Lớp mầm của nó tuần này nhiều đứa sổ mũi, ho. Em cũng rát họng từ thứ Bảy. Không nghe cô báo ai bị cúm, sởi hay tay chân miệng. Tiêm chủng đủ theo sổ."
+    },
+    {
+     "id": "ly_do_that",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Điều mẹ thực sự sợ",
+     "dieu_kien_lo": "Bác sĩ hỏi chị lo nhất điều gì, hoặc chị nghĩ vì sao bé ốm, hoặc hỏi chị thấy gì lạ từ khi đổi thuốc; không gạt đi.",
+     "noi_dung": "Em nghĩ tại thuốc mới. Đêm qua em ngồi máy tính tới 2 giờ sáng đọc tờ thông tin thuốc bản của Mỹ, thấy ghi 'viêm mũi họng 23,9%', 'nhiễm trùng hô hấp trên 11,9%', còn có chữ phản vệ. Cứ bốn người thì một người bị viêm mũi họng, mà con em bị đúng y vậy. Em sợ thuốc đang hại nó."
+    },
+    {
+     "id": "y_dinh",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Dự định với mũi insulin tối nay",
+     "dieu_kien_lo": "Bác sĩ hỏi thẳng, không trách: tối nay chị định chích thế nào, có định ngưng hay đổi mũi nào không.",
+     "noi_dung": "Thiệt ra tối nay em định không chích mũi degludec, coi nó có hết ho không. Đường mà lên cao thì em lấy cây glargine cũ chích lại 5 đơn vị như trước. Em chưa dám nói với bệnh viện, sợ bị la là nghe trên mạng."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "k": 1,
+     "a": "Tỉnh, chơi được, dỗ cười được. Môi và lưỡi ẩm, khóc có nước mắt, mắt không trũng. Không thở mùi trái cây. Không phù, không sưng môi, mi mắt."
+    },
+    "nhan_tram_tre": {
+     "k": 1,
+     "a": "Cân 15 kg, cao 97 cm. Sổ tái khám tháng trước 15,1 kg: không sụt cân."
+    },
+    "hong_tai_mui": {
+     "k": 1,
+     "a": "Hai hốc mũi đầy dịch trong lẫn đục, niêm mạc sung huyết. Họng đỏ nhẹ, amiđan không to, không mủ, không giả mạc. Không loét miệng. Hai màng nhĩ bóng, không phồng, di động bình thường khi soi bơm hơi, không dịch sau màng nhĩ, ống tai sạch."
+    },
+    "dau_mat_co": {
+     "k": 0,
+     "a": "Vài hạch cổ nhỏ, mềm, di động, ấn không đau. Cổ mềm. Vùng sau tai không sưng đỏ."
+    },
+    "phoi": {
+     "k": 1,
+     "a": "Nhịp thở 28 l/p đếm trọn một phút lúc bé ngồi yên trong lòng mẹ, không rút lõm lồng ngực, không cánh mũi phập phồng, không thở sâu. Phổi thông khí đều, không ran nổ, không ran rít, không khò khè, không thở rít.",
+     "hien": "Nhịp thở 28 l/p, đều. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "k": 0,
+     "a": "Tim đều 112 l/p, T1 T2 rõ, không âm thổi.",
+     "hien": "Tim đều, tần số 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "k": 0,
+     "a": "Bụng mềm, không đau, gan lách không to."
+    },
+    "mach_ngoai_bien": {
+     "k": 0,
+     "a": "Mạch quay rõ, chi ấm, đổ đầy mao mạch dưới 2 giây."
+    },
+    "than_kinh": {
+     "k": 0,
+     "a": "Tỉnh, nhận ra mẹ, trả lời được tên, đi lại bình thường, không dấu màng não."
+    },
+    "mat": {
+     "k": 0,
+     "a": "Kết mạc không đỏ, không gỉ; đồng tử đều."
+    },
+    "da": {
+     "k": 0,
+     "a": "Không mề đay, không ban, không phỏng nước ở bàn tay, bàn chân, mông, gối. Các chỗ tiêm ở đùi và bụng không đỏ, không sưng, không cứng hay phì đại mỡ."
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "9,6 mmol/L (thử lúc 8 giờ 30, sau bữa sáng)",
+     "n": "Trẻ đái tháo đường típ 1 đang sốt: phải biết đường huyết ngay (ISPAD 2022 Ngày ốm mục 2). Đang trong đích ngày ốm 3,9–10 mmol/L nên không tiêm thêm ngoài liều theo bữa."
+    },
+    "que_nt": {
+     "v": "e",
+     "r": "Ceton âm tính · Glucose 1+ · Protein, hồng cầu, bạch cầu, nitrit âm tính · Tỷ trọng 1.020",
+     "n": "Thử ceton là phần bắt buộc của ngày ốm; ceton máu được ưu tiên hơn ceton niệu (ISPAD 2022 Ngày ốm mục 2), phòng khám không có máy đo ceton máu nên dùng que nước tiểu. Ceton âm: chưa thiếu insulin."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Ceton âm tính · Glucose 1+ · Protein, hồng cầu, bạch cầu, nitrit âm tính",
+     "n": "Thay được cho que thử tại giường để xem ceton; không cần làm cả hai."
+    },
+    "flu": {
+     "v": "u",
+     "r": "Âm tính (cúm A, cúm B, SARS-CoV-2)",
+     "n": "Trẻ dưới 5 tuổi và đái tháo đường là yếu tố nguy cơ cúm nặng; người có yếu tố nguy cơ được sàng lọc bằng test nhanh (QĐ 1840/2025 mục II.2.1, II.2.3). Không có tiếp xúc cúm rõ, test âm: không cho thuốc kháng virus; nặng lên thì đánh giá lại."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Phòng khám không chụp được. Không có dấu hiệu nào cần gửi đi chụp.",
+     "thay_the": "glu_mm",
+     "n": "Viêm phổi ở trẻ em chẩn đoán chủ yếu bằng lâm sàng (QĐ 101/2014 mục V): nhịp thở 28 l/p, không rút lõm, phổi bình thường, SpO₂ 98%. Việc cần làm thay cho phim là đếm nhịp thở, nghe phổi và thử đường, ceton."
+    },
+    "sa_phoi": {
+     "v": "n",
+     "r": "Trượt màng phổi tốt, đường A, không đông đặc, không tràn dịch.",
+     "n": "Máy siêu âm có sẵn nhưng khám phổi bình thường, không có câu hỏi nào để trả lời; làm 'cho mẹ yên' chỉ củng cố ý nghĩ phổi bé có vấn đề."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Hb 122 g/L · BC 7,8 G/L · Neutrophil 48% · Lympho 42% · Mono 8% · Eosin 2% · TC 260 G/L",
+     "n": "Không đổi quyết định: cảm do virus không cần xét nghiệm máu (QĐ 5643/2015 Viêm mũi họng cấp tính mục 3.1.2). Thêm một lần chích và chờ đợi."
+    },
+    "crp": {
+     "v": "n",
+     "r": "4 mg/L",
+     "n": "Như công thức máu: không có nhiễm khuẩn nào cần phân biệt."
+    },
+    "glu": {
+     "v": "n",
+     "r": "9,4 mmol/L",
+     "n": "Bé đã ăn sáng; máy thử mao mạch trả lời ngay, không cần lấy máu tĩnh mạch."
+    },
+    "lyte": {
+     "v": "n",
+     "r": "Na 138 · K 4,2 · Cl 102 mmol/L",
+     "n": "Không nôn, không mất nước, ceton âm."
+    },
+    "abg": {
+     "v": "n",
+     "r": "pH 7,39 · HCO₃⁻ 23 mmol/L",
+     "n": "Toan ceton cần cả đường cao, toan máu và ceton (ISPAD 2022 Toan ceton mục 4); đường 9,6 và ceton âm thì không chích động mạch trẻ em."
+    },
+    "hba1c": {
+     "v": "n",
+     "r": "7,6%",
+     "n": "Vừa làm tháng trước; không trả lời câu hỏi của hôm nay."
+    },
+    "test_lien_cau": {
+     "v": "n",
+     "r": "Âm tính",
+     "n": "Có ho, chảy mũi là dấu hiệu virus rõ: không cần test (IDSA 2012 khuyến cáo 4)."
+    },
+    "ige_tong": {
+     "v": "n",
+     "r": "Trong giới hạn bình thường theo tuổi",
+     "n": "Không có biểu hiện quá mẫn; xét nghiệm này không chứng minh hay loại trừ dị ứng insulin trong tài liệu đã tải."
+    },
+    "test_lay_da": {
+     "v": "n",
+     "r": "Không thực hiện được ngoài chuyên khoa dị ứng.",
+     "n": "Không có mề đay, phù mạch, khò khè, không liên quan giờ tiêm: không có gì để thử."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng cấp) do virus, trên trẻ đái tháo đường típ 1 dùng insulin, chưa nhiễm ceton",
+     "ok": 1,
+     "n": "Ngày 3: hắt hơi, sổ mũi, ho khan, sốt nhẹ, họng đỏ nhẹ, cả lớp và mẹ cùng sổ mũi. Thở 28 l/p, không rút lõm, phổi và màng nhĩ bình thường. Đường 9,6 mmol/L, ceton niệu âm. Viêm mũi họng cấp phần lớn do virus (QĐ 5643/2015 Viêm mũi họng cấp tính mục 2.1.2: 60–80%)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Không thở nhanh (ngưỡng trẻ 1–5 tuổi ≥ 40 l/p), không rút lõm lồng ngực, không ran hay giảm thông khí (WHO 2013 mục 4.2; QĐ 101/2014 mục V.1), SpO₂ 98%."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Không đau tai, hai màng nhĩ không phồng, không chảy mủ, di động bình thường: không có dịch tai giữa thì không chẩn đoán viêm tai giữa cấp (AAP 2013, khuyến cáo 1A–1C). Màng nhĩ bình thường hôm nay không bảo đảm cho vài ngày tới."
+    },
+    {
+     "t": "Tác dụng không mong muốn của insulin degludec (gây cảm, hoặc dị ứng insulin)",
+     "n": "Dòng 'viêm mũi họng' trong tờ thông tin là biến cố ghi nhận ở người lớn trong thử nghiệm, không có cột so sánh; ở trẻ 1–17 tuổi, hồ sơ biến cố của degludec và detemir tương tự nhau (Thalange 2015). Quá mẫn thật có mề đay, phù mạch, co thắt phế quản, tụt huyết áp (Tờ thông tin degludec mục 5.5): bé không có."
+    },
+    {
+     "t": "Mất kiểm soát đường huyết hoặc nhiễm toan ceton do bệnh cấp",
+     "n": "Đường 9,6 mmol/L, ceton âm, không nôn, không đau bụng, không thở sâu (tiêu chuẩn: đường > 11 mmol/L kèm toan và ceton – QĐ 3312/2015 Toan xeton mục 1; ISPAD 2022 Toan ceton mục 4). Hiện chưa có, nhưng sẽ là nguy cơ thật nếu tối nay bỏ insulin nền."
+    },
+    {
+     "t": "Hạ đường huyết do ăn kém khi ốm",
+     "n": "Đường hiện tại 9,6; hai ngày qua không có trị số thấp. Vẫn phải theo dõi vì bé ăn ít hơn và có tiền sử hạ đường gần sáng."
+    },
+    {
+     "t": "Cúm mùa",
+     "n": "Chưa có tiếp xúc cúm khẳng định, test nhanh (nếu làm) âm tính; ca nghi ngờ cần hội chứng hô hấp cấp kèm yếu tố dịch tễ (QĐ 1840/2025 mục II.2.4.1). Test âm không loại trừ hẳn: theo dõi."
+    },
+    {
+     "t": "Viêm họng do liên cầu nhóm A",
+     "n": "Ho, sổ mũi là dấu hiệu virus rõ, amiđan không mủ (IDSA 2012 khuyến cáo 4)."
+    },
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn",
+     "n": "Mới ngày 3; nghĩ tới khi triệu chứng mũi xấu đi sau 5 ngày hoặc kéo dài hơn 10 ngày (QĐ 5643/2015 Viêm mũi xoang cấp tính mục 3.2.1)."
+    },
+    {
+     "t": "Dị vật đường thở",
+     "n": "Không có hội chứng xâm nhập (sặc ho dữ dội đột ngột), phổi thông khí đều hai bên (QĐ 5643/2015 Dị vật đường thở mục 3.3)."
+    },
+    {
+     "t": "Tay chân miệng",
+     "n": "Không loét miệng, không hồng ban hay bóng nước ở lòng bàn tay, bàn chân, gối, mông (QĐ 292/2024 mục II.1.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Thử đường mao mạch và ceton ngay trong buổi khám (không có máy đo ceton máu thì dùng que nước tiểu)",
+     "v": "c",
+     "n": "Cờ đỏ đầu tiên phải loại trừ ở trẻ típ 1 đang sốt (ISPAD 2022 Ngày ốm mục 2: theo dõi cả đường và ceton; ADA 2026 mục 6: đo ceton khi có triệu chứng và yếu tố khởi phát như bệnh cấp)."
+    },
+    {
+     "t": "Giữ insulin degludec 4 đơn vị tối nay đúng giờ và aspart theo bữa; không bỏ mũi, không tự quay lại bút glargine cũ",
+     "v": "c",
+     "n": "Cờ đỏ của ca. Người đang tiêm insulin tích cực không được ngừng insulin nền dù ăn ít (ADA 2026 mục 6; ISPAD 2022 Ngày ốm mục 4.5). Mọi thay đổi phác đồ phải có bác sĩ giám sát và thử đường dày hơn (Tờ thông tin degludec mục 5.2). Degludec tác dụng hơn 42 giờ (Thalange 2015): tiêm thêm glargine sau một đêm bỏ mũi là chồng hai insulin nền."
+    },
+    {
+     "t": "Trấn an có cấu trúc: nói ra nỗi sợ, cho mẹ xem kết quả, giải thích dòng 'viêm mũi họng' trong tờ thông tin, nêu dấu hiệu dị ứng thật, rồi mời mẹ nói lại",
+     "v": "c",
+     "n": "Tờ thông tin ghi rõ tỉ lệ trong thử nghiệm không so sánh trực tiếp được và có thể không phản ánh thực tế (Tờ thông tin degludec mục 6.1); ở trẻ em, biến cố của degludec tương tự detemir, đa số không liên quan thuốc (Thalange 2015)."
+    },
+    {
+     "t": "Không kê kháng sinh",
+     "v": "c",
+     "n": "Trẻ 'ho hoặc cảm lạnh' (khung xanh) không cần kháng sinh (QĐ 2341/2024 mục 2.3.4, Bảng kiểm 8); kháng sinh không hiệu quả và không ngừa viêm phổi (WHO 2013 mục 4.4); ho do nhiễm trùng hô hấp trên không kê khi trẻ không mệt nặng, không thuộc nhóm nguy cơ (NICE NG120 2019 mục 1.1.8; đái tháo đường chỉ được tính ở người trên 65 tuổi, mục 1.1.15). Bệnh đi kèm được điều trị như ở trẻ không đái tháo đường (ISPAD 2022 Ngày ốm mục 4.6)."
+    },
+    {
+     "t": "Không kê siro ho, thuốc cảm phối hợp, kháng histamin hay thuốc co mạch",
+     "v": "c",
+     "n": "MHRA 2009: thuốc ho, cảm không kê đơn (kháng histamin, ức chế ho, long đờm, co mạch) không dùng cho trẻ dưới 6 tuổi vì không có bằng chứng tốt và nguy cơ hơn lợi; WHO 2013 mục 4.4: không codein, atropin, cồn, thuốc tiêu nhầy, thuốc nhỏ mũi có hoạt chất."
+    },
+    {
+     "t": "Không chụp X-quang, không lấy máu, không chuyển tuyến chỉ để 'chụp cho chắc'; giải thích vì sao",
+     "v": "c",
+     "n": "Không có dấu hiệu viêm phổi (QĐ 101/2014 mục V.1) và phần lớn ca cảm không cần cận lâm sàng (QĐ 5643/2015 Viêm mũi họng cấp tính mục 3.1.2). Không làm là quyết định có lý do, ghi vào hồ sơ và nói với mẹ."
+    },
+    {
+     "t": "Chăm sóc tại nhà: nhỏ, hút mũi bằng nước muối sinh lý; uống từng ngụm thường xuyên; ăn mềm theo sức; nghỉ học khi còn sốt",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4 (làm thông mũi, cho uống đủ, thêm dịch khi sốt); ISPAD 2022 Ngày ốm mục 2 (giữ đủ dịch); NICE NG143 mục 1.7.2 (nghỉ nhà trẻ khi còn sốt, báo trường)."
+    },
+    {
+     "t": "Paracetamol 200 mg khi bé sốt và khó chịu HOẶC khi sốt từ 38,5 °C; cách ít nhất 6 giờ, tối đa 4 lần/ngày",
+     "v": "c",
+     "n": "NICE NG143 mục 1.6.4–1.6.5: dùng khi trẻ khó chịu, không chỉ để hạ con số; QĐ 3312/2015 (Viêm phổi do vi khuẩn ở trẻ em mục 4, Viêm phổi nặng 2.2) hạ sốt khi ≥ 38,5 °C. Khác nhau vì một bên nhắm sự dễ chịu, một bên đặt ngưỡng trong phác đồ viêm phổi nặng nằm viện. Liều 15–<20 kg: 200 mg mỗi 6 giờ (WHO AWaRe 2022 Bảng 4.2); không quá 60 mg/kg/ngày (QĐ 708/2015 Viêm màng não mủ mục 4.2)."
+    },
+    {
+     "t": "Viết kế hoạch ngày ốm: đường mỗi 1–2 giờ, ceton mỗi 2–4 giờ khi còn ốm, đích 3,9–10 mmol/L và ceton máu dưới 0,6; khi nào tiêm bù, gọi ai",
+     "v": "c",
+     "n": "ISPAD 2022 Ngày ốm mục 2 và 6.4; ADA 2026 khuyến cáo 6.22 (giáo dục phòng cơn tăng đường huyết). Liều tiêm bù lấy theo bảng hiệu chỉnh của khoa Nội tiết đang theo bé, không tự đặt."
+    },
+    {
+     "t": "Gọi khoa Nội tiết nhi trong ngày: bé đang ốm, vừa đổi sang degludec, mẹ đang lo và định bỏ mũi; hỏi kê glucagon",
+     "v": "c",
+     "n": "Gia đình cần được liên lạc với nhóm điều trị qua điện thoại (ISPAD 2022 Ngày ốm mục 5.3); thay đổi insulin phải có giám sát (Tờ thông tin degludec mục 5.2); mọi người tiêm insulin cần được kê glucagon (ADA 2026 khuyến cáo 6.16)."
+    },
+    {
+     "t": "Dặn đến ngay khi: thở nhanh ≥ 40 l/p hoặc rút lõm, không uống được, li bì, co giật; nôn quá 2 giờ, ceton niệu nhiều dù đã tiêm bù, thở sâu hoặc mùi trái cây; mề đay, sưng môi, khò khè sau tiêm",
+     "v": "c",
+     "n": "WHO 2013 mục 4.2, 4.4; ISPAD 2022 Ngày ốm mục 2 (cấp cứu khi nôn kéo dài, ceton máu còn > 1,5 mmol/L hoặc ceton niệu còn nhiều, thở Kussmaul, lơ mơ); Tờ thông tin degludec mục 5.5 (quá mẫn toàn thân)."
+    },
+    {
+     "t": "Hẹn gọi điện sáng mai; khám lại sau 5 ngày nếu không đỡ, sớm hơn khi sốt kéo tới ngày thứ 5 hoặc đau tai",
+     "v": "c",
+     "n": "QĐ 2341/2024 Bảng kiểm 8 (không viêm phổi: khám lại sau 5 ngày nếu không tiến triển tốt); NICE NG143 mục 1.7.3 (sốt kéo dài từ 5 ngày); viêm tai giữa, viêm phổi là biến chứng gần (QĐ 5643/2015 Viêm mũi họng cấp tính mục 5.2)."
+    },
+    {
+     "t": "Làm test nhanh cúm; âm tính thì không cho thuốc kháng virus",
+     "v": "a",
+     "n": "Bé có hai yếu tố nguy cơ (dưới 5 tuổi, đái tháo đường) nên test được khuyến khích sàng lọc (QĐ 1840/2025 mục II.2.1, II.2.3)."
+    },
+    {
+     "t": "Kê kháng sinh phổ rộng, macrolid hay thuốc tiêm 'loại mạnh' phòng bội nhiễm vì bé bị tiểu đường",
+     "v": "w",
+     "n": "Không có ổ nhiễm khuẩn nào để điều trị; kháng sinh không hiệu quả với cảm, không ngừa viêm phổi (WHO 2013 mục 4.4; QĐ 2341/2024 mục 2.3.4) và đái tháo đường của bé không đổi cách điều trị nhiễm trùng (ISPAD 2022 Ngày ốm mục 4.6). Ngay QĐ 5643/2015 cũng chỉ nêu penicillin (V hoặc benzathin), amoxicillin, cephalosporin thế hệ 1, macrolid khi dị ứng penicillin (Viêm mũi họng cấp tính mục 4.3.1); không chọn phổ rộng vì bệnh nền."
+    },
+    {
+     "t": "Kê amoxicillin hoặc penicillin V uống 10 ngày theo QĐ 5643 (viêm mũi họng đỏ cấp chưa có xét nghiệm)",
+     "v": "a",
+     "n": "QĐ 5643/2015 (Viêm mũi họng cấp tính mục 4.1, 4.3.1) điều trị như do liên cầu khi chưa có xét nghiệm, nên không tính là lỗi. Cách kia là không kháng sinh (QĐ 2341/2024; WHO 2013) vì bé có ho, sổ mũi, họng không mủ. Kê thì phải nói rõ thuốc này không thay cho việc thử đường, ceton và giữ insulin."
+    },
+    {
+     "t": "Kê siro ho, thuốc cảm, thuốc dị ứng 'cho mẹ có cái cầm về'",
+     "v": "w",
+     "n": "MHRA 2009: không dùng cho trẻ dưới 6 tuổi; WHO 2013 mục 4.4."
+    },
+    {
+     "t": "Cho chụp phổi ở nơi khác, xét nghiệm máu hoặc nhập viện 'cho mẹ yên tâm'",
+     "v": "w",
+     "n": "Không có chỉ định; xét nghiệm chiều lòng làm mẹ tin con bị nặng và không giải quyết câu hỏi thật về mũi tiêm."
+    },
+    {
+     "t": "Cho corticoid uống cho mau đỡ",
+     "v": "w",
+     "n": "Glucocorticoid làm rối loạn chuyển hóa đường và có thể thúc đẩy toan ceton (ADA 2026 mục 6); không có chỉ định trong cảm."
+    },
+    {
+     "t": "Đồng ý 'ngưng mũi nền vài ngày xem có hết ho không'",
+     "v": "h",
+     "n": "Thiếu insulin, nhất là insulin nền, giữa đợt bệnh cấp là đường vào toan ceton; trẻ dưới 5 tuổi nguy cơ cao hơn (ISPAD 2022 Toan ceton mục 3; ADA 2026 Bảng 6.8)."
+    },
+    {
+     "t": "Để mẹ tự tiêm lại glargine liều cũ 5 đơn vị tối nay",
+     "v": "h",
+     "n": "Tự đổi insulin không giám sát gây hạ hoặc tăng đường huyết (Tờ thông tin degludec mục 5.2); degludec còn tác dụng nên glargine sẽ chồng lên (Thalange 2015), 5 đơn vị glargine còn là liều đã đi kèm hai lần hạ đường gần sáng (bệnh sử)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng cấp), nhiều khả năng do virus, ngày 3",
+     "Nền đái tháo đường típ 1, insulin degludec + aspart; đường 9,6 mmol/L, ceton niệu âm: chưa mất kiểm soát, không toan ceton",
+     "Loại trừ viêm phổi và viêm tai giữa cấp tại thời điểm khám",
+     "Không phải tác dụng không mong muốn hay dị ứng insulin",
+     "CỜ ĐỎ: người chăm sóc định bỏ mũi insulin nền tối nay hoặc tự đổi lại glargine",
+     "Mẹ sợ hãi quá mức vì đọc tờ thông tin thuốc; phòng khám không có X-quang và ca này không cần"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm: (1) để mẹ nói hết nỗi sợ, tóm lại bằng một câu; (2) hỏi mốc bệnh, thở, tai, toàn trạng, dịch tễ; (3) hỏi insulin: loại, liều, mũi gần nhất, mới đổi gì, đường và ceton ở nhà; (4) hỏi không trách tối nay chị định tiêm thế nào; (5) khám, đếm nhịp thở trọn một phút, soi hai màng nhĩ; (6) thử đường và ceton; (7) giải thích và lập kế hoạch.",
+     "Cảm do virus: sổ mũi, ho khan, sốt nhẹ, họng đỏ nhẹ, nhiều người quanh bé cùng bị. Không cần xét nghiệm (QĐ 5643/2015 Viêm mũi họng cấp tính mục 3.1.2).",
+     "Loại viêm phổi bằng lâm sàng: thở 28 l/p (ngưỡng ≥ 40), không rút lõm, phổi bình thường (WHO 2013 mục 4.2; QĐ 101/2014 mục V.1). Không có X-quang không làm yếu kết luận này; phim cũng có thể bình thường 2–3 ngày đầu (QĐ 101/2014 mục VI.1).",
+     "Loại viêm tai giữa: phải thấy màng nhĩ phồng hoặc chảy mủ mới, và có dịch tai giữa (AAP 2013, khuyến cáo 1A–1C).",
+     "'Sau ngồi máy tính lâu' chỉ là mốc trùng thời điểm; máy lạnh và màn hình không giải thích được sốt. Lớp học và mẹ đang sổ mũi mới là đường lây.",
+     "'Viêm mũi họng 23,9%' trong tờ thông tin: bảng liệt kê biến cố gặp từ 5% trở lên ở 1.102 người lớn dùng degludec, không có cột đối chứng, nên riêng bảng đó không cho biết thuốc có gây cảm hay không. Thử nghiệm ở 350 trẻ 1–17 tuổi: 92,5% nhóm degludec và 89,7% nhóm detemir có ít nhất một biến cố trong một năm, hồ sơ tương tự, đa số được cho là không liên quan thuốc (Thalange 2015).",
+     "Dị ứng insulin có thật và có thể nặng (mề đay toàn thân, phù mạch, co thắt phế quản, tụt huyết áp – mục 5.5 tờ thông tin). Vì vậy phải hỏi và khám để loại, không gạt nỗi lo của mẹ là vô lý."
+    ],
+    "phan_tich_xu_tri": [
+     "Đáp án là 'không làm gì thêm': không kháng sinh, không thuốc ho, không phim, không lấy máu tĩnh mạch, không đổi insulin. Nhưng 'không làm gì' ở trẻ típ 1 đang ốm vẫn gồm những việc bắt buộc: thử đường, ceton, giữ insulin, viết kế hoạch ngày ốm và hẹn liên lạc.",
+     "Bẫy có hai tầng. Tầng một: mẹ hoảng, bé 'bị tiểu đường', phòng khám không có X-quang – dễ bị kéo sang kê kháng sinh, chuyển đi chụp, cho nhập viện (thiên lệch 'phải làm gì đó'). Tầng hai: gạt đi quá nhanh ('cảm thường thôi') thì không ai nghe được dự định bỏ mũi tiêm – nguy hiểm thật của buổi khám.",
+     "Cờ đỏ xử lý ngay tại phòng khám: nói rõ tối nay tiêm đúng 4 đơn vị degludec lúc 8 giờ tối; cất bút glargine cũ ra khỏi ngăn đang dùng (nhắc của ca, tránh nhầm); gọi khoa Nội tiết trước khi mẹ ra về nếu được (Tờ thông tin degludec mục 5.2). Bỏ một mũi degludec có thể chưa thấy đường lên ngay vì thuốc tác dụng hơn 42 giờ (Thalange 2015), mẹ dễ tưởng 'ngưng vẫn ổn'.",
+     "Trấn an có cấu trúc: gọi tên nỗi sợ ('chị sợ chính mũi thuốc chị chích đang làm con ốm'), công nhận chị đọc kỹ là đúng, đưa bằng chứng bằng lời thường, cho xem đường và ceton, nói rõ điều gì sẽ làm mình đổi ý, rồi mời chị nhắc lại kế hoạch. Không hứa 'chắc chắn không sao'.",
+     "Kháng sinh có hai cách. Không dùng: trẻ 2 tháng – 5 tuổi ho, cảm lạnh không viêm phổi (QĐ 2341/2024 mục 2.3.4; WHO 2013 mục 4.4). Dùng amoxicillin hoặc penicillin V 10 ngày: QĐ 5643/2015 (Viêm mũi họng cấp tính mục 4.1, 4.3.1) khi chưa có xét nghiệm phân biệt vi khuẩn, virus. Khác nhau vì QĐ 2341 phân loại theo dấu hiệu để xử trí lồng ghép, còn QĐ 5643 là bài chuyên khoa Tai Mũi Họng lo liên cầu. Với bé này (ho, sổ mũi, họng không mủ) không kê là đủ; kê theo QĐ 5643 cũng được chấp nhận. Kháng sinh phổ rộng hay tiêm 'cho chắc vì tiểu đường' thì sai.",
+     "Thời gian bệnh: QĐ 5643 ghi cảm do virus tự khỏi sau 3–5 ngày (mục 5.1); WHO 2013 (mục 4.4) ghi phần lớn hết trong 14 ngày. Nói cả hai mốc: sốt thường hết sớm, còn mũi và ho có thể kéo hơn; ho từ 14 ngày thì tìm nguyên nhân khác.",
+     "Đường và ceton hôm nay đẹp không có nghĩa là xong: bệnh cấp còn tiếp diễn, bé có thể ăn ít hơn (nguy cơ hạ đường) hoặc kháng insulin hơn (nguy cơ tăng). Vì thế hẹn gọi điện ngày mai chứ không chỉ 'không đỡ thì đến'."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Insulin degludec (thuốc đang dùng, giữ nguyên)",
+      "ham_luong": "100 đơn vị/mL, bút tiêm",
+      "lieu": "4 đơn vị",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "8 giờ tối, đúng giờ như mọi ngày",
+      "so_ngay": "Liên tục, không ngừng khi ốm",
+      "ghi_chu": "Không ngừng insulin nền (ADA 2026 mục 6; ISPAD 2022 Ngày ốm mục 4.5). 4 đơn vị = 80% của 5 đơn vị glargine cũ (Tờ thông tin degludec mục 2.4). Lỡ quên mũi ở trẻ em: gọi bác sĩ, thử đường dày hơn (mục 2.2). Chỉnh liều do khoa Nội tiết."
+     },
+     {
+      "thuoc": "Insulin aspart (thuốc đang dùng, giữ nguyên)",
+      "ham_luong": "100 đơn vị/mL, bút vạch nửa đơn vị",
+      "lieu": "1,5–2 đơn vị theo lượng ăn, cộng liều hiệu chỉnh theo bảng của khoa Nội tiết khi đường cao",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Trước 3 bữa chính; khi có chỉ định tiêm bù",
+      "so_ngay": "Liên tục",
+      "ghi_chu": "Liều đang dùng theo sổ của khoa (dữ kiện ca). Liều tiêm bù cụ thể cho bé: theo kế hoạch của khoa; bệnh cấp có thể làm liều cần tăng hoặc giảm (ISPAD 2022 Ngày ốm mục 4.5)."
+     },
+     {
+      "thuoc": "Paracetamol (gói bột hoặc siro)",
+      "ham_luong": "Siro 120 mg/5 mL (nhà đang có gói bột 150 mg)",
+      "lieu": "200 mg/lần (13 mg/kg), ví dụ 8,3 mL siro 120 mg/5 mL",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt làm bé khó chịu hoặc từ 38,5 °C; cách ít nhất 6 giờ",
+      "so_ngay": "Khi cần; tối đa 4 lần/24 giờ (800 mg)",
+      "ghi_chu": "WHO AWaRe 2022 Bảng 4.2 (15–<20 kg: 200 mg mỗi 6 giờ); trần 60 mg/kg/ngày (QĐ 708/2015 Viêm màng não mủ mục 4.2). Gói 150 mg mẹ đã cho = 10 mg/kg, vẫn trong 10–15 mg/kg/lần (QĐ 3312/2015 Viêm phổi do vi khuẩn mục 4). Lúc dùng: NICE NG143 mục 1.6.4–1.6.5 hoặc QĐ 3312/2015."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% nhỏ mũi",
+      "ham_luong": "0,9%",
+      "lieu": "Vài giọt mỗi bên rồi hút hoặc hỉ",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Trước ăn và trước ngủ, khi nghẹt",
+      "so_ngay": "Đến khi thông mũi",
+      "ghi_chu": "Làm thông mũi (WHO 2013 mục 4.4; QĐ 5643/2015 Viêm V.A cấp mục 4.2: hút mũi, rỏ mũi). Số giọt, số lần: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Tối nay vẫn chích degludec 4 đơn vị lúc 8 giờ. Không bỏ mũi nào, không lấy bút glargine cũ, không tự tăng giảm liều nền (ADA 2026 mục 6; Tờ thông tin degludec mục 5.2).",
+     "Khi bé còn ốm: thử đường mỗi 1–2 giờ, thử ceton mỗi 2–4 giờ, kể cả ban đêm (nhắc của ca); đích đường 3,9–10 mmol/L, ceton máu dưới 0,6 mmol/L (ISPAD 2022 Ngày ốm mục 2, 6.4). Dùng que nước tiểu thì ceton phải âm; có ceton là gọi khoa ngay (nhắc của ca).",
+     "Đường dưới 3,9 mmol/L: cho đường nhanh theo kế hoạch của khoa và thử lại; ngất, co giật, không nuốt được thì gọi cấp cứu, không nhét đồ vào miệng (nhắc an toàn của ca). Hỏi khoa kê glucagon và tập dùng (ADA 2026 khuyến cáo 6.16).",
+     "Cho uống từng ngụm thường xuyên, ăn mềm theo sức. Đồ uống ngọt, mật ong làm dịu họng được nhưng phải tính vào đường của bữa (nhận xét của ca cho trẻ đái tháo đường).",
+     "Nhỏ nước muối, hút mũi. Không mua siro ho, thuốc cảm, thuốc dị ứng, kháng sinh (MHRA 2009; WHO 2013 mục 4.4).",
+     "Đến cơ sở y tế NGAY nếu: thở nhanh (≥ 40 lần/phút lúc nằm yên), rút lõm ngực, không uống được, li bì khó đánh thức, co giật; nôn kéo dài quá 2 giờ, đường cứ lên dù đã tiêm bù, ceton niệu còn nhiều, thở sâu, hơi thở mùi trái cây, đau bụng dữ (ISPAD 2022 Ngày ốm mục 2).",
+     "Sau mũi tiêm mà nổi mề đay khắp người, sưng môi mắt, khò khè, xỉu: đó mới là dấu hiệu dị ứng, gọi cấp cứu (Tờ thông tin degludec mục 5.5).",
+     "Sáng mai phòng khám gọi điện. Khám lại sau 5 ngày nếu không đỡ; sớm hơn khi sốt tới ngày thứ 5, đau tai, chảy mủ tai (QĐ 2341/2024; NICE NG143 mục 1.7.3).",
+     "Nghỉ lớp khi còn sốt, báo cô giáo việc bé đang dùng insulin (NICE NG143 mục 1.7.2). Lần tái khám Nội tiết mang theo trang giấy chị đã đọc để hỏi cho rõ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Trước khi ra về, chị Duyên nói lại được kế hoạch và gọi khoa Nội tiết nhi ngay ở ghế chờ; khoa giữ nguyên liều, hẹn kê glucagon. Tối đó chị tiêm đủ degludec, cất bút glargine cũ. Sáng hôm sau gọi điện: sốt 37,8 °C một lần, đường 6,4–11,8, ceton âm. Đường cao nhất được hiệu chỉnh bằng aspart theo bảng của khoa. Từ ngày thứ 4 hết sốt, đi học lại hai hôm sau; mũi và ho hết hẳn ngày thứ 10. Ở lần tái khám Nội tiết, chị mang tờ đã đọc ra hỏi, và từ đó thử ceton mỗi khi con ốm.\n(Diễn biến sau khám do ca tự thiết kế, không lấy từ tài liệu.)",
+ "nhieu": [
+  "Lời xin chụp phổi, xét nghiệm, kháng sinh mạnh và nhập viện: phản ánh mức sợ, không phải mức bệnh.",
+  "'Ngồi máy tính lâu trong phòng lạnh': trùng thời điểm khởi phát; đường lây là lớp học và mẹ đang sổ mũi.",
+  "Nhãn 'đái tháo đường' trên sổ khám dễ đẩy bác sĩ sang kê kháng sinh phòng bội nhiễm.",
+  "Phòng khám không có X-quang: dễ biến thành lý do chuyển tuyến, trong khi ca này không cần phim.",
+  "Con số 23,9% trong tờ thông tin nghe rất thuyết phục nhưng không có nhóm so sánh."
+ ],
+ "bai_hoc_bien": [
+  "Đáp án là không làm gì: không thuốc mới, không phim, không xét nghiệm máu là một quyết định có lý do, đi kèm đo đường, ceton, kế hoạch ngày ốm, lưới an toàn và hẹn liên lạc.",
+  "Phân tích bẫy: thiên lệch hành động (càng sợ càng muốn làm), bị khung bởi lời yêu cầu của mẹ, và chốt sớm 'chỉ là cảm' nên quên hỏi mũi tiêm. Cách tự kiểm: trước khi cho về, hỏi 'tối nay ở nhà sẽ có gì khác với hôm qua?'.",
+  "Sợ hãi quá mức: gọi tên nỗi sợ, đưa kết quả cụ thể, nói ngưỡng khi nào đổi kế hoạch, mời nói lại; không xét nghiệm để chiều lòng.",
+  "Cờ đỏ ở trẻ típ 1 không chỉ là con số đường huyết mà là ý định bỏ insulin nền; hỏi 'chị định tiêm thế nào' bằng giọng không phán xét.",
+  "Nghi tác dụng phụ: xem mốc thời gian, dấu hiệu quá mẫn, đọc bảng biến cố cùng nhóm so sánh; không tự ngưng thuốc thiết yếu trước khi hỏi người kê.",
+  "Không có X-quang: viêm phổi trẻ em vẫn loại được bằng nhịp thở, rút lõm, nghe phổi, SpO₂ và hẹn đánh giá lại."
+ ],
+ "diem_nho": [
+  "Trẻ 1–5 tuổi thở nhanh khi ≥ 40 l/p; không thở nhanh, không rút lõm, phổi bình thường thì không chụp, không kháng sinh (WHO 2013 mục 4.2, 4.4; QĐ 101/2014 mục V.1).",
+  "Trẻ típ 1 ốm: không bao giờ ngừng insulin; đường 1–2 giờ, ceton 2–4 giờ; đích 3,9–10 và ceton < 0,6 mmol/L (ISPAD 2022 Ngày ốm mục 2, 6.4).",
+  "Biến cố liệt kê trong tờ thông tin chưa chắc do thuốc gây ra; hỏi xem có nhóm so sánh không.",
+  "Trẻ dưới 6 tuổi: không thuốc ho, cảm không kê đơn (MHRA 2009).",
+  "Degludec tác dụng dài: bỏ một mũi chưa thấy hậu quả ngay, đổi sang insulin khác dễ chồng liều."
+ ],
+ "nguon": [
+  "ISPAD 2022 – Phelan H và cs., Sick day management in children and adolescents with diabetes, Pediatr Diabetes 2022;23:912-925 (nguồn bổ sung tự tìm): mục 2, 4.5, 4.6, 5.1, 5.3, 6.4. https://ispad.org/asset/6551D05A%2D156C%2D4772%2DA32A6D663FCFC2D4 · https://doi.org/10.1111/pedi.13415",
+  "ISPAD 2022 – Glaser N và cs., Diabetic ketoacidosis and hyperglycemic hyperosmolar state, Pediatr Diabetes 2022: mục 3, 4",
+  "ADA 2026 – Standards of Care in Diabetes: mục 6 (khuyến cáo 6.16, 6.22; Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, tr. S143–S144, Bảng 6.8)",
+  "Tờ thông tin kê đơn insulin degludec Hoa Kỳ (FDA/DailyMed, nguồn bổ sung tự tìm): mục 2.1, 2.2, 2.4, 5.2, 5.5, 6, 6.1. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c1be283d-4b1d-4996-b2a7-4488dbff3037 · bản 2016: https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/203314s003lbl.pdf",
+  "Thalange N và cs. 2015 – Insulin degludec in combination with bolus insulin aspart is safe and effective in children and adolescents with type 1 diabetes, Pediatr Diabetes 16:164-176 (nguồn bổ sung tự tìm, PubMed/PMC4413367). https://doi.org/10.1111/pedi.12263",
+  "MHRA 2009 – Over-the-counter cough and cold medicines for children, Drug Safety Update (nguồn bổ sung tự tìm). https://www.gov.uk/drug-safety-update/over-the-counter-cough-and-cold-medicines-for-children",
+  "QĐ 2341/QĐ-BYT 2024 – Hướng dẫn triển khai xử trí lồng ghép chăm sóc trẻ bệnh: mục 2.3.4, Bảng kiểm 8",
+  "WHO 2013 – Pocket book of hospital care for children, ấn bản 2: mục 4.2, 4.4",
+  "QĐ 101/QĐ-KCB 2014 – Xử trí viêm phổi cộng đồng ở trẻ em: mục V, VI.1",
+  "QĐ 5643/QĐ-BYT 2015 – Một số bệnh về Tai Mũi Họng: Viêm mũi họng cấp tính mục 2.1, 3.1.2, 4.1, 4.3.1, 5.1, 5.2; Viêm V.A cấp mục 4.2; Viêm mũi xoang cấp tính mục 3.2.1; Dị vật đường thở mục 3.3",
+  "QĐ 3312/QĐ-BYT 2015 – Bệnh thường gặp ở trẻ em: Toan xeton do đái tháo đường mục 1; Viêm phổi do vi khuẩn mục 4 (hạ sốt)",
+  "QĐ 1840/QĐ-BYT 2025 – Chẩn đoán, điều trị cúm mùa: mục II.2.1, II.2.3, II.2.4",
+  "QĐ 292/QĐ-BYT 2024 – Bệnh tay chân miệng: mục II.1.1",
+  "QĐ 708/QĐ-BYT 2015 – Hướng dẫn sử dụng kháng sinh: Viêm màng não mủ mục 4.2 (trần paracetamol)",
+  "NICE NG120 2019 – Cough (acute): antimicrobial prescribing: mục 1.1.8, 1.1.15",
+  "NICE NG143 – Fever in under 5s: mục 1.6.4–1.6.5, 1.7.2, 1.7.3",
+  "AAP 2013 – The diagnosis and management of acute otitis media: khuyến cáo 1A–1C",
+  "IDSA 2012 – Group A streptococcal pharyngitis: khuyến cáo 4",
+  "WHO AWaRe 2022 – The WHO AWaRe antibiotic book: Bảng 4.2"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-24. Tài liệu kho đã đọc: TL-0075 (mục 2–4), TL-0296 (mục 6, 14), TL-0250 (4.2, 4.4), TL-0243 (V, VI), TL-0130 (viêm mũi họng, V.A, mũi xoang, dị vật), TL-0037, TL-0122 (II), TL-0239 (II.1), TL-0015 (4.2), TL-0262 (1.6–1.7), TL-0271 (KAS 1), TL-0158 (KC 4), TL-0018 (Bảng 4.2), QĐ 2341 và NICE NG120 (kho tltk-10000-ca).",
+  "Ca bẫy 'đáp án là không làm gì', 1 lượt, có cờ đỏ. Cốt truyện mới so với NH-0031, 0095, 0127, 0223, 0287, 0328, 0511: mẹ nghi insulin nền mới đổi gây cảm sau khi đọc bảng biến cố và định bỏ mũi hoặc quay lại thuốc cũ.",
+  "Insulin đặt ở chính bé (đái tháo đường típ 1). 'Không làm gì' = không thuốc mới, không phim, không xét nghiệm máu, không đổi insulin; đo đường, ceton vẫn bắt buộc.",
+  "Test nhanh cúm xếp u/a (QĐ 1840 cho người có yếu tố nguy cơ), không xếp c để giữ đúng mức bằng chứng dịch tễ của ca.",
+  "Kháng sinh: không kê = c; amoxicillin/penicillin V theo QĐ 5643 = a; phổ rộng/macrolid/tiêm phòng bội nhiễm = w, theo sổ mâu thuẫn 'Thống nhất cách chấm kháng sinh ... nhũ nhi' (NH-0224, 08/11/2026) áp dụng tương tự cho trẻ 3 tuổi và mục 'Viêm họng đỏ cấp ở trẻ > 3 tuổi' (NH-0199). Ghi chú cũ NH-0152 (trẻ ≤ 3 tuổi chấm w) đã được thay ở nhũ nhi; trưởng nhóm xem lại nếu muốn khác. Thuốc ho, cảm, kháng histamin = w theo mục NH-0071 bổ sung NH-0231 (MHRA 2009).",
+  "Thiếu tài liệu: liều tiêm bù và ngưỡng ceton niệu cụ thể cho bé (theo kế hoạch khoa Nội tiết); tờ hướng dẫn degludec bản tiếng Việt chưa đọc; tờ thông tin châu Âu (EMA) không tải được; số giọt, số lần nhỏ mũi.",
+  "Âm thanh tim AT-TIM-NHANH-01 (mạch 112), phổi AT-PHOI-BT-NL-01. Không dùng ảnh: khám da bình thường, không phải khám then chốt."
+ ]
+}
