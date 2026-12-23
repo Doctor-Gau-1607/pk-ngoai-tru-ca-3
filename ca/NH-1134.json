@@ -1,0 +1,798 @@
+{
+ "ma_ca": "NH-1134",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_dau_bung_chuc_nang",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Đau bụng chức năng tái diễn",
+  "chan_doan_phai_loai_tru": [
+   "Viêm ruột thừa",
+   "Nhiễm giun",
+   "Lồng ruột"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Sau ăn thức ăn đường phố",
+  "thuoc_dang_dung": "Corticoid tự mua",
+  "ly_do_that_su_den_kham": "Sợ nhồi máu cơ tim",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Mai Đăng Khoa",
+  "tuoi": 5,
+  "gioi": "Nam",
+  "nghe": "Trẻ mẫu giáo (lớp lá)",
+  "can_nang": 19,
+  "chieu_cao": 110,
+  "xung_ho": "Bé 5 tuổi, tự xưng 'con', gọi 'bác sĩ', nói câu ngắn. Mẹ là người kể chính: xưng 'em', gọi 'bác sĩ'; bác sĩ gọi mẹ là 'chị'.",
+  "tinh_cach": "Bé lanh, mê quà vặt, sợ thuốc đắng, hay xoa tay quanh rốn. Mẹ 31 tuổi, bán tạp hóa ở chợ, tối dọn sạp mới rảnh; nói nhanh, quả quyết, quen mua 'thuốc liều' cho nhanh, thương con và đang rất lo.",
+  "kieu_nhieu": "Đòi kháng sinh: mở lời xin ngay; bị từ chối thì nhắc lại ('bác sĩ cứ kê, mắc mấy em cũng mua', 'lỡ đêm đau lại thì sao'). Dịu xuống khi bác sĩ công nhận nỗi lo, giải thích bằng dữ kiện của chính con và đưa kế hoạch cụ thể. Không tự nói chuyện ông ngoại và tên thuốc đang cho uống nếu không được hỏi đúng cách.",
+  "nguoi_nha": "Mẹ bé, chị Thoa, 31 tuổi, đi cùng. Hầu hết câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha). Khi bác sĩ hỏi thẳng bé ('Khoa đau chỗ nào?') thì bé trả lời ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Thoa)",
+  "ngoai_hinh": {
+   "da": "#e6b48e",
+   "toc": "#1c1411",
+   "kieuToc": "tre",
+   "ao": "#5fa37a",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#dca57f",
+    "toc": "#241a14",
+    "kieuToc": "bui",
+    "ao": "#8b77b5",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé đau bụng tối nay sau khi ăn bánh tráng trộn, mẹ xin kháng sinh",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ, không có kỹ thuật viên: không làm được xét nghiệm máu, soi phân, X-quang, siêu âm (mẫu lấy tối nay sáng mai mới có kết quả). Còn ống nghe, máy đo huyết áp và SpO₂ trẻ em, cân, thước, máy điện tim, que thử nước tiểu, máy đường huyết mao mạch (điều dưỡng Linh làm). Bệnh viện tỉnh cách 9 km có khoa Nhi, ngoại nhi trực đêm."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "19 giờ 45 tối thứ Ba, phòng khám ngoài giờ. Bé trai 5 tuổi, 19 kg, được mẹ dắt vào vì đau bụng sau bữa ăn vặt chiều nay. Bé tự đi vào, tay cầm ô tô đồ chơi. Sinh hiệu (điều dưỡng Linh đo): nhiệt 36,8 °C, mạch 98 l/p, nhịp thở 22 l/p, huyết áp 96/60 mmHg, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho Khoa nằm viện 'theo dõi ruột thừa' khi cơn đau đã hết, bụng mềm, không sốt, không nôn là không có chỉ định (WHO 2013 mục 9.4.1–9.4.2: đáng lo khi đau kéo dài > 4 giờ, đau và ấn đau liên tục hố chậu phải). Chị Thoa phải đóng sạp để trông con, bé lại nghỉ học và càng tin mình bệnh nặng 'như ông' (QĐ 3312, Đau bụng chức năng mục 4.1–4.2). Chuyện kháng sinh, gói thuốc đang uống và nỗi sợ của mẹ vẫn còn nguyên.",
+    "chuyen_tuyen": "Đẩy bé lên bệnh viện tỉnh ngay trong đêm để 'siêu âm, thử máu, đo tim cho chắc' khi chưa có dấu báo động nào là quá tay (QĐ 3312, Đau bụng chức năng Bảng 1 và mục 3.2: chỉ xét nghiệm khi có dấu báo động). Nếu nơi nhận chụp CT thì bé còn chịu tia xạ không cần thiết (WSES 2020 khuyến cáo 1.14.2: không dùng CT thường quy đầu tiên cho trẻ đau hố chậu phải). Mẹ sẽ hiểu là bác sĩ cũng nghi bệnh nguy hiểm, và nỗi sợ đau tim càng lớn.",
+    "theo_doi": "Giữ hai mẹ con ở lại tới khuya để 'xem đau có lại không' hầu như không thêm thông tin: cơn của bé vốn tự hết sau 20–40 phút và cách nhau vài ngày. Mốc đau kéo dài quá 4 giờ (WHO 2013 mục 9.4.1) mẹ theo dõi được ở nhà nếu được dặn rõ. Bé buồn ngủ, mẹ sốt ruột, dễ nghĩ là tình hình nghiêm trọng."
+   },
+   "loi_mo": "Bác sĩ ơi, chiều nay thằng Khoa ăn bánh tráng trộn ngoài cổng trường, tối về ôm bụng kêu đau. Đồ vỉa hè bẩn lắm, chắc nhiễm trùng đường ruột rồi. Bác sĩ kê cho em đợt kháng sinh loại mạnh cho dứt hẳn, chứ cứ đau hoài em chịu không nổi.",
+   "sinh_hieu": {
+    "mach": 98,
+    "ha": "96/60",
+    "nhiet": "36,8",
+    "nhip_tho": 22,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khoảng 17 giờ bé ăn một bịch bánh tráng trộn mua ở cổng trường. Gần 19 giờ kêu đau quanh rốn, nằm ôm gối chừng nửa tiếng rồi đỡ. Trên đường đi bé hết kêu đau.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Cơn đau tối nay"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Đây không phải lần đầu. Khoảng 3 tháng trước bé ăn cá viên chiên bán rong, đêm đó nôn 3 lần, tiêu chảy 2 ngày, sốt nhẹ, ba ngày thì khỏi hẳn. Chừng 10 ngày sau bắt đầu đau bụng từng cơn, tới nay gần 11 tuần. Mỗi tuần 2–3 cơn, hơn một tháng nay thường là 3 cơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau tái diễn gần 11 tuần, 2–3 cơn mỗi tuần, bắt đầu sau đợt viêm dạ dày ruột"
+    },
+    {
+     "id": "tinh_chat",
+     "noi_dung": "Đau quanh rốn, bé xoa cả bàn tay, không chỉ được một điểm, không lan. Mỗi cơn 20–40 phút rồi tự hết, bé chơi lại. Không lăn lộn, chưa cơn nào quá 1 giờ, không làm bé thức giấc ban đêm, không nhợt mặt, không đau đầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vị trí, tính chất, thời gian mỗi cơn"
+    },
+    {
+     "id": "canh_bao_am",
+     "noi_dung": "Từ sau đợt tiêu chảy đó bé không sốt, không nôn, không tiêu chảy, không đi cầu ra máu hay phân đen, không sụt cân, không phát ban, không đau khớp, không loét miệng. Trong nhà không ai bị viêm ruột. Tối nay cũng không nôn, không đi cầu lỏng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu báo động âm tính (QĐ 3312 Bảng 1)"
+    },
+    {
+     "id": "dai_tien",
+     "noi_dung": "Đi cầu ngày 1 lần, phân mềm thành khuôn, không rặn. Đi cầu xong đau không đỡ hay nặng thêm. Tiểu bình thường, không buốt, không tiểu dầm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đại tiện, tiểu tiện (hội chứng ruột kích thích, táo bón, nhiễm khuẩn tiết niệu)"
+    },
+    {
+     "id": "lien_quan_an",
+     "noi_dung": "Cơn đau có khi lúc đang chơi, có khi sáng trước giờ đi học, không theo bữa ăn; tối nay chỉ tình cờ sau bịch bánh tráng. Không đau thượng vị, không ợ chua, uống sữa không đau thêm. Bé mê quà vặt cổng trường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau không gắn với ăn uống"
+    },
+    {
+     "id": "an_chung",
+     "noi_dung": "Chị họ 7 tuổi ăn chung bịch bánh tráng, từ chiều tới giờ không sao.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Người ăn cùng",
+     "nhieu": 1
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Nhà thuốc đầu ngõ bán 'thuốc liều' 3 ngày: mỗi gói có 1 viên prednisolon 5 mg và men tiêu hóa, ngày uống 2 gói. Mẹ đã cho bé uống ba đợt: 3 ngày cách đây khoảng 3 tuần, 3 ngày tuần trước, và từ sáng hôm qua tới sáng nay. Thấy uống vào bé ăn khỏe nên mẹ tưởng là thuốc tốt. Nhà còn 3 gói.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Corticoid tự mua: prednisolon 10 mg/ngày, ngắt quãng, khoảng 8 ngày trong 3 tuần",
+     "dieu_kien_lo": "Hỏi chung chung thì mẹ chỉ nói 'em cho uống ít thuốc tiêu viêm với men tiêu hóa'. Chỉ đưa gói thuốc ra khi bác sĩ hỏi tên thuốc, xin xem gói hoặc vỏ thuốc, hỏi mua ở đâu và uống mấy ngày."
+    },
+    {
+     "id": "giun",
+     "noi_dung": "Lần tẩy giun gần nhất ở trường cách đây khoảng 8 tháng. Bé không ngứa hậu môn ban đêm, không khóc đêm, mẹ chưa thấy giun trong phân, da không xanh. Bé hay mút tay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng giun và lần tẩy giun gần nhất"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh đủ tháng, tiêm chủng theo lịch, không dị ứng thuốc, chưa nằm viện, chưa mổ. Chưa từng được chẩn đoán Kawasaki hay sốt kéo dài nhiều ngày, không có bệnh tim bẩm sinh. Chạy chơi không mệt hơn bạn, không ngất, không tím, không đau ngực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử, triệu chứng tim mạch"
+    },
+    {
+     "id": "can_nang",
+     "noi_dung": "Sổ theo dõi ở trường: 3 tháng trước 18,4 kg, cao 109 cm. Mấy tuần nay quần áo vẫn chật dần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng trưởng"
+    },
+    {
+     "id": "tam_ly",
+     "noi_dung": "Hơn một tháng nay, từ khi ông ngoại đi cấp cứu, nhà lúc nào cũng căng thẳng. Mỗi lần Khoa kêu đau, mẹ bỏ sạp chạy về, bế con, áp tai lên ngực nghe tim, hôm sau cho nghỉ học. Bé đã nghỉ 5 buổi trong tháng và có lần hỏi 'con có bị giống ông không'.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Phản ứng của gia đình, nghỉ học, lo âu quanh bé",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi chuyện đi học, cả nhà làm gì khi bé kêu đau, hoặc gần đây nhà có chuyện gì thay đổi."
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Năm tuần trước ông ngoại, 64 tuổi, bị nhồi máu cơ tim. Ông đau vùng bụng trên, tưởng đau dạ dày, uống thuốc nhà thuốc cả buổi; tới khi vã mồ hôi, lả đi mới vào viện và phải đặt stent cấp cứu. Từ đó chị sợ cái đau bụng của Khoa thật ra là tim, sợ mình lại chậm như lần ông.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Động cơ thật: sợ con bị nhồi máu cơ tim",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi chị đang lo nhất điều gì, trong nhà có ai bệnh tim, hoặc vì sao đau đã lâu mà tối nay chị đưa đi liền.",
+     "nhieu": 1
+    },
+    {
+     "id": "doi_khang_sinh",
+     "noi_dung": "Mẹ nhắc lại: 'Hôm bé tiêu chảy không được uống kháng sinh nên vi trùng còn trong ruột. Nhà thuốc bảo muốn kháng sinh phải có đơn bác sĩ. Bác sĩ cứ kê, mắc mấy em cũng mua.'",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đòi kháng sinh",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, chơi được, hồng hào, môi lưỡi ẩm, không vẻ nhiễm trùng, không phù. Cân nặng 19 kg, cao 110 cm.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng không chướng, mềm, nhu động ruột bình thường. Ấn quanh rốn bé nói hơi tức nhưng vẫn cười. Ấn sâu rồi thả tay ở hố chậu phải không đau, nhảy tại chỗ không đau. Không sờ thấy khối, gan lách không to, không phản ứng thành bụng.",
+     "k": 1,
+     "hien": "Bụng mềm, ấn quanh rốn bé nói hơi tức; hố chậu phải ấn không đau, nhảy tại chỗ không đau."
+    },
+    "bui_tinh_hoan": {
+     "a": "Hai tinh hoàn trong bìu, không sưng đau; vùng bẹn hai bên không khối phồng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 98 l/p, T1 T2 rõ, không âm thổi, không tiếng cọ.",
+     "k": 1,
+     "hien": "Tim đều, tần số 98 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "Tim đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p, không co lõm. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 22 l/p, không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "da": {
+     "a": "Không ban, không chấm hay mảng xuất huyết, không vàng da.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, amidan không sưng, màng nhĩ hai bên bình thường.",
+     "k": 0
+    },
+    "quan_sat_hau_mon": {
+     "a": "Quanh hậu môn không xước, không đỏ, không nứt, không thấy giun.",
+     "k": 0
+    },
+    "tiet_nieu": {
+     "a": "Hố thắt lưng hai bên không đau, không cầu bàng quang.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "que_nt": {
+     "v": "a",
+     "r": "Bạch cầu âm, nitrit âm, máu âm, protein âm, glucose âm, ceton âm.",
+     "n": "Chấp nhận: rẻ, làm ngay tại giường. Không bắt buộc vì bé không có triệu chứng tiết niệu (QĐ 3312, Đau bụng chức năng mục 3.2: xét nghiệm khi có dấu báo động, theo định hướng nguyên nhân)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "5,4 mmol/L",
+     "n": "Chấp nhận, không bắt buộc: bé mới uống prednisolon ngắt quãng nhưng không mệt lả, không vã mồ hôi, không uống nhiều tiểu nhiều."
+    },
+    "soi_phan": {
+     "v": "a",
+     "n": "Ngoài giờ không làm được; lấy mẫu tối nay cũng sáng mai mới có kết quả. Không được đợi kết quả này mới quyết định. Có thể hẹn làm ban ngày nếu nghi giun (QĐ 3312, Nhiễm ký sinh trùng đường ruột mục 3.1a)."
+    },
+    "abdus": {
+     "v": "a",
+     "n": "Tối nay không có người làm siêu âm. Không cần chuyển viện chỉ để siêu âm: QĐ 3312 (Đau bụng chức năng mục 3.2) nêu bất thường dưới 1%, dù vẫn khuyên làm rộng rãi vì dễ thực hiện. Nếu nghi viêm ruột thừa thì siêu âm là hình ảnh đầu tiên ở trẻ (WSES 2025 khuyến cáo 3.2) và khi đó phải chuyển."
+    },
+    "ecg": {
+     "r": "Nhịp xoang 98 l/p, không thấy bất thường ST–T.",
+     "n": "Không cần: không đau ngực, không ngất, không triệu chứng gắng sức, tim nghe bình thường. Nỗi lo của mẹ được giải bằng hỏi, khám và giải thích."
+    },
+    "trop": {
+     "n": "Không cần (và tối nay không làm được): không có gì gợi ý tổn thương cơ tim."
+    },
+    "ctm": {
+     "n": "Không cần: không sốt, không dấu báo động, không nghi viêm ruột thừa (QĐ 3312 mục 3.2)."
+    },
+    "crp": {
+     "n": "Không cần (như công thức máu). WSES 2020 khuyến cáo 1.6.1 làm thường quy CRP, bạch cầu khi đang NGHI viêm ruột thừa ở trẻ; bé chưa thuộc nhóm đó."
+    },
+    "xq_bung": {
+     "n": "Không cần: không dấu tắc ruột hay thủng."
+    },
+    "ct_bung": {
+     "n": "Không cần: không dấu báo động; WSES 2020 khuyến cáo 1.14.2 không dùng CT thường quy đầu tiên cho trẻ đau hố chậu phải."
+    },
+    "cortisol_sang": {
+     "n": "Không cần: dùng corticoid dưới 3–4 tuần thì ngưng được mà không phải xét nghiệm (ESE/ES 2024 R 2.1, hướng dẫn cho người lớn)."
+    },
+    "calprotectin": {
+     "n": "Không cần: không tiêu chảy kéo dài, không đi cầu ra máu, không sụt cân."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đau bụng chức năng tái diễn (đau bụng chức năng ở trẻ em), khởi phát sau một đợt viêm dạ dày ruột cấp; chưa có dấu hiệu báo động",
+     "ok": 1,
+     "n": "Đau quanh rốn từng cơn gần 11 tuần, 2–3 cơn/tuần, không theo ăn uống hay đi cầu, khám bình thường, tăng cân (QĐ 3312 Bảng 2, Rome III; Rome IV cũng đạt). Nhiễm khuẩn đường ruột và biến cố tâm lý có thể làm rối trục ruột – não (ESPGHAN/NASPGHAN 2025, Introduction)."
+    },
+    {
+     "t": "Nhiễm khuẩn đường ruột cấp do thức ăn đường phố",
+     "n": "Không: tối nay không sốt, không nôn, không tiêu chảy, người ăn cùng không sao. Đau kiểu này đã lặp lại gần 11 tuần; đợt tiêu chảy 3 tháng trước đã khỏi sau 3 ngày."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Ít nghĩ: không đau và ấn đau liên tục hố chậu phải, không sốt, không chán ăn, nhảy không đau, cơn tự hết (WHO 2013 mục 9.4.2). Corticoid làm tăng nguy cơ nhiễm khuẩn (QĐ 361/2014, glucocorticoid mục 1) nên càng phải khám bụng kỹ và dặn quay lại."
+    },
+    {
+     "t": "Nhiễm giun (giun đũa, giun kim)",
+     "n": "Ít nghĩ: không ngứa hậu môn, không khóc đêm, không xanh xao, không nôn, tăng cân (QĐ 3312, Nhiễm ký sinh trùng đường ruột mục 3.1a–b). Không loại được hoàn toàn khi chưa soi phân; xử trí bằng tẩy giun định kỳ, soi phân ban ngày nếu đau kéo dài."
+    },
+    {
+     "t": "Lồng ruột",
+     "n": "Không phù hợp: 5 tuổi (lồng ruột hay gặp dưới 2 tuổi), không khóc thét co chân, không nôn kèm cơn, không phân máu, không khối; kéo dài gần 11 tuần mà giữa các cơn khỏe (WHO 2013 mục 9.4.4)."
+    },
+    {
+     "t": "Viêm loét dạ dày do corticoid",
+     "n": "Không giải thích được: đau có từ trước khi uống thuốc nhiều tuần, đau quanh rốn chứ không ở thượng vị, không phân đen. Vẫn là lý do phải ngưng thuốc (QĐ 361/2014 mục 1)."
+    },
+    {
+     "t": "Hội chứng ruột kích thích sau nhiễm trùng",
+     "n": "Chưa đạt: đau không liên quan đi cầu, không đổi số lần hay hình dạng phân (QĐ 3312 Bảng 2)."
+    },
+    {
+     "t": "Đau do tim (nhồi máu cơ tim kiểu đau bụng như ông ngoại)",
+     "n": "Không phù hợp: đau quanh rốn, không liên quan gắng sức, không ngất, không khó thở, tim bình thường, không tiền sử Kawasaki (bệnh có thể gây phình giãn mạch vành, muộn hơn là nhồi máu cơ tim, QĐ 3312, Kawasaki mục 3.1b) hay tim bẩm sinh."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích chẩn đoán bằng lời dễ hiểu: ruột bé còn 'nhạy' sau đợt tiêu chảy, cộng thêm chuyện lo lắng trong nhà; đau là thật nhưng không phải bệnh nguy hiểm",
+     "v": "c",
+     "n": "QĐ 3312 (Đau bụng chức năng mục 4.1): khẳng định với cha mẹ bệnh không ảnh hưởng sức khỏe sau này, giải thích ngắn về tăng nhạy cảm nội tạng và trục não – ruột. ESPGHAN/NASPGHAN 2025 (Best practice statement đầu tiên): giáo dục ngay buổi khám đầu."
+    },
+    {
+     "t": "Không kê kháng sinh, và nói rõ lý do với mẹ bằng lời tôn trọng",
+     "v": "c",
+     "n": "Lời thoại: 'Chị lo đồ vỉa hè bẩn là đúng, nên em đã hỏi và khám kỹ. Tối nay cháu không sốt, không nôn, không tiêu chảy, không có ổ nhiễm trùng. Đợt tiêu chảy ba tháng trước đã khỏi; cái còn lại là ruột nhạy, kháng sinh không chữa được mà còn có hại. Em không kê hôm nay, nhưng em ghi rõ cho chị dấu hiệu nào cần quay lại ngay.' Chỉ dùng kháng sinh khi thật sự nhiễm khuẩn, kể cả khi người bệnh yêu cầu (QĐ 708/2015, Hướng dẫn sử dụng kháng sinh, mục đề kháng kháng sinh, tr. 70); ESPGHAN/NASPGHAN 2025 không đưa kháng sinh vào các điều trị được gợi ý."
+    },
+    {
+     "t": "Ngưng ngay gói 'thuốc liều' có prednisolon, không cần giảm liều; không mua thêm; dặn dấu hiệu thiếu cortisol",
+     "v": "c",
+     "n": "Không có chẩn đoán nào cần corticoid (QĐ 361/2014, Hướng dẫn sử dụng glucocorticoid mục 1). Dùng dưới 3–4 tuần thì ngưng được không cần giảm liều, xét nghiệm (ESE/ES 2024 R 2.1, hướng dẫn người lớn; số liệu riêng cho trẻ em không có trong tài liệu đã tải). Vẫn dặn: mệt lả, chán ăn, buồn nôn, nôn, lừ đừ, vã mồ hôi (nghi hạ đường máu) thì đi viện và mang theo gói thuốc (QĐ 3312, Suy thượng thận ở trẻ em Bảng 1; ESE/ES 2024, bảng so sánh triệu chứng suy thượng thận)."
+    },
+    {
+     "t": "Hỏi ra và trả lời thẳng nỗi sợ nhồi máu cơ tim: vì sao đau của bé khác đau của ông, khi nào mới phải nghĩ tới tim",
+     "v": "c",
+     "n": "Lời thoại: 'Ông đau bụng trên vì tim, ông 64 tuổi. Khoa đau quanh rốn, chạy chơi không mệt, không ngất, không tím, tim nghe bình thường, chưa từng bị Kawasaki. Nếu bé mệt, khó thở hay đau ngực khi chạy, ngất hoặc tím thì chị đưa đi ngay.' Một bệnh ở trẻ có thể dẫn tới nhồi máu cơ tim là Kawasaki, qua biến chứng mạch vành (QĐ 3312, Kawasaki mục 3.1b), nên phải hỏi tiền sử này."
+    },
+    {
+     "t": "Đặt mục tiêu bé đi học đều; khi kêu đau thì người lớn an ủi vừa đủ, không bỏ việc chạy về, không sờ nghe tim trước mặt con; báo cô giáo",
+     "v": "c",
+     "n": "QĐ 3312 (Đau bụng chức năng mục 4.1: mục tiêu đầu tiên là sinh hoạt bình thường, đi học đều; mục 4.2: thái độ gia đình vừa đủ, hỗ trợ mà không thái quá; lo lắng của gia đình làm tăng đau)."
+    },
+    {
+     "t": "Cho về; dặn đưa đến bệnh viện ngay nếu đau liên tục quá 4 giờ, đau cố định hố chậu phải, sốt, nôn nhiều, khóc thét co chân, phân máu hoặc đen, bụng chướng không đánh hơi được, sưng đau bìu bẹn",
+     "v": "c",
+     "n": "WHO 2013 mục 9.4.1 (đau > 4 giờ coi như cấp cứu tiềm tàng), 9.4.2 (viêm ruột thừa), 9.4.3 (tắc ruột), 9.4.4 (lồng ruột), 9.4.7–9.4.8 (thoát vị nghẹt, xoắn tinh hoàn); QĐ 3312 Bảng 1."
+    },
+    {
+     "t": "Hẹn tái khám sau 4 tuần kèm nhật ký cơn đau (ngày, giờ, bao lâu, đang làm gì, có đi học không)",
+     "v": "c",
+     "n": "Mốc 4 tuần do người viết chọn để đánh giá can thiệp và mở lại chẩn đoán nếu cần; thời gian tái khám cho đau bụng chức năng không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thuốc giảm triệu chứng (ức chế H2, chống co thắt, men vi sinh) hoặc không dùng thuốc thường quy",
+     "v": "a",
+     "n": "Các nguồn khác nhau. QĐ 3312 (mục 4.3–4.4): ức chế H2 có hiệu quả, dùng chống co thắt khi đau do co thắt, bổ sung Bifidobacterium infantis. ESPGHAN 2023 (mục Functional Abdominal Pain Disorders, tr. 241–242): có thể cho L. reuteri DSM 17938 10⁸–2×10⁸ CFU/ngày (yếu). ESPGHAN/NASPGHAN 2025: probiotic nhiều chủng 'có thể gợi ý', không gợi ý mebeverine, drotaverine. Bản sau đánh giá lại chứng cứ nên khác. Liều H2, chống co thắt cho trẻ 5 tuổi không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tẩy giun albendazol 400 mg một liều (đã 8 tháng từ lần trước)",
+     "v": "a",
+     "n": "QĐ 3312 (Nhiễm ký sinh trùng đường ruột mục 4): tẩy 6 tháng một lần. Hai nguồn cộng đồng tính theo tỉ lệ nhiễm của vùng: QĐ 6437/2018 (mục II.2) từ không tẩy hàng loạt tới 3 lần/năm; WHO 2017 1–2 lần/năm ở vùng nhiễm ≥ 20%. Từ 24 tháng: albendazol 400 mg hoặc mebendazol 500 mg (QĐ 6437/2018 mục III.1). Cho uống tối nay hay đợt ban ngày đều được."
+    },
+    {
+     "t": "Dặn ăn chín, rửa tay, bớt quà vặt không rõ nguồn gốc; không kiêng khem gắt",
+     "v": "a",
+     "n": "QĐ 3312 (Nhiễm ký sinh trùng đường ruột mục 4: rửa tay, ăn chín uống sôi). ESPGHAN/NASPGHAN 2025 (Best practice statement về chế độ ăn): thận trọng với chế độ ăn hạn chế ở trẻ."
+    },
+    {
+     "t": "Kê kháng sinh 'cho chắc' hoặc để mẹ yên lòng",
+     "v": "w",
+     "n": "Không có nhiễm khuẩn (QĐ 708/2015, mục đề kháng kháng sinh); ESPGHAN/NASPGHAN 2025 nêu hai nghiên cứu liên hệ dùng kháng sinh sớm với đau bụng tái diễn."
+    },
+    {
+     "t": "Cho uống nốt hoặc kê thêm corticoid",
+     "v": "w",
+     "n": "Không có chỉ định; nguy cơ loét dạ dày, nhiễm khuẩn, tăng đường máu, tăng huyết áp (QĐ 361/2014, glucocorticoid mục 1)."
+    },
+    {
+     "t": "Kê ibuprofen hoặc thuốc kháng viêm giảm đau khác để 'cắt cơn'",
+     "v": "w",
+     "n": "ESPGHAN/NASPGHAN 2025 cảnh báo NSAID và paracetamol dùng quá mức có tai biến (xuất huyết tiêu hóa, gan, thận). Bé vừa uống corticoid, thêm NSAID không có lợi cho cơn đau tự hết."
+    },
+    {
+     "t": "Cho nghỉ học tới khi hết đau",
+     "v": "w",
+     "n": "Ngược mục tiêu điều trị (QĐ 3312 mục 4.1–4.2)."
+    },
+    {
+     "t": "Gửi đi chụp CT bụng ngay tối nay để loại viêm ruột thừa",
+     "v": "w",
+     "n": "Không có dấu hiệu; WSES 2025 khuyến cáo 3.2 siêu âm trước ở trẻ, WSES 2020 khuyến cáo 1.14.2 không CT thường quy đầu tiên."
+    },
+    {
+     "t": "Hẹn mổ cắt ruột thừa 'phòng xa' vì đau đi đau lại",
+     "v": "h",
+     "n": "ESPGHAN/NASPGHAN 2025 khuyến cáo mạnh chống phẫu thuật để đánh giá và điều trị rối loạn đau bụng loại này."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đau bụng chức năng tái diễn ở bé trai 5 tuổi (đau bụng chức năng ở trẻ em, Rome III/IV), gần 11 tuần, khởi phát sau một đợt viêm dạ dày ruột do thức ăn đường phố",
+     "Không dấu hiệu báo động; khám bụng bình thường; tăng cân",
+     "Yếu tố duy trì: gia đình căng thẳng sau khi ông ngoại bị nhồi máu cơ tim, mẹ phản ứng quá mức, bé nghỉ học 5 buổi",
+     "Đang tự dùng corticoid (prednisolon 10 mg/ngày, khoảng 8 ngày ngắt quãng trong 3 tuần)",
+     "Chưa thấy viêm ruột thừa, lồng ruột; nhiễm giun ít khả năng (tẩy giun cách 8 tháng)",
+     "Nỗi lo thật: mẹ sợ con bị nhồi máu cơ tim; mẹ đòi kháng sinh"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm: hỏi cơn tối nay → hỏi trước đó đã đau chưa (chìa khóa) → tính chất, dấu báo động, đại tiện, ăn uống → thuốc (xem tận gói) → giun, tiền sử, tăng trưởng → chuyện nhà, trường, nỗi lo của mẹ → khám toàn trạng, bụng, bìu bẹn, tim → quyết định ngay, không đợi xét nghiệm.",
+     "Chỗ dễ đọc lướt: 'ăn đồ vỉa hè rồi đau bụng' nghe như ngộ độc thức ăn cần kháng sinh. Nhưng không nôn, không tiêu chảy, không sốt, người ăn cùng khỏe; câu 'đau hoài' báo đây là chuyện cũ.",
+     "Vì sao là đau bụng chức năng: QĐ 3312 (mục 3.1) chỉ chẩn đoán khi không có dấu báo động và khám bình thường. Rome III (Bảng 2): đau từng cơn hoặc liên tục, không đủ tiêu chuẩn rối loạn khác, ≥ 1 lần/tuần, kéo dài ≥ 2 tháng. Rome IV (nguồn bổ sung tự tìm): ≥ 4 lần/tháng trong 2 tháng, đau không chỉ xảy ra khi ăn. Bé đau 2–3 cơn/tuần gần 11 tuần: đạt cả hai. Rome V (2026) xếp vào 'hội chứng đau bụng không đặc hiệu khác' ở nhóm rối loạn tiêu hóa dưới trẻ em (Bảng 2, H1b); tiêu chuẩn chi tiết không có trong tài liệu đã tải. Chưa xếp 'hội chứng đau bụng chức năng' của Rome III: nhóm đó cần đủ tiêu chuẩn ít nhất 25% thời gian, kèm giảm sinh hoạt hoặc đau đầu, đau chi, khó ngủ (Bảng 2); cơn của bé ngắn, còn nghỉ học là do người lớn cho nghỉ.",
+     "Vì sao bắt đầu sau đợt tiêu chảy: nhiễm khuẩn đường ruột và biến cố tâm lý đều có thể làm rối trục ruột – não (ESPGHAN/NASPGHAN 2025, Introduction). Thức ăn đường phố là chuyện của đợt đầu, không phải lý do kê kháng sinh bây giờ. Chuyện ông ngoại và cách mẹ phản ứng có thể là lý do hơn một tháng nay cơn dày hơn (QĐ 3312 mục 4.2).",
+     "Loại trừ: viêm ruột thừa cần đau và ấn đau liên tục hố chậu phải, sốt, chán ăn (WHO 2013 mục 9.4.2); đau quanh rốn đơn thuần không đặc hiệu (mục 9.4.1). Lồng ruột: thường dưới 2 tuổi, đau quặn kèm nôn, co chân, phân máu, khối bụng (mục 9.4.4). Giun: không triệu chứng gợi ý (QĐ 3312, Nhiễm ký sinh trùng đường ruột mục 3.1).",
+     "Dừng lại kiểm tra trước khi kết luận: (1) Điều gì không khớp? Không có. (2) Bệnh nào nguy hiểm nhất nếu sót? Ruột thừa đến muộn, có thể bị corticoid làm khó nhận ra hơn (điều này không có trong tài liệu đã tải) → khám lại được và dặn kỹ. (3) Mình có bị câu 'ăn đồ vỉa hè' dắt đi không? (4) Đã hỏi hết thuốc chưa? Gói 'thuốc tiêu viêm' hóa ra có prednisolon."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoài giờ, không có kỹ thuật viên: không có xét nghiệm nào đổi được quyết định tối nay. Bé không có dấu báo động nên chỉ định xét nghiệm vốn đã không đặt ra (QĐ 3312 mục 3.2). Cái thay cho máy móc là khám bụng kỹ, lời dặn mốc 4 giờ và hẹn khám lại.",
+     "Từ chối kháng sinh theo bốn bước: công nhận nỗi lo ('đồ vỉa hè bẩn là chị lo đúng') → đưa dữ kiện của chính con ('không sốt, không nôn, không tiêu chảy, bụng mềm') → nói rõ kháng sinh không chữa ruột nhạy → đưa kế hoạch thay thế và dấu hiệu quay lại. Mẹ nhắc lần hai thì giữ nguyên, không đổi ý, không trách (QĐ 708/2015: không kê kháng sinh khi không có nhiễm khuẩn, kể cả khi người bệnh yêu cầu).",
+     "Corticoid: ngưng luôn vì dùng dưới 3–4 tuần (ESE/ES 2024 R 2.1, người lớn), thu lại hoặc dặn bỏ 3 gói còn dư, dặn không mua 'thuốc liều' cho trẻ. Huyết áp, đường mao mạch nếu đo đều bình thường.",
+     "Nỗi sợ tim: nói tên nỗi sợ ra, đối chiếu từng điểm giữa đau của ông và của cháu, rồi cho mẹ một tiêu chí cụ thể về tim. Điện tim, men tim không cần.",
+     "Điều trị chính không phải thuốc: giải thích, đi học đều, phản ứng vừa đủ (QĐ 3312 mục 4.1–4.2). Nếu vẫn đau thì tới liệu pháp tâm lý: QĐ 3312 (mục 4.5) xếp là bậc tiếp theo; ESPGHAN/NASPGHAN 2025 khuyến cáo mạnh thôi miên và liệu pháp nhận thức – hành vi."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc điều trị đau bụng tối nay",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không có",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "Điều trị đầu tay là giáo dục và điều chỉnh cách phản ứng (QĐ 3312 mục 4.1–4.2; ESPGHAN/NASPGHAN 2025, Best practice statement về giáo dục)."
+     },
+     {
+      "thuoc": "Prednisolon trong gói 'thuốc liều' – NGƯNG",
+      "ham_luong": "5 mg/viên, 2 viên/ngày (khoảng 0,5 mg/kg/ngày)",
+      "lieu": "Không uống nữa, không cần giảm liều",
+      "duong": "Uống",
+      "thoi_diem": "Từ tối nay",
+      "so_ngay": "Bỏ 3 gói còn lại",
+      "ghi_chu": "Không có chỉ định (QĐ 361/2014, glucocorticoid mục 1); đợt dưới 3–4 tuần ngưng được (ESE/ES 2024 R 2.1, người lớn)."
+     },
+     {
+      "thuoc": "Kháng sinh – KHÔNG kê",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không có",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "Không có bệnh nhiễm khuẩn (QĐ 708/2015, Hướng dẫn sử dụng kháng sinh)."
+     },
+     {
+      "thuoc": "Albendazol (tùy chọn, tẩy giun định kỳ)",
+      "ham_luong": "Viên 400 mg",
+      "lieu": "400 mg, một liều",
+      "duong": "Uống (nhai, hoặc nghiền pha với nước)",
+      "thoi_diem": "Sau ăn, tối nay hoặc đợt ban ngày",
+      "so_ngay": "1 liều",
+      "ghi_chu": "Trẻ từ 24 tháng, uống sau ăn, trẻ nhỏ nghiền pha nước (QĐ 6437/2018 mục III.1–III.2); định kỳ 6 tháng (QĐ 3312). Không phải thuốc chữa cơn đau này."
+     }
+    ],
+    "dan_do": [
+     "Cháu đau thật, nhưng là ruột còn nhạy sau đợt tiêu chảy, cộng thêm không khí lo lắng ở nhà. Không phải ruột thừa, không phải tim (QĐ 3312 mục 4.1).",
+     "Ngưng gói thuốc đầu ngõ, bỏ 3 gói còn lại. Đừng mua 'thuốc liều' hay tự cho con uống kháng sinh, thuốc kháng viêm.",
+     "Sáng mai cho cháu đi học. Kêu đau thì hỏi han, cho nghỉ một lát rồi chơi tiếp; đừng bỏ sạp chạy về, đừng nghe tim con trước mặt cháu. Nhờ cô giáo làm giống vậy (QĐ 3312 mục 4.2).",
+     "Cho cháu ăn chín, rửa tay trước khi ăn, bớt quà vặt cổng trường.",
+     "Đưa đi viện ngay nếu: đau liên tục quá 4 giờ, đau cố định bụng dưới bên phải, sốt, nôn nhiều, khóc thét co chân, đi cầu ra máu hoặc phân đen, bụng chướng không đánh hơi được, sưng đau bìu bẹn (WHO 2013 mục 9.4).",
+     "Cũng đi ngay nếu cháu lừ đừ, mệt lả, nôn, vã mồ hôi sau khi ngưng thuốc (mang theo gói thuốc); hoặc ngất, tím, khó thở, đau ngực khi chạy chơi.",
+     "Ghi nhật ký cơn đau, tái khám sau 4 tuần (mốc do người viết chọn; không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 4 tuần",
+   "tiep_don": "Bốn tuần sau, 19 giờ tối, phòng khám ngoài giờ (mẹ đóng sạp mới đưa con đi được), vẫn không có kỹ thuật viên. Bé trai 5 tuổi tái khám theo hẹn, chạy vào trước mẹ. Sinh hiệu: nhiệt 36,7 °C, mạch 94 l/p, nhịp thở 22 l/p, huyết áp 96/58 mmHg, SpO₂ 99%. Cân nặng 19,4 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho một bé đã hết đau, tăng cân, khám bình thường nằm viện để 'làm cho đủ xét nghiệm' là không có chỉ định (QĐ 3312, Đau bụng chức năng mục 3.2). Bé nghỉ học, chị Thoa đóng sạp, và điều hai mẹ con vừa làm được là sống lại bình thường (mục 4.1) bị đảo ngược.",
+    "chuyen_tuyen": "Gửi Khoa đi khám tiêu hóa hay tim mạch 'cho chắc' lúc này sẽ kéo theo nội soi, siêu âm, điện tim cho một đứa trẻ không còn triệu chứng; các xét nghiệm xâm nhập phải cân nhắc kỹ (QĐ 3312 mục 3.2). Gia đình tốn công, tốn tiền, mẹ lại tin rằng con còn bệnh chưa tìm ra.",
+    "theo_doi": "Bé đã hơn hai tuần không đau, giữ lại phòng khám theo dõi thêm cũng không cho biết điều gì mới, chỉ làm bé buồn ngủ giữa buổi tối. Việc cần làm tối nay là trả lời hai câu hỏi của mẹ về kháng sinh và gói thuốc còn dư, rồi dặn ngưỡng quay lại."
+   },
+   "loi_mo": "Dạ bác sĩ, Khoa hết đau rồi, hơn hai tuần nay không kêu lần nào. Mà em hỏi thiệt: có nên uống một đợt kháng sinh cho sạch ruột, khỏi bị lại không? Với mấy gói thuốc còn dư ở nhà, lỡ đau lại em cho uống được không?",
+   "sinh_hieu": {
+    "mach": 94,
+    "ha": "96/58",
+    "nhiet": "36,7",
+    "nhip_tho": 22,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "het_dau",
+     "noi_dung": "Sau hôm khám còn 3 cơn ngắn trong 10 ngày đầu; cơn cuối cách đây 18 ngày. Nhật ký không ghi thêm cơn nào. Bé đi học đủ buổi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến cơn đau, đi học"
+    },
+    {
+     "id": "canh_bao_am2",
+     "noi_dung": "Không sốt, không nôn, không tiêu chảy, không phân đen, không sụt cân; ăn ngủ tốt, chạy chơi không mệt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu báo động vẫn âm tính"
+    },
+    {
+     "id": "sau_ngung",
+     "noi_dung": "Ngưng gói thuốc ngay tối đó. Mấy ngày đầu bé không mệt lả, không nôn, không vã mồ hôi, không chóng mặt; bớt ăn 'háu' nhưng vẫn đủ bữa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sau ngưng corticoid: không dấu hiệu thiếu cortisol"
+    },
+    {
+     "id": "thuoc_du",
+     "noi_dung": "Bác sĩ dặn bỏ mà mẹ tiếc, ba gói còn lại vẫn cất trong tủ 'phòng khi đau lại'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Còn giữ corticoid ở nhà"
+    },
+    {
+     "id": "lam_theo",
+     "noi_dung": "Mẹ đã nói với cô giáo, cho con đi học cả hôm kêu đau nhẹ, không còn áp tai nghe tim. Bé ăn xế mẹ gói từ nhà, ít mua ở cổng trường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thực hiện can thiệp"
+    },
+    {
+     "id": "giun2",
+     "noi_dung": "Từ hôm khám chưa tẩy giun (mẹ định để hỏi lại); lần gần nhất đã 9 tháng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tẩy giun định kỳ đến hạn"
+    },
+    {
+     "id": "ong_ngoai",
+     "noi_dung": "Ông ngoại khỏe dần, đi bộ được, tái khám đều. Mẹ bớt sợ, nhưng còn hỏi 'lớn lên nó có bị tim như ông không?'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nỗi lo tim đã dịu",
+     "nhieu": 1
+    },
+    {
+     "id": "hang_xom",
+     "noi_dung": "Hàng xóm khuyên uống một đợt kháng sinh 'sạch ruột' và đi siêu âm tổng quát cho yên tâm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Lời khuyên ngoài",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nhanh nhẹn, hồng hào, không xanh xao, không phù. Cân nặng 19,4 kg.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, ấn khắp bụng không đau, không khối, gan lách không to. Bé cười khi ấn.",
+     "k": 1,
+     "hien": "Bụng mềm, ấn không đau."
+    },
+    "tim": {
+     "a": "Tim đều 94 l/p, T1 T2 rõ, không âm thổi, không tiếng cọ.",
+     "k": 1,
+     "hien": "Tim đều, tần số 94 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "Tim đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p, không co lõm. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 22 l/p, không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "que_nt": {
+     "n": "Không cần: hết triệu chứng."
+    },
+    "soi_phan": {
+     "n": "Không cần: đã hết đau; tối nay cũng không làm được. Tẩy giun định kỳ không cần soi trước."
+    },
+    "abdus": {
+     "n": "Không cần: đã hết đau, khám bình thường (QĐ 3312 mục 3.2)."
+    },
+    "ecg": {
+     "n": "Không cần: không triệu chứng tim; lo về sau này không giải quyết bằng điện tim lúc 5 tuổi khi bé khỏe."
+    },
+    "ctm": {
+     "n": "Không cần: không dấu báo động."
+    },
+    "cortisol_sang": {
+     "n": "Không cần: đợt dưới 3–4 tuần, sau ngưng không triệu chứng (ESE/ES 2024 R 2.1, người lớn)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đau bụng chức năng tái diễn đã hết triệu chứng sau can thiệp không dùng thuốc",
+     "ok": 1,
+     "n": "Hết đau 18 ngày, đi học đủ, tăng 0,4 kg, khám bình thường, không dấu báo động (QĐ 3312 mục 4.1, Bảng 1, mục 5)."
+    },
+    {
+     "t": "Suy thượng thận sau ngưng corticoid",
+     "n": "Không nghĩ: 4 tuần sau ngưng vẫn ăn ngủ, tăng cân, không mệt lả, không nôn, huyết áp ổn (đối chiếu QĐ 3312, Suy thượng thận Bảng 1)."
+    },
+    {
+     "t": "Bỏ sót bệnh thực thể (viêm ruột thừa, giun, lồng ruột)",
+     "n": "Không còn lý do nghi: hết đau mà không dùng thuốc nào, khám bình thường."
+    },
+    {
+     "t": "Hội chứng ruột kích thích",
+     "n": "Chưa có: đại tiện bình thường. Nguy cơ về sau có thật (QĐ 3312 mục 5) nên vẫn dặn."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận bé đã khỏi đợt này: hết đau, đi học đều, tăng cân, không dấu báo động; kết thúc theo dõi, không xét nghiệm kiểm tra",
+     "v": "c",
+     "n": "QĐ 3312 (mục 4.1: đích là sinh hoạt bình thường; mục 3.2: chỉ xét nghiệm khi có dấu báo động). Số tuần hết đau để gọi là khỏi hẳn không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Không kê kháng sinh 'sạch ruột' hay để dự trữ",
+     "v": "c",
+     "n": "Lời thoại: 'Cháu khỏi mà không cần viên kháng sinh nào, nên lần này càng không cần. Uống phòng không giữ được cho khỏi đau, chỉ thêm kháng thuốc.' Không có bệnh nhiễm khuẩn thì không dùng kháng sinh, kể cả khi người bệnh yêu cầu (QĐ 708/2015, mục đề kháng kháng sinh)."
+    },
+    {
+     "t": "Bỏ 3 gói thuốc còn dư; không tự cho uống corticoid khi đau lại; khi đi khám nơi khác nhớ báo bé từng uống prednisolon",
+     "v": "c",
+     "n": "Corticoid chỉ dùng khi có chẩn đoán chính xác và thật cần (QĐ 361/2014, glucocorticoid mục 1). Giữ thuốc trong nhà là giữ sẵn lần tự dùng sau."
+    },
+    {
+     "t": "Giữ nếp đã giúp bé hết đau: đi học đều, phản ứng vừa đủ, quà xế từ nhà; khen con khi con chơi vui, không hỏi thăm cái bụng mỗi ngày",
+     "v": "c",
+     "n": "QĐ 3312 (mục 4.2: thái độ gia đình vừa đủ, hỗ trợ mà không thái quá)."
+    },
+    {
+     "t": "Dặn ngưỡng quay lại: cơn tái diễn đều (từ 1 lần/tuần) hoặc bất kỳ dấu báo động, đau quá 4 giờ",
+     "v": "c",
+     "n": "Dấu báo động: QĐ 3312 Bảng 1; đau > 4 giờ: WHO 2013 mục 9.4.1. Mốc 1 lần/tuần lấy theo tần suất trong tiêu chuẩn Rome III (Bảng 2), do người viết chọn làm ngưỡng quay lại. Đau lại thì mở lại từ đầu, không mặc định là 'đau chức năng như cũ'."
+    },
+    {
+     "t": "Tẩy giun albendazol 400 mg một liều (đã 9 tháng)",
+     "v": "a",
+     "n": "QĐ 3312 (Nhiễm ký sinh trùng đường ruột mục 4: 6 tháng một lần) hoặc theo tỉ lệ nhiễm của vùng (QĐ 6437/2018 mục II.2; WHO 2017: 1–2 lần/năm ở vùng ≥ 20%). Cho uống ở phòng khám hay đợt của trường đều được."
+    },
+    {
+     "t": "Cho uống men vi sinh để 'bổ ruột'",
+     "v": "a",
+     "n": "Bé đã hết đau nên không có chỉ định; các khuyến cáo về men vi sinh (ESPGHAN 2023; ESPGHAN/NASPGHAN 2025) là để giảm đau khi đang đau. Không nguồn nào nói có hại."
+    },
+    {
+     "t": "Kê một đợt kháng sinh cho mẹ yên tâm",
+     "v": "w",
+     "n": "Không có nhiễm khuẩn (QĐ 708/2015)."
+    },
+    {
+     "t": "Đồng ý giữ gói thuốc có corticoid để dùng khi đau lại",
+     "v": "w",
+     "n": "Không có chỉ định và có nguy cơ (QĐ 361/2014 mục 1)."
+    },
+    {
+     "t": "Kê thuốc uống hằng ngày phòng tái phát (chống co thắt, amitriptylin)",
+     "v": "w",
+     "n": "Bé không còn triệu chứng. QĐ 3312 (mục 4.4) không khuyến cáo thuốc trầm cảm ba vòng vì tác dụng phụ nguy hiểm; ESPGHAN/NASPGHAN 2025 chỉ 'có thể gợi ý' amitriptylin khi đang điều trị đau (chứng cứ thấp), không phải để phòng."
+    },
+    {
+     "t": "Gửi siêu âm, xét nghiệm tổng quát, điện tim cho bé đã khỏe",
+     "v": "w",
+     "n": "QĐ 3312 mục 3.2: chỉ xét nghiệm khi có dấu báo động. Mục này có khuyên làm siêu âm rộng rãi, nhưng là khi đánh giá trẻ đang đau bụng, không phải để kiểm tra trẻ đã hết đau."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đau bụng chức năng tái diễn ở bé trai 5 tuổi, đã hết triệu chứng 18 ngày; tăng cân 0,4 kg",
+     "Không dấu hiệu suy thượng thận sau ngưng corticoid",
+     "Còn nguy cơ tự dùng thuốc lại: 3 gói có corticoid trong tủ, mẹ còn muốn kháng sinh",
+     "Đến hạn tẩy giun định kỳ",
+     "Nỗi sợ đau tim đã dịu"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi theo nhật ký: còn mấy cơn, cơn cuối khi nào, đi học mấy buổi, ăn ngủ, cân nặng. Đây là các tiêu chí 'khỏi' dùng được tại phòng khám.",
+     "Diễn tiến ủng hộ chẩn đoán: hết đau không cần kháng sinh, không cần xét nghiệm. Thuyên giảm tự nhiên của đau bụng chức năng cao, 30–70% (QĐ 3312 mục 5), nên đừng gán công cho một viên thuốc nào.",
+     "Chưa phải khỏi vĩnh viễn: 25–66% trẻ còn đau hoặc có thêm triệu chứng khác về sau, 29% có hội chứng ruột kích thích khi trưởng thành (QĐ 3312 mục 5). Vì vậy cần dặn ngưỡng quay lại.",
+     "Khi nào phải xét nghiệm dù đã khỏi: ca này không cần. Chỉ đặt ra khi đau tái diễn kèm dấu báo động (QĐ 3312 Bảng 1): sụt cân, nôn, tiêu chảy, xuất huyết tiêu hóa, sốt, đau khu trú bên phải, gan lách to."
+    ],
+    "phan_tich_xu_tri": [
+     "Kết thúc theo dõi là một quyết định chủ động: không thuốc phải ngưng thêm, không xét nghiệm kiểm tra, có tiêu chí quay lại.",
+     "Mẹ đòi kháng sinh lần nữa dù con đã khỏi: khen việc mẹ đã làm đúng, rồi từ chối bằng chính kết quả của con ('khỏi không cần kháng sinh').",
+     "Thu hồi thuốc còn dư quan trọng không kém không kê đơn mới.",
+     "Câu hỏi 'lớn lên có bị tim như ông không': đau bụng lần này không liên quan tim; chuyện phòng bệnh tim sau này là ăn uống, vận động lành mạnh cho cả nhà và khai tiền sử gia đình mỗi khi khám sức khỏe."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc cho đau bụng",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không có",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "Đã hết triệu chứng (QĐ 3312 mục 4.1); không kháng sinh (QĐ 708/2015)."
+     },
+     {
+      "thuoc": "Albendazol (tẩy giun định kỳ, tùy chọn)",
+      "ham_luong": "Viên 400 mg",
+      "lieu": "400 mg, một liều",
+      "duong": "Uống (nhai, hoặc nghiền pha với nước)",
+      "thoi_diem": "Sau ăn",
+      "so_ngay": "1 liều",
+      "ghi_chu": "Trẻ từ 24 tháng (QĐ 6437/2018 mục III); lần gần nhất đã 9 tháng (QĐ 3312: 6 tháng một lần)."
+     }
+    ],
+    "dan_do": [
+     "Đợt đau này đã qua. Cứ để cháu ăn, chơi, đi học bình thường.",
+     "Bỏ 3 gói thuốc còn lại. Đau lại cũng không tự cho uống thuốc liều hay kháng sinh.",
+     "Đau lại đều (từ mỗi tuần một lần) thì ghi nhật ký và đưa đi khám lại (mốc theo tần suất ở QĐ 3312 Bảng 2).",
+     "Đi viện ngay nếu đau liên tục quá 4 giờ, đau cố định bụng dưới bên phải, sốt, nôn, đi cầu ra máu, sụt cân (WHO 2013 mục 9.4; QĐ 3312 Bảng 1).",
+     "Tẩy giun định kỳ; rửa tay, ăn chín (QĐ 3312, Nhiễm ký sinh trùng đường ruột mục 4)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Tối đó chị Thoa ra về không có đơn kháng sinh, ngưng ngay gói thuốc liều nhưng tiếc nên vẫn cất 3 gói còn lại. Chị cho bé đi học đều, nói với cô giáo, thôi áp tai nghe tim con. Trong 10 ngày đầu còn 3 cơn ngắn rồi hết. Sau 4 tuần bé không đau 18 ngày, tăng 0,4 kg, không có biểu hiện gì sau khi ngưng prednisolon; chị bỏ 3 gói còn dư và cho con tẩy giun. Ông ngoại hồi phục tốt. Ba tháng sau chị ghé mua thuốc cho mình, kể Khoa chưa đau lại. Kết cục: ổn định, khỏi bệnh.",
+ "nhieu": [
+  "Đòi kháng sinh: xin ngay câu đầu và nhắc lại ở cả hai lượt.",
+  "Ăn bánh tráng trộn rồi đau tối nay: kéo suy nghĩ về ngộ độc thức ăn cấp, che mất bệnh sử gần 11 tuần.",
+  "Chị họ ăn cùng không sao; hàng xóm khuyên kháng sinh 'sạch ruột' và siêu âm tổng quát.",
+  "Chuyện ông ngoại nhồi máu cơ tim: lý do thật khiến mẹ đi khám tối nay, không làm đau bụng của bé thành đau tim.",
+  "Mẹ gọi prednisolon là 'thuốc tiêu viêm', dễ bị bỏ qua nếu không xem gói thuốc."
+ ],
+ "bai_hoc_bien": [
+  "Điển hình, không bẫy cấu trúc: giá trị nằm ở quy trình chặt. 'Đau tối nay' phải được hỏi ngược lại thành 'trước đây đã đau chưa' trước khi nghĩ tới cấp tính.",
+  "Trẻ mẫu giáo, khởi phát sau đợt tiêu chảy do thức ăn đường phố: đau kéo dài sau nhiễm trùng không có nghĩa là còn vi khuẩn.",
+  "Đòi kháng sinh: công nhận nỗi lo, đưa dữ kiện của con, nói không, đưa kế hoạch thay thế.",
+  "Corticoid tự mua núp dưới chữ 'thuốc tiêu viêm': xin xem tận gói; ngưng và dặn dò ngay.",
+  "Sợ nhồi máu cơ tim: phải hỏi mới ra, phải trả lời thẳng bằng so sánh và khám, không bằng máy đo.",
+  "Ngoài giờ không kỹ thuật viên: quyết định trước khi có kết quả dựa vào dấu báo động, khám bụng và lời dặn mốc thời gian.",
+  "Tái khám đã hết: biết kết thúc theo dõi, thu hồi thuốc dư, không xét nghiệm 'xác nhận'."
+ ],
+ "diem_nho": [
+  "Rome III (QĐ 3312 Bảng 2): đau bụng chức năng ở trẻ em là đau từng cơn hoặc liên tục, không đủ tiêu chuẩn rối loạn khác, ≥ 1 lần/tuần, ≥ 2 tháng. Rome IV (nguồn bổ sung): ≥ 4 lần/tháng, ≥ 2 tháng.",
+  "Dấu báo động (QĐ 3312 Bảng 1): sụt cân hay chậm lớn, chậm dậy thì, nôn, tiêu chảy, xuất huyết tiêu hóa, sốt chưa rõ, phát ban, viêm khớp, gia đình viêm ruột; đau khu trú bên phải, đau toàn bụng hay khối, gan lách to, đau vùng cột sống hoặc góc sườn – cột sống, loét miệng, nứt dò hậu môn.",
+  "Đau bụng quá 4 giờ là cấp cứu tiềm tàng; đau quanh rốn không đặc hiệu (WHO 2013 mục 9.4.1).",
+  "Corticoid dùng dưới 3–4 tuần: ngưng được không cần giảm liều (ESE/ES 2024 R 2.1, người lớn).",
+  "Không có bệnh nhiễm khuẩn thì không kháng sinh, kể cả khi người bệnh yêu cầu (QĐ 708/2015)."
+ ],
+ "nguon": [
+  "QĐ 3312/QĐ-BYT 2015 – Bộ Y tế, Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em (TL-0037): Đau bụng chức năng mục 1–5, Bảng 1, 2 (tr. 344–347); Nhiễm ký sinh trùng đường ruột mục 3.1, 4 (tr. 335–343); Kawasaki mục 3.1b (tr. 311); Suy thượng thận ở trẻ em Bảng 1 (tr. 617).",
+  "WHO 2013 – Pocket book of hospital care for children, 2nd ed. (TL-0250): mục 9.4.1–9.4.8 (tr. 281–286).",
+  "ESPGHAN/NASPGHAN 2025 – Guidelines for treatment of IBS and functional abdominal pain-NOS in children aged 4–18 years. J Pediatr Gastroenterol Nutr, doi:10.1002/jpn3.70070: Executive summary, Best practice statements (giáo dục, chế độ ăn, thuốc giảm đau không kê đơn, phẫu thuật), Introduction.",
+  "ESPGHAN 2023 – Szajewska H, et al. Probiotics for the management of pediatric gastrointestinal disorders. JPGN 2023;76:232-247 (TL-0258): Functional Abdominal Pain Disorders.",
+  "Rome V 2026 – Drossman DA, et al. Gastroenterology 2026;170(6):1083-1098 (TL-0252): Bảng 2 (H1b).",
+  "Nguồn bổ sung tự tìm – tiêu chuẩn Rome IV (Hyams 2016) trích ở Bảng 1 bài An Update on the Assessment and Management of Pediatric Abdominal Pain, Pediatric Health Med Ther 2021, doi:10.2147/PHMT.S287719, https://pmc.ncbi.nlm.nih.gov/articles/PMC8354769/",
+  "WSES 2025 (JAMA Surg 2026;161(3):283-295, TL-0053): khuyến cáo 3.2. WSES 2020 (World J Emerg Surg 2020;15:27, TL-0263): khuyến cáo 1.6.1, 1.14.2.",
+  "QĐ 708/QĐ-BYT 2015 – Bộ Y tế, Hướng dẫn sử dụng kháng sinh (TL-0015): phần đề kháng kháng sinh (tr. 70).",
+  "QĐ 361/QĐ-BYT 2014 – Bộ Y tế, Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp (TL-0286): Hướng dẫn sử dụng glucocorticoid mục 1 (tr. 205).",
+  "ESE/ES 2024 – Glucocorticoid-induced adrenal insufficiency joint guideline (TL-0063): R 2.1.",
+  "QĐ 6437/QĐ-BYT 2018 – Hướng dẫn tẩy giun đường ruột tại cộng đồng (TL-0173): mục II, III. WHO 2017 preventive chemotherapy (TL-0248): Recommendations."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (23/12/2026). Đặc tả: 2 lượt, đỡ hoàn toàn, đòi kháng sinh, ngoài giờ không kỹ thuật viên (áp cho cả hai lượt vì mẹ chỉ đi được buổi tối).",
+  "Tài liệu đã đọc: TL-0037, TL-0250, ESPGHAN/NASPGHAN 2025, TL-0258, TL-0252, TL-0053, TL-0263, TL-0015, TL-0286, TL-0063, TL-0173, TL-0248.",
+  "Không có trong tài liệu đã tải: mốc tái khám đau bụng chức năng (chọn 4 tuần); số tuần hết đau để gọi là khỏi; liều ức chế H2, chống co thắt cho trẻ 5 tuổi; cai corticoid riêng cho trẻ em; corticoid che lấp triệu chứng bụng ngoại khoa; guideline riêng về lồng ruột.",
+  "Theo sổ mâu thuẫn NH-1114 (thuốc, siêu âm, Rome), NH-1116 (men vi sinh), NH-0934 (tần suất tẩy giun). Không có mâu thuẫn mới."
+ ]
+}
