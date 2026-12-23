@@ -1,0 +1,829 @@
+{
+ "ma_ca": "NH-1315",
+ "phien_ban_kho": "0.3",
+ "benh": "NH_herpangina",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Herpangina",
+  "chan_doan_phai_loai_tru": [
+   "Tay chân miệng",
+   "Viêm họng"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Mở lại chẩn đoán",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Khiêng vật nặng",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Phan Trọng Hiếu",
+  "tuoi": 11,
+  "gioi": "Nam",
+  "nghe": "Học sinh",
+  "can_nang": 36,
+  "chieu_cao": 143,
+  "xung_ho": "Bé 11 tuổi xưng 'con', gọi 'bác sĩ'. Mẹ xưng 'em', gọi 'bác sĩ'; bác sĩ gọi mẹ là 'chị'.",
+  "tinh_cach": "Hiếu học lớp 6, ngoan, nhát, từng nôn khi bị đè lưỡi. Mẹ, chị Hoài, 37 tuổi, bán tạp hóa, thương con, hay đọc tin trên mạng, nói dồn.",
+  "kieu_nhieu": "Sợ hãi quá mức ở cả bé và mẹ. Bé sợ que đè lưỡi, sợ tiêm, sợ 'chết như em bé trên mạng', trả lời cụt 'con không biết'; chỉ mở lời khi bác sĩ nói trước từng bước, cho bé tự há miệng, không ép. Mẹ hỏi dồn 'có phải tay chân miệng không, có lên não không', xin kháng sinh mạnh. Lượt sau bé sợ phải đi bệnh viện bị chọc kim vào lưng nên lúc đầu nói 'con đỡ rồi'.",
+  "nguoi_nha": "Mẹ (chị Hoài) đi cùng, trả lời phần lớn câu hỏi về diễn tiến và thuốc (nguoi_noi = nguoi_nha). Cảm giác đau thì hỏi thẳng bé (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Hoài)",
+  "ngoai_hinh": {
+   "da": "#eec19c",
+   "toc": "#1c1512",
+   "kieuToc": "ngan",
+   "ao": "#5b8fc9",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "khoc",
+   "nguoiNha": {
+    "da": "#e7b48e",
+    "toc": "#2a1d17",
+    "kieuToc": "dai",
+    "ao": "#8aa872",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé sốt, đau họng, nuốt đau; mẹ xin thuốc kháng sinh",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ, kỹ thuật viên đã về: phòng khám tối nay không làm được xét nghiệm máu, test nhanh, cấy, chọc dò tủy sống, X-quang hay siêu âm; mẫu gửi đi chỉ có kết quả sáng hôm sau. Còn nhiệt kế, ống nghe, đèn soi họng, máy đo huyết áp, SpO₂, máy thử đường huyết, cân, tủ thuốc. Bệnh viện đa khoa tỉnh có khoa Nhi cách 8 km, khoảng 20 phút."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "ket_luan": "ve_hen",
+   "tiep_don": "Tối thứ Hai, 19 giờ 45, kỹ thuật viên xét nghiệm đã về. Bé trai 11 tuổi, 36 kg, mẹ đưa đến vì sốt và đau họng từ chiều hôm qua. Sinh hiệu: nhiệt 38,6 °C, mạch 104 l/p, HA 102/64 mmHg, nhịp thở 22 l/p, SpO₂ 98%. Bé nép vào mẹ, mắt đỏ hoe.",
+   "neu_sai": {
+    "chuyen_tuyen": "Hiếu tỉnh, uống được, không phát ban, không giật mình, cổ không cứng: theo khung độ 1 của QĐ 292/2024 (mục II.6.1, III.2.1) phòng khám tư điều trị ngoại trú; hen của bé cả tháng nay ổn. Chuyển tuyến ngay tối nay khiến bé vốn rất sợ phải chờ ở khoa đông, mẹ tốn công tốn tiền mà không thêm thuốc đặc hiệu nào (mục III.1), lại càng tin con đang nguy kịch. Việc cần làm là hẹn khám lại mỗi ngày và dặn rõ dấu hiệu nặng. Chuyển vì hen là bệnh phối hợp (QĐ 292/2024 mục III.2.1, viết cho tay chân miệng) không gây hại, chỉ là chưa cần khi hen đang ổn.",
+    "theo_doi": "Giữ Hiếu nằm lại phòng khám tối nay để 'xem sao' không thêm được thông tin: không có kỹ thuật viên, còn biến chứng của enterovirus có thể xuất hiện từ ngày 2 đến ngày 7 (QĐ 292/2024 mục II.5) nên vài giờ ngồi ghế không thay được theo dõi nhiều ngày. Bé càng sợ, mẹ càng căng; dễ ra về mà thiếu lịch tái khám và danh sách dấu hiệu cụ thể."
+   },
+   "loi_mo": "Bác sĩ ơi, thằng nhỏ sốt từ hôm qua, kêu đau họng, nuốt không nổi. Tuần sau nó thi học kỳ rồi, bác sĩ cho nó ít kháng sinh mạnh mạnh cho mau hết được không?",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "102/64",
+    "nhiet": "38,6",
+    "nhip_tho": 22,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sốt từ chiều hôm qua 38,5–39 °C, đau họng, nuốt đau, ăn kém. Mẹ muốn xin kháng sinh cho mau hết.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời gian bệnh"
+    },
+    {
+     "id": "uong",
+     "noi_dung": "Vẫn uống được nước, sữa; đi tiểu bình thường; không chảy dãi, giọng không đổi, há miệng to được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống, mất nước, dấu áp xe sâu"
+    },
+    {
+     "id": "long_duong_tren",
+     "noi_dung": "Không ho, không sổ mũi, không khàn tiếng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng hô hấp trên"
+    },
+    {
+     "id": "ban",
+     "noi_dung": "Không thấy nổi ban hay mụn nước ở tay, chân, mông, đầu gối.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phát ban (tay chân miệng)"
+    },
+    {
+     "id": "dau_co",
+     "noi_dung": "Sáng hôm qua phụ mẹ khiêng mấy bao gạo 10 kg và thùng nước vào quán; từ tối đau mỏi hai bên cổ vai, đau hơn khi nhấc tay. Mẹ nói 'chắc tại khiêng nặng'.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Bé không tự kể. Chỉ nói khi bác sĩ hỏi còn đau ở đâu khác, đau cổ lưng, hoặc hỏi hôm qua có vận động, mang vác gì.",
+     "y": "Đau cổ vai, khiêng nặng"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Nhức đầu nhẹ vùng trán khi sốt cao, uống hạ sốt thì đỡ. Không nôn, không sợ ánh sáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhức đầu, nôn, sợ ánh sáng"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Không giật mình chới với, không lơ mơ, không run tay chân, không co giật; đi đứng bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu thần kinh"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Hen từ 6 tuổi, xịt fluticason 50 mcg qua buồng đệm sáng 1 nhát, tối 1 nhát, xịt xong hay quên súc miệng; salbutamol khi khò khè, cả tháng nay không khò khè. Từ tối qua mẹ cho ngưng fluticason vì sợ 'corticoid làm nhiễm trùng nặng thêm'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc xịt hen đang dùng"
+    },
+    {
+     "id": "salbutamol",
+     "noi_dung": "Trước khi đi bé khóc, kêu nghẹn, mẹ cho xịt salbutamol 2 nhát.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Salbutamol (làm mạch nhanh)"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Ở nhà uống paracetamol gói 250 mg hai lần, lần gần nhất 14 giờ. Chưa uống kháng sinh, nhưng trong tủ còn mấy viên amoxicillin 500 mg từ đợt trước, mẹ định cho uống nếu bác sĩ không kê.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc tự dùng, kháng sinh còn sót"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Trong xóm có một bé 2 tuổi bị tay chân miệng tuần trước. Nhà còn em trai 3 tuổi, đang khỏe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ tay chân miệng"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Tiêm chủng đủ, không dị ứng thuốc, chưa từng nằm viện vì hen.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "so",
+     "noi_dung": "Bé thút thít hỏi 'con có bị chết không', nói thấy trên mạng có em bé mất vì tay chân miệng. Mẹ cũng sợ bệnh 'chạy lên não'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nỗi sợ của bé và mẹ",
+     "nhieu": 1
+    },
+    {
+     "id": "thi",
+     "noi_dung": "Tuần sau thi học kỳ; mẹ sợ con nghỉ lâu mất bài, nghĩ có kháng sinh thì vài ngày là khỏi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Lý do thật xin kháng sinh"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời đúng, sợ, khóc khi thấy que đè lưỡi nhưng được giải thích thì hợp tác. Niêm mạc miệng ẩm, khóc có nước mắt, chi ấm, không mất nước.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Trụ trước amidan hai bên, khẩu cái mềm, lưỡi gà có khoảng 6 mụn nước và vết loét nông 1–3 mm viền đỏ. Amidan không to, không mủ, không giả mạc; thành sau họng không phồng. Lợi, lưỡi, má trong không loét, không mảng trắng.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không mụn nước ở lòng bàn tay, lòng bàn chân, khuỷu, gối, mông. Không chấm xuất huyết.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Ấn đau cơ thang và cơ cạnh cổ hai bên, đau khi giơ tay quá đầu. Quay, nghiêng cổ đủ tầm, không vẹo cổ; tự cúi cằm chạm ngực được.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "GCS 15. Gập cổ thụ động mềm mại khi bé đã nín khóc và được đánh lạc hướng: không gáy cứng. Kernig, Brudzinski âm tính. Không liệt, không run, không thất điều, không giật mình lúc khám.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p, không rút lõm ngực, rì rào phế nang rõ hai bên, không ran rít.",
+     "k": 1,
+     "hien": "Nhịp thở 22 l/p. Không rút lõm ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 104 l/p, T1 T2 rõ, không âm thổi, không gallop.",
+     "k": 0,
+     "hien": "Tim đều, tần số 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Hạch dưới hàm hai bên nhỏ, di động, đau ít. Cổ không sưng.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, gan lách không to.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, không sợ ánh sáng, đồng tử đều.",
+     "k": 0
+    },
+    "ky_thuat_hit": {
+     "a": "Bé làm mẫu: xịt qua buồng đệm, hít thở đúng cơ bản; không súc miệng sau xịt.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "test_lien_cau": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không cần: loét miệng là dấu hiệu virus rõ, không test liên cầu (IDSA 2012 khuyến cáo 4)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Không làm được tối nay.",
+     "n": "Không đổi xử trí ở bé độ 1; QĐ 292/2024 mục III.3.1 không đòi xét nghiệm ở độ 1."
+    },
+    "pcr_entero": {
+     "v": "n",
+     "r": "Không làm được tại phòng khám.",
+     "n": "RT-PCR enterovirus dành cho độ 2b trở lên hoặc khi cần chẩn đoán phân biệt (QĐ 292/2024 mục II.2.3)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Herpangina (viêm họng loét do enterovirus), ngày bệnh thứ 2, chưa biến chứng; kèm đau mỏi cơ cổ vai sau khiêng nặng; hen đang ổn",
+     "ok": 1,
+     "n": "Sốt đột ngột, đau họng, mụn nước và vết loét nhỏ ở trụ amidan, khẩu cái mềm, lưỡi gà, lợi và lưỡi trước không loét (MSD Manual 2024, Herpangina; StatPearls, Herpangina); không ho, sổ mũi. BYT không có hướng dẫn riêng: xếp tương đương độ 1 theo khung QĐ 292/2024 (loét miệng đơn độc, mục II.1.2, II.6.1) – cách áp dụng của ca này."
+    },
+    {
+     "t": "Tay chân miệng",
+     "n": "Ít nghĩ: không phát ban tay, chân, gối, mông. Chưa loại được hẳn vì thể không điển hình có thể chỉ loét miệng và trong xóm có ca bệnh (QĐ 292/2024 mục II.1.2, II.3.1) nên theo dõi như độ 1."
+    },
+    {
+     "t": "Viêm họng (do liên cầu nhóm A hoặc viêm họng đỏ do virus khác)",
+     "n": "Liên cầu không phù hợp: loét miệng là dấu hiệu virus (IDSA 2012 khuyến cáo 4), amidan không xuất tiết. Viêm họng đỏ đơn thuần không giải thích cụm mụn nước, vết loét ở sau miệng (MSD Manual 2024)."
+    },
+    {
+     "t": "Viêm màng não",
+     "n": "Chưa có cơ sở: không gáy cứng, Kernig và Brudzinski âm tính, không nôn, không sợ ánh sáng. Nhưng đang sốt, nhức đầu, đau cổ nên phải khám lại mỗi lần; khó chịu nhẹ ở cổ cũng là triệu chứng NICE NG240 (Bảng 1) kể ra."
+    },
+    {
+     "t": "Áp xe thành sau họng",
+     "n": "Không chảy dãi, nuốt được, há miệng tốt, thành sau họng không phồng, cổ quay được (WHO 2013 Bảng 9: khối mềm thành sau họng, nuốt khó, sốt)."
+    },
+    {
+     "t": "Nấm miệng do corticoid hít",
+     "n": "Corticoid hít có thể gây nấm họng miệng (GINA 2026 mục 2) và bé ít súc miệng, nhưng không có mảng trắng; mụn nước, vết loét kèm sốt không phải hình ảnh nấm."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích bệnh do virus, không kê kháng sinh; dặn không tự cho uống amoxicillin còn sót",
+     "v": "c",
+     "n": "Chưa có thuốc đặc hiệu, chỉ điều trị hỗ trợ (QĐ 292/2024 mục III.1). Loét miệng gợi ý virus (IDSA 2012 khuyến cáo 4). Trả lời đúng điều mẹ lo: kháng sinh không làm bé kịp thi sớm hơn."
+    },
+    {
+     "t": "Paracetamol 500 mg/lần (≈ 13,9 mg/kg) khi sốt, đau; cách ít nhất 6 giờ, tối đa 4 lần/ngày",
+     "v": "c",
+     "n": "10–15 mg/kg/lần mỗi 4–6 giờ (QĐ 292/2024 mục III.3.1); không quá 60 mg/kg/ngày (QĐ 708/2015, Viêm màng não mủ mục 4.2). Gói 250 mg mẹ đang cho chỉ ≈ 7 mg/kg."
+    },
+    {
+     "t": "Gel antacid tráng vết loét, ăn lỏng để nguội, uống nước từng ngụm, vệ sinh răng miệng",
+     "v": "c",
+     "n": "QĐ 292/2024 mục III.3.1."
+    },
+    {
+     "t": "Dùng lại fluticason như cũ, súc miệng rồi nhổ sau xịt; salbutamol chỉ khi khò khè, khó thở",
+     "v": "c",
+     "n": "Không tự ngưng hẳn corticoid hít vì tăng nguy cơ đợt cấp (GINA 2026 Bảng 4-13, người lớn và thiếu niên); súc miệng giảm nấm miệng (GINA 2026 mục 5)."
+    },
+    {
+     "t": "Hẹn tái khám tối mai và mỗi ngày đến khi hết sốt ít nhất 48 giờ",
+     "v": "c",
+     "n": "Độ 1: tái khám mỗi 1–2 ngày trong 7–10 ngày đầu, trẻ còn sốt khám mỗi ngày đến hết sốt ít nhất 48 giờ (QĐ 292/2024 mục III.3.1)."
+    },
+    {
+     "t": "Dặn đến ngay (không đợi hẹn) nếu nhức đầu tăng, nôn nhiều, cứng cổ, sợ ánh sáng, lừ đừ, giật mình, run, đi loạng choạng, co giật, thở nhanh, khó thở, sốt trên 39 °C hoặc quá 48 giờ, không uống được",
+     "v": "c",
+     "n": "QĐ 292/2024 mục II.5.1, III.3.1; NICE NG240 Bảng 1. Ghi vào bệnh án: đau cổ hôm nay là đau cơ, cổ mềm – lần sau so lại."
+    },
+    {
+     "t": "Trấn an có cấu trúc: hỏi bé và mẹ sợ gì, nói rõ những dấu hiệu nặng đã tìm và không thấy, việc sẽ làm tiếp; cho bé tự há miệng, không giữ ép",
+     "v": "c",
+     "n": "Trấn an dựa trên điều đã khám, không hứa 'chắc chắn không sao'; biến chứng được theo dõi bằng lịch và dấu hiệu."
+    },
+    {
+     "t": "Nghỉ học 7–10 ngày từ khi phát bệnh, rửa tay, không dùng chung đồ với em 3 tuổi; nghỉ khiêng nặng vài ngày",
+     "v": "c",
+     "n": "Nghỉ học và cách phòng lây theo QĐ 292/2024 mục III.3.1. Nghỉ mang vác là nhận định lâm sàng cho đau cơ."
+    },
+    {
+     "t": "Ibuprofen 200–300 mg khi paracetamol không đủ",
+     "v": "a",
+     "n": "5–10 mg/kg mỗi 6–8 giờ (QĐ 292/2024 mục III.3.1); hen không phải chống chỉ định NSAID nếu chưa từng phản ứng, phải hỏi trước (GINA 2026 mục 3)."
+    },
+    {
+     "t": "Cho nhập viện theo dõi nếu sau giải thích gia đình vẫn quá lo hoặc không theo dõi được",
+     "v": "a",
+     "n": "QĐ 292/2024 mục III.3.1 cho phép. Ở ca này mẹ nghe được, nhà gần, hẹn được mỗi ngày."
+    },
+    {
+     "t": "Gửi bệnh viện khám ngay tối nay vì bé có hen (bệnh phối hợp)",
+     "v": "a",
+     "n": "QĐ 292/2024 mục III.2.1: phòng khám tư chuyển tay chân miệng độ 1 khi có bệnh phối hợp. Bé là herpangina, hen cả tháng nay ổn và khám lại được mỗi ngày nên giữ ngoại trú cũng đúng; chuyển là cách thận trọng hơn."
+    },
+    {
+     "t": "Kê amoxicillin 'cho chắc' vì sắp thi",
+     "v": "w",
+     "n": "Không có chỉ định: bệnh do virus (IDSA 2012 khuyến cáo 4; QĐ 292/2024 mục III.1); thêm tác dụng phụ, củng cố thói quen xin kháng sinh."
+    },
+    {
+     "t": "Đồng ý ngưng fluticason cho đến khi hết sốt",
+     "v": "w",
+     "n": "SABA đơn độc làm tăng nguy cơ đợt cấp (GINA 2026 Bảng 4-13); nhiễm virus là yếu tố khởi phát đợt cấp hen (GINA 2026 mục 1)."
+    },
+    {
+     "t": "Gel bôi họng có lidocain cho bé dễ ăn",
+     "v": "w",
+     "n": "Chế phẩm tê tại chỗ chứa lidocain hay diphenhydramin nói chung không được khuyến cáo (StatPearls, Herpangina)."
+    },
+    {
+     "t": "Aspirin để hạ sốt, giảm đau",
+     "v": "h",
+     "n": "Tránh aspirin ở trẻ em (IDSA 2012 khuyến cáo 10(ii)); QĐ 292/2024 mục III.3.2.1 không dùng aspirin."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Herpangina do enterovirus, ngày 2",
+     "Chưa biến chứng thần kinh, tim mạch, hô hấp (tương đương độ 1 khung QĐ 292)",
+     "Không mất nước",
+     "Đau mỏi cơ cổ vai sau khiêng nặng, cổ mềm",
+     "Hen đang ổn, vừa tự ngưng corticoid hít",
+     "Không chỉ định kháng sinh"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: thời gian sốt và uống được → ho, sổ mũi, ban → đau chỗ khác, mang vác → nhức đầu, nôn, giật mình → thuốc hít, thuốc tự dùng → dịch tễ → khám họng, da, cổ, thần kinh, phổi.",
+     "Herpangina: sốt đột ngột, đau họng, có thể nhức đầu và hay đau cổ; tổn thương hay gặp ở trụ amidan, khẩu cái mềm, lưỡi gà, loét lành trong 1–7 ngày (MSD Manual 2024); phần trước miệng thường không bị (StatPearls).",
+     "Loại tay chân miệng: không ban điển hình ở lòng bàn tay, chân, gối, mông (QĐ 292/2024 mục II.1.1) – nhưng thể không điển hình chỉ loét miệng vẫn có (mục II.1.2), nên lịch theo dõi giống nhau.",
+     "Đau cổ vai: có cơ chế rõ (khiêng bao gạo), ấn đau cơ, đau khi giơ tay, gập cổ thụ động mềm, Kernig và Brudzinski âm tính. Giải thích này HỢP LÝ lúc này, nhưng là giả thuyết phải kiểm lại; dấu màng não âm tính không loại được viêm màng não (WHO 2025 mục 1.5).",
+     "Mạch 104 l/p phù hợp bé sốt 38,6 °C, đang khóc và vừa xịt salbutamol; salbutamol gây mạch nhanh, run tay (QĐ 3312/2015, Hen phế quản mục 4.3; GINA 2026 Phụ lục B). Bé run tay sau xịt thì hỏi giờ xịt trước khi gọi đó là run chi của biến chứng thần kinh."
+    ],
+    "phan_tich_xu_tri": [
+     "Về, theo dõi ngoại trú: phòng khám tư điều trị độ 1; chuyển khi độ 2a trở lên, độ 1 ở trẻ dưới 12 tháng hoặc có bệnh phối hợp (QĐ 292/2024 mục III.2.1). Quy định này viết cho tay chân miệng, ở đây chỉ mượn làm khung. Hen là điểm phải cân nhắc: cả tháng không khò khè, phổi không ran, gia đình gần bệnh viện và khám lại được mỗi ngày nên ca giữ ngoại trú – quyết định lâm sàng, ghi rõ trong bệnh án; hen đang lên cơn hoặc kiểm soát kém thì chuyển.",
+     "Không có xét nghiệm tối nay cũng không thiệt: chẩn đoán dựa lâm sàng, không xét nghiệm nào đổi xử trí.",
+     "Từ chối kháng sinh đi kèm thứ thay thế: thuốc giảm đau đúng liều, cách cho ăn, lịch khám lại, giấy nghỉ học để xin thi bù.",
+     "Với bé sợ: nói trước từng động tác, cho xem đèn, để bé tự há miệng và nói 'a'."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg/lần (≈ 13,9 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt hoặc đau họng nhiều, cách ít nhất 6 giờ, tối đa 4 lần/24 giờ",
+      "so_ngay": "Khi còn sốt, đau",
+      "ghi_chu": "QĐ 292/2024 mục III.3.1; tổng ≤ 60 mg/kg/ngày (QĐ 708/2015, Viêm màng não mủ mục 4.2)."
+     },
+     {
+      "thuoc": "Antacid dạng gel (nhôm – magnesi hydroxyd)",
+      "ham_luong": "Gói theo dạng sẵn có",
+      "lieu": "Ngậm rồi nuốt chậm; lượng theo tờ hướng dẫn",
+      "duong": "Uống",
+      "thoi_diem": "Trước bữa ăn",
+      "so_ngay": "Đến khi hết loét",
+      "ghi_chu": "Làm dịu vết loét (QĐ 292/2024 mục III.3.1); liều cụ thể không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Fluticason propionat (đang dùng)",
+      "ham_luong": "50 mcg/nhát",
+      "lieu": "1 nhát × 2 lần/ngày qua buồng đệm",
+      "duong": "Hít",
+      "thoi_diem": "Sáng, tối; súc miệng rồi nhổ",
+      "so_ngay": "Giữ nguyên, dài hạn",
+      "ghi_chu": "100 mcg/ngày là liều thấp ở trẻ 6–11 tuổi (GINA 2026 Bảng 4-2)."
+     },
+     {
+      "thuoc": "Salbutamol (đang có)",
+      "ham_luong": "100 mcg/nhát",
+      "lieu": "Theo kế hoạch hen của bé",
+      "duong": "Hít qua buồng đệm",
+      "thoi_diem": "Chỉ khi khò khè, khó thở",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "Đang dùng, không đổi; chỉ xịt khi có triệu chứng hen, vì liều cao gây mạch nhanh, hồi hộp (GINA 2026 mục 9)."
+     }
+    ],
+    "dan_do": [
+     "Bệnh do virus, vết loét thường lành trong 1–7 ngày (MSD Manual 2024); kháng sinh không giúp. Không cho uống amoxicillin còn trong tủ.",
+     "Mai quay lại, và mỗi ngày cho đến khi hết sốt 48 giờ (QĐ 292/2024 mục III.3.1).",
+     "Đến ngay, kể cả nửa đêm: nhức đầu tăng, nôn nhiều, cứng cổ, sợ ánh sáng, lơ mơ, giật mình, run, đi loạng choạng, co giật, khó thở, sốt trên 39 °C (QĐ 292/2024 mục II.5.1, III.3.1; NICE NG240 Bảng 1).",
+     "Đau cổ vai phải nhẹ dần; đau tăng hoặc không cúi được cổ thì khám lại ngay.",
+     "Cho ăn cháo, sữa để nguội; uống từng ngụm nhiều lần.",
+     "Xịt fluticason lại tối nay, súc miệng sau xịt.",
+     "Nghỉ học 7–10 ngày, xin thi bù; rửa tay, tách ly cốc muỗng với em (QĐ 292/2024 mục III.3.1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tối hôm sau",
+   "ket_luan": "chuyen_tuyen",
+   "tiep_don": "Tối thứ Ba, 20 giờ, tái khám theo hẹn (ngày bệnh thứ 3). Mẹ dìu bé vào, bé xin được nằm, ít nói. Sinh hiệu: nhiệt 39,1 °C, mạch 112 l/p, HA 108/68 mmHg, nhịp thở 22 l/p, SpO₂ 98%.",
+   "neu_sai": {
+    "ve_hen": "Cho Hiếu về với hạ sốt hoặc kháng sinh uống là bỏ sót khả năng viêm màng não do vi khuẩn, bệnh diễn tiến nhanh (NICE NG240 mục 1.1.1) và là cấp cứu; chẩn đoán muộn làm tăng tử vong, di chứng như điếc, động kinh (QĐ 3312/2015, Viêm màng não mủ mục 3.1, 4). Vài viên kháng sinh uống còn làm dịch não tủy không còn điển hình (mục 2.2.2). Ở nhà ban đêm không ai theo dõi được tri giác của bé.",
+    "theo_doi": "Giữ bé nằm lại phòng khám chờ sáng mai có kỹ thuật viên là mất cả đêm: phòng khám không chọc dò tủy sống được, công thức máu hay CRP không loại được viêm màng não. Trẻ nghi viêm màng não phải chuyển cấp cứu (NICE NG240 mục 1.2.1), đến bệnh viện nếu nghi vi khuẩn cần kháng sinh trong 1 giờ (mục 1.4.1). Theo QĐ 292/2024 mục III.2.1, độ 2a trở lên cũng phải chuyển."
+   },
+   "loi_mo": "Bác sĩ ơi, nó vẫn sốt, mệt, không chịu ăn, nằm hoài. Chắc tại hôm qua không uống kháng sinh đó, nay bác sĩ cho đi. Cái cổ thì chắc còn đau do khiêng gạo, em có xoa dầu cho nó rồi.",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "108/68",
+    "nhiet": "39,1",
+    "nhip_tho": 22,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Vẫn sốt 38,8–39,5 °C, uống paracetamol đỡ ít rồi sốt lại; liều gần nhất lúc 13 giờ. Họng bớt đau hơn hôm qua.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến sốt, họng"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Từ sáng nhức cả đầu, tăng dần, uống hạ sốt không đỡ.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Bé lúc đầu nói 'con đỡ rồi, cho con về' vì sợ đi bệnh viện. Chỉ kể thật khi bác sĩ trấn an, hỏi riêng bé và hỏi cụ thể đầu đau thế nào so với hôm qua.",
+     "y": "Nhức đầu tăng"
+    },
+    {
+     "id": "non",
+     "noi_dung": "Từ trưa nôn 3 lần, cả lúc chưa ăn gì. Mẹ nghĩ do đau họng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn"
+    },
+    {
+     "id": "anh_sang",
+     "noi_dung": "Đòi tắt đèn, kéo rèm, kêu ồn khó chịu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sợ ánh sáng"
+    },
+    {
+     "id": "co",
+     "noi_dung": "Cổ đau khác hôm qua: cứng, không cúi được, ngồi dậy phải chống tay, đau xuống lưng; xoa dầu không đỡ. Hôm nay không mang vác gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau, cứng cổ"
+    },
+    {
+     "id": "tri_giac",
+     "noi_dung": "Ngủ nhiều hơn nhưng gọi dậy ngay, nói chuyện đúng, không lú lẫn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tri giác"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Không giật mình, không run, đi chậm vì nhức đầu nhưng không loạng choạng, không co giật, không yếu tay chân, nuốt không sặc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giật mình, thất điều, co giật"
+    },
+    {
+     "id": "ban",
+     "noi_dung": "Không nổi ban, không chấm đỏ tím ở đâu; tay chân vẫn ấm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ban, tưới máu"
+    },
+    {
+     "id": "uong",
+     "noi_dung": "Từ sáng uống được vài ngụm, đi tiểu 2 lần, ít.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống, tiểu"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Trưa nay mẹ đã lén cho uống 1 viên amoxicillin 500 mg còn trong tủ.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi thẳng, không trách, rằng có cho uống thuốc gì khác, kể cả kháng sinh còn ở nhà, vì bệnh viện cần biết.",
+     "y": "Kháng sinh đã uống"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Đã xịt fluticason lại từ tối qua, không khò khè, không phải dùng salbutamol.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Hen"
+    },
+    {
+     "id": "so",
+     "noi_dung": "Bé khóc: 'Con không đi bệnh viện đâu, người ta chọc kim vô lưng là liệt luôn.' Mẹ run giọng: 'Viêm não hả bác sĩ, có chết không?'",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Nỗi sợ",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Nằm nghiêng co người, quay mặt vào tường, nhăn mặt khi bật đèn; trả lời đúng nhưng chậm, mệt. Môi khô, nếp véo da mất ngay, chi ấm, mao mạch hồi phục dưới 2 giây.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "GCS 15. Gáy cứng rõ khi gập cổ thụ động, vẫn còn khi bé đã bình tĩnh và được đánh lạc hướng; bé tự cúi không chạm cằm vào ngực. Kernig dương tính hai bên, Brudzinski dương tính. Không liệt, trương lực chi bình thường, không run, không thất điều, không rung giật nhãn cầu, không giật mình lúc khám.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Ấn cơ thang, cơ cạnh cổ gần như không còn đau, giơ tay được; nhưng cúi cổ thì đau và gồng lại, đau lan dọc lưng. Quay cổ sang bên được, không vẹo cổ.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết (ấn kính kiểm toàn thân, kết mạc), không mụn nước lòng bàn tay, chân, mông.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Các vết loét trụ amidan, khẩu cái mềm đang se. Không khít hàm, thành sau họng không phồng, amidan không lệch. Màng nhĩ hai bên bình thường.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Nheo mắt, né đèn. Đồng tử đều, phản xạ ánh sáng tốt, vận nhãn đủ, không lác.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Bờ gai thị rõ hai bên, không phù gai (khám nhanh, bé né đèn).",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p, không rút lõm, phổi không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 22 l/p. Không rút lõm ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 112 l/p, T1 T2 rõ, không âm thổi, không gallop.",
+     "k": 1,
+     "hien": "Tim đều, tần số 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Cổ không sưng, hạch dưới hàm nhỏ.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, gan lách không to.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cho_dich_nao_tuy": {
+     "v": "e",
+     "r": "Ở bệnh viện: dịch trong, bạch cầu 180/mm³ (lympho ưu thế), protein 0,6 g/L, glucose bình thường so với đường máu, nhuộm Gram không thấy vi khuẩn.",
+     "n": "Chỉ dịch não tủy mới phân biệt được: chọc dò sớm, tốt nhất trước kháng sinh (WHO 2025 mục A.1; NICE NG240 mục 1.4.9; QĐ 3312/2015, Viêm màng não mủ mục 2.1.2). Phòng khám không làm được → chuyển."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Ở bệnh viện: bạch cầu 9,4 G/L, tiểu cầu 268 G/L.",
+     "n": "Cần ở bệnh viện, không được vì chờ nó mà chậm chuyển."
+    },
+    "crp": {
+     "v": "a",
+     "r": "Ở bệnh viện: 6 mg/L.",
+     "n": "Như công thức máu; không loại được viêm màng não khi chưa có dịch não tủy."
+    },
+    "pcr_entero": {
+     "v": "u",
+     "r": "Ở bệnh viện (sau vài giờ đến vài ngày): enterovirus dương tính ở dịch não tủy và dịch họng, EV71 âm tính.",
+     "n": "Xác định căn nguyên (QĐ 292/2024 mục II.2.3); không chờ kết quả mới xử trí."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch 5,8 mmol/L.",
+     "n": "Làm nhanh được khi chờ xe; cũng cần để đọc glucose dịch não tủy (NICE NG240 mục 1.4.13)."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không có tại phòng khám.",
+     "n": "Không chụp thường quy trước chọc dò khi không giảm tri giác nặng, không dấu khu trú, không phù gai (WHO 2025 mục A.4)."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 112 l/p, không chênh ST, dẫn truyền bình thường.",
+     "n": "Không bắt buộc: mạch tương ứng sốt, tiếng tim bình thường; không được làm chậm chuyển."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Herpangina biến chứng viêm màng não cấp (nghĩ do enterovirus), ngày bệnh thứ 3; chưa loại trừ viêm màng não do vi khuẩn – chuyển cấp cứu",
+     "ok": 1,
+     "n": "Sốt, nhức đầu tăng, nôn, sợ ánh sáng, gáy cứng, Kernig, Brudzinski (QĐ 3312/2015, Viêm màng não mủ mục 2.1.1; NICE NG240 Bảng 1); enterovirus là căn nguyên hàng đầu của viêm màng não virus (WHO 2025 mục 1.6.8); viêm màng não vô khuẩn là biến chứng của herpangina (StatPearls)."
+    },
+    {
+     "t": "Herpangina đơn thuần kèm đau cơ cổ do khiêng nặng (như hôm qua)",
+     "n": "Không còn đứng được: đau cơ không gây nôn, sợ ánh sáng, Kernig dương; cơ hết đau khi ấn mà cổ lại cứng."
+    },
+    {
+     "t": "Viêm màng não do vi khuẩn",
+     "n": "Phải nghĩ tới và loại trừ bằng dịch não tủy. Chưa đủ bộ bốn cờ đỏ (tri giác còn tốt) nhưng vẫn nghi được (NICE NG240 mục 1.1.4–1.1.6); đã uống 1 viên amoxicillin."
+    },
+    {
+     "t": "Tay chân miệng biến chứng thần kinh",
+     "n": "Vẫn không ban; không giật mình, không thất điều. Lâm sàng khó tách hẳn thể chỉ loét miệng (QĐ 292/2024 mục II.1.2); phân độ để chuyển vẫn dùng khung này."
+    },
+    {
+     "t": "Viêm não – viêm thân não",
+     "n": "Tri giác tỉnh, không co giật, không run chi, không thất điều, không rung giật nhãn cầu (QĐ 292/2024 mục II.5.1, II.6.2.2); phải theo dõi tiếp ở bệnh viện."
+    },
+    {
+     "t": "Áp xe thành sau họng",
+     "n": "Cứng cổ kèm đau họng phải nghĩ tới, nhưng họng đang đỡ, nuốt không sặc, không khít hàm, thành sau họng không phồng (WHO 2013 Bảng 9)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển cấp cứu ngay tối nay bằng xe cấp cứu đến khoa Nhi bệnh viện tỉnh để chọc dò tủy sống",
+     "v": "c",
+     "n": "Nghi viêm màng não vi khuẩn thì chuyển cấp cứu (NICE NG240 mục 1.1.7, 1.2.1); tuyến đầu nghi viêm màng não mủ chuyển ngay sau sơ cứu (QĐ 3312/2015 mục 3.4); sốt trên 39 °C hoặc trên 2 ngày kèm nôn nhiều, lừ đừ đã là độ 2a, phòng khám tư phải chuyển (QĐ 292/2024 mục II.6.2.1, III.2.1)."
+    },
+    {
+     "t": "Gọi báo trước và ghi phiếu chuyển: mốc khởi phát, diễn tiến hai lần khám, sinh hiệu, dấu màng não, giờ và liều paracetamol, 1 viên amoxicillin trưa nay, hen và thuốc hít",
+     "v": "c",
+     "n": "Báo bệnh viện để người có thẩm quyền đánh giá ngay (NICE NG240 mục 1.2.2); đã dùng kháng sinh thì phải chọc dò càng sớm càng tốt (mục 1.4.10)."
+    },
+    {
+     "t": "Sơ cứu và vận chuyển: đầu cao 30°, nghiêng người khi nôn, theo dõi mạch, HA, SpO₂, tri giác; sẵn oxy và thuốc chống co giật; nhân viên y tế đi kèm",
+     "v": "c",
+     "n": "Chống hoặc phòng co giật, hạ sốt, chống suy hô hấp trước chuyển (QĐ 3312/2015 mục 3.4); đầu cao 30° (QĐ 292/2024 mục III.3.2.2)."
+    },
+    {
+     "t": "Paracetamol 500 mg (≈ 13,9 mg/kg) trước khi đi, nôn thì đặt hậu môn; ghi giờ",
+     "v": "c",
+     "n": "Liều gần nhất 13 giờ, đã cách 7 giờ. 10–15 mg/kg uống hoặc đặt hậu môn (QĐ 292/2024 mục III.3.1)."
+    },
+    {
+     "t": "Trấn an có cấu trúc: nói thật là nghi màng não bị viêm, cần lấy chút nước ở thắt lưng để biết do virus hay vi khuẩn; thủ thuật nhìn chung an toàn; mẹ đi cùng",
+     "v": "c",
+     "n": "Chọc dò thắt lưng đa số thực hiện an toàn (WHO 2025 mục A.1); viêm màng não virus thường tiên lượng tốt hơn vi khuẩn (mục 1.6.8) nhưng chưa được hứa trước khi có dịch não tủy."
+    },
+    {
+     "t": "Một liều ceftriaxone 1,8 g (50 mg/kg) tiêm trước chuyển, chỉ khi tiêm được ngay và không làm chậm chuyển",
+     "v": "a",
+     "n": "WHO 2025 mục B.2.1: cân nhắc kháng sinh tiêm trước chuyển (có điều kiện), lợi khi nghi nhiều và chuyển chậm; NICE NG240 mục 1.2.3–1.2.4: không trì hoãn chuyển để tiêm, chỉ tiêm khi chậm đáng kể. Đường 8 km nên không tiêm cũng đúng. Liều theo QĐ 5642/2015, Viêm màng não nhiễm khuẩn, bảng liều (80–100 mg/kg/ngày chia 2)."
+    },
+    {
+     "t": "Giữ lại phòng khám, truyền dịch, hạ sốt, chờ sáng mai xét nghiệm",
+     "v": "w",
+     "n": "Không chọc dò được tại chỗ; chậm chẩn đoán và điều trị (NICE NG240 mục 1.2.1, 1.4.1)."
+    },
+    {
+     "t": "Cho về uống amoxicillin, hẹn mai khám lại",
+     "v": "h",
+     "n": "Kháng sinh uống không điều trị được viêm màng não mủ (phác đồ là đường tiêm, QĐ 3312/2015 mục 3.2.1) và làm nhiễu dịch não tủy (mục 2.2.2)."
+    },
+    {
+     "t": "Coi cứng cổ là do khiêng nặng và sợ: xoa bóp, dán cao, giảm đau rồi về",
+     "v": "h",
+     "n": "Gáy cứng kèm sốt, nhức đầu là dấu hiệu nghi viêm màng não (NICE NG240 Bảng 1); xoa bóp và giảm đau chỉ che triệu chứng."
+    },
+    {
+     "t": "Aspirin để hạ sốt cao",
+     "v": "h",
+     "n": "Tránh aspirin ở trẻ em (IDSA 2012 khuyến cáo 10(ii); QĐ 292/2024 mục III.3.2.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Herpangina ngày 3 (họng đang lành)",
+     "Biến chứng viêm màng não cấp, nghĩ do enterovirus",
+     "Chưa loại trừ viêm màng não do vi khuẩn; đã uống 1 liều amoxicillin",
+     "Chưa có dấu viêm não, rối loạn thần kinh thực vật, suy hô hấp tuần hoàn",
+     "Sốt cao, nôn, uống kém",
+     "Hen đang ổn"
+    ],
+    "phan_tich_chan_doan": [
+     "Điều gì, lúc nào, buộc mở lại hồ sơ: tối nay, khi (1) nhức đầu từ nhẹ, đỡ với hạ sốt thành tăng dần, không đỡ; (2) nôn 3 lần; (3) họng đang đỡ mà toàn thân nặng lên; (4) ấn cơ hết đau nhưng gập cổ lại đau và cứng. Đau cơ do khiêng không giải thích được bất cứ điểm nào; cả cụm khớp với dấu hiệu gợi ý viêm màng não (NICE NG240 Bảng 1).",
+     "Mở lại nghĩa là khám lại từ đầu: tri giác, dấu màng não, dấu khu trú, ban xuất huyết, tim, phổi, họng sâu – không chỉ khám lại họng theo lịch.",
+     "Phân biệt cứng cổ thật với gồng vì sợ: đợi bé bình tĩnh, bảo bé nhìn rốn mình, gập cổ nhẹ khi bé đang nói chuyện; làm Kernig khi nằm ngửa. Ở bé, dấu hiệu lặp lại được.",
+     "Vì sao đã bị neo: có chuyện khiêng gạo, có lời mẹ 'chắc tại xoa dầu chưa hết', bé nói 'đỡ rồi', còn chẩn đoán hôm qua vẫn đúng một phần. Đúng hôm qua không có nghĩa đủ hôm nay.",
+     "Không thể dựa lâm sàng để gọi là virus: tam chứng sốt, cứng cổ, rối loạn ý thức hoặc nhức đầu chỉ gặp khoảng một nửa viêm màng não vi khuẩn và dấu Kernig, Brudzinski có độ nhạy hạn chế (WHO 2025 mục 1.5).",
+     "Herpangina vẫn là bệnh nền: cùng virus gây loét họng gây viêm màng não; biến chứng thần kinh enterovirus thường ngày 2–5 (QĐ 292/2024 mục II.5).",
+     "Kiểm cả tim: enterovirus là nguyên nhân hàng đầu của viêm cơ tim do virus (QĐ 3312/2015, Viêm cơ tim do virus mục 2). Mạch 112 l/p ở 39,1 °C chưa tới ngưỡng nhịp nhanh sau hiệu chỉnh theo nhiệt (QĐ 292/2024 mục II.6.2.2), HA bình thường, không gallop, không khó thở."
+    ],
+    "phan_tich_xu_tri": [
+     "Quyết định phải đưa ra trước khi có bất kỳ xét nghiệm nào: ngoài giờ, mẫu máu sáng mai mới có kết quả và vẫn không trả lời được câu hỏi về màng não. Lâm sàng đủ để chuyển.",
+     "Không kê thêm kháng sinh uống theo ý mẹ: nói rõ kháng sinh, nếu cần, phải là đường tiêm ở bệnh viện sau khi lấy dịch não tủy, và báo lại viên đã uống mà không trách mẹ (NICE NG240 mục 1.4.9–1.4.10).",
+     "Kháng sinh tiêm trước chuyển: chỉ khi chuyển bị chậm (NICE NG240 mục 1.2.4; WHO 2025 mục B.2.1); ở đây 20 phút tới bệnh viện.",
+     "Trấn an bé sợ chọc lưng: nói từng bước, được gây tê, mẹ ở gần; không nói dối 'không đau chút nào' hay 'chắc không sao'.",
+     "Hen: mang theo bình xịt và buồng đệm, ghi vào phiếu chuyển; tiếp tục corticoid hít ở bệnh viện (GINA 2026 Bảng 4-13)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg (viên uống hoặc đạn đặt)",
+      "lieu": "500 mg (≈ 13,9 mg/kg), một liều",
+      "duong": "Uống, hoặc đặt hậu môn nếu nôn",
+      "thoi_diem": "Ngay trước khi chuyển; ghi giờ",
+      "so_ngay": "1 liều",
+      "ghi_chu": "10–15 mg/kg (QĐ 292/2024 mục III.3.1); ≤ 60 mg/kg/ngày (QĐ 708/2015, Viêm màng não mủ mục 4.2)."
+     }
+    ],
+    "dan_do": [
+     "Đây không còn là viêm họng đơn thuần: màng não có thể bị viêm, phải đi bệnh viện ngay tối nay, không về nhà lấy đồ lâu.",
+     "Không cho uống thêm kháng sinh hay thuốc gì; mang theo vỉ amoxicillin, bình xịt hen, buồng đệm.",
+     "Trên đường nếu co giật, gọi không tỉnh, thở khác thường, nổi chấm tím thì báo nhân viên đi cùng ngay (NICE NG240 Bảng 1; QĐ 292/2024 mục III.3.1).",
+     "Ở bệnh viện bé sẽ được chọc dò thắt lưng và theo dõi nội trú; mẹ được ở cạnh trấn an bé.",
+     "Em trai 3 tuổi ở nhà: rửa tay, theo dõi sốt, loét miệng, phát ban, giật mình; có thì đưa đi khám (QĐ 292/2024 mục III.3.1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Khoa Nhi chọc dò tủy sống trong đêm: dịch trong, 180 bạch cầu/mm³ chủ yếu lympho, protein 0,6 g/L, glucose bình thường. Bác sĩ cho kháng sinh tĩnh mạch vì bé đã uống amoxicillin, ngưng khi cấy máu và dịch não tủy âm tính; PCR enterovirus dương, EV71 âm. Không lúc nào phát ban. Bé hết sốt ngày bệnh thứ 5, ra viện ngày thứ 8, được thi bù; không di chứng khi khám lại.",
+ "nhieu": [
+  "Khiêng gạo trước khi sốt: giải thích được đau cơ hôm đầu, thành cái neo che gáy cứng hôm sau.",
+  "Họng bớt đau: tạo cảm giác bệnh đang lui.",
+  "Sợ hãi: bé khóc, gồng người, rồi giấu nhức đầu vì sợ chọc lưng.",
+  "Mẹ quy việc nặng lên cho thiếu kháng sinh.",
+  "Mạch nhanh: có thể do sốt, khóc, salbutamol – vẫn phải nghe tim và đối chiếu nhiệt độ."
+ ],
+ "bai_hoc_bien": [
+  "Mở lại chẩn đoán: chẩn đoán hôm qua đúng nhưng chưa đủ. Mỗi lần tái khám phải hỏi 'có gì chẩn đoán cũ không giải thích được?'.",
+  "Neo vào nguyên nhân cơ học: chuyện mang vác có thật không loại trừ bệnh khác cùng lúc ở đúng vị trí đó. Lượt đầu ghi rõ khám cổ âm tính để lượt sau so.",
+  "Sợ hãi quá mức: trấn an theo bước (hỏi nỗi sợ – nói điều đã kiểm – nói việc sắp làm – cho bé quyền chọn nhỏ); đừng để 'bé sợ nên gồng' thay cho khám dấu màng não đúng kỹ thuật.",
+  "Xin kháng sinh: hỏi luôn thuốc còn ở nhà; hỏi lại không trách ở lượt sau.",
+  "Ngoài giờ, không kỹ thuật viên: quyết định chuyển dựa trên khám, không chờ xét nghiệm.",
+  "Đang dùng thuốc hít: hỏi súc miệng, tự ngưng, số lần salbutamol; nấm miệng và mạch nhanh do thuốc phải phân biệt, không gán vội."
+ ],
+ "diem_nho": [
+  "Herpangina: loét nhỏ ở trụ amidan, khẩu cái mềm; có thể kèm nhức đầu, đau cổ; không kháng sinh (MSD Manual 2024; QĐ 292/2024 mục III.1).",
+  "Phòng khám tư chuyển độ 2a trở lên, trẻ dưới 12 tháng hoặc có bệnh phối hợp (QĐ 292/2024 mục III.2.1).",
+  "Đau cổ ở trẻ sốt: luôn gập cổ thụ động, Kernig, Brudzinski; âm tính chưa loại được viêm màng não (WHO 2025 mục 1.5).",
+  "Nghi viêm màng não vi khuẩn: chuyển cấp cứu, không trì hoãn để tiêm kháng sinh khi đường gần (NICE NG240 mục 1.2.1–1.2.4).",
+  "Không tự ngưng corticoid hít khi nhiễm virus (GINA 2026 Bảng 4-13)."
+ ],
+ "nguon": [
+  "QĐ 292/QĐ-BYT 2024 – Hướng dẫn chẩn đoán, điều trị bệnh Tay chân miệng – TL-0239 – mục II.1–II.6, III.1–III.3",
+  "QĐ 3312/QĐ-BYT 2015 – Bệnh thường gặp ở trẻ em – TL-0037 – Viêm màng não mủ mục 2.1, 2.2, 3.1–3.4, 4; Hen phế quản mục 4.3; Viêm cơ tim do virus mục 2",
+  "QĐ 5642/QĐ-BYT 2015 – Một số bệnh truyền nhiễm – TL-0038 – Viêm màng não nhiễm khuẩn mục 4.1–4.2, bảng liều kháng sinh",
+  "QĐ 708/QĐ-BYT 2015 – Hướng dẫn sử dụng kháng sinh – TL-0015 – Viêm màng não mủ mục 4.2",
+  "NICE NG240 2024 – Meningitis (bacterial) and meningococcal disease – TL-0066 – mục 1.1, Bảng 1, 1.2, 1.4",
+  "WHO 2025 – Guidelines on meningitis diagnosis, treatment and care – TL-0445 – mục 1.5, 1.6.8, A.1, A.4, B.2.1",
+  "WHO 2013 – Pocket book of hospital care for children – TL-0250 – Bảng 9",
+  "IDSA 2012 – Group A streptococcal pharyngitis – TL-0158 – khuyến cáo 4, 10(ii)",
+  "GINA 2026 – Global Strategy for Asthma Management and Prevention – TL-0137 – mục 1, 2, 3, 5, 9; Bảng 4-2, 4-13; Phụ lục B",
+  "Nguồn bổ sung tự tìm: MSD Manual Professional, Herpangina (rà soát 9/2024) – https://www.msdmanuals.com/professional/infectious-diseases/enteroviruses/herpangina",
+  "Nguồn bổ sung tự tìm: StatPearls, Herpangina (NCBI Bookshelf NBK507792) – https://www.ncbi.nlm.nih.gov/sites/books/NBK507792/"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 23/12/2026. BYT không có hướng dẫn riêng cho herpangina: dùng khung QĐ 292/2024 (TL-0239) để phân độ, theo dõi, chuyển tuyến – là cách áp dụng, không phải câu QĐ viết riêng cho herpangina.",
+  "Vị trí tổn thương và triệu chứng đau cổ của herpangina lấy từ nguồn bổ sung tự tìm (MSD Manual, StatPearls).",
+  "Kháng sinh tiêm trước chuyển: WHO 2025 (có điều kiện) và NICE NG240 cùng hướng là không được làm chậm chuyển; ca chấm tiêm ngay là chấp nhận (a), không chuyển chậm vì tiêm.",
+  "QĐ 292/2024 mục III.2.1 chuyển cả độ 1 'có bệnh phối hợp': ca giữ ngoại trú lượt 1 vì quy định viết cho tay chân miệng và hen đang ổn – là phán đoán của người viết.",
+  "Không có trong tài liệu đã tải: liều antacid tráng miệng; hướng dẫn đau cơ cổ do mang vác ở trẻ; kỹ thuật phân biệt gồng cổ do sợ."
+ ]
+}
