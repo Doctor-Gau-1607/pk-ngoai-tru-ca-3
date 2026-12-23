@@ -1,0 +1,920 @@
+{
+ "ma_ca": "NH-0813",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "NH_sot_phat_ban_virus",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Sốt phát ban do virus",
+  "chan_doan_phai_loai_tru": [
+   "Sởi",
+   "Rubella",
+   "Sốt xuất huyết"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Khởi phát âm thầm từ từ",
+  "thuoc_dang_dung": "Tự mua amoxicillin",
+  "ly_do_that_su_den_kham": "Giấu triệu chứng thật vì ngại ngùng"
+ },
+ "benh_nhan": {
+  "ten": "Phan Mộc Miên",
+  "tuoi": 0.58,
+  "gioi": "Nữ",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 7.8,
+  "chieu_cao": 68,
+  "xung_ho": "Bé 7 tháng, chưa biết nói. Mẹ là người kể: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em'.",
+  "tinh_cach": "Mẹ, chị Bích Trâm, 26 tuổi, công nhân may đang nghỉ không lương trông con; chồng làm phụ hồ. Cả nhà thuê trọ, ở chung với em gái chồng (cô của bé). Hiền, hay ngại, sợ bị bác sĩ trách.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: hỏi giá trước, chỉ còn hơn 200 nghìn đến cuối tháng. Giấu chuyện bé đi ngoài lỏng và đỏ mông vì ngại (ít thay tã để tiết kiệm, tự mua kháng sinh).",
+  "nguoi_nha": "Mẹ bé, chị Bích Trâm, 26 tuổi, bế bé đến. Mọi câu trả lời do mẹ kể (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Mẹ bé (chị Bích Trâm)",
+  "ngoai_hinh": {
+   "da": "#f1c4a0",
+   "toc": "#241a15",
+   "kieuToc": "tre",
+   "ao": "#f6b0bd",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#dfa87f",
+    "toc": "#1a120e",
+    "kieuToc": "dai",
+    "ao": "#6c8ebf",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé sốt, sáng nay nổi nốt đỏ trên người",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái 7 tháng, mẹ bế đến vì sốt, sáng nay nổi nốt đỏ trên người. Điều dưỡng Linh đo: nhiệt 38,5 °C (nách), mạch 148 l/p, nhịp thở 38 l/p, SpO₂ 98%, cân 7,8 kg, dài 68 cm. Bé tỉnh, hơi quấy.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé Miên tỉnh, bú mẹ tốt, SpO₂ 98%, thở 38 l/p, không có dấu hiệu nguy hiểm: trẻ không có đặc điểm nguy cơ có thể chăm tại nhà kèm lời dặn rõ (NICE NG143 mục 1.4.5). Cho nằm viện thì gia đình chỉ còn hơn 200 nghìn phải lo thêm chi phí, bé bị lấy máu, đặt kim không cần thiết và ở giữa nhiều trẻ bệnh khi chưa loại hẳn sởi, rubella.",
+    "chuyen_tuyen": "Chuyển khoa nhi tuyến trên chỉ vì mẹ sợ sởi là quá tay: không tiếp xúc nguồn lây, không hạt Koplik, không viêm kết mạc, ban bắt đầu ở thân chứ không từ sau tai (QĐ 1019/2025 mục 2.1, 2.4). Chị Trâm tốn tiền xe, mất cả ngày, bé chờ ở phòng khám đông và nếu là bệnh lây thì còn lây thêm người khác; trong khi điều trị sốt phát ban do virus chủ yếu là triệu chứng (Leung 2024).",
+    "theo_doi": "Giữ bé lại theo dõi nửa ngày và truyền dịch hay tiêm thuốc hạ sốt là thừa: bé uống được, không mất nước, chăm sóc tại nhà là đủ (QĐ 3312/2015, Tiêu chảy cấp mục 4.1 phác đồ A; NICE NG143 mục 1.4.5). Thủ thuật làm bé đau, mẹ tốn tiền và tin rằng cứ sốt là phải truyền."
+   },
+   "loi_mo": "Bác sĩ ơi, con em hâm hấp mấy hôm nay, nay nóng hơn, sáng thay áo em thấy nổi nhiều nốt đỏ ở lưng. Em sợ bị sởi quá. Mà có phải xét nghiệm gì nhiều không ạ, em không mang theo nhiều tiền.",
+   "sinh_hieu": {
+    "mach": 148,
+    "ha": "Không đo",
+    "nhiet": "38,5",
+    "nhip_tho": 38,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ba hôm trước bé quấy hơn, chảy mũi trong; hôm kia người ấm 37,8 °C, hôm qua 38,2 °C, sáng nay 38,5 °C và nổi nốt hồng trên người.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, dòng thời gian"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Bệnh vào từ từ: đầu tiên chỉ hơi quấy, chảy mũi, ăn dặm ít đi; không sốt cao đột ngột hôm nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát âm thầm, từ từ"
+    },
+    {
+     "id": "ban",
+     "noi_dung": "Sáng nay mới thấy nốt hồng nhỏ ở lưng, mạn sườn, ngực bụng, lác đác ở cổ; chưa có ở mặt, tay chân. Bé không gãi. Lúc nổi ban bé vẫn đang sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm ban: nơi bắt đầu, thời điểm so với sốt, ngứa"
+    },
+    {
+     "id": "ho_mat",
+     "noi_dung": "Chảy mũi trong ít, thỉnh thoảng ho vài tiếng. Mắt không đỏ, không ghèn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Viêm long, viêm kết mạc (sởi)"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Bú mẹ vẫn tốt, ăn dặm ít hơn; không nôn, không co giật, vẫn chơi, ngủ được. Tã thay ra vẫn nặng nước tiểu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống, đi tiểu, dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Sáng hôm qua mẹ ra hiệu thuốc mua amoxicillin gói 250 mg, cho bé nửa gói × 3 lần/ngày, tới sáng nay đã uống 4 lần. Có cho paracetamol gói 80 mg 2 lần hôm qua. Bé chưa từng uống amoxicillin, chưa từng dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc tự mua, tiền sử dị ứng"
+    },
+    {
+     "id": "tiem_chung",
+     "noi_dung": "Tiêm đủ các mũi theo lịch đến nay; chưa tiêm sởi vì chưa đủ 9 tháng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêm chủng (sởi)"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Không tiếp xúc ai bị sốt phát ban hay sởi; khu trọ không nghe có dịch sởi, sốt xuất huyết; không đi xa. Bé ngủ màn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ sởi, sốt xuất huyết"
+    },
+    {
+     "id": "co_thai",
+     "noi_dung": "Cô của bé ở cùng phòng trọ đang có thai khoảng 10 tuần, hay bế bé; cô không nhớ đã tiêm rubella chưa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phụ nữ mang thai trong nhà (rubella)"
+    },
+    {
+     "id": "tieu_chay",
+     "noi_dung": "Từ hôm qua bé đi ngoài phân lỏng màu vàng 4 lần, không máu; mông, bẹn đỏ. Mẹ chỉ thay 2–3 miếng tã mỗi ngày cho đỡ tốn, sợ bác sĩ mắng, lại sợ bị trách vì tự mua kháng sinh.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể. Chỉ nói khi bác sĩ hỏi nhẹ nhàng, không trách về đi ngoài, phân, thay tã, hoặc sau khi bác sĩ xem vùng tã.",
+     "k": 1,
+     "y": "Tiêu chảy, chăm sóc tã (lý do thật)"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh đủ tháng 3,1 kg, bú mẹ hoàn toàn 6 tháng, mới ăn dặm; chưa nằm viện. Đến giờ phát triển bình thường.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Mẹ đang nghỉ không lương, còn hơn 200 nghìn đến cuối tháng; xin làm xét nghiệm nào thật cần thôi.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Không đủ tiền xét nghiệm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, chơi, quấy nhẹ khi khám nhưng dỗ nín. Môi hồng, miệng ướt, khóc có nước mắt, mắt không trũng, nếp véo da mất nhanh: chưa mất nước. Thóp trước phẳng. Chi ấm, đầy mao mạch dưới 2 giây.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 7,8 kg, dài 68 cm.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Vài hạch dưới chẩm và sau cổ dưới 1 cm, mềm, di động, không đau. Cổ mềm.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, không ghèn, mi mắt không phù.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, vài sẩn đỏ nhỏ ở khẩu cái mềm và lưỡi gà. Niêm mạc má không có hạt trắng nhỏ (Koplik). Không giả mạc. Mũi chảy dịch trong. Màng nhĩ hai bên bình thường.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Thở 38 l/p, không rút lõm lồng ngực, không thở rít, phổi không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 38 l/p. Lồng ngực không rút lõm.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Nhịp tim 148 l/p, đều, không tiếng thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 148 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, không nghe tiếng thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng; gan sờ dưới bờ sườn khoảng 1 cm, mềm; lách không sờ thấy.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nhìn theo mẹ, không dấu thần kinh khu trú, cổ mềm.",
+     "k": 0
+    },
+    "da": {
+     "a": "Nhiều dát sẩn hồng nhỏ, rời nhau, vài chỗ thành đám ở lưng dưới, mạn sườn, ngực, bụng; lác đác ở cổ; chưa lên mặt, tay chân. Ấn kính mất màu. Không mụn nước, không chấm xuất huyết, không mề đay, không bong vảy.",
+     "k": 1,
+     "hien": "Thân mình (lưng, mạn sườn, ngực, bụng), lác đác ở cổ; mỗi nốt khoảng vài mm. Ấn kính thì mất màu.",
+     "media": [
+      {
+       "vi_tri": "Lưng dưới – mạn sườn",
+       "id": "HA-DA-0919",
+       "chu": "Nhiều nốt hồng nhỏ rải rác, vài đám, sát mép bỉm."
+      }
+     ]
+    },
+    "nghiem_phap_day_that": {
+     "a": "Dây thắt âm tính (không có chấm xuất huyết dưới băng quấn).",
+     "k": 0
+    },
+    "quan_sat_hau_mon": {
+     "a": "Tã nặng, cũ, có phân lỏng màu vàng. Da đỏ ở mặt trong đùi, môi lớn, mông – chỗ tì vào tã; trong nếp bẹn đỡ hơn. Không mụn mủ, không nốt vệ tinh, không loét.",
+     "k": 1,
+     "hien": "Tã nặng, dính phân lỏng màu vàng. Da đùi trong, môi lớn, mông đỏ ở chỗ tì tã."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "a",
+     "r": "BC 6,8 G/L · NEU 38% · LYM 52% · MONO 8% · EOS 2% · Hb 113 g/L · Hct 0,34 · TC 240 G/L",
+     "n": "Chưa cần: bé không có đặc điểm nguy cơ (NICE NG143 mục 1.5.12: không làm máu thường quy ở trẻ nhóm xanh). Làm cũng được nếu gia đình có điều kiện, để có mốc Hct, tiểu cầu."
+    },
+    "ns1": {
+     "v": "a",
+     "r": "NS1 âm tính; IgM, IgG âm tính",
+     "n": "Không bắt buộc: chỉ có một dấu hiệu (phát ban) trong khi QĐ 2760/2023 cần từ 2 dấu hiệu để nghĩ Dengue; dây thắt âm, không có dịch tại chỗ. 200 nghìn là gần hết số tiền gia đình còn lại."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Nitrit âm · Bạch cầu âm · Hồng cầu âm · Protein âm · Ceton âm",
+     "n": "Không bắt buộc ở lượt này vì sốt đã có nguồn (chảy mũi, ban). Rẻ, làm được nếu muốn loại nhiễm khuẩn tiết niệu (NICE NG143 mục 1.5.11)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "5 mg/L",
+     "n": "Không giúp đổi xử trí khi bé không có dấu hiệu nặng; tốn thêm tiền."
+    },
+    "igm_soi": {
+     "v": "n",
+     "r": "IgM sởi âm tính",
+     "n": "Không cần khi không nghi sởi (QĐ 1019/2025 mục 2.4); IgM lại chỉ nên lấy từ ngày thứ 3 sau phát ban (mục 2.2.3)."
+    },
+    "soi_phan": {
+     "v": "n",
+     "r": "Không thấy hồng cầu, bạch cầu, ký sinh trùng",
+     "n": "Tiêu chảy phân vàng không máu: chỉ soi khi nghi ký sinh trùng (QĐ 3312/2015, Tiêu chảy cấp mục 3)."
+    },
+    "test_rota": {
+     "v": "n",
+     "r": "Âm tính",
+     "n": "Không đổi xử trí (QĐ 3312/2015, Tiêu chảy cấp mục 3: phần lớn không cần xét nghiệm thường quy)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt phát ban do virus (nghĩ ban đào – roseola, thể không điển hình), chưa biến chứng; kèm tiêu chảy cấp chưa mất nước và viêm da vùng tã",
+     "ok": 1,
+     "n": "Trẻ 7 tháng, sốt 2–3 ngày, chảy mũi nhẹ, dát sẩn hồng ở thân, sẩn đỏ khẩu cái, hạch chẩm nhỏ, tỉnh táo. Không điển hình vì khởi phát từ từ, sốt không cao và ban nổi khi còn sốt (roseola điển hình: sốt cao 3–4 ngày, hạ sốt rồi nổi ban – Leung 2024)."
+    },
+    {
+     "t": "Sởi",
+     "n": "Ít nghĩ: không tiếp xúc, không dịch, không viêm kết mạc, không Koplik, ban không bắt đầu từ sau tai; ho chảy mũi nhẹ (QĐ 1019/2025 mục 2.1, 2.4). Bé chưa tiêm và dưới 12 tháng là yếu tố nguy cơ nặng nên không được bỏ qua (mục 2.3)."
+    },
+    {
+     "t": "Rubella",
+     "n": "Ít nghĩ: ban không bắt đầu từ mặt (CDC). Lâm sàng không đủ để loại (CDC); trong nhà có người mang thai nên vẫn phải phòng lây."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Ít nghĩ: chỉ có phát ban, dây thắt âm, không dấu hiệu cảnh báo, không dịch tại chỗ; nhưng sốt dưới 7 ngày nên vẫn theo dõi (QĐ 2760/2023)."
+    },
+    {
+     "t": "Phát ban do amoxicillin (dị ứng thuốc)",
+     "n": "Không loại hẳn được: ban xuất hiện khoảng 1 ngày sau liều đầu. Nghiêng về virus vì sốt, chảy mũi có trước khi uống thuốc, không ngứa, không mề đay (QĐ 3312/2015, Dị ứng thuốc: chẩn đoán phân biệt có phát ban do virus)."
+    },
+    {
+     "t": "Viêm tai giữa, viêm phổi, viêm họng do vi khuẩn",
+     "n": "Màng nhĩ bình thường, thở 38 l/p (dưới 50 l/p, QĐ 708/2015), phổi không ran, họng không mủ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng amoxicillin tự mua; không dùng kháng sinh",
+     "v": "c",
+     "n": "Bệnh do virus, không có ổ nhiễm khuẩn; tiêu chảy không máu không dùng kháng sinh (QĐ 3312/2015, Tiêu chảy cấp mục 4.2). Kháng sinh còn có thể gây tiêu chảy (mục 2)."
+    },
+    {
+     "t": "Ghi rõ trong sổ: ban nghi do virus khi đang uống amoxicillin; không tự dán nhãn dị ứng penicillin suốt đời",
+     "v": "c",
+     "n": "Khi cần kháng sinh sau này, có thể cho uống thử trực tiếp amoxicillin dưới giám sát ở trẻ có phản ứng da lành tính (AAAAI/ACAAI 2022, CBS 8). Đánh giá nhãn dị ứng khi bé khỏi."
+    },
+    {
+     "t": "Paracetamol 80 mg/lần (≈ 10 mg/kg) khi bé sốt làm khó chịu: cách 4–6 giờ (QĐ 2760) hoặc 6 giờ (AWaRe), không quá 60 mg/kg/24 giờ; mặc thoáng",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.A.1: 10–15 mg/kg mỗi 4–6 giờ, ≤ 60 mg/kg/24 giờ, lau mát nước ấm khi ≥ 38,5 °C. AWaRe 2022: 6–< 10 kg 100 mg mỗi 6 giờ. NICE NG143 mục 1.6.2–1.6.5: dùng khi trẻ khó chịu, không lau ấm. Hai cách đều chấp nhận."
+    },
+    {
+     "t": "Không dùng ibuprofen, aspirin, analgin",
+     "v": "c",
+     "n": "Chưa loại trừ sốt xuất huyết: các thuốc này có thể gây xuất huyết, toan máu (QĐ 2760/2023 mục IV.A.1)."
+    },
+    {
+     "t": "Tiếp tục bú mẹ nhiều cữ; uống ORS 50–100 ml sau mỗi lần đi lỏng, đút từng thìa; không pha loãng sữa, ăn dặm như thường",
+     "v": "c",
+     "n": "QĐ 3312/2015, Tiêu chảy cấp mục 4.1 (phác đồ A, trẻ < 24 tháng) và 4.4."
+    },
+    {
+     "t": "Kẽm 10–14 ngày: 5 mg/ngày (WHO 2024) hoặc 20 mg/ngày (QĐ 3312; AWaRe 10–20 mg)",
+     "v": "c",
+     "n": "WHO 2024 khuyến cáo 3c: 5 mg/ngày tới 14 ngày (ít nôn hơn). QĐ 3312/2015 mục 4.3: trẻ ≥ 6 tháng 20 mg/ngày × 10–14 ngày. Cả hai đều đúng."
+    },
+    {
+     "t": "Chăm sóc da vùng tã: thay ngay khi bẩn, rửa nước ấm, lau khô nhẹ, cho hở da; che chắn bằng kem bôi nền; không xà phòng kiềm",
+     "v": "c",
+     "n": "Viêm da do tã hay gặp ở trẻ quấn bỉm lâu (QĐ 75/2015), thường là viêm da tiếp xúc kích ứng; tránh tác nhân, chăm sóc nền, không xà phòng kiềm (German S1 viêm da tiếp xúc 2022 mục 1.3.1.1, 3.3.4). Loại kem che chắn cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tránh cho cô đang mang thai bế, ở gần bé; cô báo bác sĩ sản ngay; hạn chế bé gặp trẻ khác",
+     "v": "c",
+     "n": "Rubella lây từ 7 ngày trước đến 7 ngày sau phát ban, nguy hiểm cho thai nhất 3 tháng đầu (CDC). Nếu nghĩ sởi: cách ly ít nhất 4 ngày sau phát ban (QĐ 1019/2025 mục 5.1.1)."
+    },
+    {
+     "t": "Hẹn tái khám: hằng ngày (QĐ 2760) hoặc sau 2 ngày (QĐ 1019: mỗi 2–3 ngày) đến khi hết sốt; dặn dấu hiệu phải đến ngay",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.A.3 và Phụ lục 21 (theo dõi sốt xuất huyết); QĐ 1019/2025 mục 3.2.1 (sởi). Chưa loại cả hai nên ghi cả hai cách."
+    },
+    {
+     "t": "Nhỏ mũi nước muối sinh lý, hút mũi khi nghẹt",
+     "v": "a",
+     "n": "Chăm sóc triệu chứng (QĐ 5643/2015, Viêm V.A mục 4.2)."
+    },
+    {
+     "t": "Lau mát nước ấm khi sốt từ 38,5 °C",
+     "v": "a",
+     "n": "QĐ 2760/2023 mục IV.A.1 cho phép; NICE NG143 mục 1.6.2 không khuyến cáo."
+    },
+    {
+     "t": "Men vi sinh Saccharomyces boulardii",
+     "v": "a",
+     "n": "QĐ 3312/2015 mục 4.5: 200–250 mg/ngày × 5–6 ngày; WHO 2024 khuyến cáo 4a đề nghị không dùng cho tiêu chảy cấp phân nước. Không dùng cũng đúng, đỡ tốn."
+    },
+    {
+     "t": "Cho uống tiếp amoxicillin đủ liệu trình hoặc đổi sang kháng sinh khác",
+     "v": "w",
+     "n": "Không có chỉ định; thêm tiêu chảy, khó đọc ban (QĐ 3312/2015, Tiêu chảy cấp mục 2, 4.2)."
+    },
+    {
+     "t": "Ibuprofen hạ sốt",
+     "v": "w",
+     "n": "Chưa loại sốt xuất huyết (QĐ 2760/2023 mục IV.A.1)."
+    },
+    {
+     "t": "Thuốc cầm tiêu chảy, thuốc cầm nôn",
+     "v": "w",
+     "n": "QĐ 3312/2015, Tiêu chảy cấp mục 4.5: không dùng."
+    },
+    {
+     "t": "Bôi corticoid mạnh hoặc mỡ kháng sinh vùng tã",
+     "v": "w",
+     "n": "Vùng tã bị bịt kín, thuốc bôi thấm toàn thân nhiều hơn, kháng sinh bôi gây kháng thuốc (German S1 2022 mục 3.3.4.1)."
+    },
+    {
+     "t": "Aspirin hạ sốt",
+     "v": "h",
+     "n": "Cấm trong sốt chưa loại sốt xuất huyết (QĐ 2760/2023 mục IV.A.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt phát ban do virus, nghĩ ban đào (roseola) thể không điển hình",
+     "Chưa biến chứng, không có dấu hiệu nguy hiểm",
+     "Tiêu chảy cấp (từ hôm qua) chưa mất nước",
+     "Viêm da vùng tã do kích ứng",
+     "Đang uống amoxicillin tự mua: chưa loại hẳn ban do thuốc",
+     "Chưa loại trừ lâm sàng sởi, rubella, sốt xuất huyết; trong nhà có người mang thai"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi: cách vào bệnh (từ từ hay đột ngột), ngày sốt, ban bắt đầu ở đâu, lúc còn sốt hay đã hạ, ho – chảy mũi – đỏ mắt, ăn bú – đi tiểu – nôn – co giật, đi ngoài, thuốc đã uống, tiêm chủng, người xung quanh, có ai mang thai.",
+     "Khám: tổng trạng, mất nước, thóp; miệng tìm Koplik và ban khẩu cái; hạch chẩm, sau tai; ban (ấn kính); vùng tã; tai, phổi; dây thắt.",
+     "Vì sao nghĩ roseola: trẻ 7 tháng (hay gặp 6 tháng – 2 tuổi), ban hồng nhỏ bắt đầu ở thân lan lên cổ, mất màu khi ấn, hạch chẩm, sẩn khẩu cái, chảy mũi nhẹ, tiêu chảy nhẹ (Leung 2024; Asano 1994: tiêu chảy 68% trẻ mắc HHV-6). Không điển hình: sốt không cao, khởi phát từ từ, ban nổi khi còn sốt. Chẩn đoán lâm sàng, chưa xác định virus.",
+     "Sởi: cần sốt, ho/chảy mũi/viêm kết mạc kèm Koplik hoặc ban dạng sởi từ sau tai lan xuống (QĐ 1019/2025 mục 2.1, 2.4.2); bé không có, không yếu tố dịch tễ (mục 2.4.1: tiếp xúc trong 7–21 ngày hoặc vùng dịch).",
+     "Rubella: ban nhẹ, sốt nhẹ, hạch sau tai, dưới chẩm, thường bắt đầu từ mặt; chẩn đoán lâm sàng không tin cậy. Ủ bệnh 12–23 ngày (nguồn bổ sung: CDC, Clinical overview of rubella).",
+     "Sốt xuất huyết: chẩn đoán sơ bộ cần sống ở vùng dịch, sốt ≤ 7 ngày và 2 dấu hiệu (nôn, phát ban, đau cơ, xuất huyết/dây thắt, bạch cầu, tiểu cầu…) (QĐ 2760/2023). Trẻ nhũ nhi là đối tượng cần xem xét nhập viện khi mắc (mục IV.A), nên phải theo dõi sát.",
+     "Đỏ mông và tiêu chảy là lý do thật mẹ ngại nói: hỏi nhẹ, không trách, xem tã. Tiêu chảy có thể do virus hoặc do kháng sinh."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngưng amoxicillin: không có ổ nhiễm khuẩn. Không dán nhãn dị ứng penicillin khi chưa đánh giá; sau khỏi có thể thử thách có giám sát (AAAAI/ACAAI 2022 CBS 8).",
+     "Hạ sốt theo độ khó chịu; paracetamol 10–15 mg/kg (7,8 kg: 78–117 mg), chọn 80 mg theo gói sẵn có; ≤ 60 mg/kg/24 giờ (≤ 468 mg) (QĐ 2760/2023). Không ibuprofen, aspirin khi chưa loại sốt xuất huyết.",
+     "Tiêu chảy chưa mất nước: phác đồ A tại nhà, kẽm, bú mẹ (QĐ 3312/2015). Kẽm 5 mg (WHO 2024) hoặc 20 mg (QĐ 3312) đều được.",
+     "Xét nghiệm: không cần lượt này (NICE NG143 mục 1.5.12) – phù hợp túi tiền; nói rõ cho mẹ khi nào mới cần làm.",
+     "An toàn thai phụ trong nhà: cô tránh tiếp xúc, đi khám thai, bác sĩ sản đánh giá miễn dịch rubella. Sau khỏi, tiêm sởi lúc đủ 9 tháng và rubella lúc 18 tháng (TT 10/2024/TT-BYT)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (gói bột hoặc siro cho trẻ)",
+      "ham_luong": "Gói 80 mg",
+      "lieu": "1 gói/lần (≈ 10 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt làm bé khó chịu; cách 4–6 giờ (QĐ 2760) hoặc 6 giờ (AWaRe)",
+      "so_ngay": "Những ngày còn sốt; không quá 4 lần/24 giờ",
+      "ghi_chu": "QĐ 2760/2023 mục IV.A.1 (10–15 mg/kg, ≤ 60 mg/kg/24 giờ); AWaRe 2022 (6–< 10 kg: 100 mg mỗi 6 giờ)."
+     },
+     {
+      "thuoc": "Oresol áp lực thẩm thấu thấp",
+      "ham_luong": "Gói pha theo hướng dẫn trên gói",
+      "lieu": "50–100 ml sau mỗi lần đi lỏng",
+      "duong": "Uống, từng thìa",
+      "thoi_diem": "Sau mỗi lần đi ngoài; nôn thì nghỉ 5–10 phút rồi cho tiếp",
+      "so_ngay": "Đến hết tiêu chảy",
+      "ghi_chu": "QĐ 3312/2015, Tiêu chảy cấp mục 4.1, phác đồ A (< 24 tháng, khoảng 500 ml/ngày để dùng tại nhà)."
+     },
+     {
+      "thuoc": "Kẽm (kẽm gluconat)",
+      "ham_luong": "Dạng siro hoặc viên hòa tan",
+      "lieu": "5 mg/ngày (WHO 2024) hoặc 20 mg/ngày (QĐ 3312)",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày",
+      "so_ngay": "10–14 ngày",
+      "ghi_chu": "WHO 2024 khuyến cáo 3c; QĐ 3312/2015 mục 4.3; AWaRe 2022 (10–20 mg)."
+     },
+     {
+      "thuoc": "Nước muối sinh lý",
+      "ham_luong": "Natri clorid 0,9%",
+      "lieu": "Nhỏ mỗi bên mũi rồi hút",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Khi nghẹt, trước bú",
+      "so_ngay": "Trong đợt bệnh",
+      "ghi_chu": "QĐ 5643/2015, Viêm V.A mục 4.2. Số lần/ngày: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Cảm ơn chị đã nói chuyện đi ngoài với tã; chuyện này không ai trách, biết được mới chữa đúng.",
+     "Ngưng gói amoxicillin. Đừng tự mua kháng sinh; lần sau khám nhớ báo bé đã nổi ban khi đang uống thuốc này.",
+     "Bú mẹ nhiều hơn, đút oresol từng thìa sau mỗi lần đi lỏng; uống kẽm đủ 10–14 ngày dù đã hết tiêu chảy (QĐ 3312/2015).",
+     "Thay tã ngay khi bé đi ngoài, rửa bằng nước ấm, để khô; ở nhà có thể quấn khăn vải sạch cho đỡ tốn bỉm.",
+     "Cô không bế bé mấy hôm này và đi khám thai sớm, nói rõ trong nhà có trẻ sốt phát ban.",
+     "Đến ngay nếu: bỏ bú, không uống được, nôn mọi thứ, li bì khó đánh thức, co giật, thở nhanh, rút lõm ngực, tím tái, chấm xuất huyết, chảy máu, đi ngoài ra máu, mắt trũng, không tiểu quá 6 giờ (QĐ 1019; QĐ 2760).",
+     "Khám lại mỗi ngày (hoặc muộn nhất sau 2 ngày) đến khi hết sốt. Sau khỏi, tiêm sởi khi bé đủ 9 tháng (TT 10/2024)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 ngày",
+   "tiep_don": "Tái khám sau 2 ngày (ngày bệnh thứ 6). Mẹ nói ban lan rộng, bé quấy, bú kém hơn. Điều dưỡng Linh đo: nhiệt 38,0 °C, mạch 156 l/p, nhịp thở 40 l/p, SpO₂ 98%, cân 7,4 kg.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Bé Miên đã sụt 400 g trong 2 ngày (khoảng 5%), mắt trũng, khát, nếp véo da mất chậm; mẹ lại đang cho oresol dè vì sợ đi thêm. Cho về ngay mà không bù phác đồ B tại chỗ thì dễ thành mất nước nặng ở trẻ nhũ nhi, lúc đó phải truyền dịch phác đồ C và nằm viện (QĐ 3312/2015, Tiêu chảy cấp mục 4.1). Người chăm chưa đảm bảo cho uống đủ ở nhà là lý do phải giữ lại theo dõi tại cơ sở y tế (mục 5.1).",
+    "nhap_vien": "Bé uống háo hức, không nôn, không li bì, chưa mất nước nặng, không vẻ nhiễm độc; lý do cần theo dõi (mẹ cho uống chưa đủ) được giải quyết bằng phác đồ B tại phòng khám rồi đánh giá lại (QĐ 3312/2015, Tiêu chảy cấp mục 4.1, 5.1). Cho nằm viện ngay khi chưa thử làm gia đình tốn viện phí, mẹ nghỉ thêm việc, bé dễ bị đặt đường truyền không cần. Để dành nhập viện cho khi bù đường uống thất bại.",
+    "chuyen_tuyen": "Chuyển tuyến lúc này làm bé ngừng uống oresol trên đường đi, gia đình tốn tiền xe trong khi phòng khám bù được ngay. Bé chỉ có ban, không đỏ mắt, không đổi môi lưỡi, không phù tay chân, không hạch cổ to nên chưa phải diện nghi Kawasaki cần gửi đi (NICE NG143 mục 1.2.25); chuyển khi có thêm dấu hiệu, sốt tiếp hoặc bù thất bại."
+   },
+   "loi_mo": "Bác sĩ ơi, ban nó lan lên cả mặt, tay chân rồi, bé cứ quấy, bú kém. Em ngưng thuốc kia rồi mà sao lại nặng hơn ạ? Em còn chừng hai trăm nghìn, làm gì cần nhất thôi ạ.",
+   "sinh_hieu": {
+    "mach": 156,
+    "ha": "Không đo",
+    "nhiet": "38,0",
+    "nhip_tho": 40,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ban_lan",
+     "noi_dung": "Từ hôm qua ban lan lên cổ, hai má, cánh tay, đùi; ở lưng bắt đầu nhạt. Bé không gãi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến ban"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Còn sốt 38–38,5 °C, uống paracetamol thì đỡ quấy. Hôm nay là ngày sốt thứ 5.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đếm ngày sốt (Kawasaki, Dengue)"
+    },
+    {
+     "id": "di_ngoai",
+     "noi_dung": "Đi phân lỏng vàng 6–7 lần trong 24 giờ, không máu, không nhầy. Không nôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mức độ tiêu chảy, máu, nôn"
+    },
+    {
+     "id": "oresol",
+     "noi_dung": "Bé khát, đút oresol là nuốt ngay, nhưng mẹ cho dè, mỗi lần vài thìa, vì thấy uống xong lại đi ngoài. Bú mẹ cữ ngắn, bỏ ăn dặm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cách bù dịch thật ở nhà"
+    },
+    {
+     "id": "tinh_than",
+     "noi_dung": "Quấy nhiều hơn nhưng dỗ được, vẫn nhận mẹ, đánh thức được; không co giật. Đi tiểu còn khoảng 4 lần, nước tiểu vàng đậm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tri giác, đi tiểu"
+    },
+    {
+     "id": "kd",
+     "noi_dung": "Từ lúc sốt đến nay mắt không đỏ, môi không nứt, lưỡi không đỏ, tay chân không sưng đỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu Kawasaki (hỏi cả những dấu đã hết)"
+    },
+    {
+     "id": "thuoc2",
+     "noi_dung": "Ngưng amoxicillin từ hôm khám; chỉ uống paracetamol, oresol, kẽm.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "co2",
+     "noi_dung": "Cô đã báo bác sĩ sản, hẹn đi khám; mấy hôm nay không bế bé.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tien2",
+     "noi_dung": "Gia đình còn chừng 200 nghìn, mẹ hỏi giá từng xét nghiệm.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Không đủ tiền xét nghiệm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, quấy nhưng dỗ nín (không vật vã). Mắt hơi trũng, khóc ít nước mắt, miệng khô, thóp trước hơi trũng; đút nước thì uống háo hức; nếp véo da bụng mất chậm. Chi ấm, mạch rõ, đầy mao mạch dưới 2 giây. Có mất nước.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 7,4 kg (2 ngày trước 7,8 kg).",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, không ghèn.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Môi khô nhẹ, không đỏ nứt; lưỡi không đỏ kiểu dâu tây. Họng đỏ nhẹ, niêm mạc má không có Koplik. Màng nhĩ bình thường. Đã hết chảy mũi.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Vài hạch dưới chẩm nhỏ; không hạch cổ từ 1,5 cm. Cổ mềm.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Bàn tay, bàn chân không phù, không đỏ, không bong da; khớp không sưng.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Thở 40 l/p, không rút lõm, phổi không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 40 l/p. Lồng ngực không rút lõm.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Nhịp tim 156 l/p, đều, không tiếng thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 156 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, không nghe tiếng thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không đau khi ấn; gan dưới bờ sườn khoảng 1 cm, không to thêm.",
+     "k": 1
+    },
+    "da": {
+     "a": "Dát sẩn hồng nhỏ còn ở lưng, mạn sườn (nhạt hơn), lan thêm cổ, hai má, cánh tay, đùi. Ấn kính mất màu. Không chấm xuất huyết, không mụn nước, không bong vảy, không phù.",
+     "k": 1,
+     "hien": "Lưng, mạn sườn (nhạt hơn), thêm cổ, hai má, cánh tay, đùi. Ấn kính thì mất màu.",
+     "media": [
+      {
+       "vi_tri": "Lưng dưới – mạn sườn",
+       "id": "HA-DA-0919",
+       "chu": "Vẫn các nốt hồng nhỏ rải rác."
+      }
+     ]
+    },
+    "nghiem_phap_day_that": {
+     "a": "Dây thắt âm tính.",
+     "k": 0
+    },
+    "quan_sat_hau_mon": {
+     "a": "Da vùng tã còn đỏ ở chỗ tì, tã sạch hơn; không loét, không nốt vệ tinh.",
+     "k": 0,
+     "hien": "Da vùng tã còn đỏ. Không loét."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 5,2 G/L · NEU 24% (≈ 1,25 G/L) · LYM 66% · MONO 8% · EOS 2% · Hb 112 g/L · Hct 0,34 · MCV 76 fL · TC 212 G/L",
+     "n": "Xét nghiệm đáng tiền nhất (50 nghìn): sốt đã 5 ngày, cần Hct và tiểu cầu để theo dõi Dengue (QĐ 2760/2023), đồng thời tìm dấu nhiễm khuẩn khi trẻ có dấu nguy cơ trung bình như sốt từ 5 ngày, bú kém (NICE NG143 phân tầng nguy cơ, mục 1.5.10). Hct không cô đặc (trẻ nhũ nhi Hct bình thường 30–35%, QĐ 2760), tiểu cầu bình thường; bạch cầu thấp nhẹ, lympho ưu thế hợp virus (Leung 2024: roseola có thể giảm bạch cầu hạt thoáng qua)."
+    },
+    "que_nt": {
+     "v": "u",
+     "r": "Nitrit âm · Bạch cầu âm · Hồng cầu âm · Protein âm · Ceton (+) · Tỷ trọng 1,025",
+     "n": "Rẻ (15 nghìn): bé gái nhũ nhi sốt kéo dài nên loại nhiễm khuẩn tiết niệu (NICE NG143 mục 1.5.10); ceton, tỷ trọng cao hợp thiếu dịch. Lấy nước tiểu sạch sau khi rửa, tránh lẫn phân."
+    },
+    "crp": {
+     "v": "a",
+     "r": "6 mg/L",
+     "n": "Làm được nếu gia đình đủ tiền; CRP thấp không gợi ý nhiễm khuẩn nặng hay Kawasaki không đủ tiêu chuẩn (QĐ 3312/2015: CRP ≥ 3 mg/dl = 30 mg/L)."
+    },
+    "ns1": {
+     "v": "a",
+     "r": "NS1 âm tính; IgM, IgG âm tính",
+     "n": "Không bắt buộc khi Hct, tiểu cầu bình thường, không dấu cảnh báo. Nếu làm thì NS1 ngày 1–7, IgM từ ngày 5 (QĐ 2760/2023). 200 nghìn: để dành."
+    },
+    "igm_soi": {
+     "v": "a",
+     "r": "IgM sởi âm tính",
+     "n": "Chỉ khi có yếu tố dịch tễ hoặc ban giống sởi (QĐ 1019/2025 mục 2.4); 400 nghìn, gia đình khó kham."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 136 · K 3,9 · Cl 102 mmol/L",
+     "n": "Không thường quy khi bù đường uống ngoại trú (QĐ 3312/2015, Tiêu chảy cấp mục 3: chỉ định khi nằm viện hoặc diễn biến không tương xứng)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "4,6 mmol/L",
+     "n": "Rẻ, hợp lý khi trẻ nhỏ bú kém; bé tỉnh nên không bắt buộc."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Không thấy hồng cầu, bạch cầu, ký sinh trùng",
+     "n": "Phân không máu, không nghi ký sinh trùng: không cần (QĐ 3312/2015 mục 3)."
+    },
+    "test_rota": {
+     "v": "n",
+     "r": "Âm tính",
+     "n": "Không đổi xử trí (QĐ 3312/2015 mục 3)."
+    },
+    "cay_phan": {
+     "v": "n",
+     "r": "Không mọc vi khuẩn gây bệnh",
+     "n": "Chỉ cấy khi phân máu, nghi tả, tiêu chảy nặng kéo dài, suy giảm miễn dịch (QĐ 3312/2015 mục 3)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt phát ban do virus (nghĩ roseola thể không điển hình) kèm tiêu chảy cấp CÓ MẤT NƯỚC; viêm da vùng tã",
+     "ok": 1,
+     "n": "Ban lan nhưng không xuất huyết, không viêm kết mạc, CTM kiểu virus. Mất nước: mắt trũng, khát uống háo hức, véo da mất chậm – đủ từ 2 dấu hiệu (QĐ 3312/2015, Tiêu chảy cấp mục 3); sụt 5% (5–10%: mất nước vừa và nhẹ)."
+    },
+    {
+     "t": "Sởi",
+     "n": "Không Koplik, không viêm kết mạc, đã hết chảy mũi, ban bắt đầu ở thân (không từ sau tai), không dịch tễ (QĐ 1019/2025 mục 2.1, 2.4)."
+    },
+    {
+     "t": "Rubella",
+     "n": "Ít nghĩ vì ban đi từ thân lên, nhưng lâm sàng không đủ để loại (CDC): vẫn giữ cách ly với cô mang thai."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Sốt ngày 5 kèm phát ban nhưng không nôn, dây thắt âm, Hct không tăng, tiểu cầu bình thường, không dấu cảnh báo (QĐ 2760/2023). Theo dõi đến khi hết sốt."
+    },
+    {
+     "t": "Bệnh Kawasaki (kể cả thể không đủ tiêu chuẩn)",
+     "n": "Sốt từ 5 ngày phải rà (NICE NG143 mục 1.2.14, 1.2.25): chỉ có phát ban đa dạng; không mắt, môi, tay chân, hạch. QĐ 3312/2015 thể không đủ cần thêm tổn thương mạch vành hoặc CRP, máu lắng cao. Trẻ < 1 tuổi biểu hiện nghèo (mục 1.2.27): còn sốt ngày mai thì rà lại."
+    },
+    {
+     "t": "Phát ban do amoxicillin",
+     "n": "Ban lan dù đã ngưng thuốc 2 ngày, không ngứa, eosin bình thường; ban thuốc thường ngứa và dai hơn (Leung 2024). Chưa loại tuyệt đối."
+    },
+    {
+     "t": "Nhiễm khuẩn tiết niệu, nhiễm khuẩn huyết, tiêu chảy do vi khuẩn",
+     "n": "Nước tiểu sạch, phân không máu, bạch cầu không tăng, bé không vẻ nhiễm độc."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bù oresol phác đồ B tại phòng khám: 7,4 kg × 75 ml ≈ 555 ml trong 4 giờ, đút 1 thìa mỗi 1–2 phút; nôn thì nghỉ 10 phút rồi cho chậm hơn; vẫn bú mẹ",
+     "v": "c",
+     "n": "QĐ 3312/2015, Tiêu chảy cấp mục 4.1 (phác đồ B: cân nặng × 75 ml), mục 5.1 (người chăm chưa đảm bảo cho uống đủ: theo dõi tại cơ sở); WHO Pocket book 2013 Biểu đồ 14: cho uống tại phòng khám trong 4 giờ (6–< 10 kg: 400–700 ml)."
+    },
+    {
+     "t": "Đánh giá lại sau 4 giờ: hết mất nước thì về với phác đồ A; còn thì tiếp phác đồ B; nặng lên, nôn tái diễn hoặc không uống được thì nhập viện (phác đồ C)",
+     "v": "c",
+     "n": "QĐ 3312/2015 mục 4.1 và 5.1; WHO 2013 Biểu đồ 14."
+    },
+    {
+     "t": "Giải thích: uống oresol không làm bệnh nặng, phải cho đủ; 50–100 ml sau mỗi lần đi lỏng khi về nhà",
+     "v": "c",
+     "n": "Phác đồ A trẻ < 24 tháng (QĐ 3312/2015 mục 4.1). Mẹ đang cho dè vì sợ đi thêm."
+    },
+    {
+     "t": "Tiếp tục bú mẹ nhiều cữ, cho ăn lại sớm sau khi bù, không pha loãng sữa; khỏi rồi thêm 1 bữa/ngày trong 2–4 tuần",
+     "v": "c",
+     "n": "QĐ 3312/2015, Tiêu chảy cấp mục 4.4."
+    },
+    {
+     "t": "Tiếp tục kẽm đủ 10–14 ngày (5 mg WHO 2024 hoặc 20 mg QĐ 3312)",
+     "v": "c",
+     "n": "WHO 2024 khuyến cáo 3c; QĐ 3312/2015 mục 4.3."
+    },
+    {
+     "t": "Paracetamol 80 mg khi sốt làm khó chịu; không ibuprofen, aspirin",
+     "v": "c",
+     "n": "Liều và khoảng cách như lượt trước (QĐ 2760/2023; AWaRe 2022); chưa hết sốt nên chưa loại Dengue (QĐ 2760 mục IV.A.1)."
+    },
+    {
+     "t": "Không kháng sinh, không dùng lại amoxicillin",
+     "v": "c",
+     "n": "Không ổ nhiễm khuẩn, phân không máu (QĐ 3312/2015 mục 4.2)."
+    },
+    {
+     "t": "Chăm sóc da vùng tã tiếp; kem che chắn; có nốt vệ tinh hoặc mụn mủ thì khám lại da",
+     "v": "c",
+     "n": "Nốt vệ tinh gợi ý nấm Candida kẽ (QĐ 75/2015); chăm sóc nền, tránh kích ứng (German S1 2022 mục 3.3.4)."
+    },
+    {
+     "t": "Tiếp tục không cho cô mang thai tiếp xúc đến ít nhất 7 ngày sau khi phát ban",
+     "v": "c",
+     "n": "Rubella lây tới 7 ngày sau phát ban (nguồn bổ sung: CDC, Clinical overview of rubella); chưa loại được bằng lâm sàng."
+    },
+    {
+     "t": "Hẹn khám lại ngày mai, rồi hằng ngày đến hết sốt 2 ngày: đếm ngày sốt, rà Kawasaki, Hct – tiểu cầu nếu còn sốt",
+     "v": "c",
+     "n": "QĐ 2760/2023 (theo dõi hằng ngày, Phụ lục 21 đến hết sốt 2 ngày); NICE NG143 mục 1.2.14, 1.2.26. Sốt kéo dài thêm hoặc thêm dấu Kawasaki: chuyển nhi làm siêu âm tim."
+    },
+    {
+     "t": "Men vi sinh S. boulardii hoặc racecadotril kèm oresol",
+     "v": "a",
+     "n": "QĐ 3312/2015 mục 4.5 cho phép (racecadotril 1,5 mg/kg × 3 lần, ≤ 7 ngày); WHO 2024 đề nghị không dùng men vi sinh. Tốn thêm tiền."
+    },
+    {
+     "t": "Truyền dịch tĩnh mạch ngay",
+     "v": "w",
+     "n": "Phác đồ C chỉ dành cho mất nước nặng; bé còn uống tốt (QĐ 3312/2015 mục 4.1)."
+    },
+    {
+     "t": "Thuốc cầm tiêu chảy, cầm nôn",
+     "v": "w",
+     "n": "QĐ 3312/2015 mục 4.5: không dùng."
+    },
+    {
+     "t": "Cho kháng sinh đường ruột",
+     "v": "w",
+     "n": "Chỉ định khi phân máu, nghi tả, Giardia, có ổ nhiễm khuẩn kèm (QĐ 3312/2015 mục 4.2)."
+    },
+    {
+     "t": "Cho nhịn bú, pha loãng sữa hoặc uống nước lọc thay oresol",
+     "v": "w",
+     "n": "QĐ 3312/2015 mục 4.4: tiếp tục bú, không pha loãng sữa; bù bằng oresol (mục 4.1)."
+    },
+    {
+     "t": "Ibuprofen hạ sốt",
+     "v": "w",
+     "n": "Đang thiếu dịch, sốt chưa loại Dengue (QĐ 2760/2023 mục IV.A.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt phát ban do virus (nghĩ roseola thể không điển hình), ngày bệnh 6, sốt ngày 5",
+     "Tiêu chảy cấp có mất nước (sụt khoảng 5%)",
+     "Viêm da vùng tã",
+     "Chưa thấy biến chứng khác; đã rà Kawasaki, Dengue, sởi; rubella chưa loại được",
+     "Khó khăn kinh tế và cho bù dịch chưa đủ ở nhà"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi: ngày sốt, ban đi đến đâu, số lần đi ngoài, máu, nôn, cách cho oresol thật ở nhà, tiểu, tri giác, các dấu Kawasaki đã có từ đầu, thuốc đã uống.",
+     "Khám lại toàn diện vì bệnh nặng hơn: phân loại mất nước, cân; mắt, môi, lưỡi, tay chân, hạch; ban, chấm xuất huyết, dây thắt; gan; vùng tã.",
+     "Mất nước theo QĐ 3312/2015: trẻ 2 tháng – 5 tuổi có 2 trong các dấu hiệu vật vã, mắt trũng, khát uống háo hức, véo da mất chậm. Bé có 3. Thở 40 l/p, mạch 156 l/p chưa vượt ngưỡng > 50 l/p và > 160 l/p của trẻ 6–12 tháng (NICE NG143).",
+     "Ban lan lên mặt khiến phải nghĩ lại sởi, rubella: sởi đi từ sau tai xuống, kèm ho, chảy mũi, viêm kết mạc, Koplik; rubella thường bắt đầu ở mặt. Bé đều không theo kiểu đó.",
+     "Sốt 5 ngày: bắt buộc rà Kawasaki (NICE NG143 mục 1.2.14); hiện chỉ 1 dấu (ban). Mai còn sốt thì rà lại và cân nhắc CRP, siêu âm tim.",
+     "Diễn tiến nặng hơn chủ yếu do tiêu chảy và bù dịch thiếu, không phải đổi chẩn đoán."
+    ],
+    "phan_tich_xu_tri": [
+     "Theo dõi tại phòng khám: phác đồ B 75 ml/kg/4 giờ (≈ 555 ml) rồi đánh giá lại (QĐ 3312/2015; WHO 2013). Mẹ chưa cho uống đủ là một lý do giữ lại theo dõi ở cơ sở (QĐ 3312 mục 5.1). Chuyển nằm viện khi mất nước nặng, li bì, co giật, nôn tái diễn, thất bại bù uống, nhiễm độc, hoặc ở nhà vẫn không cho uống đủ được (mục 5.1).",
+     "Ít tiền: làm CTM (50 nghìn) và que nước tiểu (15 nghìn) trước; NS1, IgM sởi để khi có chỉ định. Hỏi thẻ bảo hiểm y tế của bé trước khi tính tiền.",
+     "Không kháng sinh, không thuốc cầm; hạ sốt bằng paracetamol; kẽm đủ đợt.",
+     "Hẹn ngày mai, nói trước khi nào phải đến ngay."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol áp lực thẩm thấu thấp",
+      "ham_luong": "Gói pha theo hướng dẫn trên gói",
+      "lieu": "≈ 555 ml trong 4 giờ (75 ml/kg); sau đó 50–100 ml mỗi lần đi lỏng",
+      "duong": "Uống, từng thìa",
+      "thoi_diem": "Ngay tại phòng khám, rồi ở nhà",
+      "so_ngay": "Đến hết tiêu chảy",
+      "ghi_chu": "QĐ 3312/2015, Tiêu chảy cấp mục 4.1 (phác đồ B rồi A)."
+     },
+     {
+      "thuoc": "Kẽm (kẽm gluconat)",
+      "ham_luong": "Đang dùng",
+      "lieu": "5 mg/ngày (WHO 2024) hoặc 20 mg/ngày (QĐ 3312)",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày",
+      "so_ngay": "Đủ 10–14 ngày tính từ lúc bắt đầu",
+      "ghi_chu": "WHO 2024 khuyến cáo 3c; QĐ 3312/2015 mục 4.3."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Gói 80 mg",
+      "lieu": "1 gói/lần (≈ 11 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt làm khó chịu; cách 4–6 giờ (QĐ 2760) hoặc 6 giờ (AWaRe)",
+      "so_ngay": "Khi còn sốt; không quá 4 lần/24 giờ",
+      "ghi_chu": "QĐ 2760/2023 mục IV.A.1; AWaRe 2022; ≤ 60 mg/kg/24 giờ (7,4 kg ≈ 440 mg)."
+     }
+    ],
+    "dan_do": [
+     "Bé khát là đang thiếu nước; cho uống đủ, uống oresol không làm tiêu chảy nặng thêm bệnh.",
+     "Về nhà: bú mẹ nhiều cữ, oresol 50–100 ml sau mỗi lần đi lỏng, ăn dặm lại như thường (QĐ 3312/2015).",
+     "Đến ngay nếu không uống được, bỏ bú, nôn nhiều, li bì, co giật, mắt trũng nhiều hơn, tiểu rất ít, đi ngoài ra máu, chấm xuất huyết, chảy máu, tay chân lạnh (QĐ 2760; QĐ 1019).",
+     "Báo ngay nếu đỏ mắt, môi đỏ nứt, lưỡi đỏ, tay chân sưng đỏ, hạch cổ to.",
+     "Ngày mai tái khám, mang theo sổ ghi số lần đi ngoài và nhiệt độ; mang thẻ bảo hiểm y tế của bé."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Khỏi chậm hơn dự kiến. Sau 4 giờ bù oresol tại phòng khám, bé hết dấu mất nước và được về. Ngày bệnh thứ 7 hết sốt, ban nhạt dần và hết ở ngày thứ 9. Tiêu chảy còn dai dẳng đến ngày thứ 11, da vùng tã lành sau một tuần; cân trở lại 7,8 kg sau khoảng 3 tuần. Không có dấu Kawasaki, không chảy máu. Chẩn đoán cuối: sốt phát ban do virus, nghĩ roseola (không xét nghiệm xác định virus). Cô của bé đi khám thai, bác sĩ sản theo dõi, không mắc bệnh. Bé hẹn tiêm sởi khi đủ 9 tháng.",
+ "nhieu": [
+  "Mẹ sợ sởi: phải trả lời bằng tiêu chí cụ thể, không trả lời bằng xét nghiệm đắt.",
+  "Ít tiền: chọn xét nghiệm đổi được xử trí, không làm cho yên tâm.",
+  "Đang uống amoxicillin tự mua: làm ban khó đọc."
+ ],
+ "bai_hoc_bien": [
+  "Giấu vì ngại: hỏi đi ngoài và chăm sóc tã không phán xét, rồi cởi tã ra xem. Trẻ nhũ nhi sốt phải khám cả vùng tã.",
+  "Không đủ tiền xét nghiệm: ở lượt nhẹ không cần làm; khi sốt kéo dài thì CTM, que nước tiểu trước NS1, IgM sởi.",
+  "Tự mua amoxicillin: ngưng, không vội dán nhãn dị ứng, ghi lại để đánh giá sau.",
+  "Roseola không điển hình: ban nổi khi còn sốt; vẫn phải rà sởi, rubella, Dengue, và Kawasaki khi sốt từ 5 ngày.",
+  "Nặng hơn ở lượt tái khám thường do biến cố đi kèm (tiêu chảy, bù dịch dè): hỏi mẹ thực sự cho uống bao nhiêu.",
+  "Trong nhà có người mang thai: hỏi chủ động, kể cả khi ít nghĩ rubella.",
+  "Cặp tương phản P-0240 (NH-0853, sởi): cùng sốt phát ban ở trẻ nhỏ; điểm tách là Koplik, viêm kết mạc, ban từ sau tai, tiếp xúc."
+ ],
+ "diem_nho": [
+  "Sởi: sốt, viêm long, viêm kết mạc, Koplik; ban từ sau tai, gáy, mặt xuống thân, chi (QĐ 1019/2025 mục 2.1).",
+  "Roseola: trẻ 6 tháng – 2 tuổi, sốt rồi ban hồng ở thân, thường khi hạ sốt; hạch chẩm; tiêu chảy nhẹ (Leung 2024).",
+  "Rubella: chẩn đoán lâm sàng không tin cậy; lây 7 ngày trước đến 7 ngày sau ban (CDC).",
+  "Dengue ở trẻ: NS1 ngày 1–7, IgM từ ngày 5; trẻ nhũ nhi cần xem xét nhập viện (QĐ 2760/2023).",
+  "Tiêu chảy có mất nước: phác đồ B 75 ml/kg trong 4 giờ (QĐ 3312/2015; WHO 2013).",
+  "Sốt từ 5 ngày: rà Kawasaki, trẻ < 1 tuổi biểu hiện nghèo (NICE NG143 mục 1.2.14–1.2.27)."
+ ],
+ "nguon": [
+  "QĐ 1019/QĐ-BYT 2025, Hướng dẫn chẩn đoán và điều trị bệnh sởi – TL-0238 – ĐÃ ĐỌC: mục 2.1 (lâm sàng), 2.2.3, 2.3, 2.4, 2.5, 3.2.1, 5.1.1",
+  "QĐ 2760/QĐ-BYT 2023, Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue – TL-0029 – ĐÃ ĐỌC: chẩn đoán, dấu hiệu cảnh báo, xét nghiệm, chẩn đoán phân biệt, mục IV.A, Phụ lục 21",
+  "QĐ 3312/QĐ-BYT 2015, một số bệnh thường gặp ở trẻ em – TL-0037 – ĐÃ ĐỌC: Tiêu chảy cấp (mục 1–5), Dị ứng thuốc, Kawasaki (mục 3.3, 3.4)",
+  "QĐ 75/QĐ-BYT 2015, bệnh da liễu – TL-0241 – ĐÃ ĐỌC: đoạn viêm da do tã lót, nấm Candida kẽ",
+  "QĐ 5643/QĐ-BYT 2015, Tai Mũi Họng – TL-0130 – ĐÃ ĐỌC: Viêm V.A cấp mục 4.2 (chăm sóc mũi)",
+  "QĐ 708/QĐ-BYT 2015 – TL-0015 – ĐÃ ĐỌC: viêm phổi trẻ em mục 3.1 (ngưỡng thở nhanh)",
+  "TT 10/2024/TT-BYT, vắc xin bắt buộc – TL-0005 – ĐÃ ĐỌC: lịch sởi, rubella",
+  "WHO 2024 – pneumonia and diarrhoea guideline – TL-0245 – ĐÃ ĐỌC: khuyến cáo 3c, 4a",
+  "WHO 2013 – Pocket book of hospital care for children – TL-0250 – ĐÃ ĐỌC: Chart 14 (phác đồ B)",
+  "AWaRe 2022 – WHO AWaRe antibiotic book – TL-0018 – ĐÃ ĐỌC: liều paracetamol trẻ em theo cân nặng",
+  "NICE NG143 – Fever in under 5s – TL-0262 – ĐÃ ĐỌC: mục 1.2.14, 1.2.15, 1.2.25–1.2.27, bảng phân tầng nguy cơ, 1.4.5, 1.5.10–1.5.12, 1.6, 1.7",
+  "German S1 2022 – Contact dermatitis – TL-0422 – ĐÃ ĐỌC: mục 1.3.1.1, 3.3.4",
+  "Nguồn bổ sung tự tìm: Leung AKC và cs. Roseola Infantum: An Updated Review. Curr Pediatr Rev 2024;20(2):119-128. PMID 36411550. https://cumming.ucalgary.ca/sites/default/files/teams/82/communications/Roseola%20infantum%20%5BCPR%5D.pdf",
+  "Nguồn bổ sung tự tìm: Asano Y và cs. Clinical features of infants with primary human herpesvirus 6 infection. Pediatrics 1994;93:104-8. PMID 8265302. https://pubmed.ncbi.nlm.nih.gov/8265302/",
+  "Nguồn bổ sung tự tìm: CDC, Clinical Overview of Rubella. https://www.cdc.gov/rubella/hcp/clinical-overview/index.html",
+  "Nguồn bổ sung tự tìm: AAAAI/ACAAI Drug Allergy Practice Parameter 2022 (CBS 8). https://health.ucdavis.edu/media-resources/antibiotic-stewardship/documents/pdfs/guidelines/drug-allergy-aaaai-2022.pdf",
+  "Ảnh: SCIN (Google Research & Stanford), case -944541862483000325 – HA-DA-0919"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 23/12/2026. Chương Rubella của QĐ 5642/2015 không có trong bản đã tải (TL-0038 chỉ tới bài nhiễm khuẩn huyết): dùng CDC.",
+  "Không có trong tài liệu đã tải: loại kem che chắn vùng tã cụ thể; số lần nhỏ mũi mỗi ngày; xét nghiệm miễn dịch rubella cho thai phụ phơi nhiễm.",
+  "Tiêu chí lượt 2 chọn theo_doi (bù phác đồ B tại chỗ) theo QĐ 3312 mục 4.1, 5.1; ca không có Dengue nên không nhập viện theo điều khoản trẻ nhũ nhi của QĐ 2760.",
+  "Ảnh HA-DA-0919 (SCIN) dùng chung hai lượt; lượt 2 mô tả chữ phần ban mới lan."
+ ]
+}
