@@ -1,0 +1,919 @@
+{
+ "ma_ca": "NH-0453",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_tieu_chay_cap_so_sinh",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Tiêu chảy cấp / rối loạn tiêu hóa (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Lồng ruột",
+   "Nhiễm khuẩn huyết"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc hạ áp đang dùng (của mẹ: nifedipin phóng thích chậm sau tiền sản giật; bé bú mẹ)",
+  "ly_do_that_su_den_kham": "Gia đình thúc ép đi khám (bà nội)"
+ },
+ "benh_nhan": {
+  "ten": "Hồ Tuấn Kiệt",
+  "tuoi": 0.05,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 3.55,
+  "chieu_cao": 52,
+  "xung_ho": "Bé trai sơ sinh (ở nhà gọi là cu Bin), chỉ khóc, bú, ngủ. Mẹ (chị Thảo) kể bệnh: xưng 'em', gọi 'bác sĩ', gọi bé là 'cu Bin' hoặc 'cháu'. Bố (anh Lâm, lượt 1) xưng 'em'. Bà nội (bà Hiền, lượt 2) xưng 'tôi', gọi 'bác sĩ'.",
+  "tinh_cach": "Chị Thảo, 24 tuổi, công nhân may đang nghỉ sinh, con đầu lòng, hiền, ngại cãi mẹ chồng, trả lời đúng điều được hỏi. Anh Lâm, 28 tuổi, thợ sửa xe, ít nói, muốn có lời bác sĩ mang về. Bà Hiền, 56 tuổi, nói to, tin kinh nghiệm xưa, lo cho cháu đích tôn.",
+  "kieu_nhieu": "Mẹ tự mua kháng sinh uống 5 ngày và không nghĩ là liên quan tới con: hỏi thuốc của bé thì đáp 'chưa', hỏi chung thuốc của mẹ thì chỉ kể thuốc huyết áp; chỉ khai khi hỏi có tự mua gì không. Bà nội đổ cho thuốc huyết áp và ép ngưng bú.",
+  "nguoi_nha": "Lượt 1: mẹ (chị Thảo) và bố (anh Lâm). Lượt 2: mẹ và bà nội (bà Hiền). Mọi câu hỏi do người nhà trả lời (nguoi_noi = nguoi_nha); bé chỉ khóc.",
+  "ten_nguoi_nha": "Mẹ bé (chị Thảo)",
+  "ngoai_hinh": {
+   "da": "#f2c7a8",
+   "toc": "#2a1d18",
+   "kieuToc": "tre",
+   "ao": "#bfe0d4",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e9b995",
+    "toc": "#1f1612",
+    "kieuToc": "dai",
+    "ao": "#9db4d6",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé trai 17 ngày tuổi đi ngoài nhiều lần hơn mọi khi, gia đình giục đưa đi khám",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Trung tâm Y tế huyện (có đơn nguyên Nhi nội trú) chỉ làm xét nghiệm cơ bản: công thức máu, sinh hóa nền (đường huyết, điện giải, ure, creatinin), tổng phân tích nước tiểu, soi phân. Không CRP, procalcitonin, cấy máu, cấy phân, test virus, khí máu; không X-quang, siêu âm, CT, nội soi cho ca này. Bệnh viện Nhi tỉnh cách 35 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · ngày bệnh thứ 2 (bé 17 ngày tuổi)",
+   "tiep_don": "Bé trai 17 ngày tuổi, mẹ bế đến, bố đi cùng. Cân 3,55 kg. Điều dưỡng Linh đo: nhiệt (nách) 36,8 °C, mạch 138 l/p, nhịp thở 46 l/p (bé nằm yên, đếm đủ 60 giây), SpO₂ 98%. Bé đang thức, mút tay.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển bé lên Bệnh viện Nhi tỉnh cách 35 km hôm nay là quá tay: bé bú hăng, không sốt, không mất nước, không có dấu hiệu bệnh nặng nên IMCI xếp điều trị tại nhà và hẹn khám lại (QĐ 2341/2024, Bảng kiểm 4). Một trẻ 17 ngày tuổi phải đi xa, chờ ở nơi đông bệnh nhi, dễ lạnh và lỡ cữ bú; gia đình tốn kém, còn điều trị thì không đổi. Việc cần làm là giữ bú mẹ, bù thêm ORS và hẹn khám sát.",
+    "cap_cuu": "Xử trí cấp cứu, đặt đường truyền cho bé là không có chỉ định: truyền dịch theo Phác đồ C chỉ dành cho mất nước nặng (QĐ 3312/2015, mục 4.1), bé tỉnh, mắt không trũng, nếp véo da mất ngay. Đâm kim một trẻ 17 ngày tuổi gây đau, có nguy cơ viêm tĩnh mạch (IDSA 2017, phần bàn về bù dịch) và quá tải dịch (WHO 2013 Chart 13), làm bé ngưng bú nhiều giờ và khiến bà nội càng tin bé mắc bệnh hiểm."
+   },
+   "loi_mo": "Bác sĩ coi giùm em, cu Bin nhà em từ sáng hôm qua đi ngoài nhiều hơn mọi khi. Em tưởng bú sữa mẹ thì đi vậy là thường, mà ở nhà cứ giục đi khám cho bằng được.",
+   "sinh_hieu": {
+    "mach": 138,
+    "ha": "Không đo",
+    "nhiet": "36,8",
+    "nhip_tho": 46,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Cu Bin đi ngoài nhiều hơn và lỏng hơn mọi khi từ sáng hôm qua. Ở nhà giục đi khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Trước giờ bé đi 3–4 lần một ngày, phân vàng sệt, lợn cợn hoa cà hoa cải. Từ sáng qua đến giờ 8 lần, toé nước, vàng hơi xanh, không máu, không nhầy, không trắng đục như nước vo gạo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "So với nền của chính bé; máu, nhầy, kiểu nước vo gạo"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Bú mẹ hoàn toàn, 9–10 cữ một ngày, vẫn bú hăng, chưa bỏ cữ nào. Chưa uống sữa công thức, nước lọc hay thứ gì khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú, chế độ nuôi"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Tã ướt khoảng 7 cái một ngày đêm như mọi khi, nước tiểu vàng nhạt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nước tiểu"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Không sốt (tối qua em đo nách 36,8 °C), không co giật, vẫn tự thức đòi bú, tay chân cử động như thường, không thở mệt, không nôn (chỉ ợ chút sữa như mọi ngày), bụng không chướng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu bệnh nặng ở trẻ nhỏ (QĐ 2341 IMCI)"
+    },
+    {
+     "id": "long_ruot",
+     "noi_dung": "Không có cơn khóc thét dữ dội rồi lả đi, tái mặt. Bé chỉ khóc khi đói hay ướt tã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khóc từng cơn (lồng ruột)"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Nhà không ai tiêu chảy hay nôn. Nước uống đun sôi. Cả nhà không đi đâu xa, không ăn hải sản sống, quanh vùng không nghe có dịch tả.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ tả, nguồn lây"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Trước đó không có gì khác: không đổi sữa, không đưa bé đi đâu, không bị lạnh gì đặc biệt. Em cũng không biết vì sao.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Yếu tố khởi phát"
+    },
+    {
+     "id": "sinh",
+     "noi_dung": "Sinh mổ lúc 39 tuần vì mẹ bị tiền sản giật, nặng 3,10 kg, ra viện ngày thứ 4. Rốn rụng ngày thứ 8. Ba ngày trước cân ở trạm y tế được 3,46 kg. Mẹ không sốt khi sinh, không vỡ ối sớm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử sinh"
+    },
+    {
+     "id": "thuoc_be",
+     "noi_dung": "Chưa cho bé uống thuốc gì, chưa cho uống lá hay nước gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đã cho bé"
+    },
+    {
+     "id": "thuoc_ha_ap",
+     "noi_dung": "Mẹ đang uống nifedipin loại phóng thích chậm 30 mg mỗi sáng, bác sĩ sản kê từ lúc sinh vì tiền sản giật; đo huyết áp ở nhà quanh 125/80. Thuốc cất trong ngăn tủ, chưa ai cho bé uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc hạ áp của mẹ đang cho bú"
+    },
+    {
+     "id": "thuoc_tu_mua",
+     "noi_dung": "Năm ngày trước đau răng, sưng lợi, mẹ ra hiệu thuốc tự mua amoxicillin–acid clavulanic 875/125 mg, uống ngày 2 viên tới giờ. Hai hôm nay hết đau nhưng còn vỉ 4 viên, định uống cho hết.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi mẹ có TỰ MUA thuốc gì (kháng sinh, giảm đau) hoặc xin xem hết thuốc mẹ đang uống. Hỏi 'bé uống thuốc gì chưa' chỉ đáp 'dạ chưa'; hỏi chung 'mẹ đang uống thuốc gì' chỉ kể thuốc huyết áp.",
+     "k": 1,
+     "y": "Mẹ tự uống kháng sinh 5 ngày",
+     "nhieu": 1
+    },
+    {
+     "id": "ba_noi",
+     "noi_dung": "Bà nội bảo sữa mẹ uống thuốc huyết áp là sữa độc, phải ngưng bú, cho cháu uống nước gạo rang và nước lá mơ. Vợ chồng em đi khám một phần vì bà ép, muốn bác sĩ nói giúp một tiếng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi hỏi vì sao hôm nay đưa đi khám, ai lo nhất, hay ở nhà định cho bé uống gì.",
+     "k": 0,
+     "y": "Gia đình thúc ép; lý do thật",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bé thức, khóc to khi cởi tã, cử động tay chân đều, không vật vã, không li bì. Da niêm hồng, niêm mạc miệng ẩm, chi ấm. Không vàng da.",
+     "k": 1,
+     "hien": "Bé thức, khóc to, cử động đều, da hồng."
+    },
+    "mat": {
+     "a": "Mắt không trũng (mẹ nhìn và nói giống mọi ngày), kết mạc không đỏ, không vàng.",
+     "k": 1,
+     "hien": "Mắt không trũng."
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng, mềm. Cổ mềm, không sờ thấy hạch.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không sờ thấy khối, gan lách không to. Nếp véo da bụng mất ngay. Nhu động ruột hơi tăng. Rốn khô, không đỏ, không mủ.",
+     "k": 1,
+     "hien": "Bụng mềm, không chướng."
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 3,55 kg (lúc sinh 3,10 kg; 3 ngày trước 3,46 kg, tăng khoảng 30 g mỗi ngày), dài 52 cm. Chưa sụt cân.",
+     "k": 1,
+     "hien": "Cân 3,55 kg."
+    },
+    "quan_sat_bu_me": {
+     "a": "Ngậm bắt vú tốt, mút sâu và chậm, nghe tiếng nuốt, bú liền 12 phút, không trớ.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Miệng không có mảng trắng (không tưa), họng không đỏ.",
+     "k": 0
+    },
+    "quan_sat_hau_mon": {
+     "a": "Da quanh hậu môn hơi ửng đỏ, không loét, không nứt, không thấy máu.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Phản xạ bú, cầm nắm, Moro đầy đủ, trương lực cơ bình thường.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 46 l/p, không rút lõm lồng ngực, không thở rên. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 46 l/p, không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 138 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 138 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "da": {
+     "a": "Da không ban, không mụn mủ, không chấm xuất huyết.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "BC 10,9 G/L · Neutrophil 38% · Lymphocyte 52% · Hb 172 g/L · TC 320 G/L",
+     "n": "Chưa cần: công thức máu dành cho trường hợp nghi nhiễm khuẩn kèm theo hoặc mất nước nặng (QĐ 3312/2015, Tiêu chảy cấp mục 3.2); bé không sốt, không dấu hiệu nặng, chưa mất nước. Khoảng tham chiếu công thức máu sơ sinh: không có trong tài liệu đã tải."
+    },
+    "lyte": {
+     "v": "n",
+     "r": "Na 139 · K 4,8 · Cl 105 mmol/L",
+     "n": "Chưa cần: điện giải đồ khi trẻ điều trị tại bệnh viện và có mất nước hoặc diễn biến không tương xứng (QĐ 3312/2015, mục 3.2)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "4,6 mmol/L",
+     "n": "Không bắt buộc: bé tỉnh, bú tốt; đường huyết nhanh chỉ định khi rối loạn tri giác, co giật (QĐ 4068, ô [6])."
+    },
+    "glu": {
+     "v": "a",
+     "r": "4,6 mmol/L",
+     "n": "Như đường huyết mao mạch; sơ sinh không lấy máu lúc đói."
+    },
+    "soi_phan": {
+     "v": "n",
+     "r": "Không thấy hồng cầu, bạch cầu hay ký sinh trùng.",
+     "n": "Không cần: phân không máu thì không soi, cấy phân thường quy (WHO 2013, mục 5.1)."
+    },
+    "cay_phan": {
+     "v": "n",
+     "r": "Cơ sở không làm cấy phân.",
+     "n": "Không có chỉ định: cấy phân khi phân máu, phân nước nặng nghi tả, tiêu chảy nặng kéo dài hoặc suy giảm miễn dịch (QĐ 3312/2015, mục 3.2)."
+    },
+    "test_rota": {
+     "v": "n",
+     "r": "Cơ sở không có test nhanh virus trong phân.",
+     "n": "Không đổi xử trí; tác nhân virus không cần kháng sinh (QĐ 3312/2015, mục 4.2)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Cơ sở không làm CRP.",
+     "n": "Ngoài bộ xét nghiệm cơ bản ở đây; cũng chưa có chỉ định (QĐ 3312/2015, mục 3.2)."
+    },
+    "cay": {
+     "v": "a",
+     "r": "Cơ sở không cấy máu.",
+     "n": "Hai cách: IDSA 2017 (khuyến cáo 9) cấy máu cho trẻ dưới 3 tháng khi đánh giá tiêu chảy nghi nhiễm khuẩn; QĐ 3312/2015 (mục 3.2) không nêu cấy máu cho tiêu chảy cấp, chỉ làm công thức máu, CRP khi nghi nhiễm khuẩn hoặc mất nước nặng. Bé khỏe nên không chuyển viện chỉ để cấy máu; có dấu hiệu nặng thì chuyển."
+    },
+    "ua": {
+     "v": "n",
+     "r": "Nước tiểu trong · tỷ trọng 1,006 · bạch cầu âm · nitrit âm",
+     "n": "Chưa cần: phần lớn tiêu chảy cấp không phải xét nghiệm (QĐ 3312/2015, mục 3.2); bé không sốt, không dấu nhiễm khuẩn."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tiêu chảy cấp phân nước ngày thứ 2, chưa mất nước, không dấu hiệu nguy hiểm, ở trẻ sơ sinh 17 ngày tuổi bú mẹ hoàn toàn",
+     "ok": 1,
+     "n": "Phân toé nước, tăng từ 3–4 lên 8 lần/24 giờ. Trẻ bú mẹ đi phân sệt nhiều lần chưa phải tiêu chảy, phải so với mức thường ngày của bé (IDSA 2017, phần Disease burden and clinical presentations); phân lỏng, toé nước ≥ 3 lần/24 giờ, không quá 14 ngày (QĐ 3312/2015, mục 1). Không đủ dấu hiệu mất nước (mục 3.1c, trẻ 1 tuần – 2 tháng)."
+    },
+    {
+     "t": "Phân bình thường của trẻ bú mẹ, không phải tiêu chảy",
+     "n": "Loại: số lần tăng gấp đôi và đổi từ sệt sang toé nước so với chính bé."
+    },
+    {
+     "t": "Tiêu chảy do kháng sinh mẹ đang uống, qua sữa",
+     "n": "Có thể góp phần: một số nghiên cứu ghi tiêu chảy thoáng qua, tưa miệng ở trẻ bú mẹ đang dùng penicillin (SPS NHS 2026). Không khẳng định được và không loại trừ nhiễm trùng đường ruột; bé không tưa."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết sơ sinh",
+     "n": "Chưa nghĩ: bú hăng, không sốt, không hạ thân nhiệt, thở 46 l/p, không rút lõm ngực, cử động tốt, không co giật (QĐ 2341/2024 IMCI mục 2.2.2; WHO 2013 mục 3.6, 3.8). Ở sơ sinh dấu hiệu có thể đến muộn nên phải hẹn sát."
+    },
+    {
+     "t": "Tả",
+     "n": "Phân vàng, không toàn nước trắng đục như nước vo gạo (QĐ 4178/2007, mục II.1). Ở trẻ em tả thể nhẹ giống tiêu chảy thường (mục II.3e), nên dựa thêm dịch tễ: không ăn uống nguy cơ, không tiếp xúc người tiêu chảy, không có dịch, bé chỉ bú mẹ."
+    },
+    {
+     "t": "Lồng ruột",
+     "n": "Không khóc thét từng cơn kèm tái nhợt, không nôn, không phân nhầy máu, bụng mềm không khối (WHO 2013, Bảng 11 và mục 9.4.4). Tiêu chảy đơn thuần không loại trừ tuyệt đối nên dặn dấu hiệu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Điều trị tại nhà hôm nay, không chuyển tuyến; hẹn khám lại sau 2 ngày, sớm hơn nếu có dấu hiệu nặng",
+     "v": "c",
+     "n": "Trẻ 0–2 tháng không mất nước: Phác đồ A, khám lại sau 2 ngày (QĐ 2341/2024, Bảng kiểm 4) hoặc tái khám mỗi 1–2 ngày (QĐ 4068, ô [8]). WHO 2013 (mục 5.2.3, viết cho trẻ 1 tuần – 5 tuổi) hẹn sau 5 ngày nếu chưa đỡ. Bé sơ sinh nên chọn mốc 2 ngày."
+    },
+    {
+     "t": "Tiếp tục bú mẹ hoàn toàn, cho bú nhiều cữ hơn, lâu hơn; không cai sữa, không đổi sữa công thức",
+     "v": "c",
+     "n": "QĐ 3312/2015 mục 4.4; WHO 2013 Chart 15; IDSA 2017 khuyến cáo 44."
+    },
+    {
+     "t": "Phác đồ A: thêm ORS áp lực thẩm thấu thấp từng thìa sau mỗi lần đi ngoài, khoảng 50 ml mỗi lần, không ép; trớ thì nghỉ 10 phút rồi cho chậm lại; dạy pha đúng và phát gói",
+     "v": "c",
+     "n": "QĐ 3312/2015 mục 4.1 (dưới 24 tháng 50–100 ml sau mỗi lần); WHO 2013 Chart 15 (≤ 2 tuổi 50–100 ml; trẻ chỉ bú mẹ uống thêm ORS hoặc nước sạch; nôn thì đợi 10 phút)."
+    },
+    {
+     "t": "Không cho bé nước gạo rang, nước lá, nước đường hay bất cứ thuốc nào ngoài đơn; giải thích cho bố để nói lại với bà",
+     "v": "c",
+     "n": "Trẻ chỉ bú mẹ chỉ thêm ORS hoặc nước sạch; nước từ thức ăn chỉ dành cho trẻ không bú mẹ hoàn toàn (WHO 2013, mục 5.2.3, Chart 15)."
+    },
+    {
+     "t": "Mẹ giữ nifedipin theo đơn, không ngưng thuốc, không ngưng bú; hỏi bác sĩ sản về thuốc khi cho bú",
+     "v": "c",
+     "n": "Hai cách nói: nifedipin được coi là tương thích với bú mẹ (ESH 2023, mục 16.1.8) hoặc nên tránh nifedipin vì nồng độ cao trong sữa, ưu tiên chẹn kênh canxi tác dụng kéo dài (VSH 2022, Bảng 11). VSH không nêu dạng phóng thích chậm có thuộc nhóm ưu tiên hay không; việc đổi thuốc do bác sĩ của mẹ quyết, không tự ngưng."
+    },
+    {
+     "t": "Mẹ không tự uống tiếp kháng sinh: đi khám răng để quyết ngưng hay đổi; vẫn cho bú, theo dõi bé đi ngoài và tưa miệng",
+     "v": "c",
+     "n": "Đau răng không cần kháng sinh, nên được nha sĩ khám và xử trí (WHO AWaRe 2022, chương 8). Penicillin, kể cả amoxicillin–clavulanic, dùng được khi cho bú nhưng phải theo dõi rối loạn tiêu hóa, tưa miệng ở trẻ (SPS NHS 2026)."
+    },
+    {
+     "t": "Dặn đưa bé đến ngay: bú kém hoặc bỏ bú, li bì khó đánh thức, ít cử động, co giật, sốt hoặc lạnh, thở nhanh, rút lõm ngực, nôn nhiều hoặc nôn xanh, phân có máu, bụng chướng, khóc thét từng cơn, mắt trũng, ít tã ướt",
+     "v": "c",
+     "n": "QĐ 2341/2024 mục 2.2.2; WHO 2013 mục 3.6 (thở ≥ 60 l/p, sốt > 38 °C, hạ thân nhiệt < 35,5 °C) và mục 5.2.3; QĐ 3312/2015 mục 5.2."
+    },
+    {
+     "t": "Rửa tay xà phòng trước khi cho bú, pha ORS và sau khi thay tã",
+     "v": "c",
+     "n": "QĐ 3312/2015 mục 6."
+    },
+    {
+     "t": "Kẽm 10–14 ngày: 5 mg/ngày (WHO 2024) hoặc 10 mg/ngày (WHO 2013), hoặc chưa dùng ở trẻ dưới 1 tháng",
+     "v": "a",
+     "n": "WHO 2024 khuyến cáo 3a, 3c (đến 10 tuổi, không nêu tuổi dưới); WHO 2013 Chart 15 (≤ 6 tháng 10 mg); QĐ 3312/2015 mục 4.3 chỉ nêu liều từ 1 tháng. Không có dữ liệu riêng cho dưới 1 tháng nên không bắt buộc."
+    },
+    {
+     "t": "Men vi sinh (Saccharomyces boulardii)",
+     "v": "a",
+     "n": "QĐ 3312/2015 mục 4.5 cho dùng; WHO 2024 khuyến cáo 4a khuyên không dùng. Không bắt buộc, không riêng cho sơ sinh."
+    },
+    {
+     "t": "Cho nhập viện theo dõi ngay",
+     "v": "a",
+     "n": "Sơ sinh cần ngưỡng thận trọng (ESPGHAN 2014 khuyên đi khám mọi trẻ dưới 2 tháng), nhưng không mất nước, không dấu hiệu nặng thì tiêu chuẩn nhập viện của QĐ 3312/2015 mục 5.1 chưa đạt."
+    },
+    {
+     "t": "Kê kháng sinh cho bé",
+     "v": "w",
+     "n": "Tiêu chảy phân nước không dùng kháng sinh (QĐ 3312/2015 mục 4.2; WHO 2024; IDSA 2017 khuyến cáo 36, trừ trẻ nhỏ trông ốm nặng)."
+    },
+    {
+     "t": "Racecadotril hoặc diosmectit cho bé",
+     "v": "w",
+     "n": "Không tài liệu đã tải nào có dữ liệu cho trẻ dưới 1 tháng; không suy từ trẻ lớn (QĐ 3312/2015 mục 4.5 chỉ nêu liều racecadotril chung)."
+    },
+    {
+     "t": "Loperamid hoặc thuốc cầm đi ngoài",
+     "v": "h",
+     "n": "QĐ 3312/2015 mục 4.5 không dùng; WHO 2013 (mở đầu chương 5): thuốc chống tiêu chảy có thể gây tác dụng phụ nguy hiểm, có khi tử vong ở trẻ nhỏ."
+    },
+    {
+     "t": "Ngưng bú mẹ, chuyển sữa công thức theo ý bà",
+     "v": "w",
+     "n": "Trái QĐ 3312/2015 mục 4.4 và IDSA 2017 khuyến cáo 44 (tiếp tục bú mẹ suốt đợt tiêu chảy)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tiêu chảy cấp phân nước, ngày thứ 2, chưa mất nước",
+     "Trẻ sơ sinh 17 ngày tuổi, bú mẹ hoàn toàn, chưa sụt cân",
+     "Không có dấu hiệu bệnh nặng; chưa thấy dấu hiệu lồng ruột, tả, nhiễm khuẩn huyết",
+     "Yếu tố có thể góp phần: mẹ tự uống amoxicillin–clavulanic 5 ngày; yếu tố khởi phát chưa rõ"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: bắt đầu bằng 'bé thường đi thế nào'. Trẻ bú mẹ đi phân sệt nhiều lần là bình thường (IDSA 2017); ở đây số lần gấp đôi và phân toé nước nên là tiêu chảy. Sau đó hỏi máu, nôn, bú, tã ướt, sốt, co giật, khóc từng cơn, người trong nhà, và thuốc của cả bé lẫn mẹ.",
+     "Khám: trẻ 1 tuần – 2 tháng xếp mất nước bằng 3 dấu hiệu: vật vã kích thích (nặng: li bì), mắt trũng, nếp véo da mất chậm (nặng: rất chậm); cần 2 dấu hiệu (QĐ 3312/2015, mục 3.1c). IMCI cũng đánh giá trẻ 0–2 tháng bằng toàn trạng, mắt trũng, nếp véo da (QĐ 2341/2024, Bảng kiểm 4). Bé không có dấu nào. Cân là chứng cứ khách quan: chưa sụt.",
+     "Tiêu chảy có thể do nhiễm khuẩn ngoài ruột như hô hấp, đường tiểu, viêm màng não (QĐ 3312/2015, mục 2.1b), và nhiễm khuẩn huyết sơ sinh biểu hiện kín đáo: đếm thở đủ 1 phút, đo nhiệt, xem rốn, da, quan sát bú (WHO 2013, mục 3.6, 3.8).",
+     "Lồng ruột và tả loại bằng bệnh sử, khám và dịch tễ; không cần siêu âm hay cấy phân ở thời điểm này (WHO 2013, mục 5.1, Bảng 11).",
+     "Thuốc: 'bé chưa uống gì' chưa đủ. Sữa mẹ là đường bé phơi nhiễm, phải hỏi cả thuốc mẹ được kê (nifedipin) lẫn thuốc mẹ tự mua (kháng sinh)."
+    ],
+    "phan_tich_xu_tri": [
+     "Không xét nghiệm: chưa có chỉ định công thức máu, điện giải, cấy phân (QĐ 3312/2015, mục 3.2). Cấy máu: IDSA 2017 (khuyến cáo 9) làm cho trẻ dưới 3 tháng, còn QĐ 3312/2015 (mục 3.2) không nêu cho tiêu chảy cấp; cơ sở không cấy được, bé khỏe nên theo dõi sát thay vì chuyển chỉ để cấy.",
+     "Điều trị là dịch và sữa mẹ: Phác đồ A với ORS từng thìa (QĐ 3312/2015, mục 4.1, 4.4). Không kháng sinh, không thuốc cầm tiêu.",
+     "Kẽm ở trẻ dưới 1 tháng không bắt buộc vì tài liệu đã tải không có dữ liệu riêng.",
+     "Mẹ: hai việc khác nhau. Nifedipin giữ theo đơn (ESH 2023 so với VSH 2022, bác sĩ sản quyết đổi hay không). Kháng sinh tự mua cho đau răng cần nha sĩ xem lại vì đa số đau răng không cần kháng sinh (WHO AWaRe 2022, chương 8); bản thân thuốc không buộc phải ngưng bú (SPS NHS 2026).",
+     "Gia đình: nói thẳng với bố điều bà cần nghe (vẫn bú mẹ, không nước lá), viết ra giấy để mang về."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "ORS (oresol) áp lực thẩm thấu thấp",
+      "ham_luong": "Gói pha đúng thể tích ghi trên gói",
+      "lieu": "Khoảng 50 ml sau mỗi lần đi ngoài (khung 50–100 ml cho trẻ dưới 2 tuổi), theo bé nuốt được",
+      "duong": "Uống bằng thìa",
+      "thoi_diem": "Sau mỗi lần đi ngoài, xen giữa các cữ bú",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "QĐ 3312/2015 mục 4.1; WHO 2013 Chart 15."
+     },
+     {
+      "thuoc": "Kẽm (không bắt buộc ở trẻ dưới 1 tháng)",
+      "ham_luong": "Chế phẩm kẽm cho trẻ",
+      "lieu": "5 mg/ngày (WHO 2024) hoặc 10 mg/ngày (WHO 2013)",
+      "duong": "Uống, hòa trong sữa mẹ vắt hoặc ORS",
+      "thoi_diem": "Một lần mỗi ngày",
+      "so_ngay": "10–14 ngày",
+      "ghi_chu": "WHO 2024 khuyến cáo 3c; WHO 2013 Chart 15; QĐ 3312/2015 mục 4.3 chỉ từ 1 tháng."
+     },
+     {
+      "thuoc": "Nifedipin phóng thích chậm (thuốc của mẹ, đang dùng)",
+      "ham_luong": "30 mg",
+      "lieu": "1 viên/ngày, giữ nguyên đơn bác sĩ sản",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Theo bác sĩ sản",
+      "ghi_chu": "Giữ nguyên; tương thích với bú mẹ (ESH 2023 mục 16.1.8) hoặc nên đổi sang chẹn kênh canxi tác dụng kéo dài khác (VSH 2022 Bảng 11)."
+     }
+    ],
+    "dan_do": [
+     "Cho bú thường xuyên hơn, cả đêm; sau mỗi lần đi ngoài đút thêm ORS từng thìa.",
+     "Gói ORS pha đúng lượng nước, không pha đặc, không chia gói.",
+     "Đếm số lần đi ngoài và số tã ướt, ghi giấy mang đến lần khám sau.",
+     "Đưa đến ngay, kể cả ban đêm: bú kém, li bì, sốt hoặc người lạnh, thở ≥ 60 l/p, rút lõm ngực, co giật, nôn nhiều hoặc nôn xanh, phân máu, bụng chướng, khóc thét từng cơn, mắt trũng, ít tã (QĐ 2341/2024; WHO 2013 mục 3.6).",
+     "Khám lại sau 2 ngày dù bé đã đỡ (QĐ 2341/2024, Bảng kiểm 4).",
+     "Mẹ đi khám răng, mang theo vỉ kháng sinh; không tự ngưng thuốc huyết áp."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 ngày, nặng hơn (bé 19 ngày tuổi)",
+   "tiep_don": "Tái khám đúng hẹn. Mẹ bế bé, bà nội đi cùng. Cân 3,37 kg. Điều dưỡng Linh đo: nhiệt (nách) 37,1 °C, mạch 156 l/p, nhịp thở 52 l/p (đếm đủ 60 giây, lúc bé nín khóc), SpO₂ 98%. Bé quấy khóc, khó dỗ.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Cho bé về tiếp Phác đồ A là bỏ sót mất nước: bé đã sụt 5%, có vật vã, mắt trũng, nếp véo da mất chậm. Ở nhà bé không uống kịp lượng đang mất; chỉ cần thêm một đêm đi ngoài và nôn là có thể thành mất nước nặng, li bì, rối loạn natri (QĐ 3312/2015, mục 3.1). Người nhà dễ tưởng bé 'ngủ được rồi' trong khi đó có thể là li bì, dấu hiệu của mất nước nặng (mục 3.1c). IMCI xếp trẻ dưới 2 tháng có mất nước vào nhóm phải đến bệnh viện (QĐ 2341/2024, Bảng kiểm 4).",
+    "cap_cuu": "Xử trí cấp cứu, truyền dịch ngay theo Phác đồ C là quá tay: bé không sốc, không li bì, còn mút được. Truyền tĩnh mạch dành cho mất nước nặng, sốc, hoặc uống và qua ống thông thất bại (QĐ 3312/2015, mục 4.1; ESPGHAN 2014, mục 8.4). Truyền nhanh có nguy cơ quá tải (WHO 2013 Chart 13) và rối loạn điện giải (ESPGHAN 2014, mục 8.5), lại làm gián đoạn bú mẹ."
+   },
+   "loi_mo": "Bác sĩ ơi, từ tối qua cháu đi nhiều hơn, ọc hai lần, quấy suốt đêm. Bà cháu bảo tại sữa em, biểu em ngưng cho bú.",
+   "sinh_hieu": {
+    "mach": 156,
+    "ha": "Không đo",
+    "nhiet": "37,1",
+    "nhip_tho": 52,
+    "spo2": 98,
+    "canh_bao": [
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Từ tối qua đi ngoài nhiều hơn, quấy khó dỗ, ọc sữa. Đã làm đúng như bác sĩ dặn mà không đỡ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Nặng hơn"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "24 giờ qua khoảng 11 lần, toàn nước vàng, ướt đẫm tã. Không máu, không nhầy, không trắng đục.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số lần, tính chất"
+    },
+    {
+     "id": "non",
+     "noi_dung": "Nôn 2 lần từ tối qua, ra sữa lẫn ORS, không vọt, không xanh vàng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn (mật, vọt)"
+    },
+    {
+     "id": "uong",
+     "noi_dung": "Đòi bú liên tục, chụp lấy vú mút vội. ORS có đút sau mỗi lần đi ngoài nhưng bé khóc, chỉ vào được chừng nửa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú, uống"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Một ngày đêm chỉ 4 tã ướt, nước tiểu vàng sậm hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nước tiểu giảm"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Không sốt, không co giật, không ngủ li bì (chạm là thức), không thở mệt, bụng không chướng, không bỏ bú, không có cơn khóc thét rồi tái nhợt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nặng, lồng ruột"
+    },
+    {
+     "id": "mat",
+     "noi_dung": "Em thấy mắt cháu hõm hơn mọi ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mắt trũng theo mẹ"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Hôm kia khám răng, nha sĩ cho ngưng kháng sinh. Vẫn uống thuốc huyết áp mỗi sáng. Không cho cháu uống thuốc hay lá gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc của mẹ và bé"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Trong nhà vẫn không ai tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nguồn lây, tả"
+    },
+    {
+     "id": "ba_noi",
+     "noi_dung": "Tôi nói rồi, sữa đó uống thuốc nên độc. Ngưng bú đi, bác sĩ vô cho cháu chai nước là khỏi.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Bà ép ngưng bú, đòi truyền dịch",
+     "nhieu": 1
+    },
+    {
+     "id": "me_lo",
+     "noi_dung": "Đêm qua bà la, em xém không dám cho bú nữa. Em sợ con nặng là lỗi tại em.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi hỏi riêng mẹ, hỏi mẹ lo điều gì nhất.",
+     "k": 0,
+     "y": "Mẹ tự trách"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bé tỉnh nhưng vật vã, quấy khóc khó dỗ, cử động mạnh. Da hồng, niêm mạc miệng hơi khô, chi ấm, đổ đầy mao mạch khoảng 2 giây. Không vàng da.",
+     "k": 1,
+     "hien": "Bé vật vã, quấy khó dỗ."
+    },
+    "mat": {
+     "a": "Hai mắt trũng nhẹ, lần khám trước không trũng.",
+     "k": 1,
+     "hien": "Hai mắt hơi trũng."
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước hơi trũng, không phồng. Cổ mềm.",
+     "k": 1,
+     "hien": "Thóp trước hơi trũng."
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không sờ thấy khối, gan lách không to, nhu động tăng. Nếp véo da bụng mất chậm (khoảng 1–2 giây, chưa quá 2 giây).",
+     "k": 1,
+     "hien": "Bụng mềm; nếp véo da bụng mất chậm."
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 3,37 kg, hai ngày trước 3,55 kg: giảm 180 g, khoảng 5%.",
+     "k": 1,
+     "hien": "Cân 3,37 kg."
+    },
+    "quan_sat_bu_me": {
+     "a": "Ngậm bắt vú tốt, mút háo hức, nuốt được; cuối cữ trớ một ít sữa.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Không tưa, niêm mạc miệng hơi khô, họng không đỏ.",
+     "k": 0
+    },
+    "quan_sat_hau_mon": {
+     "a": "Quanh hậu môn đỏ hơn, trợt nhẹ do phân, không loét, không máu.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, phản xạ bú và Moro tốt, trương lực cơ bình thường, không co giật.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 52 l/p, không rút lõm lồng ngực, không thở rên, không thở sâu kiểu toan. Phổi không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 52 l/p, không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim nhanh đều 156 l/p, T1 T2 rõ, không âm thổi. Mạch bẹn rõ.",
+     "k": 0,
+     "hien": "Tim đều, tần số 156 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "da": {
+     "a": "Da không ban, không mụn mủ, không chấm xuất huyết.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "lyte": {
+     "v": "e",
+     "r": "Na 141 · K 4,1 · Cl 108 mmol/L",
+     "n": "Cần làm: trẻ điều trị tại cơ sở và có mất nước (QĐ 3312/2015, mục 3.2; QĐ 4068, ô [6]). ESPGHAN 2014 (mục 7.4) đo ở mất nước vừa khi bệnh cảnh không tương xứng, ở mọi trẻ mất nước nặng hoặc truyền dịch; ở sơ sinh đang nặng lên thì đo là hợp lý."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "4,1 mmol/L",
+     "n": "Hữu ích: sơ sinh đang quấy, bù qua đường uống; đường huyết nhanh khi rối loạn tri giác (QĐ 4068, ô [6]), WHO 2013 (mục 5.2.2) kiểm tra ở trẻ vật vã có co giật."
+    },
+    "glu": {
+     "v": "a",
+     "r": "4,1 mmol/L",
+     "n": "Đã có đường huyết mao mạch."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "BC 11,4 G/L · Neutrophil 40% · Lymphocyte 50% · Hb 178 g/L · Hct 52% · TC 340 G/L",
+     "n": "Chấp nhận để rà nhiễm khuẩn kèm ở sơ sinh đang nặng lên (QĐ 3312/2015, mục 3.2); công thức máu bình thường không loại trừ, vẫn theo dõi dấu hiệu lâm sàng. Ngưỡng sơ sinh: không có trong tài liệu đã tải."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 5,8 mmol/L · Creatinin 48 µmol/L",
+     "n": "Không bắt buộc; giúp thấy cô đặc do thiếu dịch. Ngưỡng creatinin sơ sinh: không có trong tài liệu đã tải."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Tỷ trọng 1,018 · pH 5,5 · bạch cầu âm · nitrit âm · ceton (+) · hồng cầu âm",
+     "n": "Chấp nhận: rà nhiễm khuẩn tiết niệu khi trẻ tiêu chảy nặng lên (QĐ 3312/2015, mục 2.1b); đừng trì hoãn bù dịch để chờ nước tiểu."
+    },
+    "cay": {
+     "v": "a",
+     "r": "Cơ sở không cấy máu.",
+     "n": "IDSA 2017 (khuyến cáo 9) cấy máu trẻ dưới 3 tháng; QĐ 3312/2015 (mục 3.2) không nêu cấy máu thường quy. Có dấu hiệu nhiễm khuẩn thì chuyển tuyến để cấy và điều trị."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Cơ sở không làm CRP.",
+     "n": "Ngoài bộ xét nghiệm ở đây; ESPGHAN 2014 (mục 7.2) không khuyến cáo CRP thường quy để tìm vi khuẩn."
+    },
+    "soi_phan": {
+     "v": "n",
+     "r": "Không thấy hồng cầu, bạch cầu hay ký sinh trùng.",
+     "n": "Phân không máu: không soi, cấy phân thường quy (WHO 2013, mục 5.1)."
+    },
+    "cay_phan": {
+     "v": "n",
+     "r": "Cơ sở không làm cấy phân.",
+     "n": "Không phân máu, không nghi tả (QĐ 3312/2015, mục 3.2)."
+    },
+    "test_rota": {
+     "v": "n",
+     "r": "Cơ sở không có test nhanh virus trong phân.",
+     "n": "Không đổi cách bù dịch."
+    },
+    "abg": {
+     "v": "n",
+     "r": "Cơ sở không làm khí máu.",
+     "n": "Khí máu khi thở nhanh, nhất là còn thở nhanh sau khi hết mất nước (QĐ 4068, ô [6]); bé thở 52 l/p, dưới 60."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tiêu chảy cấp phân nước ngày thứ 4 nặng hơn, có mất nước (sụt khoảng 5%), không dấu hiệu nguy hiểm, ở sơ sinh 19 ngày tuổi",
+     "ok": 1,
+     "n": "Vật vã, mắt trũng, nếp véo da mất chậm: đủ từ 2 dấu hiệu (QĐ 3312/2015, mục 3.1c); sụt 5% khớp mức mất 5–10% (mục 3.1b). Ở tuổi này bảng phân loại không tính 'uống háo hức'."
+    },
+    {
+     "t": "Mất nước nặng",
+     "n": "Loại: không li bì, nếp véo da chưa mất rất chậm (QĐ 3312/2015, mục 3.1c)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết sơ sinh",
+     "n": "Chưa nghĩ: không sốt, không hạ nhiệt, bú được, thở 52 l/p, không rút lõm, không li bì, không co giật (WHO 2013, mục 3.6). Công thức máu không loại trừ được; theo dõi sát."
+    },
+    {
+     "t": "Rối loạn natri máu (tăng hoặc hạ natri) do tiêu chảy",
+     "n": "Na 141 mmol/L, trong khoảng 130–150 của mất nước đẳng trương (QĐ 3312/2015, mục 3.1d)."
+    },
+    {
+     "t": "Tả",
+     "n": "Phân vàng, không ở vùng đang có dịch tả, không ai trong nhà tiêu chảy, chỉ bú mẹ (QĐ 4178/2007, mục II.1)."
+    },
+    {
+     "t": "Lồng ruột",
+     "n": "Có nôn và quấy nên phải rà lại: nôn không vọt, không mật; không khóc từng cơn kèm tái, không máu, bụng mềm không khối (WHO 2013, Bảng 11, mục 9.4.4)."
+    },
+    {
+     "t": "Tiêu chảy chỉ do kháng sinh của mẹ",
+     "n": "Mẹ đã ngưng hai ngày mà bé nặng lên: không yên tâm quy cho kháng sinh của mẹ; vẫn bù dịch như tiêu chảy cấp và rà nguyên nhân khác mỗi lần đánh giá."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nâng mức chăm sóc, không cho về: nhập đơn nguyên Nhi để bù dịch có theo dõi, hoặc giữ tại góc điều trị tiêu chảy 4 giờ rồi quyết",
+     "v": "c",
+     "n": "Hai cách: trẻ 0–2 tháng có mất nước phải chuyển đến bệnh viện (QĐ 2341/2024, Bảng kiểm 4) và có mất nước thì nhập khu điều trị tiêu chảy (QĐ 4068, ô [2]); WHO 2013 (mục 5.2.2) bù ORS 4 giờ tại phòng khám rồi đánh giá lại, và QĐ 3312/2015 (mục 5.1) không kể mất nước vừa trong chỉ định nhập viện nếu bù uống chưa thất bại. Bé 19 ngày, đã thất bại ở nhà: ưu tiên nhập đơn nguyên Nhi."
+    },
+    {
+     "t": "Phác đồ B: ORS áp lực thẩm thấu thấp khoảng 250 ml (75 ml/kg) trong 4 giờ, mỗi 1–2 phút một thìa; nôn thì nghỉ 10 phút rồi cho chậm hơn",
+     "v": "c",
+     "n": "QĐ 3312/2015 mục 4.1 (cân nặng × 75 ml); WHO 2013 Chart 14 (dưới 6 kg: 200–400 ml)."
+    },
+    {
+     "t": "Tiếp tục bú mẹ theo nhu cầu trong lúc bù dịch; không thêm thức uống nào khác",
+     "v": "c",
+     "n": "QĐ 3312/2015 mục 4.4; WHO 2013 mục 5.2.2."
+    },
+    {
+     "t": "Đánh giá lại sau 4 giờ, sớm hơn nếu nặng lên: cân, mắt, véo da, tri giác, nôn, tã; hết mất nước thì chuyển Phác đồ A, còn thì lặp lại Phác đồ B; uống không được, nôn liên tục thì qua ống thông dạ dày hoặc tĩnh mạch; nặng thì Phác đồ C",
+     "v": "c",
+     "n": "QĐ 3312/2015 mục 4.1; WHO 2013 mục 5.2.2; ESPGHAN 2014 mục 8.3, 8.4."
+    },
+    {
+     "t": "Giải thích cho mẹ và bà: sữa mẹ là thức uống tốt nhất lúc này, không ngưng bú; mẹ vẫn uống nifedipin theo đơn và hỏi bác sĩ sản",
+     "v": "c",
+     "n": "Bú mẹ tiếp tục suốt đợt tiêu chảy (IDSA 2017 khuyến cáo 44). Nifedipin tương thích với bú mẹ (ESH 2023, mục 16.1.8) hoặc nên tránh, ưu tiên chẹn kênh canxi tác dụng kéo dài khác (VSH 2022, Bảng 11)."
+    },
+    {
+     "t": "Kẽm: 5 mg/ngày (WHO 2024) hoặc 10 mg/ngày (WHO 2013) khi bé hết nôn, hoặc chưa dùng ở trẻ dưới 1 tháng",
+     "v": "a",
+     "n": "WHO 2024 khuyến cáo 3c; WHO 2013 Chart 15; QĐ 3312/2015 mục 4.3 chỉ từ 1 tháng."
+    },
+    {
+     "t": "Men vi sinh (Saccharomyces boulardii)",
+     "v": "a",
+     "n": "QĐ 3312/2015 mục 4.5; WHO 2024 khuyến cáo 4a khuyên không dùng."
+    },
+    {
+     "t": "Chuyển Bệnh viện Nhi tỉnh, vừa đi vừa cho bú và đút ORS",
+     "v": "a",
+     "n": "Đúng nếu cơ sở không theo dõi được trẻ sơ sinh nội trú (QĐ 2341/2024, Bảng kiểm 4). Ở đây có đơn nguyên Nhi nên bù dịch tại chỗ; chuyển khi thất bại hoặc có dấu hiệu nặng."
+    },
+    {
+     "t": "Truyền dịch tĩnh mạch ngay vì bà yêu cầu",
+     "v": "w",
+     "n": "Đường uống là lựa chọn đầu; tĩnh mạch khi sốc, rối loạn tri giác, nặng lên dù bù đường uống, nôn dai dẳng, chướng bụng (ESPGHAN 2014, mục 8.4)."
+    },
+    {
+     "t": "Kê kháng sinh cho bé",
+     "v": "w",
+     "n": "Phân nước, không dấu nhiễm khuẩn: không kháng sinh (QĐ 3312/2015 mục 4.2; WHO 2024; IDSA 2017 khuyến cáo 36)."
+    },
+    {
+     "t": "Thuốc chống nôn, racecadotril hoặc diosmectit",
+     "v": "w",
+     "n": "QĐ 3312/2015 mục 4.5 không dùng thuốc cầm nôn; không có dữ liệu racecadotril, diosmectit cho dưới 1 tháng trong tài liệu đã tải."
+    },
+    {
+     "t": "Loperamid",
+     "v": "h",
+     "n": "WHO 2013 (mở đầu chương 5): có thể gây tác dụng phụ nguy hiểm, tử vong ở trẻ nhỏ; ESPGHAN 2014 mục 9.3.2 không khuyến cáo."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tiêu chảy cấp phân nước ngày thứ 4, diễn tiến nặng hơn",
+     "Có mất nước (vật vã, mắt trũng, nếp véo da mất chậm; sụt 180 g, khoảng 5%)",
+     "Sơ sinh 19 ngày tuổi, không dấu hiệu nguy hiểm, natri máu bình thường",
+     "Đã loại trừ trên lâm sàng: mất nước nặng, lồng ruột, tả; nhiễm khuẩn huyết chưa thấy nhưng còn theo dõi"
+    ],
+    "phan_tich_chan_doan": [
+     "Tái khám trẻ sơ sinh là khám lại từ đầu: hỏi lại dấu hiệu nặng, cân lại, không chỉ hỏi 'đỡ chưa'.",
+     "Cân nặng cho con số: 3,55 còn 3,37 kg, giảm khoảng 5%. Giảm dưới 5% thường chưa có dấu mất nước, 5–10% là mất nước vừa và nhẹ (QĐ 3312/2015, mục 3.1b).",
+     "Ba dấu hiệu lâm sàng đều chuyển: vật vã, mắt trũng, véo da mất chậm (QĐ 3312/2015, mục 3.1c). Mạch và nhịp thở tăng nhưng bé thở không sâu, chưa 60 l/p (ngưỡng thở nhanh, WHO 2013 mục 3.6).",
+     "'Không cờ đỏ' không có nghĩa là 'cho về': bé chưa có dấu hiệu nguy hiểm, nhưng mất nước ở trẻ dưới 2 tháng đủ để đổi mức chăm sóc (QĐ 2341/2024, Bảng kiểm 4).",
+     "Dừng lại rà soát: nôn và quấy mới xuất hiện có phải lồng ruột, nhiễm khuẩn huyết? Hiện không, nhưng phải khám lại mỗi lần đánh giá."
+    ],
+    "phan_tich_xu_tri": [
+     "Thứ tự: cân, phân loại mất nước, bắt đầu ORS ngay, rồi mới lấy máu (điện giải, đường huyết). Không để xét nghiệm làm chậm bù dịch.",
+     "Thể tích: 3,37 kg × 75 ml ≈ 250 ml trong 4 giờ, tức khoảng 1 ml mỗi phút, đút thìa (QĐ 3312/2015, mục 4.1).",
+     "Nhập đơn nguyên Nhi là cách chọn cho bé này (QĐ 2341/2024; QĐ 4068). Bù 4 giờ tại phòng khám rồi quyết theo WHO 2013 (mục 5.2.2) cũng là cách đúng nếu theo dõi được và giữ lại khi chưa đạt.",
+     "Tiêu chuẩn về nhà: không mất nước, không bệnh kèm cần nội trú, người nhà làm được Phác đồ A và bé uống bù hiệu quả, quay lại được (QĐ 4068, ô [8]).",
+     "Bà nội: công nhận nỗi lo, cho bà xem cân nặng và giao bà việc đếm tã, giữ ấm; tránh cãi đúng sai trước mặt mẹ."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "ORS áp lực thẩm thấu thấp (Phác đồ B)",
+      "ham_luong": "Gói pha đúng thể tích ghi trên gói",
+      "lieu": "Khoảng 250 ml trong 4 giờ (75 ml/kg × 3,37 kg), bé còn muốn thì cho thêm",
+      "duong": "Uống bằng thìa",
+      "thoi_diem": "Mỗi 1–2 phút một thìa, ngay khi nhập viện",
+      "so_ngay": "4 giờ đầu, đánh giá lại",
+      "ghi_chu": "QĐ 3312/2015 mục 4.1; WHO 2013 Chart 14."
+     },
+     {
+      "thuoc": "ORS duy trì sau khi hết mất nước (Phác đồ A)",
+      "ham_luong": "Như trên",
+      "lieu": "Khoảng 50 ml sau mỗi lần đi ngoài (khung 50–100 ml)",
+      "duong": "Uống bằng thìa",
+      "thoi_diem": "Sau mỗi lần đi ngoài",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "QĐ 3312/2015 mục 4.1; WHO 2013 Chart 15."
+     },
+     {
+      "thuoc": "Kẽm (không bắt buộc ở trẻ dưới 1 tháng)",
+      "ham_luong": "Chế phẩm kẽm cho trẻ",
+      "lieu": "5 mg/ngày (WHO 2024) hoặc 10 mg/ngày (WHO 2013)",
+      "duong": "Uống",
+      "thoi_diem": "Khi hết nôn, một lần mỗi ngày",
+      "so_ngay": "10–14 ngày",
+      "ghi_chu": "WHO 2024 khuyến cáo 3c; WHO 2013 Chart 15; QĐ 3312/2015 mục 4.3."
+     },
+     {
+      "thuoc": "Nifedipin phóng thích chậm (thuốc của mẹ, đang dùng)",
+      "ham_luong": "30 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Theo bác sĩ sản",
+      "ghi_chu": "Giữ nguyên, mẹ hỏi bác sĩ sản (ESH 2023 mục 16.1.8; VSH 2022 Bảng 11)."
+     }
+    ],
+    "dan_do": [
+     "Trong viện: đút ORS từng thìa, bé đòi bú thì cho bú; báo ngay nếu nôn liên tục, li bì, không bú, sốt, bụng chướng, phân máu.",
+     "Giữ tã để điều dưỡng cân và đếm.",
+     "Mí mắt bé hơi nặng, phù thì báo: ngưng ORS, tiếp tục bú mẹ (WHO 2013, mục 5.2.2).",
+     "Trước khi về: tự pha đúng ORS, đút đúng cách, biết dấu hiệu quay lại (QĐ 4068, ô [8]).",
+     "Cả nhà rửa tay trước khi bế, cho bú và sau thay tã (QĐ 3312/2015, mục 6)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé được nhập đơn nguyên Nhi, uống ORS từng thìa và bú mẹ; sau 4 giờ uống được hơn 250 ml, hết vật vã, mắt đỡ trũng, nếp véo da mất ngay, cân 3,48 kg, chuyển Phác đồ A. Không phải truyền dịch, không dùng kháng sinh. Theo dõi hai đêm: hết nôn, số lần đi ngoài giảm còn 5, cân 3,54 kg, ra viện. Khám lại lúc 26 ngày tuổi (ngày bệnh thứ 11): phân vàng sệt như cũ từ ba hôm trước, bú mẹ hoàn toàn, cân 3,74 kg. Huyết áp của mẹ ổn, bác sĩ sản cho tiếp tục thuốc. Bà Hiền nhận việc đếm tã và thôi đòi ngưng bú.",
+ "nhieu": [
+  "Mẹ tự uống amoxicillin–clavulanic 5 ngày: lời giải thích hấp dẫn cho phân lỏng, có thể góp phần, nhưng ngưng rồi bệnh vẫn nặng lên. Đừng dừng suy nghĩ ở đó.",
+  "Thuốc hạ áp của mẹ: bà nội cho là 'sữa độc'. Tài liệu đã tải không nêu thuốc này gây tiêu chảy ở trẻ bú; ngưng bú mới là việc làm bé thiếu dịch.",
+  "Trẻ bú mẹ vốn đi nhiều lần: mẹ nghĩ bình thường; chỉ so với nền của chính bé mới thấy tiêu chảy.",
+  "Gia đình ép đi khám: bà muốn nước lá, truyền dịch; bố mẹ cần lời bác sĩ để giữ bú mẹ."
+ ],
+ "bai_hoc_bien": [
+  "Sơ sinh bị tiêu chảy: trước hết tìm dấu hiệu bệnh nặng, phân loại mất nước bằng bảng cho trẻ dưới 2 tháng, cân, và hẹn sát (2 ngày).",
+  "'Nặng hơn' đổi mức chăm sóc dù chưa có cờ đỏ: cùng một bệnh, có mất nước ở trẻ 19 ngày tuổi thì không còn là ca tại nhà.",
+  "Hỏi thuốc ở trẻ bú mẹ gồm ba câu riêng: bé đã uống gì, mẹ được kê gì, mẹ tự mua gì.",
+  "Xét nghiệm cơ bản đủ cho ca này; thứ thay cho CRP và cấy là khám lại lặp đi lặp lại.",
+  "Nói với gia đình bằng việc làm cụ thể: viết lời dặn, giao việc đếm tã, giữ bú mẹ."
+ ],
+ "diem_nho": [
+  "Trẻ 1 tuần – 2 tháng: mất nước khi có 2 dấu hiệu trong vật vã/li bì, mắt trũng, véo da chậm/rất chậm (QĐ 3312/2015, mục 3.1c).",
+  "Không mất nước: bú mẹ thêm, ORS, khám lại sau 2 ngày; có mất nước: đến bệnh viện (QĐ 2341/2024, Bảng kiểm 4).",
+  "Phác đồ B: cân nặng × 75 ml trong 4 giờ (QĐ 3312/2015, mục 4.1).",
+  "Phân nước: không kháng sinh, không thuốc cầm tiêu (QĐ 3312/2015, mục 4.2, 4.5).",
+  "Dấu hiệu nguy hiểm sơ sinh: bú kém, co giật, li bì, thở ≥ 60 l/p, rút lõm nặng, sốt > 38 °C, hạ thân nhiệt < 35,5 °C (WHO 2013, mục 3.6)."
+ ],
+ "nguon": [
+  "QĐ 3312/2015 – Bộ Y tế, Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em, bài Tiêu chảy cấp mục 1–6",
+  "QĐ 2341/2024 – Bộ Y tế, Hướng dẫn xử trí lồng ghép bệnh trẻ em (IMCI), mục 2.2 và Bảng kiểm 4",
+  "QĐ 4068 – Bộ Y tế, Quy trình chuyên môn khám chữa bệnh: điều trị bệnh tiêu chảy cấp ở trẻ em, phiên bản 1.0 (2016)",
+  "QĐ 4178/2007 – Bộ Y tế, Hướng dẫn chẩn đoán, điều trị bệnh tả",
+  "WHO 2013 – Pocket book of hospital care for children, ấn bản 2 (chương 3, 5, 9)",
+  "WHO 2024 – Guideline on management of pneumonia and diarrhoea in children up to 10 years of age",
+  "ESPGHAN/ESPID 2014 – Guarino A, et al. J Pediatr Gastroenterol Nutr 2014;59(1):132-52",
+  "IDSA 2017 – Infectious Diarrhea Guidelines, Clin Infect Dis 2017;65(12):e45-e80",
+  "WHO AWaRe 2022 – The WHO AWaRe antibiotic book, chương 8 (Oral and dental infections)",
+  "ESH 2023 – Guidelines for the management of arterial hypertension, mục 16.1.8",
+  "VSH 2022 – Highlights of the 2022 Vietnamese Society of Hypertension guidelines, Bảng 11",
+  "Nguồn bổ sung tự tìm: SPS NHS 2026 – Using penicillin antibiotics during breastfeeding (cập nhật 22/01/2026), https://sps.nhs.uk/articles/using-penicillin-antibiotics-during-breastfeeding/"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 24/12/2026, bản 1. Đặc tả: nam sơ sinh, 2 lượt, điển hình, không bẫy, nặng hơn, không cờ đỏ, mẹ tự uống thuốc 5 ngày, thuốc hạ áp của mẹ, chỉ xét nghiệm cơ bản, khởi phát không rõ, gia đình ép đi khám, khỏi. Đáp án: lượt 1 cho về hẹn, lượt 2 nhập viện.",
+  "Đã đọc: TL-0037 Tiêu chảy cấp mục 1–6; QĐ 2341 mục 2.2, Bảng kiểm 4 (kho cũ); QĐ 4068 (kho cũ; trong văn bản ghi 'Phiên bản 1.0, …./2016', tên tệp ghi 2024); TL-0176 mục II, III; TL-0250 mục 3.6, 3.8, 5.1–5.2, 9.4.4; TL-0245 khuyến cáo 1a, 3, 4; TL-0268 mục 6.1, 7, 8, 9.3; TL-0230 khuyến cáo 9, 30, 36, 44; TL-0312 mục 16.1.8; TL-0289 Bảng 11; TL-0018 chương 8.",
+  "Sổ mâu thuẫn đã theo: kẽm, racecadotril, diosmectit, loperamid dưới 1 tháng (NH-0513); probiotic; lịch tái khám (NH-0400); nifedipin khi cho bú; tiêu chí cho về sơ sinh không mất nước (NH-0477).",
+  "Chỗ thiếu: khoảng tham chiếu công thức máu, creatinin sơ sinh; dữ liệu kẽm, racecadotril, diosmectit dưới 1 tháng; thuốc hạ áp của mẹ gây tiêu chảy ở con. Số liệu bệnh cảnh và kết cục là thiết kế của ca."
+ ]
+}
