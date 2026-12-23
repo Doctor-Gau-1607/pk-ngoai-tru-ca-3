@@ -1,0 +1,934 @@
+{
+ "ma_ca": "DL-0117",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "DL_viem_da_tiep_xuc",
+ "so_cai": {
+  "chuyen_khoa": "Da liễu",
+  "chan_doan_dich": "Viêm da tiếp xúc",
+  "chan_doan_phai_loai_tru": [
+   "Chàm",
+   "Nấm da",
+   "Zona"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Tài xế công nghệ",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc hạ áp đang dùng",
+  "ly_do_that_su_den_kham": "Mâu thuẫn gia đình"
+ },
+ "benh_nhan": {
+  "ten": "Phan Thành Lợi",
+  "tuoi": 49,
+  "gioi": "Nam",
+  "nghe": "Tài xế xe ôm công nghệ (xe máy): chở khách, giao hàng 10–12 giờ mỗi ngày, hay chạy ca tối",
+  "can_nang": 70,
+  "chieu_cao": 167,
+  "xung_ho": "Bác sĩ gọi 'anh'. Anh Lợi xưng 'tôi', gọi 'bác sĩ'.",
+  "tinh_cach": "Hay lo xa, nói nhanh, hỏi dồn, tra mạng nhiều; thương vợ con nhưng sĩ diện, ngại kể chuyện nhà.",
+  "kieu_nhieu": "Sợ hãi quá mức: tin mình bị giời leo “chạy đủ vòng là chết”, hỏi đi hỏi lại về ung thư da, cắt tay; đòi xét nghiệm hết, đòi tiêm; sau đó sợ cả thuốc bôi. Chỉ dịu khi được hỏi sợ điều gì và được giải thích cụ thể từng điều.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c99a72",
+   "toc": "#1c1612",
+   "kieuToc": "ngan",
+   "ao": "#3f6e5a",
+   "aoKieu": "dong_phuc",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Nổi mẩn đỏ, ngứa ở mu hai bàn tay khoảng 9 ngày, sợ bị giời leo",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm xét nghiệm cơ bản: công thức máu, sinh hóa nền, tổng phân tích nước tiểu, soi tươi KOH, điện tim. Không làm được test áp, IgE, Tzanck, PCR, sinh thiết da; không có X-quang, siêu âm."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Phan Thành Lợi, 49 tuổi, chạy xe ôm công nghệ, đang điều trị tăng huyết áp. Đến vì nổi mẩn đỏ, ngứa ở mu hai bàn tay khoảng 9 ngày, tự bôi thuốc không đỡ, rất lo. Sinh hiệu: mạch 88 l/p, HA 154/94 mmHg, nhiệt độ 36,8 °C, nhịp thở 18 l/p, SpO₂ 98%. Cân nặng 70 kg, chiều cao 167 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Lợi không sốt, không phù mặt môi, không khó thở; tổn thương khu trú hai mu tay, khoảng 1% diện tích da. Tài liệu đã tải không nêu chỉ định nhập viện cho thể khu trú này; điều trị chính là loại tác nhân và bôi thuốc tại nhà (QĐ 4416/2023, Viêm da tiếp xúc mục 3.2.1). Nằm viện làm anh mất thu nhập nhiều ngày, càng tin mình mắc bệnh nguy hiểm, và vợ càng nghĩ đây là bệnh lây nặng.",
+    "chuyen_tuyen": "Chuyển anh lên da liễu ngay hôm nay là chưa cần: viêm da tiếp xúc chẩn đoán bằng lâm sàng và hỏi tiếp xúc (QĐ 4416/2023 mục 2.1.3), thuốc điều trị có sẵn. Test áp không cần để quyết định điều trị hôm nay. Anh mất một ngày chạy xe, ban vẫn chưa được bôi đúng thuốc, đôi tay vẫn tiếp xúc tác nhân, và nỗi sợ “bệnh nặng phải chuyển tuyến” tăng thêm."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi bị giời leo phải không? Nghe người ta nói nó chạy đủ một vòng là chết. Hai mu bàn tay tôi đỏ, ngứa hơn một tuần nay, bôi thuốc giời leo mà không đỡ. Bác sĩ cho tôi xét nghiệm hết đi, cần tiêm gì cho nhanh tôi cũng chịu.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "154/94",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": [
+     "Huyết áp 154/94 mmHg cao"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai mu bàn tay nổi đỏ, ngứa khoảng 9 ngày, tay phải nhiều hơn. Anh sợ là giời leo.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời gian"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Đầu tiên đỏ và ngứa ở mu bàn tay phải gần gốc ngón cái, 2 ngày sau nổi sẩn và mụn nước li ti; tay trái nổi sau đó vài ngày, nhẹ hơn. Ngứa là chính, ra mồ hôi thì xót. Trước khi nổi không đau, không tê, không nóng rát theo dải nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngứa, hai bên, không có tiền triệu đau thần kinh"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Chạy xe máy chở khách, giao hàng 2 năm nay, 10–12 giờ mỗi ngày, hai tay trên ghi đông, nắng nóng ra mồ hôi nhiều. Mặc áo khoác dài tay. Hai năm trước đó chưa bị vậy bao giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nghề: tay bít mồ hôi, tiếp xúc đồ chạy xe"
+    },
+    {
+     "id": "nghi_nguyen",
+     "noi_dung": "Anh bảo không biết vì sao: không ăn gì lạ, không bị côn trùng cắn, không đổi xà phòng. Anh đoán “nóng gan” hoặc nắng quá.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nhiễu: anh không thấy yếu tố khởi phát, tự quy cho nóng gan, nắng",
+     "nhieu": 1
+    },
+    {
+     "id": "gang",
+     "noi_dung": "Khoảng 3 tuần trước con gái mua tặng đôi găng chạy xe mới: vải pha giả da, có miếng ốp giả da ở mu bàn tay, lót mút, khóa dán ở cổ tay. Anh đeo suốt ca từ hôm đó, trong găng ướt mồ hôi; lúc đã ngứa vẫn đeo để “che cho khỏi nắng”. Trước đó đeo găng vải thun cũ.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Anh không coi găng là nguyên nhân. Chỉ kể khi bác sĩ hỏi cụ thể có vật gì mới chạm vào tay mấy tuần trước, đi xe đeo găng gì, đồ nào mới mua hay được tặng.",
+     "y": "Vật mới tiếp xúc đúng vùng ban, khoảng 12 ngày trước khi nổi"
+    },
+    {
+     "id": "tx_khac",
+     "noi_dung": "Có cồn rửa tay dùng lau quai mũ cho khách, ngày vài lần, dùng cả năm nay. Bao tay lái cao su cũ, dùng hơn một năm. Không rửa xe bằng hóa chất, không làm hồ, sơn, vườn.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiếp xúc khác: cồn, bao tay lái đã dùng lâu",
+     "nhieu": 1
+    },
+    {
+     "id": "tu_dieu_tri",
+     "noi_dung": "Ra hiệu thuốc nói “giời leo”, được bán kem acyclovir, bôi 4 ngày không đỡ. Tối hôm kia hàng xóm bảo đắp đậu xanh giã, đắp xong rát và đỏ hơn. Không uống thuốc gì cho bệnh da.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã tự điều trị theo hướng zona, có đắp chất lạ"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Tăng huyết áp 2 năm, được trạm y tế cấp amlodipin 5 mg, mỗi sáng 1 viên. Đo ở trạm thường khoảng 130/80. Không dùng thuốc khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc hạ áp đang dùng"
+    },
+    {
+     "id": "bo_thuoc",
+     "noi_dung": "Bốn ngày nay anh tự bỏ amlodipin vì đọc trên mạng “uống thuốc huyết áp bị nổi mẩn”. Bỏ rồi ban vẫn không bớt.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi “đang uống thuốc gì” thì chỉ kể tên thuốc. Chỉ nói đã bỏ khi bác sĩ hỏi uống có đều không, hoặc hỏi vì sao hôm nay huyết áp cao.",
+     "y": "Tự ngưng thuốc hạ áp vì sợ dị ứng thuốc"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không chàm từ nhỏ, không hen, không viêm mũi dị ứng, da không khô. Từng bị thủy đậu lúc nhỏ. Không đái tháo đường, không dị ứng thuốc đã biết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không nền cơ địa; từng thủy đậu nên zona vẫn phải xét"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Không sốt, không sưng mặt, môi, không khó thở, không loét miệng, không nổi ở nơi khác (cẳng tay, mặt, bẹn, chân). Vợ, con, cháu không ai ngứa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khu trú, không toàn thân, không lây trong nhà"
+    },
+    {
+     "id": "lo_so",
+     "noi_dung": "Chú ruột anh bị zona ở ngực, đau mấy tháng. Anh đọc thêm trên mạng rồi nghĩ đến ung thư da, hoại tử phải cắt tay, mất nghề; mấy đêm ngủ chập chờn, đêm nào cũng lấy đèn pin soi xem ban “chạy” tới đâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sợ hãi quá mức: cần biết sợ gì mới trấn an đúng"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Vợ (chị Tuyết) nghi anh mắc “bệnh lây ngoài đường” vì hay chạy đêm chở khách nữ. Một tuần nay chị ngủ riêng, giặt khăn riêng, không cho anh bế cháu ngoại; tối qua cãi nhau to. Anh đi khám mong bác sĩ nói chắc có lây không và cho tờ giấy đưa vợ. Anh khẳng định không quan hệ ngoài, không có triệu chứng ở bộ phận sinh dục.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng, nhẹ nhàng: ở nhà vợ con nói gì, vì sao đi khám đúng hôm nay, anh mong điều gì ở lần khám này.",
+     "y": "Lý do thật đến khám: mâu thuẫn gia đình"
+    }
+   ],
+   "kham": {
+    "da": {
+     "a": "Mu bàn tay phải, phía ngón cái lan về cổ tay: mảng hồng đỏ khoảng 4 × 3 cm gồm sẩn phù và mụn nước nhỏ căng bóng, ranh giới không thật rõ, vài vết gãi; không mủ, không vảy viền, không lành giữa. Mu bàn tay trái cùng vị trí: mảng tương tự nhẹ hơn, khoảng 2 × 3 cm, ít mụn nước. Lòng bàn tay, kẽ ngón không tổn thương, không đường hầm ghẻ. Cẳng tay, mặt, cổ, thân, bẹn, chân bình thường. Không xếp theo dải thần kinh, có ở cả hai bên. Ước khoảng 1% diện tích da.",
+     "k": 1,
+     "hien": "Mu bàn tay phải, phía ngón cái lan về cổ tay: mảng hồng đỏ khoảng 4 × 3 cm, lấm tấm nốt nhỏ nổi gờ, có đầu trong bóng, vài vết gãi (ảnh). Mu bàn tay trái cùng vị trí: mảng tương tự nhẹ hơn, khoảng 2 × 3 cm. Lòng bàn tay, kẽ ngón, cẳng tay, mặt, thân, chân không tổn thương.",
+     "media": [
+      {
+       "vi_tri": "Mu bàn tay phải",
+       "id": "HA-DA-0587",
+       "chu": "Mảng hồng đỏ gồm sẩn phù và mụn nước nhỏ căng bóng ở mu bàn tay."
+      }
+     ]
+    },
+    "toan_than": {
+     "a": "Tỉnh, bồn chồn, hỏi dồn, hay chìa tay ra xem lại. BMI ≈ 25,1 kg/m². Da niêm hồng, không phù.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Mặt, mi mắt, môi không phù, không ban. Miệng không loét. Hạch cổ không to.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Cảm giác hai bàn tay bình thường; không đau tăng khi chạm, không tăng cảm theo dải da. Sức cơ bình thường.",
+     "k": 0
+    },
+    "da_dau_mong": {
+     "a": "Móng tay, móng chân không dày, không đổi màu. Da đầu bình thường.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "soi_nam": {
+     "v": "a",
+     "r": "Cạo vảy mép mảng mu tay phải, soi tươi KOH: không thấy sợi nấm.",
+     "n": "Chấp nhận, không bắt buộc: nấm da nằm trong chẩn đoán phân biệt (QĐ 4416/2023, Viêm da tiếp xúc mục 2.1.4; soi tươi: Bệnh da do nấm sợi mục 2.2). Hình thái ở đây không gợi ý nấm."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "BC 7,4 G/L · Neutrophil 60% · Lympho 30% · Eos 3% · Hb 146 g/L · TC 250 G/L",
+     "n": "Không cần: không sốt, không dấu nhiễm khuẩn; chẩn đoán dựa lâm sàng và tiếp xúc (QĐ 4416/2023 mục 2.1.3). Xét nghiệm “cho yên tâm” không đổi xử trí và củng cố nỗi sợ."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 5,1 mmol/L · Creatinin 88 µmol/L · eGFR 93 mL/ph/1,73m²",
+     "n": "Không phục vụ chẩn đoán da; chấp nhận nếu gộp vào theo dõi định kỳ tăng huyết áp."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Glucose đói 5,4 mmol/L",
+     "n": "Không cần cho ban da; chấp nhận nếu định dùng corticoid toàn thân hoặc theo dõi định kỳ."
+    },
+    "ige_tong": {
+     "v": "n",
+     "r": "Cơ sở không làm được.",
+     "n": "Không cần: viêm da tiếp xúc dị ứng là quá mẫn típ IV (QĐ 4416/2023 mục 1.3), IgE không chỉ ra dị nguyên."
+    },
+    "test_ap": {
+     "v": "n",
+     "r": "Cơ sở không làm được. Làm ở da liễu tuyến trên.",
+     "n": "Chưa làm hôm nay: đang viêm cấp, cần điều trị trước; test áp xác định dị nguyên (QĐ 4416/2023 mục 2.1.2), bàn khi da lành."
+    },
+    "tzanck": {
+     "v": "n",
+     "r": "Cơ sở không làm được.",
+     "n": "Không cần: zona chủ yếu chẩn đoán lâm sàng (QĐ 4416/2023, Zona mục 2.3), bệnh cảnh này không hợp zona."
+    },
+    "sinh_thiet_da": {
+     "v": "n",
+     "r": "Cơ sở không làm được.",
+     "n": "Không cần: mô bệnh học chỉ để phân biệt khi không điển hình (DDG 2022 mục 2.2.3)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm da tiếp xúc (nghi dị ứng) giai đoạn cấp ở mu hai bàn tay, phải nặng hơn, nghi do đôi găng chạy xe mới; khoảng 1% diện tích da",
+     "n": "Sẩn, mụn nước, ngứa nhiều; chẩn đoán dựa lâm sàng và yếu tố tiếp xúc (QĐ 4416/2023, Viêm da tiếp xúc mục 2.1.1, 2.1.3). Đeo găng mới khoảng 12 ngày thì nổi, khớp thời gian mẫn cảm 5–21 ngày (mục 1.3); đắp đậu xanh làm kích ứng thêm.",
+     "ok": 1
+    },
+    {
+     "t": "Zona (giời leo)",
+     "n": "Zona: đau rát, dị cảm trước 1–5 ngày, mụn nước chùm theo một dây thần kinh, thường một bên, không vượt đường giữa (QĐ 4416/2023, Zona mục 2.1). Anh bị cả hai tay, ngứa là chính, không tiền triệu."
+    },
+    {
+     "t": "Nấm da (nấm bàn tay)",
+     "n": "Nấm sợi: mảng đỏ hình tròn, nhiều cung, vảy, lành giữa, lan ra; nấm bàn tay có thể dạng mụn nước hoặc dày sừng (QĐ 4416/2023, Bệnh da do nấm sợi mục 2.1, 2.4). Ban hai tay xuất hiện nhanh sau găng mới, không vảy viền; KOH âm tính nếu làm."
+    },
+    {
+     "t": "Chàm (viêm da cơ địa, chàm tổ đỉa)",
+     "n": "Viêm da cơ địa cần hình thái – vị trí điển hình, mạn tính tái phát, tiền sử dị ứng (tiêu chuẩn Hanifin–Rajka, QĐ 4416/2023, Viêm da cơ địa mục 2.3.1): anh bị lần đầu lúc 49 tuổi, không cơ địa, lòng bàn tay và kẽ ngón không có mụn nước sâu."
+    },
+    {
+     "t": "Viêm da tiếp xúc kích ứng (mồ hôi bít trong găng, cồn rửa tay, đậu xanh đắp)",
+     "n": "Lâm sàng giống thể dị ứng, đôi khi rất khó phân biệt (QĐ 4416/2023 mục 2.2.1). Chưa loại hẳn, có thể góp phần; xử trí ban đầu giống nhau, phân biệt chắc bằng test áp (mục 2.2.2)."
+    },
+    {
+     "t": "Dị ứng thuốc do amlodipin",
+     "n": "Anh dùng ổn định 2 năm, không đổi thuốc; ban chỉ ở đúng vùng găng che, không toàn thân, ngưng 4 ngày không bớt. Không có lý do bỏ thuốc."
+    },
+    {
+     "t": "Viêm da tiếp xúc do ánh sáng",
+     "n": "Phải xét vì anh phơi nắng cả ngày (QĐ 4416/2023 mục 2.1.4). Thể này ở vùng hở ra nắng; mặt không bị, ban nằm dưới lớp găng."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng ngay đôi găng mới, giữ lại (cả nhãn) để làm test sau; che nắng bằng tay áo dài phủ mu tay hoặc găng vải cotton không ốp da, không lót cao su",
+     "v": "c",
+     "n": "QĐ 4416/2023, Viêm da tiếp xúc mục 3.1: tìm và loại bỏ căn nguyên; DDG 2022 mục 3.2: tránh nghiêm ngặt là chìa khóa. Gợi ý cotton: không có trong tài liệu đã tải (DDG 4.1.4: thường có găng thay thế phù hợp)."
+    },
+    {
+     "t": "Corticoid bôi loại mạnh lên mu hai bàn tay (vd betamethason dipropionat 0,05% kem) 1–2 lần/ngày, tái khám sau 2 tuần, tổng 2–4 tuần",
+     "v": "c",
+     "n": "QĐ 4416/2023 mục 3.2.1: bàn tay dùng loại mạnh, 1–2 lần/ngày, 2–4 tuần hoặc tới khi lành. DDG 2022 mục 3.3.1.2: đầu tay, ưu tiên TIX ≥ 2, giai đoạn cấp dùng đủ mạnh. ESCD 2022, chàm bàn tay, Bảng 8 (chàm tay mức vừa: trung bình và mạnh)."
+    },
+    {
+     "t": "Giải thích bôi đủ, lớp mỏng phủ kín chỗ ban; thuốc an toàn khi dùng đúng hạn, teo da là do dùng mạnh kéo dài",
+     "v": "c",
+     "n": "Tác dụng phụ tùy hiệu lực, lượng, thời gian, số lần, vị trí; cần nhận ra và giải tỏa nỗi sợ corticoid bôi vì ảnh hưởng tuân thủ (ESCD 2022, chàm bàn tay, mục điều trị tại chỗ); teo da, giãn mạch (QĐ 4416/2023 mục 3.2.1)."
+    },
+    {
+     "t": "Dưỡng ẩm không hương liệu nhiều lần/ngày; rửa tay nước ấm, sữa rửa dịu nhẹ; bỏ đậu xanh và kem acyclovir",
+     "v": "c",
+     "n": "QĐ 4416/2023 mục 3.1, 3.2.1 (dưỡng ẩm nhiều lần/ngày); DDG 2022 mục 4.1.5 (syndet dịu pH 5,5). Acyclovir không trị viêm da tiếp xúc; đắp lá, hạt: nguồn kích ứng thêm."
+    },
+    {
+     "t": "Kháng histamin ít gây buồn ngủ khi ngứa: loratadin 10 mg hoặc fexofenadin 180 mg, 1 viên/ngày",
+     "v": "c",
+     "n": "QĐ 4416/2023 mục 3.2.1: kháng histamin uống để giảm ngứa. QĐ 3942/2014 (thuốc kháng histamin H1, mục 2a, Bảng 3): liều; loratadin liều thường không an thần, fexofenadin không an thần – hợp người chạy xe."
+    },
+    {
+     "t": "Uống lại amlodipin 5 mg từ hôm nay, không tự ngưng; đo lại huyết áp cuối buổi và ở lần tái khám",
+     "v": "c",
+     "n": "Tăng huyết áp cần điều trị đủ hằng ngày, lâu dài; mục tiêu < 140/90 mmHg, thấp hơn nếu dung nạp (QĐ 3192/2010 mục 4.1) hoặc < 130/80 mmHg nếu dung nạp (VSH/VNHA 2024, Bảng 4)."
+    },
+    {
+     "t": "Trấn an có cấu trúc: gọi tên đúng bệnh, chỉ lý do không phải giời leo, không phải ung thư, không lây; nói rõ dấu hiệu nào mới đáng lo",
+     "v": "c",
+     "n": "Viêm da tiếp xúc là phản ứng viêm của da với yếu tố bên ngoài khi tiếp xúc (QĐ 4416/2023 mục 1.1); thông tin cho người bệnh là bước đầu của điều trị (DDG 2022 mục 3.1). Trả lời từng nỗi sợ, không nói chung chung “không sao đâu”."
+    },
+    {
+     "t": "Hỏi riêng chuyện ở nhà; nếu anh đồng ý, giải thích trực tiếp cho vợ (mời đến hoặc gọi điện) và ghi giấy khám nêu chẩn đoán, không lây",
+     "v": "c",
+     "n": "Đây là lý do thật đến khám. Chỉ trao đổi với vợ khi anh đồng ý; giấy chỉ ghi đúng điều khám được."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần; đến sớm nếu có mủ, sưng nóng, sốt, lan nhanh hoặc phù mặt, môi",
+     "v": "c",
+     "n": "Liệu trình bàn tay 2–4 tuần (QĐ 4416/2023 mục 3.2.1); bội nhiễm cần thêm kháng sinh (cùng mục). Mốc 2 tuần: theo đầu dưới của liệu trình."
+    },
+    {
+     "t": "Soi tươi KOH vùng ban",
+     "v": "a",
+     "n": "Chấp nhận để gạt nấm (QĐ 4416/2023, Bệnh da do nấm sợi mục 2.2); không bắt buộc vì hình thái không gợi ý nấm."
+    },
+    {
+     "t": "Thêm prednisolon uống 0,5 mg/kg/ngày (≈ 35 mg), tổng không quá 2 tuần, giảm nhanh",
+     "v": "a",
+     "n": "Cả hai cách đều có nguồn (bôi đơn thuần hoặc thêm uống): QĐ 4416/2023 mục 3.2.1 xếp tổn thương bàn tay vào nhóm dùng corticoid toàn thân (0,5–1 mg/kg/ngày, tối đa 60 mg, 7 ngày rồi giảm, dừng sau 2 tuần); DDG 2022 mục 3.3.3.1 chỉ khi cấp, lan rộng hoặc nặng. Nếu chọn thêm uống ở người huyết áp đang cao phải theo dõi huyết áp (QĐ 3942/2014, cách sử dụng glucocorticoid mục 3: tăng huyết áp)."
+    },
+    {
+     "t": "Tiêm corticoid “cho nhanh khỏi”, hoặc kê corticoid uống kéo dài, lặp lại",
+     "v": "w",
+     "n": "Corticoid toàn thân dài hạn hay lặp lại không chỉ định trong viêm da tiếp xúc (DDG 2022 mục 3.3.3.1); gây giữ nước, tăng huyết áp (QĐ 3942/2014, glucocorticoid mục 3) trên người huyết áp đang cao."
+    },
+    {
+     "t": "Kê acyclovir uống theo hướng zona",
+     "v": "w",
+     "n": "Không có bằng chứng zona: hai bên, không tiền triệu đau (QĐ 4416/2023, Zona mục 2.1). Củng cố nỗi sợ và để tác nhân tiếp tục."
+    },
+    {
+     "t": "Kê chlorpheniramin để giảm ngứa",
+     "v": "w",
+     "n": "Kháng histamin thế hệ 1 gây buồn ngủ, thường cấm cho người vận hành máy móc (QĐ 3942/2014, kháng histamin H1 mục 1b); anh chạy xe cả ngày."
+    },
+    {
+     "t": "Đổi hoặc ngưng amlodipin vì nghi dị ứng thuốc",
+     "v": "w",
+     "n": "Không có dữ kiện dị ứng thuốc; bỏ thuốc làm huyết áp không kiểm soát (QĐ 3192/2010 mục 4.1: điều trị đủ hằng ngày)."
+    },
+    {
+     "t": "Làm trọn bộ xét nghiệm theo yêu cầu (IgE, dấu ấn ung thư…) để anh yên tâm",
+     "v": "w",
+     "n": "Không xét nghiệm nào trong số này chẩn đoán viêm da tiếp xúc (QĐ 4416/2023 mục 2.1.3); tốn tiền, kéo dài lo âu."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm da tiếp xúc (nghi thể dị ứng, ICD-10 L23), giai đoạn cấp, mu hai bàn tay (phải nặng hơn), khoảng 1% diện tích da (DDG 2022 mục 1.1)",
+     "Căn nguyên nghi: đôi găng chạy xe mới (giả da, ốp mu tay, lót mút), đeo bít mồ hôi 10–12 giờ/ngày; chưa xác định dị nguyên bằng test áp",
+     "Không bội nhiễm, không triệu chứng toàn thân",
+     "Kèm theo: tăng huyết áp đang chưa kiểm soát do tự ngưng amlodipin 4 ngày",
+     "Vấn đề tâm lý – gia đình: sợ hãi quá mức; vợ nghi bệnh lây, mâu thuẫn là lý do thật đi khám"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: để anh nói hết nỗi sợ → mốc khởi phát, triệu chứng đầu, có đau trước ban không → vẽ vùng ban lên bàn tay rồi hỏi “cái gì chạm đúng chỗ đó” (găng, bao tay lái, cồn) và “có gì mới trong 3 tuần” → đã bôi, đắp gì → thuốc đang uống và uống có đều → cơ địa → toàn thân, người nhà → khám toàn bộ da → hỏi riêng chuyện gia đình (hỏi phơi nhiễm nghề và sinh hoạt là phần đầu của chẩn đoán, DDG 2022 mục 2.1).",
+     "“Không rõ yếu tố khởi phát” chỉ là anh chưa thấy: đôi găng là đồ bảo hộ nên anh không ngờ. Gần 3 tuần đeo, nổi sau khoảng 12 ngày, hợp thời gian mẫn cảm 5–21 ngày (QĐ 4416/2023 mục 1.3) hoặc 10–15 ngày (DDG 2022 mục 1.3.1). Cao su, chất dẻo, muối crom là các dị nguyên được nêu (QĐ 4416/2023 mục 1.3); găng có thể chứa phụ gia cao su (ESCD 2022, chàm bàn tay, mục phòng ngừa).",
+     "Gỡ “giời leo”: nhìn gần thì cụm mụn nước dễ làm liên tưởng zona, nhưng zona đau trước, theo một dây thần kinh một bên (QĐ 4416/2023, Zona mục 2.1); ban này ngứa, ở hai tay, đúng chỗ găng ốp.",
+     "Trước khi chốt, tự hỏi: còn gì không khớp? Nếu ban không lành dù đã bỏ tác nhân và bôi đúng thì xét lại nấm, chàm, dị ứng chính thuốc bôi (DDG 2022 mục 3.3.1.2) và cân nhắc test áp, sinh thiết (mục 2.2.1, 2.2.3)."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoại trú (ve_hen): khu trú, không toàn thân, không bội nhiễm. Gốc là bỏ tác nhân (QĐ 4416/2023 mục 3.1; DDG 2022 mục 3.2), thuốc chỉ dập viêm.",
+     "Mu bàn tay da mặt duỗi, dùng corticoid mạnh (QĐ 4416/2023 mục 3.2.1). Giai đoạn cấp ẩm hợp dạng kem (DDG 2022 mục 3.3.1.1, 3.3.1.2). Ngày 1 lần thường đủ (ESCD 2022, chàm bàn tay).",
+     "Corticoid toàn thân: hai nguồn khác nhau về chỉ định ở bàn tay (QĐ 4416/2023 mục 3.2.1 theo vị trí; DDG 2022 mục 3.3.3.1 theo độ nặng); bôi tại chỗ là phần chung; thêm uống là tùy chọn, phải cân nhắc huyết áp đang cao.",
+     "Với người sợ hãi: khám kỹ, chỉ tận tay vùng ban, nói rõ “là gì, không là gì, bao lâu đỡ, khi nào quay lại” thay cho một loạt xét nghiệm. Với gia đình: chẩn đoán đúng và lời giải thích cho vợ cũng là điều trị."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Betamethason dipropionat kem",
+      "ham_luong": "0,05%",
+      "lieu": "Lớp mỏng phủ kín vùng ban ở mu hai bàn tay",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "1 lần buổi tối (có thể 2 lần/ngày)",
+      "so_ngay": "14 ngày rồi khám lại; tổng 2–4 tuần",
+      "ghi_chu": "QĐ 4416/2023 mục 3.2.1 (mạnh, 1–2 lần/ngày, 2–4 tuần); AAD-NPF 2021 Table 2 (kem: Class 3). Tương đương: mometason furoat 0,1% mỡ (Class 2); trung bình – mạnh cũng được (ESCD 2022, Bảng 8)."
+     },
+     {
+      "thuoc": "Loratadin",
+      "ham_luong": "10 mg/viên",
+      "lieu": "1 viên",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày khi còn ngứa",
+      "so_ngay": "Tối đa 14 ngày",
+      "ghi_chu": "QĐ 3942/2014, Bảng 3 (kháng histamin thế hệ 2). Số ngày: không có trong tài liệu đã tải. Tương tác với amlodipin: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Kem dưỡng ẩm không hương liệu",
+      "ham_luong": "Không có trong tài liệu đã tải",
+      "lieu": "Đủ phủ hai bàn tay",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Nhiều lần/ngày, sau rửa tay và trước ngủ",
+      "so_ngay": "Suốt đợt điều trị và sau khi lành",
+      "ghi_chu": "QĐ 4416/2023 mục 3.2.1; ESCD 2022 (chàm bàn tay) Bảng 6."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi sáng, uống lại từ hôm nay",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Giữ nguyên đơn trạm y tế; QĐ 3192/2010 mục 4.1."
+     }
+    ],
+    "dan_do": [
+     "Cất đôi găng mới, đừng vứt; không đeo thử lại, kể cả một buổi trưa nắng (DDG 2022 mục 3.2).",
+     "Bôi thuốc mỗi tối đúng 2 tuần, phủ hết chỗ đỏ, không bôi rộng ra da lành, đừng tự bỏ khi vừa đỡ (QĐ 4416/2023 mục 3.2.1).",
+     "Uống lại thuốc huyết áp mỗi sáng; thuốc này không phải thủ phạm (QĐ 3192/2010 mục 4.1).",
+     "Đây không phải giời leo, không lây sang vợ, cháu; bế cháu được. Mụn nước ở tay đừng cạy.",
+     "Tái khám sau 2 tuần; đến ngay nếu mủ, sưng nóng đỏ lan, sốt, phù môi, mí mắt hoặc khó thở (QĐ 4416/2023 mục 3.2.1: bội nhiễm cần kháng sinh)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 14 ngày",
+   "tiep_don": "Anh Lợi tái khám sau 14 ngày: đỡ nhưng chưa khỏi, tay phải còn mảng đỏ, đêm còn ngứa. Sinh hiệu: mạch 80 l/p, HA 136/86 mmHg, nhiệt độ 36,7 °C, nhịp thở 18 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển anh lên da liễu vì “thuốc không ăn thua” là kết luận vội: tay trái gần lành, tay phải hết mụn nước, và thuốc chưa được bôi đều, tác nhân chưa bỏ hẳn. ESCD 2022 (chàm bàn tay) dành test áp cho bệnh trên 3 tháng, không đáp ứng điều trị đúng hoặc nghi dị ứng tiếp xúc – có thể hẹn sau khi da lành. Đi lúc này anh mất ngày công, nghĩ bệnh mình “kháng thuốc”, còn hai nguyên nhân làm chậm lành vẫn nguyên ở nhà.",
+    "nhap_vien": "Không sốt, không mủ, tổn thương đang thu nhỏ: không có lý do nằm viện hay tiêm thuốc (DDG 2022 mục 3.3.3.1: rất ít lý do dùng corticoid toàn thân). Anh Lợi mất thu nhập, huyết áp có thể tăng nếu tiêm corticoid (QĐ 3942/2014, glucocorticoid mục 3), và vợ càng tin đây là bệnh nặng, dễ lây."
+   },
+   "loi_mo": "Bác sĩ ơi, đỡ được chừng một nửa mà chưa hết, đêm vẫn ngứa. Hay thuốc này không hợp? Bác sĩ tiêm cho tôi một mũi cho dứt hẳn được không, vợ tôi nhìn thấy còn đỏ là còn nghi.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "136/86",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Tay trái gần hết. Tay phải hết mụn nước, còn mảng đỏ khô bong vảy, thỉnh thoảng nổi vài nốt nhỏ mới; đêm còn ngứa nhưng ngủ được hơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ một phần"
+    },
+    {
+     "id": "cach_boi",
+     "noi_dung": "Đọc tờ hướng dẫn trong hộp thấy “teo da” nên sợ thuốc “ăn mòn da, ngấm vào máu”. Hai tuần chỉ bôi chừng 4 lần, chấm một tí ở giữa mảng; tuýp còn gần nguyên.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chung “có bôi không” thì đáp “có”. Chỉ kể thật khi bác sĩ hỏi bôi mỗi ngày mấy lần, bôi chừng nào, xin xem tuýp thuốc, hoặc hỏi có sợ gì ở thuốc.",
+     "y": "Không tuân thủ do sợ corticoid"
+    },
+    {
+     "id": "gang_lai",
+     "noi_dung": "Có 5 buổi trưa nắng gắt anh vẫn đeo đôi găng mới vì sợ sạm tay và sợ con gái buồn; tối hôm đó ngứa tăng, nổi thêm nốt.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi thẳng từ lần khám trước có đeo lại đôi găng lần nào không, hoặc hỏi hôm nào ngứa nhiều hơn thì đã làm gì.",
+     "y": "Còn tái tiếp xúc"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Dưỡng ẩm bôi 1–2 lần/ngày, hay quên. Loratadin uống tối, không buồn ngủ. Không đắp thêm gì, không mua thuốc khác.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ha",
+     "noi_dung": "Uống lại amlodipin đều mỗi sáng từ hôm khám.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã dùng lại thuốc hạ áp"
+    },
+    {
+     "id": "boi_nhiem",
+     "noi_dung": "Không mủ, không sưng nóng, không sốt, không lan thêm chỗ nào ngoài hai mu tay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không bội nhiễm, không lan"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Vợ đọc giấy khám thì bớt gay gắt, cho bế cháu, nhưng vẫn ngủ riêng vì “còn đỏ”. Anh đồng ý để bác sĩ gọi giải thích cho chị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mâu thuẫn gia đình còn dai; đồng ý cho trao đổi"
+    }
+   ],
+   "kham": {
+    "da": {
+     "a": "Mu bàn tay phải: mảng hồng nhạt còn khoảng 3 × 2 cm, khô, bong vảy mịn, vài sẩn nhỏ ở mép, không mụn nước, không rỉ dịch, không mủ, không vảy viền hay lành giữa. Mu bàn tay trái: chỉ còn vùng hồng rất nhạt. Không teo da, không giãn mạch. Cẳng tay, lòng bàn tay, kẽ ngón bình thường.",
+     "k": 1,
+     "hien": "Mu bàn tay phải: mảng hồng nhạt còn khoảng 3 × 2 cm, khô, bong vảy mịn, vài nốt nhỏ ở mép, không chảy dịch. Mu bàn tay trái chỉ còn hơi hồng."
+    },
+    "toan_than": {
+     "a": "Tỉnh, còn lo, hỏi nhiều về tiêm thuốc và bệnh có thành mạn tính không.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "soi_nam": {
+     "v": "a",
+     "r": "Soi tươi KOH vảy mép mảng: không thấy sợi nấm.",
+     "n": "Chấp nhận khi còn vảy dai dẳng, nhất là một bên (ESCD 2022, chàm bàn tay, xét nghiệm vi sinh); không bắt buộc vì ban đang thu nhỏ."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "BC 7,0 G/L · Neutrophil 58% · Lympho 32% · Eos 3% · Hb 145 g/L · TC 245 G/L",
+     "n": "Không cần: không dấu nhiễm khuẩn."
+    },
+    "test_ap": {
+     "v": "n",
+     "r": "Cơ sở không làm được.",
+     "n": "Chưa làm lúc còn viêm; bàn khi đã lành (QĐ 4416/2023 mục 2.1.2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm da tiếp xúc ở mu hai bàn tay đang cải thiện, chậm do bôi thuốc không đủ và còn đeo lại găng",
+     "n": "Mụn nước hết, diện tích thu nhỏ: đúng hướng. Mỗi lần tái tiếp xúc dị nguyên lại lên ban sau 48–72 giờ (QĐ 4416/2023 mục 1.3), nên vài buổi đeo găng đủ giữ bệnh dai.",
+     "ok": 1
+    },
+    {
+     "t": "Thất bại điều trị, cần nâng bậc corticoid toàn thân",
+     "n": "Chưa đủ căn cứ: thuốc chưa được dùng đúng nên chưa thể gọi là không đáp ứng."
+    },
+    {
+     "t": "Dị ứng với chính thuốc bôi hoặc tá dược",
+     "n": "Phải nghĩ khi ban nặng lên hay không đỡ dù bôi (DDG 2022 mục 3.3.1.2); ở đây mới bôi vài lần và đang đỡ."
+    },
+    {
+     "t": "Nấm da",
+     "n": "Không vảy viền, không lành giữa, mảng đang thu nhỏ (QĐ 4416/2023, Bệnh da do nấm sợi mục 2.1)."
+    },
+    {
+     "t": "Zona",
+     "n": "Hai tuần qua không thành dải, không đau thần kinh: loại (QĐ 4416/2023, Zona mục 2.1)."
+    },
+    {
+     "t": "Chàm (viêm da cơ địa)",
+     "n": "Chưa đủ tiêu chuẩn mạn tính hay tái phát, không cơ địa (QĐ 4416/2023, Viêm da cơ địa mục 2.3.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi thật cách bôi, gỡ nỗi sợ corticoid bằng con số cụ thể: tuýp này, một lớp mỏng mỗi tối, chỉ thêm 2 tuần",
+     "v": "c",
+     "n": "Tác dụng phụ tùy hiệu lực, lượng, thời gian, số lần và vị trí; nỗi sợ corticoid bôi cản trở tuân thủ (ESCD 2022, chàm bàn tay, mục điều trị tại chỗ)."
+    },
+    {
+     "t": "Tiếp tục betamethason dipropionat 0,05% kem 1 lần/ngày thêm 14 ngày, ngưng sớm khi lành; không quá 4 tuần dùng đều",
+     "v": "c",
+     "n": "QĐ 4416/2023 mục 3.2.1: bàn tay loại mạnh 2–4 tuần hoặc tới khi lành; ESCD 2022 (chàm bàn tay): ngày 1 lần là đủ."
+    },
+    {
+     "t": "Bỏ hẳn đôi găng, kể cả buổi trưa; che nắng bằng tay áo phủ mu tay hoặc găng cotton trơn; giúp anh nói với con gái lý do",
+     "v": "c",
+     "n": "Một lượng nhỏ dị nguyên cũng đủ gây viêm lại (QĐ 4416/2023 mục 1.3); tránh nghiêm ngặt là điều kiện để lui bệnh (DDG 2022 mục 3.2)."
+    },
+    {
+     "t": "Dưỡng ẩm đều, nhất là sau rửa tay và trước ngủ; rửa tay nước ấm, hạn chế xà phòng mạnh",
+     "v": "c",
+     "n": "ESCD 2022 (chàm bàn tay) Bảng 6; DDG 2022 mục 3.3.1.1: chăm sóc nền giảm viêm, giảm ngứa."
+    },
+    {
+     "t": "Giải thích đỡ một phần chưa phải thất bại: hàng rào da cần vài tuần đến vài tháng để phục hồi",
+     "v": "c",
+     "n": "ESCD 2022 (chàm bàn tay), nguyên tắc điều trị: phục hồi chức năng hàng rào mất nhiều tuần hoặc tháng sau khi hết chàm; tránh tái tiếp xúc trước khi lành hẳn."
+    },
+    {
+     "t": "Khi anh đồng ý, gọi điện hoặc mời vợ đến giải thích: bệnh không lây, còn đỏ là da đang lành",
+     "v": "c",
+     "n": "Giải thích đúng phạm vi anh đồng ý; bệnh do da phản ứng với vật tiếp xúc (QĐ 4416/2023 mục 1.1)."
+    },
+    {
+     "t": "Tiếp tục amlodipin 5 mg mỗi sáng",
+     "v": "c",
+     "n": "QĐ 3192/2010 mục 4.1: điều trị đều, lâu dài; mục tiêu < 140/90 mmHg (hoặc < 130/80 mmHg nếu dung nạp, VSH/VNHA 2024 Bảng 4)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần; đến sớm nếu ban đỏ rộng thêm, rát sau khi bôi, mủ hoặc sốt",
+     "v": "c",
+     "n": "Ban xấu đi khi bôi cần nghĩ dị ứng thuốc bôi (DDG 2022 mục 3.3.1.2)."
+    },
+    {
+     "t": "Đổi sang tacrolimus mỡ 0,1% vì anh sợ corticoid",
+     "v": "a",
+     "n": "QĐ 4416/2023 mục 3.2.1: thay thế khi cần điều trị trên 2 tuần; ESCD 2022: dùng khi sợ tác dụng phụ corticoid (ngoài chỉ định). Kém hơn corticoid mạnh lúc viêm rõ (DDG 2022 mục 3.3.1.3), hay gây nóng rát."
+    },
+    {
+     "t": "Tiêm hoặc cho uống corticoid toàn thân để “dứt điểm”",
+     "v": "w",
+     "n": "Điều trị toàn thân cân nhắc khi bôi không hiệu quả hoặc không làm được (DDG 2022 mục 3.3); QĐ 4416/2023 mục 3.2.1 đặt nó trong đoạn viêm lan tỏa, nặng hoặc không ổn định. Ở đây đang thu nhỏ, thuốc bôi chưa dùng đủ, người bệnh tăng huyết áp."
+    },
+    {
+     "t": "Đổi sang clobetasol 0,05% hoặc băng bít cho “mạnh hơn”",
+     "v": "w",
+     "n": "Clobetasol là Class 1, siêu mạnh (AAD-NPF 2021 Table 2); vấn đề là tuân thủ và tiếp xúc, không phải thiếu hiệu lực."
+    },
+    {
+     "t": "Thêm kem phối hợp kháng sinh – kháng nấm – corticoid",
+     "v": "w",
+     "n": "Không bội nhiễm, không nấm; kháng sinh bôi là nhóm dị nguyên hay gặp (QĐ 4416/2023 mục 1.3), chỉ dùng khi có bội nhiễm (mục 3.2.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm da tiếp xúc mu hai bàn tay, đang đáp ứng một phần sau 14 ngày (trái gần lành, phải còn mảng khô)",
+     "Hai nguyên nhân làm chậm lành: bôi không đủ do sợ corticoid; vẫn đeo lại găng 5 buổi",
+     "Không bội nhiễm, không dấu hiệu dị ứng thuốc bôi",
+     "Tăng huyết áp đã dùng thuốc lại, HA 136/86 mmHg; mâu thuẫn gia đình dịu một phần"
+    ],
+    "phan_tich_chan_doan": [
+     "Phân biệt lành chậm với thất bại điều trị, hỏi đủ bốn câu: còn tiếp xúc không → thuốc có thật sự vào da không (số lần, tuýp còn bao nhiêu) → có bội nhiễm hay dị ứng thuốc bôi không → chẩn đoán có sai không.",
+     "Ở đây hai câu đầu đã trả lời được, ban lại đang thu nhỏ: chưa phải lúc nâng bậc hay đổi chẩn đoán. Câu “có đeo lại không” phải hỏi không trách móc thì anh mới nói.",
+     "Test áp dành cho chàm tay trên 3 tháng, không đáp ứng điều trị đúng hoặc nghi dị ứng tiếp xúc (ESCD 2022, chàm bàn tay); anh có chỉ định vì nghi dị ứng, nhưng làm khi da lành."
+    ],
+    "phan_tich_xu_tri": [
+     "Sửa hai lỗ hổng trước khi đổi thuốc: tuân thủ và tiếp xúc (DDG 2022 mục 3.2; QĐ 4416/2023 mục 3.1).",
+     "Người sợ hãi cần được nói rõ giới hạn an toàn của chính tuýp thuốc đang cầm: bôi đâu, mấy lần, dừng ngày nào; cho anh nhắc lại.",
+     "Giữ nguyên thuốc bôi mạnh, tổng thời gian trong khung 2–4 tuần (QĐ 4416/2023 mục 3.2.1); không tiêm (DDG 2022 mục 3.3.3.1)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Betamethason dipropionat kem",
+      "ham_luong": "0,05%",
+      "lieu": "Lớp mỏng phủ kín mảng còn đỏ, mu bàn tay",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "1 lần/ngày, buổi tối",
+      "so_ngay": "14 ngày, ngưng sớm khi lành",
+      "ghi_chu": "QĐ 4416/2023 mục 3.2.1; ESCD 2022 (chàm bàn tay)."
+     },
+     {
+      "thuoc": "Kem dưỡng ẩm không hương liệu",
+      "ham_luong": "Không có trong tài liệu đã tải",
+      "lieu": "Phủ cả hai bàn tay",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Sau rửa tay, trước ngủ",
+      "so_ngay": "Liên tục",
+      "ghi_chu": "QĐ 4416/2023 mục 3.2.1; ESCD 2022 Bảng 6."
+     },
+     {
+      "thuoc": "Loratadin",
+      "ham_luong": "10 mg/viên",
+      "lieu": "1 viên",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày khi ngứa",
+      "so_ngay": "Tối đa 14 ngày",
+      "ghi_chu": "QĐ 3942/2014, Bảng 3; số ngày không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi sáng",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Giữ nguyên; QĐ 3192/2010 mục 4.1."
+     }
+    ],
+    "dan_do": [
+     "Mỗi tối bôi một lớp mỏng phủ hết chỗ đỏ, đủ 2 tuần; lành sớm thì ngưng và giữ dưỡng ẩm (QĐ 4416/2023 mục 3.2.1).",
+     "Không đeo đôi găng đó nữa dù chỉ một buổi; nói với con rằng tay của ba bị dị ứng, không phải chê quà (DDG 2022 mục 3.2).",
+     "Đỏ còn lại là da đang lành, không lây; đừng tìm chỗ tiêm thuốc.",
+     "Tái khám sau 2 tuần; đến sớm nếu lan rộng, rát tăng sau bôi, mủ, sốt (DDG 2022 mục 3.3.1.2)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sau 28 ngày",
+   "tiep_don": "Anh Lợi tái khám ngày thứ 28, báo đã hết ngứa, muốn hỏi có phải kiêng gì nữa không. Sinh hiệu: mạch 76 l/p, HA 128/80 mmHg, nhiệt độ 36,6 °C, nhịp thở 16 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Da anh Lợi đã lành, sinh hiệu ổn: không có bất cứ chỉ định nằm viện nào. Nhập viện để “kiểm tra tổng thể cho chắc” làm anh mất tiền, mất cuốc xe, và khơi lại đúng nỗi sợ bệnh nặng vừa gỡ được, cả ở anh lẫn ở vợ.",
+    "chuyen_tuyen": "Giấy giới thiệu làm test áp khi thuận tiện là hợp lý, nhưng chuyển tuyến như hướng xử trí chính là quá mức: bệnh đã khỏi, việc phòng tái phát làm được ngay hôm nay bằng tránh đôi găng (DDG 2022 mục 3.2). Anh dễ hiểu là bệnh còn nặng, và nếu chỉ chờ tuyến trên mà không được dặn gì thì có thể đeo lại găng trong lúc chờ."
+   },
+   "loi_mo": "Bác sĩ ơi, hết ngứa hơn tuần nay rồi, vợ tôi cũng hết giận. Da lành rồi thì tôi đeo lại đôi găng con gái cho được chưa? Mà bác sĩ cho tôi thuốc uống gì để khỏi bị lại không, tôi sợ nó quay lại.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "128/80",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Hết ngứa hơn một tuần, da mu tay phải phẳng, chỉ hơi sậm màu và hơi khô; tay trái bình thường.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đã lành"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Bôi mỗi tối đủ 14 ngày, dừng từ hôm qua; không đeo lại đôi găng lần nào, đi nắng thì kéo tay áo phủ mu tay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ tốt lần này"
+    },
+    {
+     "id": "muon_deo",
+     "noi_dung": "Anh tính đeo lại đôi găng vì da đã lành, “chắc quen rồi”. Đôi găng vẫn còn ở nhà.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hiểu sai: nghĩ lành là hết dị ứng"
+    },
+    {
+     "id": "dong_y_test",
+     "noi_dung": "Muốn biết chính xác dị ứng chất gì để còn mua găng khác; thu xếp được một buổi vắng khách để lên tỉnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sẵn sàng làm test áp"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Chị Tuyết nghe bác sĩ giải thích qua điện thoại, đã ngủ chung lại; hai vợ chồng còn lo nếu tái phát sẽ lại nghi nhau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mâu thuẫn đã giải quyết"
+    },
+    {
+     "id": "ha",
+     "noi_dung": "Uống amlodipin đều; không tác dụng phụ gì đáng kể.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "da": {
+     "a": "Mu bàn tay phải: dát sậm màu nhẹ khoảng 2 × 2 cm, da hơi khô, không đỏ, không sẩn, không mụn nước, không teo da, không giãn mạch. Tay trái bình thường. Không tổn thương mới ở nơi khác.",
+     "k": 1,
+     "hien": "Mu bàn tay phải: vùng hơi sậm màu khoảng 2 × 2 cm, hơi khô, phẳng, không đỏ. Tay trái bình thường."
+    },
+    "toan_than": {
+     "a": "Tỉnh, thoải mái hơn hẳn hai lần trước.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "test_ap": {
+     "v": "a",
+     "r": "Cơ sở không làm được. Viết giấy giới thiệu da liễu tuyến tỉnh, làm không khẩn.",
+     "n": "Nên được giới thiệu: nghi dị ứng tiếp xúc liên quan công việc (ESCD 2026 mục 2.2). Kết quả không cần cho quyết định hôm nay."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "BC 6,8 G/L · Neutrophil 57% · Lympho 33% · Eos 3% · Hb 147 g/L · TC 248 G/L",
+     "n": "Không cần: đã lành, không triệu chứng."
+    },
+    "soi_nam": {
+     "v": "n",
+     "r": "Không còn vảy đủ để cạo.",
+     "n": "Không cần."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm da tiếp xúc mu hai bàn tay đã khỏi, còn tăng sắc tố sau viêm nhẹ bên phải; nghi dị ứng găng, chờ test áp",
+     "n": "Hết ban sau khi bỏ tác nhân và bôi đúng. Tăng sắc tố sau viêm có thể gặp sau khi lành (DDG 2022 mục 1.3.2).",
+     "ok": 1
+    },
+    {
+     "t": "Chàm mạn tính bàn tay",
+     "n": "Mới một đợt khoảng 5 tuần, đã lành; chàm bàn tay mạn là khi kéo dài trên 3 tháng hoặc tái phát từ 2 lần/năm (ESCD 2022, chàm bàn tay)."
+    },
+    {
+     "t": "Nấm da",
+     "n": "Không còn vảy, không vảy viền (QĐ 4416/2023, Bệnh da do nấm sợi mục 2.1)."
+    },
+    {
+     "t": "Di chứng zona",
+     "n": "Chưa từng có hình thái zona, không đau sau lành (QĐ 4416/2023, Zona mục 2.1)."
+    },
+    {
+     "t": "Teo da do corticoid",
+     "n": "Không mỏng da, không giãn mạch (QĐ 4416/2023, Viêm da tiếp xúc mục 3.2.1: hai tác dụng phụ cần để ý)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không bôi corticoid nữa vì đã lành và đủ liệu trình",
+     "v": "c",
+     "n": "Đã lành, đã đủ liệu trình trong khung 2–4 tuần (QĐ 4416/2023 mục 3.2.1)."
+    },
+    {
+     "t": "Không đeo lại đôi găng đó, kể cả khi da đã lành; khi mua găng mới ưu tiên loại vải trơn, thử đeo ngắn và theo dõi",
+     "v": "c",
+     "n": "Đã mẫn cảm thì mỗi lần tiếp xúc lại tổn thương xuất hiện nhanh hơn (QĐ 4416/2023 mục 2.1.1, 1.3); tránh dị nguyên là điều kiện lui bệnh lâu dài (DDG 2022 mục 3.2). Cách chọn găng mới cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiếp tục dưỡng ẩm, tránh chất kích ứng thêm vài tuần đến vài tháng",
+     "v": "c",
+     "n": "Hàng rào da phục hồi chậm hơn bề ngoài (ESCD 2022, chàm bàn tay, nguyên tắc điều trị)."
+    },
+    {
+     "t": "Giới thiệu da liễu làm test áp (không khẩn), mang theo đôi găng; dặn không phơi nắng lưng và không bôi corticoid lên lưng trước hẹn",
+     "v": "c",
+     "n": "ESCD 2026 mục 2.2 (nghi dị ứng liên quan công việc), 2.2.1 (ngưng corticoid bôi ở vùng test 7–14 ngày, tránh nắng vùng test 2–4 tuần), mục 6 (test vật liệu của người bệnh)."
+    },
+    {
+     "t": "Kế hoạch khi tái phát: ngừng ngay vật nghi ngờ, đến khám, không tự mua kem trộn hay tự tiêm",
+     "v": "c",
+     "n": "Tái phát sau dùng cùng thuốc bôi cần nghĩ dị ứng thuốc bôi (DDG 2022 mục 3.3.1.2); kem không rõ thành phần là nguồn mẫn cảm mới (QĐ 4416/2023 mục 1.3)."
+    },
+    {
+     "t": "Giải thích vết sậm màu lành dần, đây không phải ung thư; tiếp tục amlodipin, đo huyết áp định kỳ ở trạm",
+     "v": "c",
+     "n": "DDG 2022 mục 1.3.2; QĐ 3192/2010 mục 4.1."
+    },
+    {
+     "t": "Bôi corticoid ngắt quãng 2 ngày/tuần thêm để phòng tái phát",
+     "v": "a",
+     "n": "ESCD 2022 (chàm bàn tay) chỉ nêu có thể cân nhắc dùng duy trì ngắt quãng, bằng chứng thấp; đợt đầu đã lành thì chưa cần."
+    },
+    {
+     "t": "Tiếp tục bôi corticoid mạnh mỗi ngày cho “chắc”",
+     "v": "w",
+     "n": "Quá khung 2–4 tuần, nguy cơ teo da, giãn mạch (QĐ 4416/2023 mục 3.2.1)."
+    },
+    {
+     "t": "Kê corticoid hoặc kháng histamin uống hằng ngày để “phòng bị lại”",
+     "v": "w",
+     "n": "Thuốc uống không phòng được dị ứng tiếp xúc khi đã bỏ tác nhân; corticoid toàn thân dài hạn không chỉ định (DDG 2022 mục 3.3.3.1)."
+    },
+    {
+     "t": "Bảo anh cứ đeo lại đôi găng xem có nổi không",
+     "v": "w",
+     "n": "Tự thử ngay trên đường là tái tiếp xúc dị nguyên (QĐ 4416/2023 mục 1.3: viêm lại sau 48–72 giờ). Thử lại có kiểm soát là việc của cơ sở chuyên khoa (ESCD 2026 mục 5.4)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm da tiếp xúc (nghi dị ứng) mu hai bàn tay: đã khỏi",
+     "Tăng sắc tố sau viêm nhẹ mu bàn tay phải",
+     "Dị nguyên chưa xác định, cần test áp; tăng huyết áp ổn (128/80 mmHg)"
+    ],
+    "phan_tich_chan_doan": [
+     "Khỏi trên lâm sàng khi hết đỏ, hết sẩn – mụn nước, hết ngứa sau khi ngừng corticoid một thời gian ngắn; vết sậm màu không phải viêm còn hoạt động.",
+     "Lành nhờ cả hai việc (bỏ găng và bôi đủ) nên mới chỉ “nghi” găng; muốn biết dị nguyên phải test áp và đánh giá liên quan lâm sàng (ESCD 2026 mục 7.1, 7.2)."
+    ],
+    "phan_tich_xu_tri": [
+     "Trọng tâm lượt này là phòng tái phát: đính chính “lành là hết dị ứng” (mẫn cảm còn đó, QĐ 4416/2023 mục 1.3, 2.1.1).",
+     "Không thêm thuốc uống; dưỡng ẩm và tránh tiếp xúc (DDG 2022 mục 3.2, 4.1.2).",
+     "Test áp: chỉ định vì nghi dị ứng liên quan nghề; hẹn lúc da lành, chuẩn bị đúng (ESCD 2026 mục 2.2, 2.2.1). Kết thúc đợt bệnh, khám lại khi có dấu hiệu tái phát."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Kem dưỡng ẩm không hương liệu",
+      "ham_luong": "Không có trong tài liệu đã tải",
+      "lieu": "Phủ cả hai bàn tay",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Sau rửa tay, trước ngủ",
+      "so_ngay": "Ít nhất vài tuần đến vài tháng",
+      "ghi_chu": "ESCD 2022 (chàm bàn tay) Bảng 6 và nguyên tắc điều trị."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi sáng",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Giữ nguyên; QĐ 3192/2010 mục 4.1."
+     }
+    ],
+    "dan_do": [
+     "Đôi găng cũ: không đeo lại; gói mang đi khi làm test áp (ESCD 2026 mục 6).",
+     "Vết sậm sẽ nhạt dần, đừng bôi thuốc tẩy; tiếp tục dưỡng ẩm (DDG 2022 mục 1.3.2).",
+     "Nổi đỏ, ngứa, mụn nước lại: bỏ ngay vật nghi ngờ và đến khám trong vài ngày; chụp ảnh tay lúc mới nổi.",
+     "Uống thuốc huyết áp đều, đo định kỳ ở trạm (QĐ 3192/2010 mục 4.1); chị Tuyết có thắc mắc cứ cùng đến."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Lợi bỏ đôi găng, bôi đủ thuốc ở hai tuần sau và lành hoàn toàn khoảng ngày thứ 28, chỉ còn vết sậm nhạt rồi mờ dần. Test áp làm sau đó ở tuyến tỉnh dương tính với nhóm thiuram (chất xúc tiến cao su) trong bộ chuẩn, mảnh lót găng cũng dương tính; anh đổi sang găng vải. Chị Tuyết được giải thích đây không phải bệnh lây, hai vợ chồng làm hòa. Huyết áp ổn khi uống thuốc đều.",
+ "nhieu": [
+  "Tự chẩn đoán “giời leo”, hiệu thuốc bán acyclovir theo hướng đó; cụm mụn nước nhìn dễ liên tưởng zona.",
+  "“Tự nhiên bị”, đoán do nóng gan, nắng: đôi găng chạy xe là đồ bảo hộ nên không ai nghĩ tới.",
+  "Nghi thuốc huyết áp gây dị ứng nên tự bỏ amlodipin, kéo theo huyết áp cao làm anh càng hoảng.",
+  "Lượt 2: “thuốc không hợp, xin tiêm” trong khi thuốc gần như chưa được bôi."
+ ],
+ "bai_hoc_bien": [
+  "“Không rõ yếu tố khởi phát” là việc của người hỏi: đặt vùng tổn thương cạnh đồ vật hằng ngày của nghề (găng, ghi đông, quai mũ, dung dịch) và hỏi vật gì mới trong 3 tuần.",
+  "Người sợ hãi quá mức: hỏi “anh sợ điều gì nhất”, trả lời từng điều bằng dấu hiệu khám được; không xét nghiệm, không tiêm chiều lòng.",
+  "Đỡ một phần: trước khi nâng bậc hay đổi chẩn đoán, kiểm tiếp xúc còn không và thuốc có được dùng thật không.",
+  "Lý do thật (vợ nghi bệnh lây) chỉ lộ khi hỏi riêng; giải thích cho người nhà khi người bệnh đồng ý là một phần điều trị.",
+  "Chỉ có xét nghiệm cơ bản vẫn đủ: chẩn đoán bằng lâm sàng và tiếp xúc; test áp để sau, ở tuyến có."
+ ],
+ "diem_nho": [
+  "Viêm da tiếp xúc dị ứng: quá mẫn típ IV, mẫn cảm 5–21 ngày, tái tiếp xúc 48–72 giờ lên ban (QĐ 4416/2023, Viêm da tiếp xúc mục 1.3).",
+  "Bàn tay, mặt duỗi: corticoid bôi mạnh 1–2 lần/ngày, 2–4 tuần; mặt, nếp gấp: trung bình – nhẹ 1–2 tuần (QĐ 4416/2023 mục 3.2.1).",
+  "Zona: tiền triệu đau rát, dải theo một dây thần kinh, một bên (QĐ 4416/2023, Zona mục 2.1).",
+  "Hàng rào da phục hồi mất nhiều tuần đến nhiều tháng; lành bề ngoài chưa phải lúc tiếp xúc lại (ESCD 2022, chàm bàn tay).",
+  "Test áp: hoãn khi đang viêm vùng test; tránh corticoid bôi vùng test 7–14 ngày, nắng 2–4 tuần (ESCD 2026 mục 2.2.1)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 4416/QĐ-BYT 2023, Hướng dẫn chẩn đoán và điều trị các bệnh da liễu (TL-0397): Viêm da tiếp xúc mục 1.1–3.2.2; Zona mục 2.1–2.3; Bệnh da do nấm sợi mục 2; Viêm da cơ địa mục 2.3.1.",
+  "DDG – German S1 guideline: Contact dermatitis 2022 (TL-0422): mục 1.1, 1.3, 2.2.1, 2.2.3, 3.1–3.3.3.1, 4.1.",
+  "ESCD – Guidelines for diagnosis, prevention and treatment of hand eczema 2022 (TL-0423), ghi trong ca là “ESCD 2022 (chàm bàn tay)”: phòng ngừa, chẩn đoán, điều trị tại chỗ, Bảng 6, Bảng 8.",
+  "ESCD – Guideline for diagnostic patch testing 2026 (TL-0401): mục 2.2, 2.2.1, 5.4, 6, 7.1, 7.2.",
+  "AAD-NPF 2021, điều trị tại chỗ vảy nến (TL-0425): Table 2 phân nhóm hiệu lực corticoid bôi.",
+  "Bộ Y tế – QĐ 3942/QĐ-BYT 2014, dị ứng – miễn dịch lâm sàng: kháng histamin H1 (mục 1b, 2a, Bảng 3); cách sử dụng glucocorticoid mục 3.",
+  "Bộ Y tế – QĐ 3192/QĐ-BYT 2010, tăng huyết áp: mục 4.1. VSH/VNHA 2024, quản lý tăng huyết áp: Bảng 4.",
+  "Không có trong tài liệu đã tải: chất liệu găng thay thế cho người chạy xe; số ngày dùng kháng histamin; tương tác loratadin – amlodipin; loại kem dưỡng ẩm cụ thể; tiêu chí nhập viện viêm da tiếp xúc khu trú."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (23/12/2026). Biến: 'Không rõ yếu tố khởi phát' = anh không nghĩ tới đôi găng con gái tặng; 'Thuốc hạ áp' = amlodipin 5 mg, tự bỏ 4 ngày; 'Mâu thuẫn gia đình' = vợ nghi bệnh lây; 'Sợ hãi quá mức' = sợ giời leo, ung thư, rồi sợ corticoid; 'Đỡ một phần' = lượt 2; 'Chỉ có xét nghiệm cơ bản' = khoa_cls xquang, sieu_am; KOH có như DL-0085, DL-0101; 'Ổn định, khỏi' = lượt 3.",
+  "Mâu thuẫn: corticoid toàn thân cho bàn tay theo mục DL-0085/DL-0122 (bôi mạnh c, prednisolon a, kéo dài/lặp lại w); hiệu lực corticoid bôi theo DL-0134/DL-0136. Mục tiêu huyết áp ghi cả QĐ 3192 và VSH/VNHA 2024. Không có mục mới.",
+  "Ảnh HA-DA-0587 dùng lại (đã xem: mu bàn tay phải người trưởng thành, không mặt, hình xăm, chữ); ảnh đã dùng ở DL-0101, HH-1344. Ảnh chỉ có tay phải; tay trái tả bằng chữ. Lượt 2, 3 không dùng ảnh.",
+  "Kết quả test áp (thiuram) trong ket_cuc là chi tiết cốt truyện, không dùng để chấm."
+ ]
+}
