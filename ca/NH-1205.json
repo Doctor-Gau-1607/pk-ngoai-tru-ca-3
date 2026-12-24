@@ -1,0 +1,768 @@
+{
+ "ma_ca": "NH-1205",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "NH_viem_ket_mac_tre_em",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Viêm kết mạc (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm giác mạc",
+   "Sởi"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Trẻ nhũ nhi (sơ sinh 13 ngày tuổi ở lượt 1, 23 ngày tuổi ở lượt 2)",
+  "yeu_to_khoi_phat": "Sau ăn hải sản (mẹ ăn ghẹ hấp tối ngày thứ 9 sau sinh, ngày thứ 11 bé có ghèn; bà ngoại cho là đồ biển 'độc theo sữa')",
+  "thuoc_dang_dung": "Không (bé và mẹ không dùng thuốc; gia đình có vắt sữa mẹ nhỏ vào mắt bé)",
+  "ly_do_that_su_den_kham": "Sợ mắc ung thư (mẹ sợ mắt đỏ, có ghèn là dấu hiệu ung thư mắt như con một chị bán hàng cạnh sạp ở chợ)"
+ },
+ "benh_nhan": {
+  "ten": "Lâm Hải Đăng",
+  "tuoi": 0.04,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 3.35,
+  "chieu_cao": 50,
+  "xung_ho": "Bé trai 13 ngày tuổi (lượt 1), 23 ngày tuổi (lượt 2), chưa nói. Mẹ (chị Hiền, 27 tuổi) bế bé và trả lời, gọi bé là 'thằng nhỏ' hoặc 'cu Bin', xưng 'em' với bác sĩ; bác sĩ gọi mẹ là 'chị'. Bà ngoại (bà Năm, 58 tuổi) xưng 'bà', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Chị Hiền: nhà ven biển, bán cá ghẹ ở chợ đang nghỉ sinh; nhanh nhảu, trả lời rõ ràng, nghe lời má, hay thức khuya lo con. Bà Năm: nhiều kinh nghiệm chăm cháu, tin vào kiêng cữ và mẹo dân gian, nói to nhưng nghe khi được giải thích rõ.",
+  "kieu_nhieu": "Bệnh nhân hợp tác tốt: gia đình trả lời thẳng, làm theo hướng dẫn. Nhiễu nhẹ đến từ giả thuyết của gia đình (hải sản qua sữa, tắc tuyến lệ, đau mắt đỏ của anh họ). Chỉ giữ lại chuyện nhỏ sữa vào mắt (ngại bị la) và nỗi sợ ung thư (sợ nói ra điều xấu).",
+  "nguoi_nha": "Mẹ bé (chị Hiền) và bà ngoại (bà Năm) đi cùng; hầu hết câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha). Bé chỉ khóc, ngủ, bú.",
+  "ten_nguoi_nha": "Mẹ bé (chị Hiền) và bà ngoại (bà Năm)",
+  "ngoai_hinh": {
+   "da": "#eec2a0",
+   "toc": "#1c1410",
+   "kieuToc": "tre",
+   "ao": "#a9d0e8",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#d9a47c",
+    "toc": "#1f1713",
+    "kieuToc": "bui",
+    "ao": "#e7b7c4",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 13 ngày tuổi, mắt phải có ghèn vàng hai hôm nay",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · bé 13 ngày tuổi",
+   "tiep_don": "Bé trai 13 ngày tuổi, 3,35 kg. Mẹ và bà ngoại bế vào vì mắt phải có ghèn hai hôm nay. Sinh hiệu: nách 36,8 °C, mạch 142 l/p, nhịp thở 44 l/p, SpO₂ 99%. Bé đang ngủ trên tay mẹ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện không sai về chuyên môn: AAO 2018 (Provider and Setting) coi nhập viện là bắt buộc cho viêm kết mạc sơ sinh. Ca này chọn nhánh ngoại trú của WHO 2013 mục 3.12.2 vì bé mủ ít, mi không phù, bú tốt, đã thử lậu cầu và Chlamydia âm tính, gia đình quay lại được. Nếu nằm viện, mẹ con thêm chi phí, bé 13 ngày tuổi ở khu bệnh đông người (nhiều nhiễm khuẩn sơ sinh muộn mắc phải tại bệnh viện: WHO 2013 mục 3.4), và mẹ càng tin con bệnh nặng.",
+    "chuyen_tuyen": "Chuyển bé lên khoa Mắt tuyến trên lúc này là quá tay: chưa có giảm thị lực, đau nhiều, mủ nặng, tổn thương giác mạc hay không đáp ứng điều trị (tiêu chí chuyển bác sĩ mắt của AAO 2018, Provider and Setting), và ở đây đã làm được xét nghiệm cần thiết. Cả nhà mất một ngày đi xa với bé 13 ngày tuổi, thuốc tra bắt đầu muộn, còn mẹ dễ nghĩ bác sĩ cũng nghi ung thư.",
+    "cap_cuu": "Đưa bé vào cấp cứu khi không sốt, bú tốt, không có dấu hiệu nguy hiểm nào của sơ sinh (WHO 2013 mục 3.6) là không cần: bé chờ lâu giữa người bệnh nặng, có thể bị lấy máu, đặt đường truyền, dùng kháng sinh tiêm không chỉ định. Việc cần là lấy bệnh phẩm, tra thuốc đúng và hẹn khám lại.",
+    "theo_doi": "Giữ bé ở phòng khám theo dõi vài giờ không thêm được thông tin: diễn tiến viêm kết mạc đánh giá theo ngày, mốc khám lại là 48 giờ (WHO 2013 mục 3.12.2). Gia đình ra về không có lịch hẹn rõ thì dễ bỏ khám lại, kết quả cấy không ai xem."
+   },
+   "loi_mo": "Bác sĩ ơi, mắt phải thằng nhỏ hai hôm nay ra ghèn vàng, sáng dậy dính mi. Má em nói tại em ăn ghẹ nên độc theo sữa. Bác sĩ coi giúp em với ạ.",
+   "sinh_hieu": {
+    "mach": 142,
+    "ha": "Không đo",
+    "nhiet": "36,8",
+    "nhip_tho": 44,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai hôm nay mắt phải có ghèn vàng, sáng ngủ dậy hai mi dính nhẹ, phải lau mới mở hết. Mắt trái chưa thấy gì.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Ghèn bắt đầu sáng ngày thứ 11 sau sinh, hôm nay (ngày 13) nhiều hơn một chút, lòng trắng mắt phải hơi đỏ. Lau xong vài giờ mới đọng lại, không chảy thành dòng, mi không sưng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngày khởi phát, mức độ ghèn, mi"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Không sốt (mẹ kẹp nách 36,7–36,9 °C), bú tốt, ngủ và thức như mọi ngày, không li bì, không quấy khóc bất thường, không co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "bu_tieu",
+     "noi_dung": "Bú mẹ hoàn toàn, khoảng 9 cữ một ngày, tã ướt 7–8 cái, đi tiêu phân vàng 3–4 lần, không nôn.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bú, tiểu"
+    },
+    {
+     "id": "ho_hap",
+     "noi_dung": "Không ho, không sổ mũi, không khò khè, không thở rút.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hô hấp (viêm phổi Chlamydia, sởi)"
+    },
+    {
+     "id": "phat_ban",
+     "noi_dung": "Da không nổi ban, không mụn nước hay mụn mủ ở mi, quanh mắt, quanh miệng. Trong nhà không ai sốt phát ban, xóm không nghe có ca sởi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ban, mụn nước, phơi nhiễm sởi"
+    },
+    {
+     "id": "sinh",
+     "noi_dung": "Sinh thường đủ 39 tuần ở bệnh viện huyện, nặng 3,1 kg, vỡ ối khoảng 3 giờ trước sinh, mẹ không sốt lúc sinh. Sau sinh hai mẹ con ở lại 2 ngày, mẹ không nhớ có ai tra thuốc vào mắt bé không.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử sinh, dự phòng mắt"
+    },
+    {
+     "id": "thai_ky",
+     "noi_dung": "Mẹ khám thai đều ở phòng khám tư, không được làm xét nghiệm dịch âm đạo. Không khí hư bất thường, không đau, không loét hay mụn nước vùng kín. Chồng không tiểu buốt, không chảy mủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ lậu, Chlamydia, herpes từ mẹ"
+    },
+    {
+     "id": "hai_san",
+     "noi_dung": "Tối ngày thứ 9 sau sinh cả nhà ăn ghẹ hấp, mẹ ăn hai con. Bà ngoại bảo đẻ chưa đầy tháng mà ăn đồ biển thì 'độc theo sữa ra mắt', bắt mẹ kiêng và bàn vắt bỏ sữa vài hôm.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Yếu tố gia đình nghĩ là nguyên nhân"
+    },
+    {
+     "id": "anh_ho",
+     "noi_dung": "Anh họ 6 tuổi ở chung sân đang nghỉ học vì đau mắt đỏ, có sang đứng xem em, không bế.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Người quanh bé bị đau mắt"
+    },
+    {
+     "id": "ba_noi",
+     "noi_dung": "Bà ngoại bảo con nít mới đẻ ghèn là do tắc tuyến lệ, day khóe mắt vài bữa là hết. Trước đây bé không chảy nước mắt sống, không đọng nước mắt.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Ý kiến người nhà, chảy nước mắt trước đó"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Bé chưa uống hay nhỏ thuốc gì, chưa đi tiệm thuốc. Mẹ cũng không dùng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng, kháng sinh trước khi lấy bệnh phẩm"
+    },
+    {
+     "id": "sua_vao_mat",
+     "noi_dung": "Hai hôm nay bà ngoại vắt sữa mẹ nhỏ vào mắt bé ngày 3–4 lần, lau bằng khăn sữa vẫn dùng lau miệng cho bé, một khăn cho cả hai mắt.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Cách chăm mắt tại nhà",
+     "dieu_kien_lo": "Mẹ không tự kể vì sợ bị la. Chỉ nói khi bác sĩ hỏi cụ thể ở nhà đã nhỏ, rửa hay lau mắt bằng gì, hỏi không trách móc."
+    },
+    {
+     "id": "so_ung_thu",
+     "noi_dung": "Ở chợ, con của chị bán cá cạnh sạp bị ung thư mắt phải múc bỏ, lúc đầu nhà đó cũng tưởng đau mắt. Đêm qua mẹ không ngủ, cứ soi đèn pin vào mắt con. Hai bên nội ngoại không ai bị ung thư mắt, mẹ không thấy đốm trắng hay mắt lé.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Nỗi lo thật; tiền sử gia đình ung thư mắt",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi mẹ lo điều gì nhất, nghĩ bé bị gì, hoặc hỏi tiền sử gia đình bệnh mắt, ung thư mắt."
+    }
+   ],
+   "kham": {
+    "mat": {
+     "a": "Mắt phải: mi không phù, không đỏ; kết mạc cương tụ mức nhẹ đến vừa, không phù kết mạc, không màng hay giả mạc; ghèn vàng dạng nhầy mủ lượng ít, đóng ở bờ mi và góc trong, lau sạch thì chưa thấy trào lại ngay. Mắt trái bình thường. Đồng tử hai bên đều, phản xạ ánh sáng tốt, ánh đồng tử hồng đều hai bên; bé nhắm mắt khi chiếu đèn như mắt bên kia.",
+     "k": 1,
+     "hien": "Mắt phải hơi đỏ, có ghèn vàng ở bờ mi và góc trong; mi không sưng. Mắt trái không thấy gì lạ."
+    },
+    "giac_mac_fluorescein": {
+     "a": "Nhỏ fluorescein, soi đèn xanh: giác mạc hai mắt trong, không bắt màu, không ổ thâm nhiễm, không hình cành cây.",
+     "k": 1,
+     "hien": "Đã nhỏ thuốc nhuộm và soi giác mạc hai mắt dưới đèn xanh."
+    },
+    "day_mat": {
+     "a": "Soi ánh đồng tử: ánh hồng đều, đối xứng hai mắt, không đốm trắng, không xám. Hai mắt không lác rõ.",
+     "k": 1,
+     "hien": "Soi ánh đồng tử hai mắt trong phòng giảm sáng."
+    },
+    "le_dao": {
+     "a": "Ấn vùng túi lệ hai bên không có mủ nhầy trào ra điểm lệ; góc trong mắt không sưng, không đỏ; không đọng nước mắt.",
+     "k": 1,
+     "hien": "Ấn túi lệ hai bên."
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng, mềm. Không sờ thấy hạch trước tai, hạch dưới hàm, hạch cổ.",
+     "k": 0,
+     "hien": "Thóp phẳng, mềm."
+    },
+    "hong_tai_mui": {
+     "a": "Mũi thông, không chảy mũi. Niêm mạc má hồng, không hạt trắng (Koplik), không loét. Họng không đỏ. Màng nhĩ hai bên xám hồng.",
+     "k": 0,
+     "hien": "Mũi thông, niêm mạc miệng hồng."
+    },
+    "toan_than": {
+     "a": "Cân 3,35 kg (lúc sinh 3,1 kg). Nách 36,8 °C. Ngủ dễ đánh thức, khóc to, cử động tứ chi tốt, môi hồng, tay chân ấm, không vàng da.",
+     "k": 1,
+     "hien": "Cân 3,35 kg. Nách 36,8 °C. Khóc to khi thức, môi hồng, tay chân ấm."
+    },
+    "da": {
+     "a": "Da hồng, không ban, không mụn nước, không mụn mủ, không chấm xuất huyết; da mi và quanh mắt, quanh miệng lành.",
+     "k": 1,
+     "hien": "Da hồng. Đã xem da mi, quanh mắt, quanh miệng và toàn thân."
+    },
+    "phoi": {
+     "a": "Nhịp thở 44 l/p, đều, không rút lõm lồng ngực, không thở rên. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 44 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 142 l/p, T1 T2 rõ, không âm thổi. Mạch bẹn hai bên bắt rõ.",
+     "k": 0,
+     "hien": "Tim đều, tần số 142 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim đều nhanh, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, gan lách không to. Rốn đã rụng, khô, không đỏ.",
+     "k": 0,
+     "hien": "Bụng mềm. Rốn khô."
+    },
+    "quan_sat_bu_me": {
+     "a": "Ngậm bắt vú tốt, mút nuốt nhịp nhàng khoảng 12 phút, không sặc, không phải nhả vú để thở.",
+     "k": 0,
+     "hien": "Bú khoảng 12 phút, mút nuốt nhịp nhàng."
+    }
+   },
+   "cls": {
+    "phet_ket_mac": {
+     "v": "e",
+     "r": "Phết kết mạc mi dưới mắt phải (lấy được tế bào), nhuộm Gram: nhiều bạch cầu đa nhân trung tính, cầu khuẩn Gram dương xếp thành đám; không thấy song cầu Gram âm. Đã cấy và làm kháng sinh đồ, trả sau 48 giờ.",
+     "ab": 1,
+     "n": "Phải làm, lấy trước khi tra thuốc: cấy kết mạc chỉ định cho mọi ca nghi viêm kết mạc nhiễm khuẩn sơ sinh, phết nhuộm được khuyến cáo (AAO 2018, Diagnostic Tests – Cultures, Smears/Cytology); QĐ 40/2015, Viêm kết mạc cấp mục 3b: nhuộm Gram, nuôi cấy."
+    },
+    "naat_sti": {
+     "v": "e",
+     "r": "Mẫu phết kết mạc (mi lật) làm NAAT: Chlamydia trachomatis ÂM TÍNH; Neisseria gonorrhoeae ÂM TÍNH.",
+     "n": "Phải làm trên bệnh phẩm KẾT MẠC (không phải nước tiểu): nghĩ tới Chlamydia ở mọi trẻ ≤ 30 ngày bị viêm kết mạc, mẫu phải có tế bào kết mạc lấy ở mi lật, và đồng thời thử lậu cầu (CDC STI 2021 tr. 69; NAAT trên mẫu kết mạc chưa được FDA cấp phép, phòng xét nghiệm phải tự thẩm định; DFA, cấy là cách khác). Gram đã thấy vi khuẩn khác không loại được Chlamydia."
+    },
+    "test_adeno": {
+     "v": "n",
+     "n": "Không cần: bé mủ nhầy vàng, Gram có vi khuẩn. Test nhanh adenovirus (nhạy 88–89%, đặc hiệu 91–94% trong một nghiên cứu 186 bệnh nhân, không riêng sơ sinh – AAO 2018, Diagnostic Tests – Viral) không thay được việc loại lậu cầu, Chlamydia."
+    },
+    "pcr_hsv": {
+     "v": "n",
+     "n": "Không cần lúc này: không mụn nước ở mi, da, không tổn thương giác mạc hình cành cây, bé không sốt. Dấu gợi ý HSV là mụn nước hoặc loét mi, viêm giác mạc hình cành cây (AAO 2018, Table 1); nếu có thì hội chẩn nhi ngay."
+    },
+    "ctm": {
+     "v": "n",
+     "n": "Không cần: bé không sốt, bú tốt, không dấu hiệu nguy hiểm; công thức máu không đổi xử trí viêm kết mạc khu trú."
+    },
+    "crp": {
+     "v": "n",
+     "n": "Không cần (như công thức máu)."
+    },
+    "igm_soi": {
+     "v": "n",
+     "n": "Không cần: không sốt, không ho, không chảy mũi, không hạt Koplik, không ban, không tiếp xúc ca sởi (QĐ 1019/2025 mục 2.4.1–2.4.2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm kết mạc cấp do vi khuẩn mắt phải ở trẻ sơ sinh (không do lậu cầu, không do Chlamydia; nghĩ tụ cầu), thể nhẹ, giác mạc chưa tổn thương",
+     "ok": 1,
+     "n": "Ghèn vàng nhầy mủ, kết mạc cương tụ, mi không phù; Gram có cầu khuẩn Gram dương từng đám, không song cầu Gram âm; NAAT Chlamydia và lậu âm tính. QĐ 4416/2023 (Bệnh lậu, chẩn đoán phân biệt) nêu tụ cầu, phế cầu, H. influenzae là các căn nguyên khác của viêm kết mạc sơ sinh. Chờ kết quả cấy để xác định vi khuẩn."
+    },
+    {
+     "t": "Viêm kết mạc do lậu cầu ở trẻ sơ sinh",
+     "n": "Loại: lậu thường xuất hiện ngày 1–7 sau sinh (muộn hơn nếu đã dùng kháng sinh nhỏ), mi phù nhiều, mủ rất nhiều, tiến triển nhanh, hạch trước tai (AAO 2018, Table 1). Bé khởi phát ngày 11, mi không phù, mủ ít, không song cầu Gram âm, NAAT âm."
+    },
+    {
+     "t": "Viêm kết mạc do Chlamydia trachomatis",
+     "n": "Phải nghĩ tới vì khởi phát ngày 11 nằm trong khoảng 5–19 ngày (AAO 2018, Table 1) và mẹ không được xét nghiệm lúc mang thai; loại nhờ NAAT bệnh phẩm kết mạc âm tính (CDC STI 2021 tr. 69)."
+    },
+    {
+     "t": "Viêm giác mạc (vi khuẩn hoặc herpes)",
+     "n": "Loại: giác mạc hai mắt trong, không bắt fluorescein, không ổ thâm nhiễm, không hình cành cây. Phải nhuộm vì viêm kết mạc vi khuẩn có thể (hiếm) gây viêm giác mạc (AAO 2018, Table 1); tổn thương giác mạc là tiêu chí chuyển bác sĩ mắt (AAO 2018, Provider and Setting)."
+    },
+    {
+     "t": "Sởi",
+     "n": "Loại: ca lâm sàng sởi cần sốt, kèm ho, chảy mũi hoặc viêm kết mạc, và hạt Koplik hoặc ban (QĐ 1019/2025 mục 2.4.2). Bé không sốt, không ho, không chảy mũi, miệng không hạt Koplik, da không ban, không tiếp xúc ca sởi 7–21 ngày (mục 2.4.1). Một mắt có ghèn đơn độc không đủ nghĩ sởi."
+    },
+    {
+     "t": "Nhiễm herpes simplex sơ sinh (mắt – da – niêm mạc)",
+     "n": "Ít nghĩ: không mụn nước ở mi, da, miệng, không sốt, bú tốt, giác mạc lành, mẹ không có tổn thương sinh dục đã biết. Vẫn dặn theo dõi vì HSV toàn thân đe dọa tính mạng (AAO 2018, Treatment – HSV Conjunctivitis)."
+    },
+    {
+     "t": "Tắc lệ đạo bẩm sinh / viêm túi lệ",
+     "n": "Ít nghĩ: không chảy nước mắt liên tục trước đó, ấn túi lệ không trào mủ nhầy (QĐ 40/2015, Viêm túi lệ), kết mạc đỏ thật chứ không chỉ đọng ghèn. Tắc ống lệ mũi là yếu tố thuận lợi ở nhũ nhi (AAO 2018, Table 1), cần để mắt nếu ghèn tái đi tái lại."
+    },
+    {
+     "t": "Viêm kết mạc do virus (lây từ anh họ đau mắt đỏ)",
+     "n": "Ít nghĩ: thể virus điển hình tiết tố trắng hoặc hồng, hạch trước tai, kèm triệu chứng cảm (QĐ 40/2015, Viêm kết mạc cấp mục 3). Bé ghèn vàng, không hạch, anh họ không bế, Gram có vi khuẩn."
+    },
+    {
+     "t": "Viêm kết mạc dị ứng do mẹ ăn hải sản",
+     "n": "Không phù hợp: viêm kết mạc dị ứng cấp nổi bật ngứa, chảy nước, tiết tố nhầy, mi và kết mạc phù mọng; dị nguyên thường là thuốc tra, hóa chất, bụi, phấn hoa (QĐ 40/2015, Viêm kết mạc dị ứng cấp tính). Bé một mắt, ghèn vàng, có vi khuẩn trên Gram. Bằng chứng nào về hải sản qua sữa gây bệnh này: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "U nguyên bào võng mạc (nỗi sợ của mẹ)",
+     "n": "Không có dấu gợi ý: ánh đồng tử hồng đều hai bên, không đồng tử trắng, không lác; đồng tử trắng là dấu hiệu phát hiện bệnh ở 56–70% trường hợp, lác khoảng 34% (QĐ 1514/2020, U nguyên bào võng mạc mục 2.1.1). Không ai trong gia đình bị ung thư mắt."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Điều trị ngoại trú, hẹn khám lại sau 48 giờ (xem kết quả cấy, khám lại mắt), đến sớm hơn nếu nặng lên; hoặc cho bé nhập viện theo dõi theo AAO 2018",
+     "v": "c",
+     "n": "Hai cách đều đúng. (1) WHO 2013 mục 3.12.2 (tr. 66): dính mắt, viêm kết mạc nhẹ điều trị ngoại trú nếu trẻ không có vấn đề nặng khác, khám lại sau 48 giờ nếu không đỡ; QĐ 2341/2024 (IMCI, Bảng kiểm 3, trẻ 0–2 tháng): nhiễm khuẩn tại chỗ khám lại sau 2 ngày. (2) AAO 2018, Provider and Setting [I+, Good, Strong]: nhập viện là bắt buộc cho viêm kết mạc sơ sinh. Khác nhau vì WHO viết cho cơ sở nguồn lực hạn chế và phân mức nặng nhẹ, AAO viết cho nhãn khoa Hoa Kỳ, lo lậu cầu, Chlamydia, HSV."
+    },
+    {
+     "t": "Tra kháng sinh tại chỗ phổ rộng vào mắt phải: mỡ tetracyclin 1% ngày 4 lần × 5 ngày (hoặc thuốc nhỏ gentamicin 0,3% mỗi 6 giờ, hoặc tobramycin nhỏ mắt), lấy bệnh phẩm xong mới tra",
+     "v": "c",
+     "n": "WHO 2013 mục 3.12.2: mỡ tetracyclin hoặc chloramphenicol 4 lần/ngày × 5 ngày; AWaRe 2022 tr. 109: gentamicin 0,3% 1 giọt mỗi 6 giờ, hoặc tetracyclin 1% mỡ 1 cm mỗi 6 giờ, 5 ngày; QĐ 40/2015 (Viêm kết mạc cấp mục 4b): tobramycin hoặc fluoroquinolon tại chỗ. AAO 2018 (Treatment – Bacterial): thuốc nhỏ phổ rộng 5–7 ngày thường đủ, không thuốc nào hơn hẳn. QĐ 708/2015 (Sử dụng kháng sinh trong nhãn khoa mục 2.3, tr. 249): tetracyclin vẫn hiệu quả trong điều trị và phòng ngừa viêm kết mạc sơ sinh. Ở sơ sinh, AAO 2018 (Prevention) nhấn mạnh phải điều trị kháng sinh để rút ngắn bệnh và phòng loét giác mạc thứ phát."
+    },
+    {
+     "t": "Rửa, lau sạch ghèn trước mỗi lần tra (nước muối sinh lý 0,9% hoặc nước sạch), rửa tay trước và sau, bông, khăn riêng cho bé và bỏ sau khi lau",
+     "v": "c",
+     "n": "QĐ 40/2015 (Viêm kết mạc cấp mục 4b): rửa mắt bằng NaCl 0,9% để loại mủ, tiết tố; WHO 2013 mục 3.12.2: mẹ rửa tay trước và sau khi rửa mắt; AAO 2018, Counseling and Referral: rửa tay giảm lây. Thay khăn lau miệng dùng chung cho hai mắt."
+    },
+    {
+     "t": "Làm mẫu và để mẹ tự tra một lần tại phòng khám: kéo nhẹ mi dưới, bóp dải mỡ khoảng 1 cm vào mặt trong mi dưới, đầu tuýp không chạm mắt, mi",
+     "v": "c",
+     "n": "WHO 2013 mục 3.12.2 yêu cầu chỉ cho mẹ cách rửa mắt và đưa mỡ vào mắt. Thao tác cụ thể: GOSH (How to give your child eye ointment, nguồn bổ sung tự tìm). Trẻ sơ sinh hay nhắm chặt, thuốc dễ nằm ngoài mi; cho mẹ làm thử để sửa ngay."
+    },
+    {
+     "t": "Dặn đưa bé đến ngay nếu mi sưng đỏ, mủ nhiều lên, mắt đục hoặc mắt kia bị, hoặc bỏ bú, li bì, sốt trên 38 °C, lạnh dưới 35,5 °C, thở từ 60 l/p, co giật",
+     "v": "c",
+     "n": "Mủ nhiều, sưng mi thường là lậu cầu, phải điều trị nội trú vì nguy cơ mù (WHO 2013 mục 3.12.2); dấu hiệu nguy hiểm ở sơ sinh (WHO 2013 mục 3.6, tr. 52); tổn thương giác mạc, không đáp ứng điều trị phải đến bác sĩ mắt (AAO 2018, Provider and Setting)."
+    },
+    {
+     "t": "Giải thích: bằng chứng cho thấy đây là nhiễm vi khuẩn tại mắt, không phải do mẹ ăn ghẹ; mẹ tiếp tục cho bú hoàn toàn, không vắt bỏ sữa",
+     "v": "c",
+     "n": "Gram có vi khuẩn, không giống viêm kết mạc dị ứng (QĐ 40/2015, Viêm kết mạc dị ứng cấp tính). Bú mẹ hoàn toàn giúp phòng nhiễm khuẩn sơ sinh muộn (WHO 2013 mục 3.4). Chuyện kiêng hải sản khi cho bú vì viêm kết mạc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Trả lời thẳng nỗi lo ung thư: đã soi ánh đồng tử và giác mạc, không có dấu hiệu gợi ý; chỉ cho mẹ dấu hiệu phải khám mắt (đồng tử có ánh trắng, lác)",
+     "v": "c",
+     "n": "QĐ 1514/2020, U nguyên bào võng mạc mục 2.1.1: đồng tử trắng (thấy rõ khi tối) và lác là dấu hiệu cần khám chuyên khoa; bệnh có thể được chẩn đoán từ lúc mới sinh, nên khám thật rồi mới trấn an, không gạt đi."
+    },
+    {
+     "t": "Cho gia đình rửa mắt bằng sữa mẹ (vẫn tra kháng sinh đủ)",
+     "v": "a",
+     "n": "WHO 2013 mục 3.12.2 cho phép rửa mắt bằng nước hoặc sữa mẹ. Chấp nhận, nhưng sữa mẹ không thay kháng sinh và không dùng chung khăn lau miệng; ở đây nên đổi sang nước muối sinh lý (QĐ 40/2015)."
+    },
+    {
+     "t": "Dùng thuốc nhỏ ofloxacin 0,3% thay cho mỡ",
+     "v": "a",
+     "n": "AWaRe 2022 tr. 109 liệt kê ofloxacin nhỏ mắt; QĐ 40/2015 ghi fluoroquinolon chống chỉ định dưới 16 tuổi (mục toàn thân), nên tại chỗ ở sơ sinh không phải lựa chọn đầu."
+    },
+    {
+     "t": "Cho về mà không hẹn khám lại 48 giờ",
+     "v": "w",
+     "n": "Đang chờ kết quả cấy, trẻ sơ sinh có thể nặng nhanh. WHO 2013 mục 3.12.2: khám lại sau 48 giờ nếu không đỡ; AAO 2018, Provider and Setting còn yêu cầu nhập viện, nên đã cho về thì phải có lịch hẹn rõ."
+    },
+    {
+     "t": "Không kê kháng sinh, chỉ rửa nước muối hoặc nhỏ sữa mẹ và chờ tự khỏi",
+     "v": "w",
+     "n": "Viêm kết mạc nhiễm khuẩn sơ sinh cần điều trị kháng sinh để rút ngắn bệnh và phòng loét giác mạc do vi khuẩn (AAO 2018, Prevention). Câu 'tự giới hạn' của AAO nói cho người lớn miễn dịch bình thường."
+    },
+    {
+     "t": "Kê kháng sinh uống (erythromycin, azithromycin…) hoặc tiêm ceftriaxon 'cho chắc'",
+     "v": "w",
+     "n": "NAAT lậu, Chlamydia âm, không dấu hiệu toàn thân: không có chỉ định. Macrolid ở trẻ dưới 6 tuần liên quan hẹp phì đại môn vị (CDC STI 2021 tr. 69; QĐ 4416/2023, Chlamydia mục 3.2.5); ceftriaxon phải thận trọng ở sơ sinh tăng bilirubin, tránh khi đang truyền canxi (CDC STI 2021 tr. 79; AWaRe 2022 tr. 109)."
+    },
+    {
+     "t": "Nhỏ thuốc có corticoid (tobramycin–dexamethason…) cho mau hết đỏ",
+     "v": "w",
+     "n": "Corticoid nhỏ làm HSV nặng thêm và nên tránh (AAO 2018, Treatment – HSV Conjunctivitis); QĐ 40/2015 (Viêm kết mạc cấp mục 4b) yêu cầu thận trọng. Ở sơ sinh chưa loại trừ hết HSV."
+    },
+    {
+     "t": "Bảo mẹ ngừng cho bú, vắt bỏ sữa hoặc kiêng ăn vì nghĩ dị ứng hải sản",
+     "v": "w",
+     "n": "Không có bằng chứng trong tài liệu đã tải; bỏ bú làm mất lợi ích phòng nhiễm khuẩn của sữa mẹ (WHO 2013 mục 3.4)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm kết mạc cấp do vi khuẩn mắt phải, trẻ sơ sinh 13 ngày tuổi, khởi phát ngày thứ 11 sau sinh",
+     "Thể nhẹ: mi không phù, ghèn vàng lượng ít, giác mạc trong, chưa biến chứng",
+     "Căn nguyên: Gram có cầu khuẩn Gram dương từng đám (nghĩ tụ cầu, chờ cấy); NAAT Chlamydia và lậu cầu âm tính",
+     "Toàn thân ổn: không sốt, bú tốt, tăng cân, không dấu hiệu nguy hiểm",
+     "Đã loại: viêm giác mạc, sởi, herpes sơ sinh, tắc lệ đạo/viêm túi lệ; ánh đồng tử bình thường",
+     "Yếu tố chăm sóc: nhỏ sữa mẹ vào mắt, khăn lau miệng dùng cho cả hai mắt"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: ngày khởi phát theo tuổi, một hay hai mắt, ghèn và mi; sốt, bú, dấu hiệu nguy hiểm; ho, ban, mụn nước; cuộc sinh, dự phòng mắt; thai kỳ và triệu chứng sinh dục của mẹ, bố; người quanh bé đau mắt; đã nhỏ, rửa bằng gì; mẹ lo điều gì. Khám: toàn trạng, mắt, fluorescein, ánh đồng tử, túi lệ, da, miệng, phổi, rốn, quan sát bú. CLS: phết kết mạc Gram, cấy và NAAT Chlamydia, lậu, lấy TRƯỚC khi tra thuốc.",
+     "Sơ sinh có ghèn, việc đầu tiên là loại ba tác nhân nguy hiểm: lậu cầu (1–7 ngày, rầm rộ, có thể thủng giác mạc), Chlamydia (5–19 ngày, mi phù, mủ nhầy, tới 50% kèm nhiễm mũi họng, sinh dục hoặc phổi) và HSV (mụn nước mi, viêm giác mạc hình cành cây) (AAO 2018, Table 1). Ngày khởi phát giúp định hướng nhưng không thay xét nghiệm.",
+     "Dự phòng lúc sinh: nên tra thuốc mắt cho mọi trẻ ngay sau sinh (QĐ 4416/2023, Chlamydia mục 3.2.5; WHO 2013 mục 3.3). Mẹ không nhớ bé có được tra hay không; kể cả có tra, mỡ erythromycin dự phòng không hiệu quả với Chlamydia (CDC STI 2021 tr. 69), nên tiền sử này không loại được gì.",
+     "Chlamydia: nghĩ tới ở mọi trẻ ≤ 30 ngày viêm kết mạc; mẫu phải lấy từ mi lật, có tế bào kết mạc, đồng thời thử lậu (CDC STI 2021 tr. 69). Lậu: nghi rất cao khi thấy song cầu Gram âm nội bào trên Gram (CDC STI 2021 tr. 78).",
+     "Sởi: không sốt, không viêm long hô hấp, không Koplik, không ban, không tiếp xúc ca sởi (QĐ 1019/2025 mục 2.1.1, 2.4). Viêm giác mạc: giác mạc trong, không bắt fluorescein.",
+     "Điểm dừng chẩn đoán (diagnostic timeout): nếu kết luận 'tắc lệ đạo' hay 'đau mắt đỏ lây từ anh' rồi thôi, ta bỏ mất lậu cầu và Chlamydia; nếu kết luận 'dị ứng hải sản' ta bỏ mất nhiễm khuẩn. Kết luận nào cũng phải giải thích được ghèn vàng, một mắt, ngày khởi phát.",
+     "Nỗi lo ung thư là lý do thật khiến mẹ mất ngủ: cần khám ánh đồng tử (đồng tử trắng, lác là dấu hiệu gợi ý u nguyên bào võng mạc: QĐ 1514/2020 mục 2.1.1) rồi nói kết quả bằng lời rõ ràng."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng: cho về điều trị ngoại trú, khám lại sau 48 giờ (WHO 2013 mục 3.12.2; QĐ 2341/2024, Bảng kiểm 3). Cách nhập viện theo AAO 2018 (Provider and Setting: bắt buộc cho viêm kết mạc sơ sinh) cũng đúng; hai văn bản khác bối cảnh, không nguồn nào nói cách kia gây hại. Điều kiện để ngoại trú an toàn: thể nhẹ, không dấu hiệu nguy hiểm, đã loại lậu và Chlamydia, gia đình quay lại được.",
+     "Kháng sinh tại chỗ: mỡ tetracyclin 1% (WHO 2013 mục 3.12.2; AWaRe 2022 tr. 109) hoặc gentamicin 0,3% nhỏ (AWaRe 2022) hoặc tobramycin (QĐ 40/2015 mục 4b); thời gian 5 ngày (WHO, AWaRe), AAO 2018 ghi đợt 5–7 ngày. Không cần kháng sinh toàn thân.",
+     "Nếu NAAT hoặc cấy sau đó dương tính lậu cầu (bé 3,35 kg): nhập viện, ceftriaxon một liều tiêm bắp hoặc tĩnh mạch. Trần liều khác nhau: AAO 2018 Table 3 25–50 mg/kg (84–168 mg), tối đa 125 mg (thận trọng nhất); WHO 2013 mục 3.12.2 và QĐ 4416/2023 (Lậu mục 3.2.4) 50 mg/kg, tối đa 150 mg; CDC STI 2021 tr. 79 25–50 mg/kg, tối đa 250 mg. QĐ 40/2015 (Viêm kết mạc cấp mục 4b) ghi cho trẻ em nói chung, không riêng sơ sinh: 125 mg tiêm bắp một lần, hoặc 25 mg/kg 2–3 lần/ngày × 7 ngày.",
+     "Nếu dương tính Chlamydia: azithromycin uống 20 mg/kg/ngày (khoảng 67 mg) × 3 ngày (QĐ 4416/2023, Chlamydia mục 3.2.5 ưu tiên) hoặc erythromycin 50 mg/kg/ngày chia 4 (khoảng 42 mg/lần) × 14 ngày (CDC STI 2021 tr. 69); thuốc nhỏ đơn độc không đủ; theo dõi hẹp môn vị; khám và điều trị mẹ, bạn tình (CDC STI 2021 tr. 69–70).",
+     "Khám lại 48 giờ: mắt đỡ chưa, mẹ tra đúng không, kết quả cấy và kháng sinh đồ. Không đỡ thì xem lại cách tra, vi khuẩn kháng thuốc (tụ cầu kháng methicillin kháng nhiều thuốc nhỏ sẵn có: AAO 2018, Treatment – Bacterial), giác mạc, và chuyển bác sĩ mắt khi không đáp ứng (AAO 2018, Provider and Setting).",
+     "Nói với gia đình: không phải tại mẹ ăn ghẹ, cứ cho bú; sữa mẹ không thay thuốc; khăn riêng. Không nhỏ corticoid."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% (nước muối sinh lý)",
+      "ham_luong": "0,9%",
+      "lieu": "Rửa, lau sạch ghèn mắt phải",
+      "duong": "Tại chỗ",
+      "thoi_diem": "Trước mỗi lần tra mỡ và khi ghèn đọng",
+      "so_ngay": "Đến khi hết ghèn",
+      "ghi_chu": "QĐ 40/2015, Viêm kết mạc cấp mục 4b; WHO 2013 mục 3.12.2 (rửa bằng nước hoặc sữa mẹ, rửa tay trước và sau)."
+     },
+     {
+      "thuoc": "Mỡ tra mắt tetracyclin hydroclorid",
+      "ham_luong": "1%",
+      "lieu": "Dải mỡ khoảng 1 cm vào mi dưới mắt phải mỗi lần",
+      "duong": "Tra mắt",
+      "thoi_diem": "4 lần/ngày, cách khoảng 6 giờ",
+      "so_ngay": "5 ngày; khám lại sau 48 giờ, còn ghèn thì bác sĩ xem lại (tối đa theo đợt 5–7 ngày)",
+      "ghi_chu": "WHO 2013 mục 3.12.2 (tr. 66); AWaRe 2022 tr. 109 (1 cm mỗi 6 giờ × 5 ngày); AAO 2018 (đợt 5–7 ngày). Thay thế: gentamicin 0,3% 1 giọt mỗi 6 giờ × 5 ngày (AWaRe 2022 tr. 109) hoặc tobramycin nhỏ mắt (QĐ 40/2015; liều riêng cho sơ sinh thể nhẹ không có trong tài liệu đã tải). Không dùng mỡ gentamicin (CDC STI 2021 tr. 78: đã gặp phản ứng mắt nặng khi dùng dự phòng). Thuốc tại chỗ, tài liệu không tính theo cân nặng. Không dùng thuốc có corticoid."
+     }
+    ],
+    "dan_do": [
+     "Lau sạch ghèn bằng bông sạch thấm nước muối sinh lý, dùng xong bỏ; rửa tay trước và sau mỗi lần (QĐ 40/2015 mục 4b; WHO 2013 mục 3.12.2).",
+     "Tra mỡ 4 lần một ngày: kéo nhẹ mi dưới, bóp dải mỡ khoảng 1 cm vào mặt trong mi, không để đầu tuýp chạm mắt, lông mi (GOSH, nguồn bổ sung tự tìm).",
+     "Không nhỏ sữa mẹ thay thuốc, không nhỏ lá hay thuốc mua ngoài, nhất là loại có corticoid; khăn lau mắt không dùng lau miệng, không dùng chung.",
+     "Mẹ cứ ăn uống bình thường về mặt bệnh mắt này và tiếp tục cho bé bú hoàn toàn (WHO 2013 mục 3.4).",
+     "Đến ngay nếu mi sưng, đỏ; mủ nhiều; mắt đục; mắt kia bị; bỏ bú, li bì, sốt trên 38 °C, lạnh dưới 35,5 °C, thở nhanh từ 60 l/p, co giật (WHO 2013 mục 3.6, 3.12.2).",
+     "Khám lại sau 48 giờ (xem kết quả cấy), mang theo tuýp thuốc đang dùng (WHO 2013 mục 3.12.2; QĐ 2341/2024, Bảng kiểm 3).",
+     "Nếu thấy trong đồng tử bé có ánh trắng khi ở chỗ tối, hoặc mắt lé kéo dài thì đưa đi khám mắt (QĐ 1514/2020, U nguyên bào võng mạc mục 2.1.1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 10 ngày (bé 23 ngày tuổi)",
+   "tiep_don": "Tái khám theo hẹn. Bé 23 ngày tuổi, 3,7 kg, mẹ bế vào, bà ngoại đi cùng. Sinh hiệu: nách 36,9 °C, mạch 138 l/p, nhịp thở 42 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho bé nhập viện khi mắt đã sạch, bú tốt, tăng cân, không dấu hiệu nguy hiểm là không có chỉ định (WHO 2013 mục 3.6). Gia đình thêm viện phí, mẹ con phải ở khu đông người bệnh, và niềm tin 'chắc có gì nặng nên mới giữ lại' của bà càng mạnh, lời trấn an về ung thư mất tác dụng.",
+    "chuyen_tuyen": "Chuyển bé lên tuyến trên để 'tầm soát ung thư mắt' khi ánh đồng tử bình thường, không lác, không đồng tử trắng (dấu gợi ý theo QĐ 1514/2020 mục 2.1.1) làm mẹ tin chắc con có u, mất ngày công, đi xa với trẻ chưa đầy tháng. Nên khám kỹ, giải thích và dặn dấu hiệu cần khám.",
+    "theo_doi": "Giữ theo dõi tại phòng khám để 'xem có tái phát' không có ích: đã ngưng thuốc 3 ngày mà mắt sạch; tái phát nếu có thường được gia đình thấy tại nhà. Lời dặn rõ dấu hiệu quay lại có giá trị hơn vài giờ ngồi chờ."
+   },
+   "loi_mo": "Dạ mắt cháu hết ghèn rồi bác sĩ, em đưa lại cho bác sĩ coi cho chắc. Còn phải làm gì nữa không ạ?",
+   "sinh_hieu": {
+    "mach": 138,
+    "ha": "Không đo",
+    "nhiet": "36,9",
+    "nhip_tho": 42,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám theo hẹn: mắt phải hết đỏ, hết ghèn. Mẹ muốn bác sĩ xem lại cho chắc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "kham_48h",
+     "noi_dung": "Lần khám sau 48 giờ: ghèn mới giảm một ít, mi không sưng. Cấy ra tụ cầu vàng (Staphylococcus aureus), kháng sinh đồ còn nhạy với thuốc đang tra (tetracyclin, gentamicin). Điều dưỡng Linh xem mẹ tra: bé nhắm chặt, thuốc phần lớn nằm ngoài mi; Linh làm mẫu lại, mẹ làm theo được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn biến giữa hai lần khám, kết quả cấy"
+    },
+    {
+     "id": "ket_thuc_thuoc",
+     "noi_dung": "Đến ngày thứ 5 sáng dậy còn chút ghèn, bác sĩ cho tra thêm cho đủ 7 ngày. Ghèn hết hẳn từ ngày thứ 7, ngưng thuốc 3 ngày nay không bị lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời gian điều trị, đáp ứng, ngưng thuốc"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Bé bú tốt, không sốt, không ho, không nổi ban, ngủ ngoan. Mắt trái không bị. Không chảy nước mắt sống, không đọng ghèn góc mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Toàn thân, mắt còn lại, tắc lệ đạo"
+    },
+    {
+     "id": "an_lai",
+     "noi_dung": "Mẹ ăn lại tôm, cá biển hai hôm nay, bé vẫn bình thường; bà ngoại vẫn còn hơi nghi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Hải sản và bú mẹ"
+    },
+    {
+     "id": "khan_rieng",
+     "noi_dung": "Nhà đã dùng khăn riêng cho bé, mẹ rửa tay trước khi đụng mắt, thôi nhỏ sữa vào mắt.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Chăm sóc mắt tại nhà"
+    },
+    {
+     "id": "thuoc_nho_bac",
+     "noi_dung": "Bà ngoại đã xin mẹ thằng anh họ lọ thuốc nhỏ mắt đỏ có chữ 'dexa', định nhỏ cho bé vài ngày 'cho tiệt, khỏi bị lại'. Chưa nhỏ.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Thuốc dự định dùng thêm",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi gia đình còn định nhỏ hay dùng gì thêm, hoặc hỏi bà có thuốc gì để dành."
+    },
+    {
+     "id": "lo_ung_thu",
+     "noi_dung": "Mẹ vẫn muốn hỏi: hết ghèn rồi thì có chắc không phải ung thư mắt không, có cần chụp phim gì không.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Nỗi lo còn lại",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi mẹ còn lo gì, còn muốn hỏi gì."
+    }
+   ],
+   "kham": {
+    "mat": {
+     "a": "Hai mắt: mi không phù, không đỏ; kết mạc trắng hồng, không cương tụ, không ghèn; đồng tử đều, phản xạ ánh sáng tốt, ánh đồng tử hồng đều hai bên.",
+     "k": 1,
+     "hien": "Hai mắt không đỏ, không ghèn, mi không sưng."
+    },
+    "giac_mac_fluorescein": {
+     "a": "Fluorescein: giác mạc hai mắt trong, không bắt màu.",
+     "k": 0,
+     "hien": "Đã nhỏ thuốc nhuộm và soi lại giác mạc."
+    },
+    "day_mat": {
+     "a": "Ánh đồng tử hồng đều, đối xứng hai mắt, không đốm trắng; không lác rõ.",
+     "k": 1,
+     "hien": "Soi ánh đồng tử hai mắt trong phòng giảm sáng."
+    },
+    "le_dao": {
+     "a": "Ấn túi lệ hai bên không trào mủ nhầy; không đọng nước mắt, góc trong không sưng.",
+     "k": 1,
+     "hien": "Ấn túi lệ hai bên."
+    },
+    "toan_than": {
+     "a": "Cân 3,70 kg (tăng 350 g sau 10 ngày). Nách 36,9 °C. Tỉnh, khóc to, môi hồng, không vàng da, thóp phẳng.",
+     "k": 1,
+     "hien": "Cân 3,7 kg. Nách 36,9 °C. Tỉnh, khóc to, môi hồng."
+    },
+    "da": {
+     "a": "Da hồng, không ban, không mụn nước, không mụn mủ.",
+     "k": 0,
+     "hien": "Da hồng, đã xem mi và quanh mắt."
+    },
+    "phoi": {
+     "a": "Nhịp thở 42 l/p, đều, không rút lõm lồng ngực, rì rào phế nang rõ, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 42 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 138 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 138 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim đều nhanh, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "phet_ket_mac": {
+     "v": "n",
+     "n": "Không cần cấy lại khi mắt đã sạch: cấy giúp ích khi viêm kết mạc mủ tái phát, nặng, kéo dài hoặc không đáp ứng thuốc (AAO 2018, Diagnostic Tests – Cultures). Xét nghiệm kiểm tra khỏi cho viêm kết mạc sơ sinh do tụ cầu: không có trong tài liệu đã tải."
+    },
+    "naat_sti": {
+     "v": "n",
+     "n": "Không cần: lần trước đã âm tính và bé khỏi bằng thuốc tại chỗ."
+    },
+    "ct_hoc_mat": {
+     "v": "n",
+     "n": "Không chỉ định: không đồng tử trắng, không lác, ánh đồng tử bình thường; CT được dùng để tìm calci hoá và đánh giá trước điều trị khi nghi có u (QĐ 1514/2020 mục 2.1.2), còn trẻ nhỏ nên tránh tia xạ (mục 4)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm kết mạc cấp do tụ cầu vàng mắt phải ở trẻ sơ sinh đã khỏi hoàn toàn (khỏi sau 7 ngày, chậm hơn dự kiến do lúc đầu tra thuốc chưa vào mắt)",
+     "ok": 1,
+     "n": "Hết đỏ, hết ghèn từ ngày 7, ngưng thuốc 3 ngày không tái phát, giác mạc trong; kết quả cấy và kháng sinh đồ; tra lại đúng cách thì đỡ nhanh."
+    },
+    {
+     "t": "Tái phát hoặc đề kháng thuốc",
+     "n": "Không: ngưng thuốc 3 ngày mắt vẫn sạch, kháng sinh đồ còn nhạy."
+    },
+    {
+     "t": "Viêm giác mạc",
+     "n": "Loại: giác mạc trong, không bắt fluorescein."
+    },
+    {
+     "t": "Sởi",
+     "n": "Loại: không sốt, không ho, không ban trong suốt đợt bệnh (QĐ 1019/2025 mục 2.4.2)."
+    },
+    {
+     "t": "Tắc lệ đạo bẩm sinh",
+     "n": "Ít nghĩ: không chảy nước mắt, ấn túi lệ không trào mủ; nếu ghèn hay nước mắt tái đi tái lại thì khám mắt (QĐ 40/2015, Viêm túi lệ)."
+    },
+    {
+     "t": "U nguyên bào võng mạc",
+     "n": "Không có dấu gợi ý: ánh đồng tử bình thường hai bên, không lác (QĐ 1514/2020 mục 2.1.1); mắt đỏ trong đợt này được giải thích đủ bằng nhiễm khuẩn đã khỏi."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng thuốc tra, không kê thêm kháng sinh; cho về",
+     "v": "c",
+     "n": "Mắt hết đỏ, hết ghèn, giác mạc trong, đã đủ đợt 7 ngày, ngưng 3 ngày không tái phát. Đợt kháng sinh tại chỗ 5–7 ngày thường đủ (AAO 2018, Treatment – Bacterial; WHO 2013 mục 3.12.2: 5 ngày)."
+    },
+    {
+     "t": "Dặn bỏ lọ thuốc có dexa của anh họ, không tự nhỏ thuốc gì thêm vào mắt bé để 'phòng'",
+     "v": "c",
+     "n": "Corticoid nhỏ có thể làm nặng nhiễm HSV (AAO 2018, Treatment – HSV Conjunctivitis); QĐ 40/2015 yêu cầu thận trọng; thuốc của người khác không rõ thành phần và đã mở lâu."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại: ghèn, đỏ tái phát, mi sưng, mủ nhiều, chảy nước mắt kéo dài, bỏ bú, sốt",
+     "v": "c",
+     "n": "Tái phát, không đáp ứng, tổn thương giác mạc là tiêu chí chuyển bác sĩ mắt (AAO 2018, Provider and Setting); cấy lại khi tái phát (Diagnostic Tests – Cultures); dấu hiệu nguy hiểm sơ sinh (WHO 2013 mục 3.6)."
+    },
+    {
+     "t": "Trả lời câu hỏi ung thư: khám hôm nay không có dấu hiệu, không cần chụp phim; nói rõ khi nào cần khám mắt (đồng tử có ánh trắng, lác)",
+     "v": "c",
+     "n": "QĐ 1514/2020, U nguyên bào võng mạc mục 2.1.1. Trấn an bằng kết quả khám cụ thể, không gạt câu hỏi."
+    },
+    {
+     "t": "Khẳng định lại: tiếp tục bú mẹ hoàn toàn, mẹ ăn hải sản bình thường về mặt bệnh mắt này; giữ rửa tay, khăn riêng",
+     "v": "c",
+     "n": "Bé khỏi khi mẹ vẫn cho bú và ăn hải sản trở lại; bú mẹ hoàn toàn phòng nhiễm khuẩn (WHO 2013 mục 3.4); rửa tay giảm lây (AAO 2018, Counseling and Referral)."
+    },
+    {
+     "t": "Cho gia đình khám thêm chuyên khoa mắt nếu mẹ vẫn rất lo",
+     "v": "a",
+     "n": "Không bắt buộc (ánh đồng tử, giác mạc bình thường); chấp nhận nếu giúp mẹ yên tâm, không phải để điều trị."
+    },
+    {
+     "t": "Kê thêm một đợt kháng sinh tra hoặc uống 'cho tiệt'",
+     "v": "w",
+     "n": "Không có chỉ định khi mắt đã sạch (AAO 2018: đợt 5–7 ngày là đủ); kháng sinh thừa thêm tác dụng phụ, macrolid uống ở trẻ dưới 6 tuần liên quan hẹp phì đại môn vị (CDC STI 2021 tr. 69)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm kết mạc cấp do Staphylococcus aureus mắt phải ở trẻ sơ sinh, đã khỏi hoàn toàn",
+     "Khỏi chậm hơn dự kiến (7 ngày thay vì khoảng 5), nguyên nhân: kỹ thuật tra thuốc chưa đúng lúc đầu, không phải kháng thuốc",
+     "Không biến chứng giác mạc, không tái phát sau ngưng thuốc; bé 23 ngày tuổi, tăng cân tốt",
+     "Không có dấu hiệu gợi ý u nguyên bào võng mạc"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi theo thứ tự: mắt giờ ra sao, khỏi từ ngày nào, ngưng thuốc bao lâu; lần khám 48 giờ (WHO 2013 mục 3.12.2) và kết quả cấy; bú, sốt, mắt kia; nhà còn định nhỏ gì; còn lo gì. Khám: hai mắt, fluorescein, ánh đồng tử, túi lệ, cân nặng.",
+     "Tiêu chí khỏi lâm sàng: hết ghèn, kết mạc hết cương tụ, mi bình thường, giác mạc trong, ngưng thuốc không tái phát. Mốc kỳ vọng: WHO 2013 tra mỡ 5 ngày, AAO 2018 đợt 5–7 ngày; bé sạch ở ngày 7.",
+     "Khỏi chậm nên xét theo thứ tự: thuốc có vào được mắt không (tuân thủ, kỹ thuật); vi khuẩn kháng thuốc (kháng sinh đồ); chẩn đoán còn đúng không (lậu, Chlamydia, HSV, tắc lệ đạo, giác mạc). Ca này nguyên nhân là kỹ thuật tra; sửa rồi đỡ, nên không phải đổi thuốc.",
+     "Khi nào mới làm lại xét nghiệm dù đã hết: tái phát, kéo dài hoặc không đáp ứng (AAO 2018, Diagnostic Tests – Cultures). Khỏi hẳn thì không cấy lại."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngưng thuốc, cho về, không hẹn thêm riêng cho mắt; quay lại khi có dấu hiệu tái phát hoặc nặng (AAO 2018, Provider and Setting; WHO 2013 mục 3.6).",
+     "Lọ thuốc 'dexa' của anh họ là nguy cơ lớn nhất còn lại: hỏi cụ thể mới ra. Giải thích corticoid có thể làm herpes ở mắt nặng thêm (AAO 2018) và bảo gia đình bỏ.",
+     "Nỗi lo ung thư: nói kết quả khám ánh đồng tử, giải thích ghèn đỏ lần này đã khỏi theo đúng bệnh nhiễm khuẩn; cho mẹ biết dấu hiệu gợi ý u nguyên bào võng mạc (QĐ 1514/2020 mục 2.1.1). Không chụp CT.",
+     "Bà ngoại còn nghi hải sản: dùng chính diễn tiến (bé khỏi khi mẹ vẫn cho bú, đã ăn lại tôm cá) để thuyết phục, không chê kiêng cữ."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc mới",
+      "ham_luong": "—",
+      "lieu": "Ngưng kháng sinh tra mắt",
+      "duong": "Không",
+      "thoi_diem": "Từ hôm nay (đã ngưng 3 ngày)",
+      "so_ngay": "0 ngày",
+      "ghi_chu": "AAO 2018, Treatment – Bacterial: đợt 5–7 ngày; WHO 2013 mục 3.12.2: 5 ngày. Không dùng thuốc có corticoid (AAO 2018, Treatment – HSV)."
+     }
+    ],
+    "dan_do": [
+     "Không nhỏ thuốc của người khác, không dùng loại có 'dexa' cho bé (AAO 2018, Treatment – HSV Conjunctivitis).",
+     "Đến khám lại nếu ghèn hoặc đỏ tái phát, mi sưng, mủ nhiều, chảy nước mắt kéo dài (AAO 2018, Provider and Setting; QĐ 40/2015, Viêm túi lệ).",
+     "Đến ngay nếu bé bỏ bú, li bì, sốt trên 38 °C, hạ thân nhiệt dưới 35,5 °C, thở từ 60 l/p (WHO 2013 mục 3.6).",
+     "Đưa khám mắt nếu thấy ánh trắng ở đồng tử hoặc mắt lé kéo dài (QĐ 1514/2020, U nguyên bào võng mạc mục 2.1.1).",
+     "Tiếp tục bú mẹ hoàn toàn, rửa tay trước khi chăm mắt bé, khăn riêng."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau tái khám, mắt bé không tái phát. Chị Hiền giữ khăn riêng, thôi nhỏ sữa vào mắt; bà Năm bỏ lọ thuốc của anh họ. Lúc bé 2 tháng đi tiêm chủng, mắt bình thường, bú tốt, tăng cân đều; mẹ nói đã ngủ được. Đợt này khỏi chậm hơn dự kiến (7 ngày thay vì khoảng 5) vì hai ngày đầu thuốc ít vào được mắt, không phải vì chẩn đoán sai hay vi khuẩn kháng thuốc. (Diễn tiến minh họa của ca, không dẫn từ tài liệu.)",
+ "nhieu": [
+  "Mẹ ăn ghẹ và bà ngoại cho là đồ biển 'độc theo sữa': dễ kéo sang kiêng cữ, vắt bỏ sữa; dữ kiện mủ vàng, một mắt, Gram có vi khuẩn không khớp dị ứng.",
+  "Anh họ 6 tuổi đang đau mắt đỏ: gợi nghĩ virus; anh không bế bé, ghèn bé vàng và Gram có cầu khuẩn.",
+  "Bà bảo tắc tuyến lệ, day là hết: dễ làm bác sĩ bỏ xét nghiệm; bé không chảy nước mắt, ấn túi lệ không trào mủ."
+ ],
+ "bai_hoc_bien": [
+  "Sơ sinh (0–28 ngày): mọi ghèn đỏ ở sơ sinh phải lấy bệnh phẩm, loại lậu cầu, Chlamydia, HSV; khai thác ngày tuổi lúc khởi phát, thai kỳ của mẹ, dấu hiệu nguy hiểm.",
+  "Điển hình nhưng phải chặt: giá trị nằm ở quy trình (lấy bệnh phẩm trước khi tra thuốc, nhuộm fluorescein, soi ánh đồng tử, hỏi cách chăm mắt ở nhà).",
+  "Đỡ hoàn toàn khi tái khám: xác nhận khỏi bằng khám (hết ghèn, kết mạc trắng, giác mạc trong), ngưng thuốc đủ đợt, không cấy lại khi đã sạch; cấy lại khi tái phát hoặc không đáp ứng.",
+  "Khỏi chậm hơn dự kiến: xem kỹ thuật tra và tuân thủ trước, rồi kháng sinh đồ, rồi mở lại chẩn đoán.",
+  "Sợ mắc ung thư: nỗi sợ cụ thể (ung thư mắt) phải trả lời bằng khám cụ thể (ánh đồng tử) và dấu hiệu cần khám, không chỉ 'không sao đâu'.",
+  "Yếu tố 'sau ăn hải sản': giải thích bằng chứng cứ, giữ bú mẹ, không chê kiêng cữ.",
+  "Nguồn lực đầy đủ: vẫn chỉ làm Gram–cấy và NAAT kết mạc; không công thức máu, CRP, PCR HSV, CT khi không có chỉ định."
+ ],
+ "diem_nho": [
+  "Viêm kết mạc sơ sinh: lậu 1–7 ngày, Chlamydia 5–19 ngày sau sinh (AAO 2018, Table 1); ngày tuổi định hướng nhưng không thay xét nghiệm.",
+  "Trẻ ≤ 30 ngày viêm kết mạc: nghĩ Chlamydia, lấy tế bào kết mạc ở mi lật, thử cả lậu cầu (CDC STI 2021 tr. 69).",
+  "Thể nhẹ: WHO 2013 cho ngoại trú (mỡ 4 lần/ngày × 5 ngày, khám lại 48 giờ nếu không đỡ); AAO 2018 yêu cầu nhập viện. Nhiều mủ, sưng mi: nội trú (WHO 2013 mục 3.12.2).",
+  "Lậu cầu sơ sinh: ceftriaxon 1 liều, 25–50 mg/kg, trần 125 mg (AAO), 150 mg (WHO, QĐ 4416) hay 250 mg (CDC); Chlamydia: azithromycin 20 mg/kg × 3 ngày hoặc erythromycin 50 mg/kg/ngày × 14 ngày, theo dõi hẹp môn vị.",
+  "Không nhỏ corticoid ở sơ sinh; không nhỏ sữa mẹ thay thuốc."
+ ],
+ "nguon": [
+  "AAO – American Academy of Ophthalmology, Conjunctivitis Preferred Practice Pattern 2018 (Ophthalmology 2019;126:P94-P169)",
+  "WHO – Pocket book of hospital care for children, 2nd ed., 2013 (mục 3.3, 3.4, 3.6, 3.12.2)",
+  "CDC – Sexually Transmitted Infections Treatment Guidelines 2021 (MMWR 70 RR-4), tr. 69–70, 78–79",
+  "Bộ Y tế – QĐ 40/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị các bệnh về mắt",
+  "Bộ Y tế – QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh (Sử dụng kháng sinh trong nhãn khoa, tr. 249)",
+  "Bộ Y tế – QĐ 4416/QĐ-BYT 2023, Hướng dẫn chẩn đoán và điều trị bệnh da liễu (bệnh lậu, bệnh Chlamydia trachomatis)",
+  "Bộ Y tế – QĐ 2341/QĐ-BYT 2024, Hướng dẫn xử trí lồng ghép chăm sóc trẻ bệnh (IMCI)",
+  "Bộ Y tế – QĐ 1019/QĐ-BYT 2025, Hướng dẫn chẩn đoán và điều trị bệnh Sởi",
+  "Bộ Y tế – QĐ 1514/QĐ-BYT 2020, Hướng dẫn chẩn đoán và điều trị một số bệnh ung bướu (U nguyên bào võng mạc)",
+  "WHO – The WHO AWaRe antibiotic book, 2022 (Conjunctivitis, tr. 109)",
+  "Nguồn bổ sung tự tìm: GOSH (Great Ormond Street Hospital), How to give your child eye ointment – https://www.gosh.nhs.uk/conditions-and-treatments/medicines-information/how-give-your-child-eye-ointment/"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 25/12/2026. Đã đọc: TL-0266 (AAO 2018: Table 1, 3, Diagnostic Tests, Treatment, Provider and Setting, Counseling), TL-0250 (WHO 2013 mục 3.3, 3.4, 3.6, 3.12.2), CDC STI 2021 tr. 69–79, TL-0242/QĐ 40 (Viêm kết mạc cấp, dị ứng, viêm túi lệ), QĐ 4416 (lậu 3.2.4, Chlamydia 3.2.5), QĐ 2341, QĐ 1019, QĐ 1514 (U nguyên bào võng mạc), TL-0018 (AWaRe tr. 109), TL-0015/QĐ 708 (nhãn khoa tr. 249); đã đối chiếu thêm QĐ 5165, QĐ 5169 (2021) và TL-0501, TL-0502 (không thêm gì so với QĐ 4416 cho sơ sinh); web: GOSH.",
+  "Mâu thuẫn: ngoại trú (WHO) và nhập viện (AAO) cho thể nhẹ theo mục NH-1225 trong sổ: ghi cả hai, ket_luan chọn ve_hen (thể nhẹ) nên app sẽ trừ điểm nếu chọn nhập viện; phần neu_sai ghi rõ nhập viện không sai.",
+  "Chỗ thiếu tài liệu: ảnh hưởng của hải sản mẹ ăn tới mắt trẻ; xét nghiệm kiểm tra khỏi; liều tobramycin cho sơ sinh; tầm soát u nguyên bào võng mạc ở trẻ khỏe."
+ ]
+}
