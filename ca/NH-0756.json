@@ -1,0 +1,965 @@
+{
+ "ma_ca": "NH-0756",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "NH_sot_xuat_huyet_dengue",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Sốt xuất huyết Dengue (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Sốt phát ban virus",
+   "Nhiễm khuẩn huyết",
+   "Sởi"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Trẻ nhũ nhi (mẹ là công nhân may giày)",
+  "yeu_to_khoi_phat": "Tiếp xúc động vật (về nhà ngoại nuôi gà vịt, chó)",
+  "thuoc_dang_dung": "Thuốc đái tháo đường đang dùng (mẹ uống metformin trong lúc cho con bú)",
+  "ly_do_that_su_den_kham": "Muốn được nghỉ khỏi công việc (mẹ cần giấy để nghỉ làm)"
+ },
+ "benh_nhan": {
+  "ten": "Lâm Bảo Trâm",
+  "tuoi": 0.67,
+  "gioi": "Nữ",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 8.2,
+  "chieu_cao": 69,
+  "xung_ho": "Bé 8 tháng chưa biết nói; mẹ trả lời thay. Bác sĩ gọi mẹ là 'chị', mẹ xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Mẹ 27 tuổi, công nhân xưởng giày, nói nhanh, giọng miền Tây, hay cười cho qua, mệt vì tăng ca, thương con nhưng ngại phiền phức.",
+  "kieu_nhieu": "Mẹ phủ nhận, giảm nhẹ: câu hỏi chung ('bé bú được không', 'có gì nặng không') thì đáp 'bình thường à', 'đỡ rồi'. Chỉ nói thật khi hỏi bằng việc làm, con số: mấy cữ, mỗi cữ mấy phút, mấy tã, giờ ướt tã cuối. Lý do: sợ con phải nằm viện và sợ bị trách.",
+  "nguoi_nha": "Mẹ bé, chị Tố Nga, 27 tuổi. Mọi câu do mẹ trả lời (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Mẹ bé (chị Nga)",
+  "ngoai_hinh": {
+   "da": "#eec3a0",
+   "toc": "#1f1613",
+   "kieuToc": "tre",
+   "ao": "#f2a7b8",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a882",
+    "toc": "#1b120f",
+    "kieuToc": "dai",
+    "ao": "#7a93b8",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé sốt từ hôm qua, sổ mũi, ho ít; mẹ nghĩ cảm thường",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không làm được xét nghiệm nào (không công thức máu, Hct, tiểu cầu, NS1, CRP, nước tiểu) và không có siêu âm. Có nhiệt kế, ống nghe, huyết áp kế băng nhi, máy đo SpO₂, cân. Bệnh viện huyện cách 14 km, làm được xét nghiệm và truyền dịch."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · ngày bệnh 2",
+   "tiep_don": "Bé gái 8 tháng, 8,2 kg, mẹ bế đến vì sốt từ sáng hôm qua, sổ mũi, ho ít. Sinh hiệu: nhiệt 39,0 °C, mạch 156 l/p, nhịp thở 38 l/p, SpO₂ 98%, HA 90/58 mmHg (băng quấn nhi).",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển bé Trâm lên bệnh viện ngay hôm nay là hướng thận trọng có cơ sở (nhũ nhi; khi địa phương đang có dịch mà nơi khám không thử được Hct, tiểu cầu thì QĐ 2760 Phụ lục 21 cho chuyển), không phải sai nguy hiểm. Cái giá là khi bé còn tỉnh, còn bú, chưa có dấu hiệu cảnh báo và gia đình theo dõi được, mẹ con đi xa và chờ lâu. Nếu chuyển, vẫn phải ghi rõ dịch tễ và thuốc đã dùng, đừng chuyển với chẩn đoán \"viêm mũi họng\".",
+    "nhap_vien": "Cho nhập viện vì bé là nhũ nhi có thể chấp nhận (QĐ 2760 mục IV.A: xem xét nhập viện), nhưng phòng khám không thử được Hct, tiểu cầu nên nằm lại đây không theo dõi thêm được gì; muốn theo dõi nội trú phải gửi bệnh viện. Điều dễ mất là người mẹ đang sợ bị giữ con có thể không quay lại.",
+    "cap_cuu": "Gọi xe cấp cứu là quá mức: mạch 156 l/p khi đang sốt 39 °C còn trong khoảng 110–160 của trẻ dưới 1 tuổi (QĐ 2760 Phụ lục 22), chi ấm, CRT 2 giây, tỉnh. Gia đình hoảng, tốn kém, và lần sau dễ ngại đưa bé đi khám khi thật sự có dấu hiệu nặng."
+   },
+   "loi_mo": "Bác sĩ ơi, bé nhà em nóng từ hôm qua, sổ mũi, ho chút chút à. Em nghĩ bị lây mấy con chó, con gà bên ngoại đó. Chắc cảm thường thôi ha bác sĩ?",
+   "sinh_hieu": {
+    "mach": 156,
+    "ha": "90/58",
+    "nhiet": "39,0",
+    "nhip_tho": 38,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sốt từ sáng hôm qua, mẹ đo nách 38,5–39,2 °C, hạ rồi lại lên. Sổ mũi trong, ho ít, không khò khè.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, ngày bệnh thứ 2"
+    },
+    {
+     "id": "dong_vat",
+     "noi_dung": "Cuối tuần trước (6 ngày trước khi sốt) cả nhà về ngoại chơi 2 ngày: bà bế bé ra chỗ nuôi gà vịt, con chó liếm tay bé. Không bị cắn, cào; gà vịt không bệnh, không chết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc động vật, chuyến về ngoại"
+    },
+    {
+     "id": "hang_xom",
+     "noi_dung": "Ở ngoại, lu và máng nước cho gà đầy lăng quăng. Thằng cu nhà sát vách bà ngoại đang nằm viện vì sốt xuất huyết.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Mẹ không nghĩ là liên quan. Chỉ nói khi bác sĩ hỏi quanh nhà hoặc nơi bé đã tới có ai sốt, sốt xuất huyết, muỗi, lăng quăng.",
+     "y": "Dịch tễ sốt xuất huyết"
+    },
+    {
+     "id": "bu_chung",
+     "noi_dung": "Hỏi chung chung 'bé bú được không' thì mẹ đáp: 'Dạ bú được, bình thường à bác sĩ.'",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Câu trả lời giảm nhẹ"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Thường ngày 7–8 cữ sữa mẹ (bú trực tiếp và sữa vắt) và ăn 2 bữa bột. Từ hôm qua chỉ 4–5 cữ, mỗi cữ bú một chút rồi nhả, bỏ bữa bột chiều.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ lộ khi hỏi cụ thể: hôm qua bú mấy cữ, mỗi cữ bao lâu, so với ngày thường, ăn mấy bữa.",
+     "y": "Lượng bú thực (bú kém)"
+    },
+    {
+     "id": "ta",
+     "noi_dung": "Ngày thường thay 6–7 tã ướt; 24 giờ qua chỉ 4–5 tã. Lần ướt tã gần nhất cách đây 2 giờ.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi số tã ướt trong 24 giờ và lần tiểu gần nhất; hỏi 'bé tiểu được không' thì chỉ đáp 'được'.",
+     "y": "Nước tiểu giảm"
+    },
+    {
+     "id": "non_phan",
+     "noi_dung": "Trớ sữa 2 lần từ tối qua, không ói liên tục. Đi phân lỏng 2 lần, không máu, không đen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn, tiêu lỏng"
+    },
+    {
+     "id": "tri_giac",
+     "noi_dung": "Lúc sốt thì quấy, hạ sốt thì chơi, cười, quay lại khi gọi; không li bì, không co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tri giác (dấu hiệu nguy hiểm)"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Chưa thấy chảy máu mũi, chảy máu lợi, chấm đỏ hay bầm trên da.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xuất huyết"
+    },
+    {
+     "id": "para",
+     "noi_dung": "Cứ thấy nóng là cho 1 gói paracetamol 150 mg, cách khoảng 4 giờ; 24 giờ qua đã cho 4 gói. Chưa cho thuốc gì khác; bà ngoại dặn nếu không hạ thì mua siro ibuprofen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Liều hạ sốt đang dùng, ý định dùng ibuprofen"
+    },
+    {
+     "id": "thuoc_me",
+     "noi_dung": "Mẹ bị đái tháo đường (từ đái tháo đường thai kỳ, sau sinh chưa hết), đang uống metformin 500 mg ngày 2 viên. Từ hôm qua mẹ nghĩ thuốc qua sữa làm bé nóng nên bớt cho bú, pha sữa bột thay nhưng bé không chịu.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi mẹ có đang uống thuốc gì, hoặc vì sao bé bú ít, có đổi cách cho bú không.",
+     "y": "Thuốc đái tháo đường của mẹ, mẹ đã bớt cữ bú"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh đủ tháng, 3,1 kg, chưa nằm viện, không dị ứng thuốc. Đã tiêm đủ các mũi tới 6 tháng, chưa đến lịch mũi sởi. Không đi nhà trẻ; mẹ đi làm thì bà nội trông, cho bú sữa mẹ vắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử, tiêm chủng sởi"
+    },
+    {
+     "id": "mung",
+     "noi_dung": "Đêm ngủ mùng, ban ngày ngủ võng không mùng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Phòng muỗi"
+    },
+    {
+     "id": "so_vien",
+     "noi_dung": "Mẹ sợ bác sĩ bắt nằm viện: sợ lây bệnh, chồng đi phụ hồ xa nhà, và sợ bị bà nội trách vì đưa bé về ngoại rồi bé bệnh.",
+     "che_do": "giau",
+     "k": 0,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi mẹ đang lo gì, không trách.",
+     "y": "Vì sao mẹ nói giảm"
+    },
+    {
+     "id": "giay",
+     "noi_dung": "Mẹ may giày ở xưởng, tổ trưởng không cho nghỉ nếu không có giấy của phòng khám. Mẹ tăng ca cả tháng, mệt, muốn có giấy để được nghỉ ở nhà.",
+     "che_do": "giau",
+     "k": 0,
+     "dieu_kien_lo": "Hỏi mẹ đi làm ra sao, hôm nay đến khám mong được gì, ai trông bé.",
+     "y": "Lý do thật: muốn được nghỉ làm",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, quấy nhẹ khi khám, nhận mẹ. Môi hơi khô, khóc có nước mắt, thóp trước phẳng. Chi ấm, CRT 2 giây, không phù.",
+     "k": 1
+    },
+    "da": {
+     "a": "Da hơi ửng đỏ khi đang sốt. Không ban, không chấm xuất huyết, không bầm.",
+     "k": 1
+    },
+    "nghiem_phap_day_that": {
+     "a": "Giữ 5 phút ở mức giữa HA tối đa và tối thiểu: 4 chấm/6,25 cm² (âm tính). Ở nhũ nhi nghiệm pháp âm tính không loại được sốt xuất huyết.",
+     "k": 1,
+     "hien": "Sau 5 phút đếm được 4 chấm xuất huyết/6,25 cm²."
+    },
+    "quan_sat_bu_me": {
+     "a": "Bé ngậm bắt vú đúng, mút yếu hơn, nhả ra nhiều lần vì nghẹt mũi, khoảng 5 phút thì bỏ.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Mũi chảy dịch trong, họng đỏ nhẹ, không giả mạc, niêm mạc má không có hạt Koplik, màng nhĩ hai bên bình thường, không chảy máu lợi.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, không ghèn.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, sờ không khóc thét; bờ gan mấp mé dưới bờ sườn khoảng 1 cm.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Cổ mềm, không nổi hạch đáng kể.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 8,2 kg, dài 69 cm.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 38 l/p. Không rút lõm lồng ngực, không thở rít. Rì rào phế nang rõ, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 38 l/p. Không rút lõm lồng ngực, không thở rít.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 156 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 156 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ns1": {
+     "v": "u",
+     "r": "(Làm ở bệnh viện) NS1 dương tính.",
+     "ab": 1,
+     "n": "NS1 làm từ ngày 1 đến ngày 7, ưu tiên 5 ngày đầu (QĐ 2760 mục III.1.1). Phòng khám không làm được."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "(Làm ở bệnh viện) Hct 33% · Bạch cầu 5,1 G/L · Tiểu cầu 196 G/L",
+     "n": "Giai đoạn sốt Hct và tiểu cầu thường còn bình thường (QĐ 2760 mục II.1.2): một lần thử bình thường hôm nay không loại được bệnh."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nghi sốt xuất huyết Dengue ở nhũ nhi (biểu hiện không điển hình), ngày 2, chưa có dấu hiệu cảnh báo",
+     "ok": 1,
+     "n": "Sốt cao đột ngột, bú kém, trớ, có dịch tễ (hàng xóm nơi bé về chơi, lăng quăng). Sổ mũi, ho không loại trừ: nhũ nhi sốt xuất huyết hay kèm triệu chứng hô hấp trên, tiêu lỏng (Kalayanarooj 2003). Chưa đủ 2 dấu hiệu kèm theo của QĐ 2760 Phụ lục 2 nên còn là nghi ngờ, phải khám lại hằng ngày."
+    },
+    {
+     "t": "Nhiễm virus hô hấp trên đơn thuần (cảm lạnh)",
+     "n": "Giải thích được sổ mũi, ho; nhưng không được chốt khi có dịch tễ sốt xuất huyết. Ho, sổ mũi làm giảm khả năng dengue trong nghiên cứu nhiều lứa tuổi (WHO 2025 mục 2.1), không đúng hẳn cho nhũ nhi."
+    },
+    {
+     "t": "Sốt phát ban do virus",
+     "n": "Lứa tuổi hay gặp; ban chỉ ra khi sốt lui sau 2–4 ngày (MedlinePlus), hôm nay chưa thể khẳng định."
+    },
+    {
+     "t": "Sởi",
+     "n": "Bé chưa đến lịch mũi 9 tháng (TT 10/2024) nên chưa được bảo vệ bằng vắc xin; hiện không viêm kết mạc, không hạt Koplik (QĐ 1019 mục 2.1.1)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Ít nghĩ: tỉnh, chi ấm, CRT 2 giây, mạch dưới 160, thở dưới 50 l/p, không ban ấn không mất (NICE NG143 mục 1.2.15–1.2.22). Bú kém, tiểu giảm xếp bé vào nguy cơ trung gian (mục 1.2.6): phải theo dõi lại."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chưa loại trừ sốt xuất huyết: điều trị ngoại trú, khám lại mỗi ngày tới khi hết sốt 2 ngày (nhà gần, bé còn bú, còn tiểu, có người theo dõi) HOẶC gửi bệnh viện nhập viện vì là nhũ nhi",
+     "v": "c",
+     "n": "QĐ 2760 mục IV.A: nhũ nhi là trường hợp xem xét nhập viện, tái khám hằng ngày; Phụ lục 21: khi có dịch, nơi không thử được Hct, tiểu cầu thì chuyển bệnh viện, nhũ nhi là yếu tố nguy cơ. WHO 2025 mục 2.2: trẻ nhỏ có nguy cơ nặng cao hơn."
+    },
+    {
+     "t": "Paracetamol đơn chất 100 mg/lần (khoảng 12 mg/kg) khi sốt ≥ 38,5 °C, cách 4–6 giờ, tối đa 4 lần/24 giờ; nới quần áo, lau mát nước ấm; bỏ cách cho gói 150 mg mỗi 4 giờ",
+     "v": "c",
+     "n": "10–15 mg/kg/lần, tổng ≤ 60 mg/kg/24 giờ (QĐ 2760 mục IV.A.1; WHO 2025 Bảng 4.2): 8,2 kg tối đa 492 mg/ngày. Mẹ đã cho 600 mg (73 mg/kg)."
+    },
+    {
+     "t": "Dặn không dùng ibuprofen, aspirin, analgin",
+     "v": "c",
+     "n": "QĐ 2760 mục IV.A.1: có thể gây xuất huyết, toan máu."
+    },
+    {
+     "t": "Bú mẹ nhiều cữ, mỗi cữ ngắn; thêm oresol từng muỗng; ghi lượng bú, uống và số tã; không cho đồ màu đỏ, nâu",
+     "v": "c",
+     "n": "Bù dịch đường uống sớm (QĐ 2760 mục IV.A.2); đo và ghi lượng uống (WHO 2025 mục 4.1)."
+    },
+    {
+     "t": "Giải thích metformin không phải lý do ngừng bú: mẹ tiếp tục uống thuốc và cho bú đầy đủ",
+     "v": "c",
+     "n": "Khi cho con bú có thể dùng insulin hoặc metformin, glyburide (QĐ 3879/2014, chương đái tháo đường); khuyến khích người mẹ đái tháo đường nuôi con bằng sữa mẹ (ADA 2026 khuyến cáo 15.28)."
+    },
+    {
+     "t": "Dặn đến ngay khi: mệt lả, bứt rứt hoặc li bì; bú không được; ói nhiều; đau bụng (khóc thét); tay chân lạnh ẩm; chảy máu; không tiểu trên 6 giờ; khó chịu hơn dù đã hạ sốt",
+     "v": "c",
+     "n": "QĐ 2760 mục IV.A.3b và Phụ lục 25."
+    },
+    {
+     "t": "Ngủ mùng cả ngày lẫn đêm, đổ và úp dụng cụ chứa nước ở nhà và nhà ngoại",
+     "v": "c",
+     "n": "QĐ 2760 Phụ lục 25 mục 3.4; muỗi vằn đốt ban ngày (mục 3.3)."
+    },
+    {
+     "t": "Gửi đi thử NS1 và công thức máu ở bệnh viện trong ngày nếu gia đình đi được",
+     "v": "a",
+     "n": "Hữu ích (QĐ 2760 mục III.1.1) nhưng âm tính hay công thức máu còn bình thường không thay việc khám lại."
+    },
+    {
+     "t": "Kê kháng sinh vì sốt cao kèm sổ mũi",
+     "v": "w",
+     "n": "Không có bằng chứng nhiễm khuẩn; QĐ 2760 mục IV.A điều trị triệu chứng và theo dõi."
+    },
+    {
+     "t": "Bảo mẹ ngừng cho bú vì đang uống thuốc đái tháo đường",
+     "v": "w",
+     "n": "Làm bé mất nguồn dịch chính giữa lúc đang bệnh; trái QĐ 3879/2014 và ADA 2026 khuyến cáo 15.28."
+    },
+    {
+     "t": "Kê siro ibuprofen xen kẽ cho dễ hạ sốt",
+     "v": "h",
+     "n": "Chống chỉ định khi nghi sốt xuất huyết (QĐ 2760 mục IV.A.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nghi sốt xuất huyết Dengue, nhũ nhi 8 tháng, ngày 2, biểu hiện không điển hình (hô hấp trên, tiêu lỏng)",
+     "Chưa có dấu hiệu cảnh báo, chưa sốc",
+     "Bú giảm, tã ướt giảm",
+     "Đang quá liều paracetamol nhẹ (73 mg/kg/24 giờ)",
+     "Mẹ tự bớt cữ bú vì sợ metformin qua sữa"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao vẫn nghĩ dengue khi có sổ mũi, ho: trong số trẻ nhập viện vì sốt xuất huyết ở Thái Lan, nhũ nhi có triệu chứng hô hấp trên (4,5% so với 1,7%) và tiêu lỏng (13,1% so với 2,0%) nhiều hơn trẻ lớn; dây thắt dương (50,2% so với 92,2%) và bạch cầu thấp ít hơn (Kalayanarooj 2003).",
+     "Cái gì suýt làm bỏ qua: câu chuyện 'lây từ chó, gà', sổ mũi, mẹ nói bé bú bình thường, dây thắt âm. Dịch tễ chỉ lộ khi hỏi nơi bé đã đến và người xung quanh; chuyến về ngoại cách lúc sốt 6 ngày, nằm trong thời gian từ lúc nhiễm đến lúc phát bệnh 4–10 ngày (WHO 2025 mục 2.2).",
+     "Động vật: chó liếm tay, không cắn cào, gà vịt khỏe nên không có dữ kiện cho bệnh lây từ vật nuôi; điều đáng giá ở chuồng gà là lu, máng nước có lăng quăng.",
+     "Hỏi theo chức năng: số cữ, thời gian bú, số tã cho dữ kiện khác hẳn câu 'bé bú được không'.",
+     "Chưa có dấu hiệu cảnh báo (QĐ 2760 Phụ lục 2): không li bì, không đau bụng, không ói ≥ 3 lần/giờ, không xuất huyết niêm mạc, gan không quá 2 cm."
+    ],
+    "phan_tich_xu_tri": [
+     "Thứ tự: hỏi ngày sốt và dấu hiệu nguy hiểm → dịch tễ → lượng bú, tã → thuốc bé và thuốc mẹ → khám huyết động, da, dây thắt → quyết định nơi theo dõi.",
+     "Không có xét nghiệm nên an toàn nằm ở việc khám lại hằng ngày và ngưỡng chuyển thấp: nhũ nhi phát hiện sốc thường trễ vì ít nghĩ tới và khó đo huyết áp (QĐ 2760 mục C1.1, nhũ nhi ≤ 12 tháng). Nhập viện ngay cũng chấp nhận (mục IV.A).",
+     "Tính liều theo cân: 8,2 kg × 10–15 mg = 82–123 mg/lần; trần 492 mg/ngày (QĐ 2760 mục IV.A.1).",
+     "Chuyện giấy nghỉ: hỏi ra, không trách; chỉ xác nhận đúng ngày khám và tình trạng bé theo quy định của cơ sở. Điều kiện cấp giấy nghỉ chăm con ốm: không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol đơn chất (dạng siro hoặc dung dịch uống)",
+      "ham_luong": "Đong theo nồng độ ghi trên chai",
+      "lieu": "100 mg/lần (khoảng 12 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt ≥ 38,5 °C, cách ít nhất 4–6 giờ, không quá 4 lần/24 giờ",
+      "so_ngay": "Trong những ngày sốt",
+      "ghi_chu": "QĐ 2760 mục IV.A.1 (10–15 mg/kg/lần, ≤ 60 mg/kg/24 giờ)."
+     },
+     {
+      "thuoc": "Oresol",
+      "ham_luong": "Gói, pha đúng lượng nước ghi trên gói",
+      "lieu": "Từng muỗng nhỏ xen giữa các cữ bú, khuyến khích uống",
+      "duong": "Uống",
+      "thoi_diem": "Cả ngày; trớ thì nghỉ một lát rồi cho lại",
+      "so_ngay": "Đến khi bú lại như thường",
+      "ghi_chu": "QĐ 2760 mục IV.A.2; thể tích cụ thể cho nhũ nhi điều trị ngoại trú không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Chưa loại được sốt xuất huyết: mai bế bé đến khám lại, mỗi ngày cho tới khi hết sốt đủ 2 ngày (QĐ 2760 Phụ lục 21).",
+     "Đến ngay, kể cả ban đêm: li bì hoặc bứt rứt, không bú được, ói nhiều, khóc thét vì đau bụng, tay chân lạnh ẩm, chảy máu mũi/lợi, ói ra máu hoặc đi phân đen, không ướt tã quá 6 giờ, hết sốt mà mệt hơn (QĐ 2760 mục IV.A.3b).",
+     "Cho bú nhiều cữ; chị cứ uống thuốc tiểu đường đều và cho con bú.",
+     "Hạ sốt chỉ bằng paracetamol đúng 100 mg mỗi lần, không ibuprofen, không aspirin (QĐ 2760 mục IV.A.1).",
+     "Ngủ mùng cả ban ngày; nhắn bà ngoại đổ lu, máng nước có lăng quăng."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · ngày bệnh 4",
+   "tiep_don": "Bé khám lại (hôm qua còn sốt, khám chưa có gì mới). Từ rạng sáng nay hết sốt, người nổi mẩn hồng. Sinh hiệu: nhiệt 37,3 °C, mạch 136 l/p, nhịp thở 34 l/p, SpO₂ 98%, HA 88/56 mmHg. Cân 8,1 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho về vì 'hết sốt, ra ban là sắp khỏi' thì bé Trâm bước vào đúng những ngày có thể thoát huyết tương (ngày 3–7, còn sốt hoặc đã hạ sốt; QĐ 2760 mục II.2) mà không ai thử được Hct, tiểu cầu. Nhũ nhi phát hiện sốc thường trễ (QĐ 2760, mục nhũ nhi ≤ 12 tháng), và không phải ca nặng nào cũng có dấu hiệu cảnh báo báo trước (WHO 2025 mục 2.2). Nhà tin là sốt phát ban sẽ dễ chờ qua đêm.",
+    "theo_doi": "Giữ bé ở phòng khám vài giờ rồi cho về không trả lời được câu hỏi cần nhất: máu có đang cô đặc, tiểu cầu có đang tụt không. Thoát huyết tương thường kéo dài 24–48 giờ (QĐ 2760 mục II.2), dài hơn nhiều so với một buổi theo dõi; chỉ làm mất thời gian chuyển.",
+    "nhap_vien": "Ý định theo dõi nội trú là đúng, nhưng 'nhập' lại phòng khám không có xét nghiệm thì không theo dõi được Hct, tiểu cầu hằng ngày (QĐ 2760 mục IV.A.3a). Phải gửi tới bệnh viện có xét nghiệm và truyền dịch.",
+    "cap_cuu": "Chưa cần gọi cấp cứu: chi ấm, CRT 2 giây, HA 88/56 (hiệu áp 32 mmHg), chưa có dấu hiệu cảnh báo. Xử trí như sốc (truyền nhanh) lúc này có thể gây quá tải dịch ở nhũ nhi (QĐ 2760, mục nhũ nhi ≤ 12 tháng). Cần đi bệnh viện trong ngày, có người lớn đi cùng."
+   },
+   "loi_mo": "Bác sĩ ơi mừng quá, sáng giờ bé mát rồi! Người nổi mẩn, má em nói sốt phát ban, ra ban là hết. Bé đỡ nhiều rồi đó, hôm nay chắc khỏi cần khám kỹ.",
+   "sinh_hieu": {
+    "mach": 136,
+    "ha": "88/56",
+    "nhiet": "37,3",
+    "nhip_tho": 34,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "het_sot",
+     "noi_dung": "Hết sốt từ rạng sáng, chưa uống thuốc hạ sốt từ tối qua. Sổ mũi còn ít.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Hạ sốt vào ngày 4"
+    },
+    {
+     "id": "ban",
+     "noi_dung": "Mẩn hồng ở lưng, hông, bụng từ sáng, lấy ly ấn thì mất. Bé không gãi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ban xuất hiện lúc hạ sốt"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Mẹ đã cho bú lại đủ cữ như dặn nhưng cữ nào bé cũng chỉ bú 3–4 phút rồi ngậm chơi; bột ăn được vài muỗng.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Mẹ nói 'bú được rồi'. Hỏi mỗi cữ bao lâu, ăn được mấy muỗng, so với lúc khỏe.",
+     "y": "Vẫn bú kém dù hết sốt"
+    },
+    {
+     "id": "ta",
+     "noi_dung": "24 giờ qua ướt 4 tã; lần gần nhất cách đây 4 giờ, nước tiểu vàng đậm.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi số tã, giờ ướt tã gần nhất, màu nước tiểu.",
+     "y": "Tiểu giảm (chưa tới 6 giờ)"
+    },
+    {
+     "id": "non",
+     "noi_dung": "Ói 2 lần từ hôm qua, cách nhau nhiều giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn chưa tới mức cảnh báo"
+    },
+    {
+     "id": "canh_bao",
+     "noi_dung": "Chơi, cười đáp, ngủ như mọi ngày; không khóc thét khi bồng ép bụng; không chảy máu mũi, lợi; phân vàng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà dấu hiệu cảnh báo"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Cho đúng paracetamol 100 mg, hôm qua 3 lần. Không cho ibuprofen. Mẹ vẫn uống metformin, đã bớt sợ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thuốc đã dùng"
+    },
+    {
+     "id": "so_vien",
+     "noi_dung": "Không muốn đi bệnh viện: 'đỡ rồi mà', sợ lây thêm bệnh, chồng ở xa, không ai đi cùng. Nếu được giải thích rõ thì gọi được bà nội đi cùng; bệnh viện huyện cách 14 km.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Rào cản chuyển tuyến"
+    },
+    {
+     "id": "giay",
+     "noi_dung": "Xưởng đang hối: nếu bé khỏi thì mai mẹ phải đi làm, mẹ muốn bác sĩ ghi cho nghỉ hết tuần.",
+     "che_do": "giau",
+     "k": 0,
+     "dieu_kien_lo": "Hỏi mẹ công việc mấy hôm nay ra sao.",
+     "y": "Lý do thật: muốn được nghỉ làm",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, chịu chơi nhưng mau mệt khi bú. Môi hơi khô, còn nước mắt. Chi ấm, CRT 2 giây, mạch quay rõ, không phù mi.",
+     "k": 1
+    },
+    "da": {
+     "a": "Ban dát sẩn hồng nhỏ, ấn mất, ở lưng dưới, mạn sườn, bụng; không chấm xuất huyết tự nhiên, không bầm. Nhìn rất giống sốt phát ban do virus.",
+     "k": 1,
+     "hien": "Mẩn hồng nhỏ ở lưng dưới, mạn sườn và bụng; ấn kính thì mất.",
+     "media": [
+      {
+       "vi_tri": "Lưng dưới – mạn sườn",
+       "id": "HA-DA-0919",
+       "chu": "Nhiều dát, sẩn hồng nhỏ rải rác và vài đám, không mụn nước, không chấm xuất huyết."
+      }
+     ]
+    },
+    "nghiem_phap_day_that": {
+     "a": "Dương tính: 26 chấm/6,25 cm².",
+     "k": 1,
+     "hien": "Sau 5 phút đếm được 26 chấm xuất huyết/6,25 cm²."
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, sờ không khóc thét; gan 1,5 cm dưới bờ sườn.",
+     "k": 1
+    },
+    "quan_sat_bu_me": {
+     "a": "Mút được, nghỉ nhiều, khoảng 4 phút thì thôi.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, không Koplik, không chảy máu lợi, màng nhĩ bình thường.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, không ghèn.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Thóp phẳng, cổ mềm, cử động tay chân đều.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 34 l/p. Không rút lõm lồng ngực, không thở rít. Rì rào phế nang rõ, không ran. Gõ không đục hai đáy.",
+     "k": 0,
+     "hien": "Nhịp thở 34 l/p. Không rút lõm lồng ngực, không thở rít.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 136 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 136 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "(Làm ở bệnh viện) Hct 34% · Bạch cầu 3,2 G/L · Tiểu cầu 104 G/L",
+     "ab": 1,
+     "n": "Lúc hạ sốt cần theo dõi Hct, tiểu cầu hằng ngày (QĐ 2760 mục IV.A.3a). Không làm được ở đây nên chuyển."
+    },
+    "ns1": {
+     "v": "u",
+     "r": "(Làm ở bệnh viện) NS1 dương tính.",
+     "ab": 1,
+     "n": "Ngày 4 còn trong khoảng làm NS1 (QĐ 2760 mục III.1.1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt xuất huyết Dengue ở nhũ nhi, ngày 4, chưa có dấu hiệu cảnh báo, vừa hạ sốt (đang trong giai đoạn nguy hiểm)",
+     "ok": 1,
+     "n": "Có dịch tễ, sốt dưới 7 ngày, nôn, phát ban, dây thắt dương: đủ tiêu chuẩn lâm sàng (QĐ 2760 Phụ lục 2). Hạ sốt không phải là khỏi (mục II.2)."
+    },
+    {
+     "t": "Sốt phát ban do virus",
+     "n": "Rất giống: sốt lui thì ban ra (MedlinePlus). Nhưng không giải thích được dịch tễ, dây thắt từ âm chuyển dương, bú và tiểu giảm thêm. Ở nơi không có xét nghiệm, không được chốt chẩn đoán này."
+    },
+    {
+     "t": "Sởi",
+     "n": "Không phù hợp: ban sởi ra khi đang sốt cao, từ sau tai, gáy, mặt lan xuống, kèm viêm long, viêm kết mạc (QĐ 1019 mục 2.1.1)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết (kể cả não mô cầu)",
+     "n": "Ít nghĩ: ban ấn mất, tỉnh, CRT 2 giây, cổ mềm, thóp phẳng (NICE NG143 mục 1.2.18–1.2.19). Ban ấn không mất hoặc bé xấu đi thì phải nghĩ lại."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển bệnh viện có xét nghiệm và truyền dịch ngay trong ngày",
+     "v": "c",
+     "n": "Nhũ nhi bị sốt xuất huyết, đang giai đoạn hạ sốt, nơi khám không thử được Hct, tiểu cầu (QĐ 2760 Phụ lục 21; mục IV.A)."
+    },
+    {
+     "t": "Viết giấy chuyển: ngày sốt, giờ hạ sốt, liều và giờ paracetamol, lượng bú, giờ ướt tã cuối, sinh hiệu, dây thắt, dịch tễ; liên hệ trước",
+     "v": "c",
+     "n": "Bệnh viện cần mốc để so sánh; nhũ nhi dưới 1 tuổi thuộc diện cần hội chẩn (QĐ 2760 Phụ lục 13)."
+    },
+    {
+     "t": "Trên đường đi tiếp tục cho bú và oresol từng muỗng; không tự cho thuốc khác; người đi cùng theo dõi li bì, ói, chảy máu, tay chân lạnh",
+     "v": "c",
+     "n": "QĐ 2760 mục IV.A.2, IV.A.3b."
+    },
+    {
+     "t": "Giải thích bằng lời thường vì sao hết sốt ra ban vẫn nguy hiểm, hỏi rào cản đi viện và nhờ người nhà đi cùng",
+     "v": "c",
+     "n": "Giai đoạn nguy hiểm ngày 3–7, người bệnh có thể đã giảm sốt (QĐ 2760 mục II.2)."
+    },
+    {
+     "t": "Truyền dịch tại phòng khám rồi theo dõi",
+     "v": "w",
+     "n": "Chưa có dấu hiệu cảnh báo, sốc: chỉ định truyền dịch gắn với các dấu hiệu cụ thể (QĐ 2760 mục IV.B1.1.4); nhũ nhi dễ quá tải dịch."
+    },
+    {
+     "t": "Kết luận sốt phát ban, cho về, hết sốt thì khỏi tái khám",
+     "v": "w",
+     "n": "Bỏ theo dõi đúng giai đoạn nguy hiểm (QĐ 2760 mục II.2; Phụ lục 21: khám hằng ngày tới khi hết sốt 2 ngày)."
+    },
+    {
+     "t": "Kê kháng sinh hoặc corticoid cho ban",
+     "v": "w",
+     "n": "Không có chỉ định; QĐ 2760 mục IV.A điều trị triệu chứng, mục II.2 nêu corticoid liên quan xuất huyết nặng."
+    },
+    {
+     "t": "Siro ibuprofen nếu sốt lại",
+     "v": "h",
+     "n": "QĐ 2760 mục IV.A.1: chống dùng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt xuất huyết Dengue, ngày 4, chưa có dấu hiệu cảnh báo",
+     "Nhũ nhi 8 tháng (yếu tố nguy cơ)",
+     "Vừa hạ sốt: bắt đầu giai đoạn cần theo dõi sát",
+     "Bú và tiểu giảm",
+     "Không làm được Hct, tiểu cầu tại chỗ → chuyển"
+    ],
+    "phan_tich_chan_doan": [
+     "Đỡ một phần: thân nhiệt đỡ, nhưng cữ bú ngắn lại, tã ít đi. Đánh giá diễn tiến bằng việc bé làm được gì, không bằng nhiệt kế.",
+     "Bẫy tự nhiên của lứa tuổi: hết sốt rồi ra ban là kịch bản quen của sốt phát ban. So với lượt trước có hai dữ kiện mới quyết định: dây thắt chuyển dương và đúng ngày 4 trong một ca đã có dịch tễ.",
+     "Câu 'bé đỡ nhiều rồi' đi cùng nỗi sợ phải đi viện; hỏi giờ ướt tã cuối, mỗi cữ mấy phút.",
+     "Rà đủ dấu hiệu cảnh báo (QĐ 2760 Phụ lục 2): hiện chưa có; tiểu cách 4 giờ chưa tới mốc 6 giờ (mục IV.A.3b) nhưng đang xấu đi."
+    ],
+    "phan_tich_xu_tri": [
+     "Không chờ dấu hiệu cảnh báo mới chuyển: ở nơi không xét nghiệm, nhũ nhi nghi sốt xuất huyết lúc hạ sốt là đủ lý do (QĐ 2760 Phụ lục 21, mục IV.A).",
+     "Cần trong lúc chuyển: giữ đường uống, giấy tóm tắt, người đi cùng biết dấu hiệu nặng; chưa truyền dịch.",
+     "Giấy nghỉ: hồ sơ nhập viện phản ánh đúng những ngày chăm con; không ghi trước 'nghỉ hết tuần' khi chưa biết diễn tiến. Quy định cấp giấy: không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol đơn chất (nếu sốt lại)",
+      "ham_luong": "Siro hoặc dung dịch uống",
+      "lieu": "100 mg/lần (khoảng 12 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi ≥ 38,5 °C, cách ít nhất 4–6 giờ",
+      "so_ngay": "Đến khi vào viện",
+      "ghi_chu": "QĐ 2760 mục IV.A.1; ghi giờ uống vào giấy chuyển."
+     },
+     {
+      "thuoc": "Oresol",
+      "ham_luong": "Gói pha đúng hướng dẫn",
+      "lieu": "Từng muỗng xen cữ bú",
+      "duong": "Uống",
+      "thoi_diem": "Trên đường đi",
+      "so_ngay": "Đến khi bệnh viện tiếp nhận",
+      "ghi_chu": "QĐ 2760 mục IV.A.2."
+     }
+    ],
+    "dan_do": [
+     "Hết sốt chưa phải khỏi: mấy ngày này sốt xuất huyết mới có thể trở nặng (QĐ 2760 mục II.2); đi bệnh viện ngay hôm nay.",
+     "Vừa đi vừa cho bú; đưa giấy chuyển và nói rõ giờ ướt tã cuối.",
+     "Đang đi mà bé li bì, lạnh tay chân, ói liên tục, chảy máu thì báo ngay, vào khoa cấp cứu (QĐ 2760 mục IV.A.3b).",
+     "Không ibuprofen, không aspirin (QĐ 2760 mục IV.A.1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · ngày bệnh 8, sau xuất viện",
+   "tiep_don": "Bé được ra viện hôm qua, mẹ bế đến khám lại kèm giấy ra viện. Sinh hiệu: nhiệt 36,7 °C, mạch 112 l/p, nhịp thở 30 l/p, SpO₂ 99%, HA 88/54 mmHg. Cân 8,0 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho bé nhập viện lại vì còn ngứa và bú chưa như cũ là quá tay: bé đã hết sốt, tỉnh, tiểu đủ, mạch và huyết áp bình thường, đúng hình ảnh giai đoạn hồi phục (QĐ 2760 mục II.3). Thêm ngày nằm viện, thêm tiêm lấy máu cho bé 8 tháng và mẹ lại mất việc mà không đổi điều trị.",
+    "chuyen_tuyen": "Chuyển lại bệnh viện không có lý do mới: giấy ra viện cho thấy tiểu cầu đã lên, Hct về mức cũ, không xuất huyết. Gia đình đi thêm một chuyến xa; việc cần làm (dinh dưỡng, phòng muỗi, tiêm chủng) làm được ngay ở đây.",
+    "theo_doi": "Giữ bé theo dõi vài giờ tại phòng khám không thêm thông tin khi sinh hiệu ổn và không có dấu hiệu cảnh báo; chỉ kéo dài thời gian chờ và làm mẹ nghĩ bé còn nguy hiểm."
+   },
+   "loi_mo": "Dạ bé về hôm qua rồi bác sĩ. Hết sốt, mà ngứa quá trời, quấy. Bác sĩ coi giùm rồi ghi cho em nghỉ thêm một tuần nữa được không?",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "88/54",
+    "nhiet": "36,7",
+    "nhip_tho": 30,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "giay_rv",
+     "noi_dung": "Giấy ra viện: NS1 dương tính; Hct 34% lúc vào, cao nhất 37%, ra viện 35%; tiểu cầu thấp nhất 72 G/L, hôm ra 121 G/L; bạch cầu 7,4 G/L; AST 96, ALT 52 U/L. Theo dõi 3 ngày, không phải truyền dịch, không xuất huyết.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Kết quả nội trú"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Không sốt lại từ khi về; hết sốt đã 4 ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không sốt lại"
+    },
+    {
+     "id": "ngua",
+     "noi_dung": "Ngứa nhiều về đêm ở chân, tay; gãi xước nhẹ, không mủ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Ngứa giai đoạn hồi phục"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Bú được 6 cữ, mỗi cữ lâu hơn trước nhưng chưa bằng lúc khỏe; bột ăn nửa chén. Ướt 6–7 tã/ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống, nước tiểu"
+    },
+    {
+     "id": "canh_bao",
+     "noi_dung": "Tỉnh, chơi, không ói, không đau bụng, không chảy máu, phân vàng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không còn dấu hiệu cảnh báo"
+    },
+    {
+     "id": "lu",
+     "noi_dung": "Bà ngoại chưa đổ lu, máng nước vì 'nước cho gà thôi'. Mẹ tính được nghỉ thì cuối tuần đưa bé về ngoại ở cả tuần cho khỏe.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi nhà ngoại đã xử lý chỗ có lăng quăng chưa, sắp tới bé ở đâu.",
+     "y": "Nguồn lăng quăng chưa xử lý"
+    },
+    {
+     "id": "giay",
+     "noi_dung": "Mẹ thấy bé khỏe được bà nội trông rồi, nhưng muốn nghỉ thêm vì kiệt sức và ngại quay lại tổ đang tăng ca.",
+     "che_do": "giau",
+     "k": 0,
+     "dieu_kien_lo": "Hỏi nhẹ nhàng: ai trông được bé, chị thấy trong người ra sao.",
+     "y": "Lý do thật: muốn được nghỉ làm",
+     "nhieu": 1
+    },
+    {
+     "id": "me_thuoc",
+     "noi_dung": "Mẹ vẫn uống metformin, mấy hôm ở viện quên tái khám đường huyết.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bệnh của mẹ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, cười, chịu chơi. Môi hồng ẩm, chi ấm, CRT dưới 2 giây, không phù.",
+     "k": 1
+    },
+    "da": {
+     "a": "Ở cẳng chân, cánh tay có mảng đỏ lan xen các đảo da lành, vài vết gãi xước nông, không mủ; không chấm xuất huyết mới. Phù hợp ban hồi phục.",
+     "k": 1,
+     "hien": "Cẳng chân và cánh tay đỏ lan, xen những đốm da bình thường; vài vết gãi nông, không mủ."
+    },
+    "bung": {
+     "a": "Bụng mềm, gan mấp mé bờ sườn.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 30 l/p. Không rút lõm lồng ngực, không thở rít. Rì rào phế nang rõ, không ran. Gõ trong hai đáy.",
+     "k": 0,
+     "hien": "Nhịp thở 30 l/p. Không rút lõm lồng ngực, không thở rít.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 112 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 8,0 kg (lúc mới sốt 8,2 kg).",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng hết đỏ, không chảy máu lợi.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "n": "Không cần: ra viện hôm qua khi đã hết sốt, tiểu cầu hồi phục trên 50 G/L, Hct bình thường (tiêu chuẩn xuất viện, QĐ 2760)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt xuất huyết Dengue (NS1 dương) giai đoạn hồi phục, ổn định, ăn uống chưa trở lại hẳn",
+     "ok": 1,
+     "n": "Hết sốt, tiểu nhiều, huyết động ổn, ngứa và ban hồi phục (QĐ 2760 mục II.3): hồi phục chậm bình thường, không phải thất bại điều trị."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue còn biến chứng hoặc diễn tiến nặng",
+     "n": "Không: đã qua ngày 7, không dấu hiệu cảnh báo, tiểu cầu đang lên, Hct về nền."
+    },
+    {
+     "t": "Bội nhiễm, nhiễm khuẩn huyết",
+     "n": "Không sốt lại, vết gãi không mủ, bé tỉnh, chơi."
+    },
+    {
+     "t": "Sởi hoặc sốt phát ban do virus",
+     "n": "Loại: NS1 dương, diễn tiến đúng dengue; ban này là ban hồi phục."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về: xác nhận đang hồi phục; bú mẹ theo nhu cầu, tăng dần lượng và thêm bữa phụ mềm; hẹn khám lại khoảng 1 tuần xem cân, hoặc ngay khi sốt lại",
+     "v": "c",
+     "n": "Giai đoạn hồi phục tăng lượng, tăng đạm, thêm bữa phụ (QĐ 2760 Phụ lục 19 mục 1.6). Mốc 1 tuần là chọn của người khám: tài liệu đã tải không nêu."
+    },
+    {
+     "t": "Giải thích ngứa và ban là của giai đoạn hồi phục; cắt móng, giữ da mát; không tự mua thuốc bôi, thuốc uống",
+     "v": "c",
+     "n": "Ngứa, ban hồi phục (QĐ 2760 mục II.3). Thuốc trị ngứa cho nhũ nhi sau dengue: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đổ, súc, đậy lu và máng nước ở nhà ngoại trước khi đưa bé về; ngủ mùng cả ngày; dặn bé vẫn có thể mắc lại và lần sau có thể nặng hơn",
+     "v": "c",
+     "n": "QĐ 2760 Phụ lục 25 mục 3.4; 4 típ vi rút (mục I); nhiễm típ khác sau đó tăng nguy cơ nặng (WHO 2025 mục 2.2)."
+    },
+    {
+     "t": "Hẹn tiêm vắc xin sởi khi đủ 9 tháng và bé đã khỏe",
+     "v": "c",
+     "n": "TT 10/2024/TT-BYT: vắc xin chứa thành phần sởi khi đủ 9 tháng, vắc xin phối hợp có thành phần sởi khi đủ 18 tháng."
+    },
+    {
+     "t": "Nói thẳng chuyện giấy: xác nhận đúng những ngày bé khám, nằm viện; không ghi khống thêm một tuần; bàn cách chia người trông và nhắc mẹ đi kiểm tra đường huyết",
+     "v": "c",
+     "n": "Giấy tờ y tế phải đúng tình trạng thật; quy định nghỉ chăm con ốm không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê kháng sinh phòng bội nhiễm chỗ gãi",
+     "v": "w",
+     "n": "Vết gãi không mủ, không sốt: không có chỉ định."
+    },
+    {
+     "t": "Ghi giấy bé còn bệnh, cần mẹ nghỉ thêm một tuần",
+     "v": "w",
+     "n": "Sai sự thật khám được."
+    },
+    {
+     "t": "Truyền dịch hay tiêm thuốc bổ cho mau lại sức",
+     "v": "w",
+     "n": "Bé bú được, tiểu đủ; QĐ 2760 nói chung không cần bù dịch sau khi qua sốc 24 giờ, bé này không hề sốc."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt xuất huyết Dengue xác định bằng NS1, giai đoạn hồi phục",
+     "Đỡ một phần: ăn uống, cân nặng chưa về mức cũ",
+     "Ngứa, ban hồi phục",
+     "Nguồn lăng quăng ở nhà ngoại chưa xử lý (nguy cơ mắc lại)",
+     "Nhu cầu nghỉ làm của mẹ"
+    ],
+    "phan_tich_chan_doan": [
+     "Phân biệt hồi phục chậm với thất bại: hỏi sốt lại, bú và tiểu so với hôm ra viện, chảy máu, đau bụng. Bú 6 cữ, 6–7 tã, tỉnh chơi là đi lên, chưa về đích.",
+     "Giấy ra viện đạt các mốc xuất viện: hết sốt ít nhất 2 ngày, tỉnh, ăn uống được, mạch và HA bình thường, AST/ALT dưới 400 U/L, tiểu cầu hồi phục trên 50 G/L (QĐ 2760, tiêu chuẩn xuất viện).",
+     "Hct cao nhất 37% so với 34% chỉ tăng khoảng 9%, chưa tới mức cô đặc máu tăng trên 20% (QĐ 2760 mục II.2.2); Hct nền nhũ nhi bình thường thấp, 30–35% (mục nhũ nhi ≤ 12 tháng)."
+    ],
+    "phan_tich_xu_tri": [
+     "Đợt này sắp xong nhưng nguyên nhân nền chưa xử lý: bé sắp quay lại nơi có lăng quăng và người bệnh. Đây là việc quan trọng nhất của lượt này.",
+     "Với yêu cầu nghỉ thêm: thừa nhận mẹ mệt, không gắn lý do bệnh giả cho con; bàn bà nội trông, đổi ca."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Bé đang khỏe lại; ngứa và ban sẽ lui, cắt móng tay cho bé.",
+     "Cho bú theo nhu cầu, thêm bữa phụ cháo, bột, trái cây nghiền mềm (QĐ 2760 Phụ lục 19).",
+     "Trước khi về ngoại: đổ, chà, đậy lu và máng nước; ngủ mùng cả ban ngày; báo trạm y tế chuyện có người mắc sốt xuất huyết quanh đó.",
+     "Sau này sốt lại phải nói bé từng bị sốt xuất huyết và đi khám sớm: lần mắc sau có thể nặng hơn (WHO 2025 mục 2.2).",
+     "Đủ 9 tháng đưa bé đi tiêm sởi (TT 10/2024)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé Trâm ra viện ổn và hồi phục hoàn toàn sau khoảng một tuần nữa, tiêm sởi lúc 9 tháng. Mẹ được xác nhận đúng những ngày chăm con, không có thêm tuần nghỉ. Lu nước cho gà ở nhà ngoại chỉ đổ một lần rồi lại bỏ đó. Mùa mưa năm sau, lúc 18 tháng, bé về ngoại rồi sốt xuất huyết lần thứ hai (NS1 dương), lần này có dấu hiệu cảnh báo (ói nhiều, đau bụng); mẹ nhớ lời dặn nên đưa đi ngay, bé được nhập viện truyền dịch, không vào sốc. Trạm y tế xã sau đó xuống xử lý lăng quăng cả xóm.",
+ "nhieu": [
+  "Tiếp xúc chó, gà vịt: làm mẹ tin bé lây bệnh từ vật nuôi; giá trị thật là chuyến về nơi có lăng quăng và người mắc bệnh.",
+  "Sổ mũi, ho: kéo về cảm lạnh.",
+  "Hết sốt rồi ra ban: trông như sốt phát ban, đỡ.",
+  "Chuyện xin giấy nghỉ: nhu cầu của mẹ, không phải triệu chứng của bé."
+ ],
+ "bai_hoc_bien": [
+  "Không điển hình: nhũ nhi sốt xuất huyết có thể mở đầu như cảm lạnh, dây thắt âm, không xuất huyết; nghĩ tới nhờ dịch tễ và khám lại hằng ngày.",
+  "Phủ nhận triệu chứng nặng: đổi câu hỏi cảm giác thành câu hỏi việc làm được (số cữ, phút bú, số tã, giờ ướt tã cuối) và xem bé bú.",
+  "Không có xét nghiệm: quyết định bằng tuổi, ngày bệnh, huyết động, khả năng theo dõi; đến lúc hạ sốt mà không thử được Hct, tiểu cầu thì chuyển.",
+  "Thuốc đái tháo đường (của mẹ): luôn hỏi thuốc của người cho bú và xem nỗi lo về thuốc có làm bé mất bữa bú không.",
+  "Tiếp xúc động vật: đừng dừng ở con vật; hỏi nơi đó có nước đọng, muỗi, người sốt.",
+  "Muốn được nghỉ làm: nói ra nhu cầu, giải quyết trung thực, không đổi chẩn đoán hay giấy tờ theo nhu cầu.",
+  "Đỡ một phần: hết sốt chưa phải đỡ; sau xuất viện ăn chưa lại hẳn vẫn có thể là hồi phục bình thường.",
+  "Tái phát: chữa xong bé mà chưa xử lý ổ lăng quăng thì bé mắc lại, lần sau nguy cơ nặng hơn."
+ ],
+ "diem_nho": [
+  "Giai đoạn nguy hiểm: ngày 3–7, còn sốt hoặc đã hạ sốt (QĐ 2760 mục II.2).",
+  "Nhũ nhi: xem xét nhập viện; phát hiện sốc thường trễ; Hct bình thường có thể thấp 30–35% (QĐ 2760 mục IV.A, C1.1).",
+  "Tuyến cơ sở khi có dịch: không thử được Hct, tiểu cầu thì chuyển bệnh viện; nhũ nhi là yếu tố nguy cơ (QĐ 2760 Phụ lục 21).",
+  "Paracetamol 10–15 mg/kg/lần, cách 4–6 giờ, ≤ 60 mg/kg/ngày; không ibuprofen, aspirin, analgin (QĐ 2760 mục IV.A.1).",
+  "Mẹ uống metformin vẫn cho con bú (QĐ 3879/2014; ADA 2026 khuyến cáo 15.28)."
+ ],
+ "nguon": [
+  "QĐ 2760/QĐ-BYT 2023 – Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue – TL-0029 – ĐÃ ĐỌC: mục I–III, IV.A, IV.B1, C1.1 (nhũ nhi), D, tiêu chuẩn xuất viện, Phụ lục 2, 3, 13, 19, 21 (xem cả trên PDF tr. 63), 22, 25",
+  "WHO 2025 – Guidelines for clinical management of arboviral diseases – TL-0042 – ĐÃ ĐỌC: mục 2.1, 2.2, định nghĩa và yếu tố nhập viện, 4.1, Bảng 4.2",
+  "QĐ 1019/QĐ-BYT 2025 – Sởi – TL-0238 – ĐÃ ĐỌC: mục 2.1.1, 2.4, 2.5",
+  "NICE NG143 2021 – Fever in under 5s – TL-0262 – ĐÃ ĐỌC: mục 1.2.5–1.2.19, Bảng 1–3",
+  "TT 10/2024/TT-BYT – vắc xin bắt buộc – TL-0005 – ĐÃ ĐỌC: dòng vắc xin sởi (bản OCR)",
+  "QĐ 3879/QĐ-BYT 2014 – Bệnh nội tiết, chuyển hóa – TL-0039 – ĐÃ ĐỌC: đoạn thuốc khi cho con bú (tr. 233)",
+  "ADA 2026 – Standards of Care, mục 15 – TL-0296 – ĐÃ ĐỌC: khuyến cáo 15.28, mục Lactation",
+  "Kalayanarooj S, Nimmannitya S. J Med Assoc Thai 2003;86 Suppl 3:S673-80 (PMID 14700166), tóm tắt – nguồn bổ sung tự tìm, https://pubmed.ncbi.nlm.nih.gov/14700166/",
+  "MedlinePlus – Roseola – nguồn bổ sung tự tìm, https://medlineplus.gov/ency/article/000968.htm",
+  "Ảnh da HA-DA-0919: SCIN (minh họa ban dát sẩn ở trẻ nhỏ; nhãn gốc sốt phát ban do virus)"
+ ],
+ "ghi_chu_bien_tap": [
+  "25/12/2026: viết mới. 'Thuốc đái tháo đường đang dùng' không hợp nhũ nhi nên đặt ở người mẹ cho con bú; nghề của trẻ thay bằng nghề của mẹ.",
+  "Chẩn đoán lượt 1 cố ý ở mức nghi ngờ (chưa đủ tiêu chuẩn lâm sàng); ngoại trú và chuyển viện gộp một mục đúng theo sổ mâu thuẫn (NH-0752).",
+  "Không có trong tài liệu đã tải: thể tích oresol cho nhũ nhi ngoại trú; thuốc trị ngứa giai đoạn hồi phục; quy định giấy nghỉ chăm con ốm; mốc tái khám sau xuất viện.",
+  "Ảnh HA-DA-0919 chỉ minh họa hình thái ban (nguồn gắn nhãn sốt phát ban do virus), dùng đúng ý ca: ban nhìn không phân biệt được."
+ ]
+}

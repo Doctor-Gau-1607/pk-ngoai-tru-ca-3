@@ -1,0 +1,825 @@
+{
+ "ma_ca": "NH-0278",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-25)",
+ "benh": "NH_viem_hong_va_cap",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Viêm họng / VA cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm họng liên cầu",
+   "Bạch hầu"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Hai chẩn đoán cùng lúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Đòi truyền dịch",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Sau sinh (mẹ vừa sinh em bé, bé sang ở nhà bà ngoại)",
+  "thuoc_dang_dung": "Thuốc giảm đau khớp tự mua",
+  "ly_do_that_su_den_kham": "Nghi ngờ tác dụng phụ của thuốc",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Hà Mỹ Quyên",
+  "tuoi": 8,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 3",
+  "can_nang": 25,
+  "chieu_cao": 127,
+  "xung_ho": "Bà ngoại đưa đi và kể bệnh chính: bác sĩ gọi bà là 'cô', bà xưng 'tôi', gọi 'bác sĩ'. Bé Quyên xưng 'con', chỉ trả lời khi được hỏi thẳng.",
+  "tinh_cach": "Bà Đào 58 tuổi, bán tạp hóa, thương cháu, nói nhanh, tin 'vô chai nước là khỏe', sợ bị con gái trách. Bé Quyên ngoan, ít nói, nhớ mẹ, sợ kim.",
+  "kieu_nhieu": "Bà nài truyền nước, dẫn chuyện nhà có em bé mới sinh. Bà không tự kể chuyện cháu đi cà nhắc (cho là 'làm nũng vì ghen em') và chuyện cho uống viên thuốc khớp; chỉ kể khi được hỏi cụ thể, không trách móc.",
+  "nguoi_nha": "Bà ngoại (bà Đào) đi cùng. Phần lớn câu hỏi do bà trả lời (nguoi_noi = nguoi_nha); hỏi thẳng bé thì bé trả lời ngắn (nguoi_noi = benh_nhan). Mẹ bé (chị Hiền) mới sinh, ở nhà, gọi điện được.",
+  "ten_nguoi_nha": "Bà ngoại (bà Đào)",
+  "ngoai_hinh": {
+   "da": "#efc29e",
+   "toc": "#1b1411",
+   "kieuToc": "tre",
+   "ao": "#e98fae",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a57f",
+    "toc": "#6b6560",
+    "kieuToc": "bui",
+    "ao": "#7f8fa6",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Cháu sốt, đau họng, sổ mũi hai hôm, bà xin truyền nước",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái 8 tuổi, 25 kg, bà ngoại đưa đến vì sốt, đau họng, sổ mũi 2 ngày, người mệt, ăn ít. Sinh hiệu: nhiệt 38,0 °C, mạch 108 l/p, HA 98/60 mmHg, nhịp thở 22 l/p, SpO₂ 98%. Bé tỉnh.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho bé Quyên nằm lại truyền dịch theo ý bà là can thiệp không có chỉ định: bé uống được, niêm mạc ẩm, không có dấu hiệu nguy hiểm, mà ho, cảm lạnh chỉ cần chăm sóc ngoại trú (WHO 2013 mục 4.4). Bé sợ kim sẽ hoảng, gia đình đang có em sơ sinh phải thêm người trông ở viện. Bệnh do virus vẫn tự khỏi sau 3–5 ngày (QĐ 5643, Viêm mũi họng cấp tính mục 5.1), còn những câu hỏi cần làm rõ ở nhà bà (bé đang uống gì, còn đau chỗ nào) dễ bị chai nước che lấp.",
+    "theo_doi": "Giữ bé lại phòng khám theo dõi vài giờ không thêm được gì: sinh hiệu ổn, không thở nhanh, không rút lõm, uống được nên đủ điều kiện điều trị ngoại trú (WHO 2013 mục 4.4). Vấn đề nào chưa rõ ở bé cần theo dõi theo ngày, theo tuần chứ không theo giờ. Bà mất một buổi chợ, bé sốt phải ngồi chờ, dễ lây cho người khác ở phòng khám."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu tôi sốt, đau họng, sổ mũi hai hôm nay, người cứ kêu mỏi, ăn chẳng được bao nhiêu. Bác sĩ vô cho cháu chai nước cho mau khỏe, chứ nhà đang có em bé mới đẻ.",
+   "sinh_hieu": {
+    "mach": 108,
+    "ha": "98/60",
+    "nhiet": "38,0",
+    "nhip_tho": 22,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sốt 2 ngày, cao nhất 38,5 °C, đau họng nhẹ, sổ mũi trong, nghẹt mũi, người mỏi, ăn ít. Bà muốn truyền nước cho mau khỏi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "ho_khan",
+     "noi_dung": "Ho húng hắng, giọng hơi khàn, đêm nghẹt mũi phải há miệng thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho, khàn tiếng, chảy mũi (dấu hiệu virus)"
+    },
+    {
+     "id": "nuot",
+     "noi_dung": "Nuốt hơi rát nhưng vẫn uống sữa, ăn cháo được; há miệng bình thường, không chảy dãi, không thở rít, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nuốt, thở (loại trừ áp xe, tắc đường thở)"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Vẫn tỉnh, uống được, không nôn tất cả, không co giật, không li bì, đi tiểu như mọi ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm toàn thân"
+    },
+    {
+     "id": "hong_truoc",
+     "noi_dung": "Từ đầu năm học tới trước đợt này cháu không bị đau họng hay sốt đợt nào, kể cả trước khi chân đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có viêm họng trước đó (thấp khớp cấp)"
+    },
+    {
+     "id": "tiem_dich",
+     "noi_dung": "Tiêm chủng đủ theo sổ, có mũi nhắc. Trong xóm, trong lớp không nghe ai bị bạch hầu; cả nhà không đi đâu xa. Lớp có mấy bạn đang sổ mũi, ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêm chủng, dịch tễ bạch hầu, nguồn lây"
+    },
+    {
+     "id": "khop_goi",
+     "noi_dung": "Khoảng 4 tuần nay, sáng ngủ dậy bé đi cà nhắc chân trái, kêu cứng đầu gối. Bà nghĩ cháu 'đau do lớn' hoặc làm nũng từ ngày mẹ có em.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Bà không tự kể. Chỉ kể khi bác sĩ hỏi về đau chân, đau khớp, 'mỏi chỗ nào', đi lại, hoặc hỏi thẳng bé (bé: 'Con đau đầu gối, sáng đau hơn').",
+     "k": 1,
+     "y": "Đau, cứng khớp gối trước đợt sốt"
+    },
+    {
+     "id": "cung_sang",
+     "noi_dung": "Cứng chừng gần một tiếng, đến trưa đi lại, chạy chơi gần như thường. Có hôm gối trái trông hơi to hơn, không đỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cứng khớp buổi sáng, sưng khớp"
+    },
+    {
+     "id": "khop_loai_tru",
+     "noi_dung": "Không té ngã, không va chạm. Đau một chỗ ở gối trái, không chạy sang khớp khác, không đau đến thức giấc ban đêm. Không sụt cân, không xanh xao, không bầm hay chảy máu bất thường, không nổi ban, trước đợt này không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chấn thương, đau di chuyển, dấu hiệu ác tính"
+    },
+    {
+     "id": "thuoc_khop",
+     "noi_dung": "Chừng 2 tuần nay bà cho cháu uống viên đau khớp của bà mua ở hiệu thuốc (vỉ ghi diclofenac 50 mg), sáng 1 viên, tối 1 viên, gần như ngày nào cũng uống. Uống vào thì đỡ cà nhắc. Hai hôm nay sốt, thêm gói paracetamol 250 mg, ngày 2 gói.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có uống thuốc gì chưa' thì chỉ nói 'thuốc hạ sốt'. Chỉ kể viên thuốc khớp khi bác sĩ hỏi cụ thể thuốc giảm đau, thuốc của người lớn, hỏi 'đau chân thì ở nhà làm gì', hoặc xin xem túi thuốc.",
+     "k": 1,
+     "y": "Thuốc đang dùng: NSAID người lớn"
+    },
+    {
+     "id": "da_day",
+     "noi_dung": "Cỡ một tuần nay uống viên đó xong cháu kêu xót bụng trên rốn, buồn nôn, ăn ít đi từ trước khi sốt. Không nôn ra máu, phân không đen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau thượng vị sau NSAID, không có dấu hiệu xuất huyết"
+    },
+    {
+     "id": "lo_thuoc",
+     "noi_dung": "Mẹ bé biết chuyện, gọi điện dặn bà hỏi bác sĩ xem viên thuốc đó có làm con bé đau dạ dày, hại người không. Bà sợ con gái trách nên còn chần chừ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'cô còn lo gì nữa', 'mẹ cháu có dặn gì không', hoặc hỏi về thuốc nhẹ nhàng, không trách.",
+     "k": 1,
+     "y": "Lý do thật: nghi tác dụng phụ của thuốc"
+    },
+    {
+     "id": "sau_sinh",
+     "noi_dung": "Mẹ sinh mổ em trai được 5 tuần. Từ đó bé sang ở nhà bà ngoại, cuối tuần mới về; hay đòi mẹ, đòi bế, sáng không chịu dậy đi học. Bà cho là ghen em.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bối cảnh: mẹ vừa sinh em, đổi nếp sinh hoạt",
+     "nhieu": 1
+    },
+    {
+     "id": "truyen",
+     "noi_dung": "Bà nài: 'Hàng xóm sốt vô chai nước là khỏe liền. Cháu khỏe mau còn về với mẹ, khỏi lây em.'",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Đòi truyền dịch"
+    },
+    {
+     "id": "tu_choi_xn",
+     "noi_dung": "Bé sợ kim, khóc khi thấy bông cồn. Bà không chịu cho lấy máu, ngoáy họng hay chụp chiếu: 'sốt có hai hôm, làm gì cho cháu nó khổ'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Từ chối xét nghiệm"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Trong nhà không ai bị vảy nến, viêm khớp lúc trẻ, bệnh ruột mạn. Không ai ho kéo dài hay đang chữa lao. Bé không dị ứng thuốc, chưa nằm viện.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử gia đình, tiếp xúc lao, dị ứng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt nhẹ. Môi hồng, niêm mạc ẩm, khóc có nước mắt, lòng bàn tay không nhợt, không phù. Nặng 25 kg, cao 127 cm.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc họng đỏ, amidan không to, không xuất tiết, không giả mạc. Niêm mạc mũi phù nề, dịch nhầy trong chảy từ vòm xuống thành sau họng. Màng nhĩ hai bên hơi xám đục, không phồng.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Vài hạch nhỏ dưới góc hàm hai bên, di động, ấn không đau. Cổ không sưng bạnh, mềm.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Vừa đứng dậy bé bước cà nhắc nhẹ chân trái. Gối trái đầy hơn gối phải, hơi ấm, không đỏ; bập bềnh xương bánh chè nghi ngờ; duỗi gần hết tầm, gấp tối đa thì đau. Háng, cổ chân, cổ tay, khớp nhỏ, cột sống, khớp cùng chậu bình thường; không đau điểm bám gân.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim nhanh đều 108 l/p, T1, T2 rõ, không âm thổi, không tiếng cọ màng tim.",
+     "k": 1,
+     "hien": "Tim đều, tần số 108 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p. Không co lõm lồng ngực, không thở rít. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 22 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ vùng thượng vị, không phản ứng thành bụng. Gan, lách không to.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết, không mảng bầm bất thường, không hạt dưới da.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, đồng tử tròn đều, không sợ ánh sáng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "Bà và bé từ chối (bé sợ kim). Không có kết quả.",
+     "n": "Nên đề nghị vì khớp đau sưng ở trẻ phải phân biệt với bạch cầu cấp (QĐ 3312, Viêm khớp tự phát thiếu niên mục 1.6). Riêng viêm mũi họng không cần (QĐ 5643, Viêm mũi họng cấp tính mục 3.1.2). Bị từ chối: giải thích, ghi hồ sơ, hẹn lại."
+    },
+    "mau_lang": {
+     "v": "u",
+     "r": "Bà và bé từ chối (bé sợ kim). Không có kết quả.",
+     "n": "Giúp theo dõi viêm khớp, không xác định được chẩn đoán (QĐ 3312, mục 2). Bị từ chối: ghi hồ sơ."
+    },
+    "crp": {
+     "v": "a",
+     "r": "Bà và bé từ chối (bé sợ kim). Không có kết quả.",
+     "n": "Như máu lắng (QĐ 3312, mục 2)."
+    },
+    "aslo": {
+     "v": "a",
+     "r": "Bà và bé từ chối (bé sợ kim). Không có kết quả.",
+     "n": "Bằng chứng nhiễm liên cầu chỉ cần khi nghi thấp khớp cấp (WHO 2013 Bảng 20); không có viêm họng trước khi đau khớp."
+    },
+    "test_lien_cau": {
+     "v": "a",
+     "r": "Bé không chịu há miệng cho ngoáy, bà không ép. Không có kết quả.",
+     "n": "Chấp nhận, không bắt buộc: có sổ mũi, ho, khàn tiếng nên thường không test (IDSA 2012 viêm họng, khuyến cáo 4)."
+    },
+    "phet_hong": {
+     "v": "n",
+     "r": "Bé không chịu ngoáy họng. Không có kết quả.",
+     "n": "Không cần: nghi bạch hầu phải có giả mạc, bệnh phẩm lấy ở rìa giả mạc (QĐ 2957 mục 4.1, 5.1)."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Bé tự lấy nước tiểu được: protein, hồng cầu, bạch cầu, nitrit đều âm tính.",
+     "n": "Chấp nhận: không đau nên gia đình đồng ý; bình thường không loại trừ bệnh khớp."
+    },
+    "sa_khop": {
+     "v": "a",
+     "r": "Bà xin để lần sau, chưa làm. Không có kết quả.",
+     "n": "Có ích để tìm tràn dịch khi khám chưa chắc, nhưng không thay theo dõi đủ thời gian (QĐ 3312, mục 1.1)."
+    },
+    "xq_khop": {
+     "v": "a",
+     "r": "Bà từ chối chụp. Không có kết quả.",
+     "n": "Không có xét nghiệm nào xác định chắc chẩn đoán, chủ yếu dựa lâm sàng (QĐ 3312, mục 2): chưa bắt buộc hôm nay."
+    },
+    "ana": {
+     "v": "n",
+     "r": "Bà và bé từ chối (bé sợ kim). Không có kết quả.",
+     "n": "Chưa cần ở lượt này: để chuyên khoa chỉ định khi nghi bệnh khớp mạn (QĐ 3312, mục 2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Hai vấn đề: (1) viêm mũi họng – viêm VA cấp nghĩ do virus, chưa biến chứng; (2) viêm khớp gối trái khoảng 4 tuần chưa rõ nguyên nhân, kèm đau thượng vị nghi do diclofenac người lớn quá liều",
+     "ok": 1,
+     "n": "Sốt, sổ mũi, khàn tiếng, nhầy từ vòm chảy xuống (QĐ 5643, Viêm V.A mục 3.1.1.1) giải thích đợt 2 ngày. Gối đầy, ấm, đau khi gấp, cứng buổi sáng có từ trước sốt là vấn đề riêng; đau bụng theo viên thuốc."
+    },
+    {
+     "t": "Viêm mũi họng do virus đơn thuần, mỏi khớp do sốt",
+     "n": "Đóng hồ sơ sớm: đi cà nhắc và cứng khớp có từ 4 tuần trước, sốt mới 2 ngày."
+    },
+    {
+     "t": "Viêm họng do liên cầu nhóm A",
+     "n": "Ít nghĩ: có sổ mũi, ho, khàn tiếng (IDSA 2012 viêm họng, khuyến cáo 4); không xuất tiết, hạch không đau, Centor 1 điểm (AWaRe 2022 tr. 49–50)."
+    },
+    {
+     "t": "Bạch hầu",
+     "n": "Ít nghĩ: không giả mạc, cổ không bạnh, không yếu tố dịch tễ, đã tiêm chủng (QĐ 2957 mục 3.1, 5.1)."
+    },
+    {
+     "t": "Thấp khớp cấp",
+     "n": "Ít nghĩ: không viêm họng trước khi đau khớp, đau cố định một khớp nhiều tuần, tim không âm thổi; chẩn đoán cần bằng chứng nhiễm liên cầu (WHO 2013 Bảng 20)."
+    },
+    {
+     "t": "Viêm khớp nhiễm khuẩn",
+     "n": "Ít nghĩ: khớp điển hình nóng, sưng, đau, hạn chế vận động rõ (WHO 2013 mục 6.9); bé đau từ 4 tuần, còn đi được, gối không đỏ. Vẫn có thể mạn, ít rầm rộ (kể cả lao) nên chuyên khoa phải loại nếu khớp kéo dài."
+    },
+    {
+     "t": "Đau tăng trưởng hoặc làm nũng vì mẹ có em",
+     "n": "Không giải thích được gối đầy, ấm, cứng buổi sáng."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng ngay viên diclofenac của bà; không cho ibuprofen hay thuốc chống viêm không steroid khác lúc này",
+     "v": "c",
+     "n": "Bé 25 kg uống 100 mg/ngày = 4 mg/kg/ngày, gấp đôi mức 2 mg/kg/ngày cho trẻ (QĐ 361, bài hướng dẫn dùng NSAID mục 4; QĐ 3312 viêm khớp tự phát thiếu niên mục 3: 1 mg/kg × 2 lần). QĐ 361 mục khớp háng thoáng qua 4.2 chỉ nêu diclofenac cho trên 16 tuổi. Đau thượng vị: NSAID gây viêm dạ dày (ACR 2021 viêm khớp thiếu niên, mục NSAIDs). Thuốc còn che dấu khớp."
+    },
+    {
+     "t": "Không dùng kháng sinh, điều trị triệu chứng HOẶC amoxicillin/penicillin V 10 ngày (cách của QĐ 5643)",
+     "v": "c",
+     "n": "Không kháng sinh: WHO 2013 mục 4.4; AWaRe 2022 tr. 50 (Centor 0–2); QĐ 5643 Viêm V.A mục 4.1. Kháng sinh: QĐ 5643 Viêm họng cấp tính mục 4.1 và Viêm mũi họng cấp tính mục 4.1 (coi như liên cầu khi chưa xét nghiệm). Hai nguồn khác nhau về việc có coi dấu hiệu virus là đủ để không dùng kháng sinh. Nếu kê amoxicillin cho bé 25 kg: 500 mg × 2 lần/ngày, 10 ngày (IDSA 2012 viêm họng, Bảng 2) hoặc 1 g × 2 lần/ngày (AWaRe 2022 tr. 50), 10 ngày nơi nguy cơ thấp tim cao, 5 ngày nơi thấp; liều IDSA thận trọng hơn."
+    },
+    {
+     "t": "Paracetamol 300 mg/lần khi sốt hoặc đau làm bé khó chịu, cách ít nhất 6 giờ, tối đa 4 lần/ngày",
+     "v": "c",
+     "n": "10–15 mg/kg mỗi 6 giờ, 20–<30 kg: 300 mg (AWaRe 2022 tr. 50). Trần 60 mg/kg/ngày = 1.500 mg (QĐ 292/2024 mục 3.2.1, viết cho tay chân miệng); WHO 2013 Phụ lục 2 cho tới 6 lần/ngày. Chọn mức 60 mg/kg thận trọng hơn."
+    },
+    {
+     "t": "Uống nước đều, ăn lỏng chia nhiều bữa, nhỏ hoặc rửa mũi nước muối sinh lý; nghỉ học khi còn sốt",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4 (thêm dịch, làm sạch mũi); QĐ 5643 Viêm V.A mục 4.2 (hút mũi, rỏ mũi)."
+    },
+    {
+     "t": "Giải thích vì sao không truyền dịch và nêu dấu hiệu cụ thể sẽ làm bác sĩ đổi ý",
+     "v": "c",
+     "n": "Bé uống được, niêm mạc ẩm, không dấu hiệu nguy hiểm: chăm sóc ngoại trú (WHO 2013 mục 4.4)."
+    },
+    {
+     "t": "Tách riêng vấn đề khớp: ghi hồ sơ, dặn bà quay phim dáng đi buổi sáng, ghi số phút cứng gối, hẹn khám lại gối sau 2 tuần đã ngưng thuốc",
+     "v": "c",
+     "n": "Viêm khớp tự phát thiếu niên chỉ đặt khi viêm khớp trên 6 tuần và đã loại trừ nguyên nhân khác (QĐ 3312 mục 1.1; QĐ 361 định nghĩa). Hết thuốc che, dấu khớp đọc được thật hơn."
+    },
+    {
+     "t": "Tư vấn, tôn trọng việc từ chối xét nghiệm, gọi mẹ hoặc bố xác nhận, ghi vào hồ sơ và đề nghị cam kết bằng văn bản",
+     "v": "c",
+     "n": "Được từ chối nhưng phải cam kết bằng văn bản sau khi được tư vấn (Luật Khám bệnh, chữa bệnh 2023, Điều 13 khoản 1); người chưa thành niên theo quyết định người đại diện hợp pháp (Điều 8 khoản 2, Điều 15 khoản 3), bà ngoại chưa chắc là người đó. Phương án B: theo dõi lâm sàng có mốc hẹn."
+    },
+    {
+     "t": "Dặn quay lại ngay khi có dấu hiệu nặng ở họng, khớp, dạ dày; hẹn sau 5 ngày nếu sốt, ho chưa đỡ",
+     "v": "c",
+     "n": "Giả mạc, khó thở (QĐ 2957 mục 3); khớp sưng nóng đau, không đi được (WHO 2013 mục 6.9); tái khám 5 ngày nếu không đỡ (WHO 2013 Bảng 7)."
+    },
+    {
+     "t": "Giữ vệ sinh bảo vệ em sơ sinh: rửa tay, che miệng, không hôn em; em sốt từ 38 °C hay bú kém thì đưa đi khám ngay",
+     "v": "c",
+     "n": "Trẻ dưới 3 tháng sốt từ 38 °C thuộc nhóm nguy cơ cao (NICE NG143, bảng đèn giao thông); lây qua nước bọt, nước mũi (QĐ 5643, Viêm họng cấp tính mục 2.2)."
+    },
+    {
+     "t": "Viết giấy chuyển khám chuyên khoa khớp nhi ngay lượt này",
+     "v": "a",
+     "n": "Chấp nhận, nhất là khi không chắc gia đình quay lại: chưa đủ 6 tuần, chưa có dấu hiệu khẩn (QĐ 3312 mục 1.1)."
+    },
+    {
+     "t": "Truyền dịch theo yêu cầu của bà",
+     "v": "h",
+     "n": "Không có chỉ định ở trẻ uống được, không mất nước (WHO 2013 mục 4.4); thêm một lần tiêm cho bé đang sợ kim."
+    },
+    {
+     "t": "Cho tiếp viên khớp của bà hoặc kê ibuprofen vì 'đang đỡ đau'",
+     "v": "w",
+     "n": "Đang đau thượng vị; NSAID thận trọng khi nhiễm trùng đang tiến triển, không dùng hai loại cùng lúc (QĐ 361, mục NSAID)."
+    },
+    {
+     "t": "Kê corticoid uống hoặc tiêm cho đỡ đau họng, đau khớp",
+     "v": "w",
+     "n": "Chưa loại trừ bạch cầu cấp (QĐ 3312 mục 1.6); điều trị bước đầu phải thận trọng để không nhầm với nguyên nhân khác (mục 3). IDSA 2012 viêm họng (khuyến cáo 10) không khuyến cáo corticoid hỗ trợ."
+    },
+    {
+     "t": "Aspirin để hạ sốt, giảm đau",
+     "v": "h",
+     "n": "Tránh aspirin ở trẻ em (IDSA 2012 viêm họng, khuyến cáo 10)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi họng – viêm VA cấp, nghĩ do virus, ngày thứ 2",
+     "Chưa biến chứng, không dấu hiệu nguy hiểm, không mất nước",
+     "Vấn đề thứ hai: viêm khớp gối trái khoảng 4 tuần, chưa rõ nguyên nhân",
+     "Đau thượng vị nghi do diclofenac người lớn quá liều (4 mg/kg/ngày), chưa có dấu hiệu xuất huyết",
+     "Gia đình từ chối xét nghiệm: đã tư vấn, ghi nhận, có phương án theo dõi"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: đợt bệnh hiện tại và dấu hiệu nguy hiểm → đau ở đâu khác, từ bao giờ → mọi thuốc đã uống, kể cả của người lớn → tác dụng phụ → gia đình còn lo gì. Khám: toàn trạng, họng tai mũi, hạch, tim, phổi, bụng, rồi khám từng khớp và xem bé đi.",
+     "Chẩn đoán 1: sốt, sổ mũi trong, nghẹt mũi, khàn, ho nhẹ, họng đỏ, nhầy từ vòm chảy xuống: viêm V.A cấp (QĐ 5643, Viêm V.A mục 3.1.1.1) trong bệnh cảnh virus. Centor (AWaRe 2022 tr. 49–50) 1 điểm. McIsaac (IDSA 2025 Bảng 3) 2 điểm (sốt, tuổi 3–14), thuộc nguy cơ trung gian, nhưng dấu hiệu virus rõ thì thường không test (IDSA 2012 viêm họng, khuyến cáo 4).",
+     "Dữ kiện nào KHÔNG được giải thích bởi chẩn đoán 1: (a) đi cà nhắc buổi sáng 4 tuần, có trước sốt 2 ngày; (b) gối trái đầy, ấm, đau khi gấp; (c) cả tuần nay xót bụng sau khi uống viên thuốc. Đau mỏi do virus không giải thích được một gối đau cứng kéo dài hàng tuần (QĐ 3312 mục 1.5).",
+     "Bẫy đóng hồ sơ sớm: sốt, đau họng, 'người mỏi' khớp quá gọn với cảm cúm; bà lại cho sẵn lời giải thích 'ghen em'. Trẻ viêm khớp có thể chỉ biểu hiện dễ kích thích, không chịu đi, đổi hành vi (QĐ 3312 mục 1.5) nên chuyện làm nũng không loại được gì.",
+     "Chưa gọi là viêm khớp tự phát thiếu niên: cần viêm khớp (sưng hoặc tràn dịch, hoặc ít nhất 2 trong: đau khi vận động, hạn chế, nóng) trên 6 tuần và loại trừ nguyên nhân khác (QĐ 3312 mục 1.1). Cần nghĩ: viêm khớp phản ứng hoặc sau virus, thấp khớp cấp, nhiễm khuẩn, lao, bạch cầu cấp, chấn thương (QĐ 3312 mục 1.6).",
+     "Bạch hầu khởi phát cũng sốt nhẹ, sổ mũi, hạch nhỏ không đau (QĐ 2957 mục 3.1.2): vẫn phải nhìn kỹ amidan, hỏi tiêm chủng, dịch tễ, dù đang rất nghĩ virus."
+    ],
+    "phan_tich_xu_tri": [
+     "Việc quan trọng nhất hôm nay ngoài chăm sóc cảm sốt là ngưng diclofenac: liều gấp đôi mức cho trẻ (QĐ 361; QĐ 3312) và đã đau thượng vị. Nôn ra máu, phân đen thì đi cấp cứu. Thuốc dạ dày cho bé trong tình huống này: không có trong tài liệu đã tải; ngưng thuốc rồi đánh giá lại.",
+     "Kháng sinh: hai cách đều được chấp nhận vì QĐ 5643/2015 (coi viêm họng đỏ ở trẻ trên 3 tuổi như liên cầu khi không có xét nghiệm) và WHO/AWaRe (dựa dấu hiệu virus, thang điểm) khác nhau; nếu kê: amoxicillin 500 mg × 2, 10 ngày (IDSA 2012 viêm họng, Bảng 2) hoặc 1 g × 2, 5–10 ngày theo nguy cơ thấp tim (AWaRe 2022 tr. 50); QĐ 5643 ghi 10 ngày.",
+     "Truyền dịch: đừng chỉ nói 'không'. Nói bé còn uống được, môi ẩm, nên nước vào bằng miệng là đủ; đưa tiêu chí: không uống được, nôn hết, li bì thì quay lại ngay (WHO 2013 mục 4.4).",
+     "Từ chối xét nghiệm: hỏi vì sao (sợ kim, xót cháu), tư vấn một lần, làm thứ không đau nếu gia đình chịu, hẹn mốc, gọi mẹ (Luật Khám bệnh, chữa bệnh 2023, Điều 13, 15). Không giữ ép bé.",
+     "Cho về nhưng không 'cho về rồi thôi': hẹn 2 tuần để xem gối khi đã hết sốt, hết thuốc che và đủ mốc 6 tuần (QĐ 3312 mục 1.1). Chuyển khám khớp ngay hôm nay cũng chấp nhận."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Gói hoặc viên chia được, đủ 300 mg/lần",
+      "lieu": "300 mg/lần (12 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt hoặc đau làm bé khó chịu, cách ít nhất 6 giờ",
+      "so_ngay": "Trong những ngày còn sốt, đau; tối đa 4 lần/ngày (1.200 mg)",
+      "ghi_chu": "AWaRe 2022 tr. 50; không quá 60 mg/kg/ngày (QĐ 292/2024 mục 3.2.1). Cộng cả gói bà mua, tránh trùng."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% nhỏ mũi",
+      "ham_luong": "0,9%",
+      "lieu": "Nhỏ hoặc rửa từng bên mũi rồi xì, lau sạch",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Khi nghẹt mũi, trước ăn và trước ngủ",
+      "so_ngay": "Trong đợt bệnh",
+      "ghi_chu": "QĐ 5643 Viêm V.A mục 4.2. Số lần mỗi ngày: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Cất viên thuốc khớp, không cho cháu uống nữa; không tự mua thuốc đau, thuốc 'khớp', corticoid cho cháu (QĐ 361: liều trẻ em tính theo cân nặng).",
+     "Sốt khó chịu: paracetamol 300 mg, cách 6 giờ, không quá 4 lần/ngày (AWaRe 2022; QĐ 292/2024). Cho uống nước đều, ăn cháo lỏng, nhỏ mũi nước muối.",
+     "Quay lại ngay nếu: khó thở, thở rít, không uống được, li bì, mảng trắng xám trong họng, cổ sưng (QĐ 2957; WHO 2013); khớp sưng nóng đỏ, không đứng được; đau đêm, xanh xao, bầm, sốt kéo dài; nôn ra máu, phân đen, đau bụng nhiều.",
+     "Mỗi sáng ghi lại cháu cứng gối bao lâu, quay đoạn phim lúc cháu vừa ngủ dậy đi lại.",
+     "Sốt, ho chưa đỡ sau 5 ngày thì tái khám (WHO 2013 Bảng 7). Dù hết sốt vẫn đúng 2 tuần đem cháu lại khám gối.",
+     "Rửa tay, che miệng khi ho, chưa hôn, bế em khi còn sốt; em bé sốt từ 38 °C hoặc bú kém thì đưa đi khám ngay (NICE NG143)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần",
+   "tiep_don": "Tái khám đúng hẹn. Bé hết sốt, hết đau họng, hết đau bụng sau khi ngưng thuốc của bà, nhưng chân trái vẫn đau, cứng mỗi sáng. Sinh hiệu: nhiệt 36,9 °C, mạch 92 l/p, HA 100/60 mmHg, nhịp thở 20 l/p, SpO₂ 99%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Hẹn thêm vài tuần thì khớp viêm tiếp tục không được điều trị: viêm ít khớp ở gối có thể làm hai chân dài lệch nhau (QĐ 3312 mục 1.5), bé nghỉ thể dục, bị mắng là làm nũng. Viêm màng bồ đào mạn đi kèm thường không đau, không đỏ, chỉ phát hiện bằng khám mắt chuyên khoa và có thể dẫn đến dính, đục thủy tinh thể, glôcôm, giảm thị lực (ACR 2019). Bạch cầu cấp cũng chưa được loại trừ vì chưa có xét nghiệm máu (QĐ 3312 mục 1.6).",
+    "theo_doi": "Giữ bé theo dõi vài giờ ở phòng khám không trả lời được gì: khớp viêm đã 6 tuần cần xét nghiệm loại trừ, siêu âm, khám mắt đèn khe và bác sĩ khớp nhi, những việc đó không làm được bằng cách ngồi chờ (QĐ 3312 mục 2–3). Bé và bà mất buổi, rồi vẫn phải đi tuyến trên.",
+    "nhap_vien": "Nhận bé nằm tại cơ sở không có chuyên khoa khớp nhi để truyền dịch, tiêm thuốc cho 'đỡ mỏi' chỉ làm chậm chẩn đoán. Corticoid hoặc thuốc chống viêm mạnh cho trước khi loại trừ bạch cầu cấp và nhiễm khuẩn làm rối chẩn đoán (QĐ 3312 mục 1.6 và 3). Đúng ra phải gửi đến nơi làm được việc đó.",
+    "cap_cuu": "Chuyển cấp cứu là quá mức: bé không sốt, còn đi được, khớp không đỏ, không có bệnh cảnh viêm khớp nhiễm khuẩn (WHO 2013 mục 6.9) hay xuất huyết. Gia đình hoảng, tốn chi phí, mẹ đang ở cữ lo thêm, và nơi cấp cứu vẫn sẽ gửi sang khám chuyên khoa theo hẹn."
+   },
+   "loi_mo": "Bác sĩ hẹn hai tuần coi lại cái chân. Sốt với họng mũi thì hết rồi, mà chân không đỡ, sáng nào cũng cà nhắc. Hay cháu thiếu chất, bác truyền cho chai đạm?",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "100/60",
+    "nhiet": "36,9",
+    "nhip_tho": 20,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "het_hong",
+     "noi_dung": "Sốt hết sau 3 ngày, họng và mũi hết từ tuần trước, ăn lại được.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đợt cấp đã khỏi"
+    },
+    {
+     "id": "khong_do",
+     "noi_dung": "Cứng gối mỗi sáng hơn một tiếng, gối trái to rõ, bé bỏ giờ thể dục; sáng ra xe phải có bà dìu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ: viêm khớp kéo dài"
+    },
+    {
+     "id": "co_chan",
+     "noi_dung": "Năm sáu hôm nay mắt cá chân phải cũng sưng nhẹ, gối trái vẫn sưng như cũ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thêm khớp, không di chuyển"
+    },
+    {
+     "id": "ngung_thuoc",
+     "noi_dung": "Bà đã cất viên diclofenac từ hôm khám, hết xót bụng sau vài ngày. Từ khi ngưng thì gối sưng, đau rõ hơn; có đêm bà định cho uống lại, mẹ gọi về ngăn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ; tác dụng phụ đã hết"
+    },
+    {
+     "id": "mat_hoi",
+     "noi_dung": "Không đau mắt, không đỏ, không chói sáng, xem bảng ở lớp bình thường. Chưa khám mắt bao giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mắt (không triệu chứng không loại trừ viêm màng bồ đào)"
+    },
+    {
+     "id": "toan_than_hoi",
+     "noi_dung": "Không sốt lại, cân không đổi, không đau đêm, không bầm, không nổi ban, không đau lưng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng toàn thân"
+    },
+    {
+     "id": "truyen2",
+     "noi_dung": "Bà vẫn hỏi truyền đạm hay tiêm thuốc bổ khớp.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Đòi truyền dịch"
+    },
+    {
+     "id": "tu_choi2",
+     "noi_dung": "Bà không cho lấy máu ở đây: 'lấy chỗ này rồi lên trên lại lấy nữa'. Gọi mẹ, mẹ đồng ý lên bệnh viện nhi thì làm một lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm tại chỗ, đồng ý làm ở tuyến trên"
+    },
+    {
+     "id": "di_tuyen",
+     "noi_dung": "Bố có thể xin nghỉ một ngày đưa bé lên bệnh viện nhi tỉnh trong tuần.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Khả năng đi tuyến trên"
+    }
+   ],
+   "kham": {
+    "co_xuong_khop": {
+     "a": "Đi cà nhắc chân trái. Gối trái sưng, ấm, không đỏ, bập bềnh xương bánh chè rõ, duỗi thiếu khoảng 10 độ, gấp đau và hạn chế. Cổ chân phải sưng nhẹ quanh khớp, đau khi gập. Cơ đùi trái hơi nhỏ hơn bên phải. Các khớp khác, cột sống, cùng chậu, điểm bám gân bình thường.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, không sốt, da niêm hồng, không phù. Cân 25 kg, không đổi.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không mảng vảy nến, không chấm xuất huyết; móng tay chân không rỗ.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, đồng tử tròn, không sợ ánh sáng. Khám thường không thấy được viêm màng bồ đào mạn.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, amidan không to, không giả mạc; mũi sạch; màng nhĩ hai bên sáng.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau thượng vị, gan lách không to.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Hạch dưới hàm nhỏ, không đau, không to thêm; không hạch nơi khác ở cổ.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p, phổi không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 20 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "Bà và mẹ xin làm ở bệnh viện nhi, từ chối lấy máu tại đây. Không có kết quả.",
+     "n": "Bắt buộc phải có trước khi chốt, để loại trừ bạch cầu cấp và nhiễm khuẩn (QĐ 3312 mục 1.6); ghi trong giấy chuyển rằng chưa làm."
+    },
+    "mau_lang": {
+     "v": "u",
+     "r": "Bà và mẹ xin làm ở bệnh viện nhi, từ chối lấy máu tại đây. Không có kết quả.",
+     "n": "Đánh giá mức viêm; không xác định chẩn đoán (QĐ 3312 mục 2)."
+    },
+    "crp": {
+     "v": "a",
+     "r": "Bà và mẹ xin làm ở bệnh viện nhi, từ chối lấy máu tại đây. Không có kết quả.",
+     "n": "Như máu lắng (QĐ 3312 mục 2)."
+    },
+    "ana": {
+     "v": "a",
+     "r": "Bà và mẹ xin làm ở bệnh viện nhi, từ chối lấy máu tại đây. Không có kết quả.",
+     "n": "Quyết định lịch khám mắt, không phải để chẩn đoán xác định (QĐ 3312 mục 2–3); làm ở tuyến trên."
+    },
+    "rf_cccp": {
+     "v": "n",
+     "r": "Bà và mẹ xin làm ở bệnh viện nhi, từ chối lấy máu tại đây. Không có kết quả.",
+     "n": "Để chuyên khoa phân thể khi cần (QĐ 3312 mục 1.4)."
+    },
+    "aslo": {
+     "v": "a",
+     "r": "Bà và mẹ xin làm ở bệnh viện nhi, từ chối lấy máu tại đây. Không có kết quả.",
+     "n": "Giúp loại thấp khớp cấp (WHO 2013 Bảng 20); làm cùng đợt ở tuyến trên."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Gia đình đồng ý (không đau): nhịp xoang 92 l/p, PR 0,14 giây, không bất thường.",
+     "n": "Chấp nhận: PR kéo dài là một dữ kiện trong tiêu chuẩn thấp khớp cấp (WHO 2013 Bảng 20). Không đau nên làm được."
+    },
+    "sa_khop": {
+     "v": "a",
+     "r": "Gia đình muốn làm một lượt ở bệnh viện nhi. Không có kết quả.",
+     "n": "Xác nhận tràn dịch; khám đã thấy rõ nên không chặn việc chuyển (QĐ 3312 mục 1.1)."
+    },
+    "xq_khop": {
+     "v": "a",
+     "r": "Gia đình muốn làm ở tuyến trên. Không có kết quả.",
+     "n": "Không bắt buộc trước chuyển (QĐ 3312 mục 2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm VA/mũi họng cấp đã khỏi; viêm khớp mạn từ 6 tuần (gối trái, cổ chân phải), nghĩ viêm khớp tự phát thiếu niên thể ít khớp, cần loại trừ nguyên nhân khác ở chuyên khoa",
+     "ok": 1,
+     "n": "Viêm khớp trên 6 tuần, 2 khớp lớn không đối xứng, cứng buổi sáng, trẻ dưới 16 tuổi (QĐ 3312 mục 1.1, 1.4, 1.5). Là chẩn đoán loại trừ nên ghi 'nghĩ'."
+    },
+    {
+     "t": "Viêm khớp phản ứng sau nhiễm virus",
+     "n": "Khớp đau trước đợt sốt khoảng 4 tuần, không khớp trình tự (QĐ 3312 mục 1.6)."
+    },
+    {
+     "t": "Thấp khớp cấp",
+     "n": "Không viêm họng trước khởi phát khớp, khớp không di chuyển, tim bình thường (WHO 2013 Bảng 20)."
+    },
+    {
+     "t": "Bạch cầu cấp",
+     "n": "Chưa có dấu hiệu toàn thân nhưng chưa loại trừ được khi chưa có máu (QĐ 3312 mục 1.6)."
+    },
+    {
+     "t": "Viêm họng liên cầu còn tồn tại hoặc bạch hầu",
+     "n": "Họng đã sạch, hết sốt, không giả mạc (QĐ 2957 mục 5.1): không còn đặt ra."
+    },
+    {
+     "t": "Tâm lý, làm nũng vì ghen em",
+     "n": "Có tràn dịch và hạn chế duỗi khách quan: không phải giả vờ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển khám chuyên khoa nhi cơ xương khớp (bệnh viện nhi/tuyến trên) ngay trong đợt này, hẹn ngày cụ thể với bố mẹ",
+     "v": "c",
+     "n": "Chẩn đoán loại trừ, điều trị lâu dài theo thể, có thể cần thuốc bước 2 (QĐ 3312 mục 2–3); theo dõi tại khoa khớp nhi (QĐ 361, viêm đa khớp thiếu niên mục 5); vượt khả năng thì phải giới thiệu đi (Luật Khám bệnh, chữa bệnh 2023, Điều 40 khoản 1)."
+    },
+    {
+     "t": "Yêu cầu khám mắt bằng đèn khe dù mắt không đỏ, rồi tầm soát định kỳ",
+     "v": "c",
+     "n": "Viêm màng bồ đào trước mạn gặp 10–20% trẻ viêm khớp thiếu niên, thường không triệu chứng (ACR 2019). Lịch: QĐ 3312 (khởi bệnh trên 7 tuổi, ANA dương: 6 tháng/lần trong 4 năm) và ACR 2019 (nhóm nguy cơ thấp–vừa: 6–12 tháng/lần)."
+    },
+    {
+     "t": "Viết giấy chuyển đủ: mốc khởi phát, khớp khám, diclofenac đã dùng và liều, đau thượng vị đã hết, xét nghiệm bị từ chối, điện tim nếu có",
+     "v": "c",
+     "n": "Thiếu mốc thời gian và thuốc đã dùng, tuyến trên khó đọc dấu khớp (QĐ 3312 mục 2: khai thác tiền sử, khám lâm sàng)."
+    },
+    {
+     "t": "Nói rõ cho bà và mẹ: cháu không giả vờ; cần xét nghiệm ở tuyến trên để loại bệnh nặng và khám mắt; ghi nhận việc từ chối tại chỗ",
+     "v": "c",
+     "n": "Người đại diện của trẻ quyết định; từ chối phải cam kết bằng văn bản sau tư vấn (Luật Khám bệnh, chữa bệnh 2023, Điều 13, 15)."
+    },
+    {
+     "t": "Đau nhiều trong lúc chờ: paracetamol 300 mg/lần, cách ít nhất 6 giờ, tối đa 4 lần/ngày; không tự dùng lại viên khớp, không corticoid, không thuốc nam",
+     "v": "c",
+     "n": "AWaRe 2022 tr. 50; QĐ 292/2024 mục 3.2.1; đã có tác dụng phụ dạ dày với diclofenac."
+    },
+    {
+     "t": "Không truyền đạm, truyền dịch; giải thích truyền không chữa khớp viêm",
+     "v": "c",
+     "n": "Bé ăn uống được, không mất nước; điều trị viêm khớp theo QĐ 3312 mục 3 không có truyền dịch."
+    },
+    {
+     "t": "Ibuprofen 5–10 mg/kg/lần sau ăn, 3–4 lần/ngày trong lúc chờ nếu đau thượng vị đã hết hẳn và đau khớp nhiều",
+     "v": "a",
+     "n": "125–250 mg/lần cho 25 kg (QĐ 361, khớp háng thoáng qua mục 4.2; QĐ 3312 mục 3: 10 mg/kg). ACR 2021 đề nghị thử NSAID đều đặn, ngắn, theo dõi dạ dày. Cân nhắc vì vừa đau thượng vị."
+    },
+    {
+     "t": "Hẹn thêm 1 tháng xem khớp có tự hết không",
+     "v": "w",
+     "n": "Đã đủ 6 tuần, thêm khớp, hạn chế duỗi: chậm thêm là mất thời gian điều trị (QĐ 3312 mục 1.1, 1.5)."
+    },
+    {
+     "t": "Kê corticoid uống hoặc tiêm khớp tại phòng khám",
+     "v": "w",
+     "n": "Chưa loại trừ bạch cầu cấp, nhiễm khuẩn (QĐ 3312 mục 1.6); tiêm khớp phải do chuyên khoa cơ xương khớp làm sau khi loại nhiễm khuẩn (QĐ 361, bài Gút, phần corticoid); ACR 2021 đề nghị không dùng corticoid uống khởi đầu."
+    },
+    {
+     "t": "Kết luận bé làm nũng, khuyên gia đình bớt chiều hoặc gửi tư vấn tâm lý",
+     "v": "w",
+     "n": "Bỏ qua tràn dịch và hạn chế vận động; trẻ viêm khớp có thể đổi hành vi (QĐ 3312 mục 1.5)."
+    },
+    {
+     "t": "Truyền đạm, tiêm thuốc bổ khớp theo ý bà",
+     "v": "h",
+     "n": "Không có chỉ định trong điều trị viêm khớp thiếu niên (QĐ 3312 mục 3); tiêm thuốc không rõ loại còn làm rối việc chẩn đoán."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi họng – VA cấp đã khỏi, không biến chứng",
+     "Viêm khớp mạn từ 6 tuần: gối trái tràn dịch, hạn chế duỗi; cổ chân phải",
+     "Nghĩ viêm khớp tự phát thiếu niên thể ít khớp (chẩn đoán loại trừ, chưa xác nhận)",
+     "Tác dụng phụ dạ dày của diclofenac đã hết sau khi ngưng",
+     "Nguy cơ viêm màng bồ đào không triệu chứng: cần khám mắt"
+    ],
+    "phan_tich_chan_doan": [
+     "Quy trình khi 'không đỡ': (1) thiếu chẩn đoán? Có: khớp là bệnh riêng. (2) sai thuốc? Không. (3) không tuân thủ? Đã ngưng diclofenac, đúng lời dặn. (4) biến chứng của đợt họng? Tai, mũi, tim bình thường; không phải thấp khớp cấp. (5) kháng thuốc? Không đặt ra.",
+     "Đau tăng sau ngưng diclofenac không phải do ngưng thuốc 'làm bệnh nặng': thuốc đã che triệu chứng của một khớp đang viêm.",
+     "Đủ định nghĩa viêm khớp (sưng, tràn dịch; đau, hạn chế, nóng) và đã hơn 6 tuần (QĐ 3312 mục 1.1). Hai khớp lớn, không đối xứng: thể ít khớp là không quá 4 khớp trong 6 tháng đầu (mục 1.4, 1.5). Còn phải loại trừ tại chuyên khoa: bạch cầu cấp, nhiễm khuẩn, lao, thấp khớp cấp, lupus (mục 1.6).",
+     "Vì sao không là thấp khớp cấp: đa khớp của thấp tim đi sau viêm họng liên cầu vài tuần (AWaRe 2022: thường 2–3 tuần), còn gối bé đau trước đợt sốt; chẩn đoán cần bằng chứng nhiễm liên cầu (WHO 2013 Bảng 20).",
+     "Mắt nhìn bình thường và bé không kêu gì không loại trừ viêm màng bồ đào mạn (ACR 2019)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến kịp thời: không khẩn cấp nhưng không hẹn lùi. Gọi bố mẹ, chốt ngày đi, nói việc sẽ làm (máu, siêu âm khớp, khám mắt) để họ không bỏ giữa đường.",
+     "Từ chối xét nghiệm không cản chuyển tuyến: chẩn đoán nghi ngờ dựa lâm sàng (QĐ 3312 mục 2); ghi rõ cái chưa làm, điều chưa loại trừ.",
+     "Giảm đau trong lúc chờ: paracetamol (QĐ 3312 mục 3, bước 1). NSAID cũng là thuốc bước 1 (QĐ 3312; ACR 2021) nhưng bé vừa đau thượng vị, nên để chuyên khoa chọn hoặc dùng thận trọng sau ăn. Phác đồ lâu dài (tiêm khớp, methotrexat, sinh học) thuộc chuyên khoa (QĐ 3312 mục 3; ACR 2021)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Gói hoặc viên chia được, đủ 300 mg/lần",
+      "lieu": "300 mg/lần (12 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau nhiều, cách ít nhất 6 giờ",
+      "so_ngay": "Đến ngày khám chuyên khoa; tối đa 4 lần/ngày",
+      "ghi_chu": "AWaRe 2022 tr. 50; không quá 60 mg/kg/ngày (QĐ 292/2024 mục 3.2.1). Đau phải dùng ngày nào cũng đủ liều thì gọi lại, đi khám sớm hơn."
+     }
+    ],
+    "dan_do": [
+     "Cháu đau thật, không phải làm nũng; đừng ép chạy nhảy khi đau, cũng đừng nằm bất động cả ngày.",
+     "Đi bệnh viện nhi đúng ngày hẹn, mang giấy chuyển, sổ tiêm, vỉ thuốc khớp đã uống và đoạn phim dáng đi.",
+     "Đồng ý làm xét nghiệm và khám mắt ở đó, kể cả khi mắt cháu trông bình thường (ACR 2019).",
+     "Chỉ dùng paracetamol theo liều đã ghi (AWaRe 2022); không dùng lại thuốc khớp của người lớn, không tiêm, truyền ở ngoài.",
+     "Đi viện ngay, không chờ hẹn, nếu: sốt kèm khớp sưng đỏ đau dữ, không đứng được, xanh xao, bầm, đau đêm, khó thở, đau ngực, mắt đỏ đau, nhìn mờ, nôn ra máu, phân đen."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Tại bệnh viện nhi, bố mẹ đồng ý xét nghiệm: công thức máu bình thường, máu lắng 32 mm/giờ, ANA dương tính, RF âm tính, ASLO không tăng; siêu âm thấy tràn dịch, dày màng hoạt dịch gối trái và cổ chân phải. Chẩn đoán viêm khớp tự phát thiếu niên thể ít khớp. Khám đèn khe chưa thấy viêm màng bồ đào, hẹn soi định kỳ 6 tháng. Bé được thuốc chống viêm theo cân nặng và tiêm corticoid nội khớp gối; ba tháng sau hết sưng, duỗi gối hết tầm, đi học thể dục lại. Bà thôi gọi cháu là làm nũng.",
+ "nhieu": [
+  "Bà đòi truyền nước, truyền đạm: kéo cuộc khám về chai dịch, dễ quên hỏi chỗ đau và thuốc đã uống.",
+  "Mẹ mới sinh, bé sang ở nhà bà, hay đòi mẹ: tạo sẵn lời giải thích 'ghen em, làm nũng' cho dáng đi cà nhắc.",
+  "Đợt sốt sổ mũi điển hình: mọi than phiền 'mỏi người' đều dễ gán cho virus."
+ ],
+ "bai_hoc_bien": [
+  "Hai chẩn đoán cùng lúc: sau chẩn đoán đầu, tự hỏi 'dữ kiện nào chưa được giải thích', nhất là thứ có trước đợt bệnh hiện tại. Cơ chế bẫy: đóng hồ sơ sớm khi chẩn đoán quen đã khớp phần ồn ào nhất.",
+  "Thuốc của người lớn cho trẻ uống: phải hỏi đích danh thuốc đau, thuốc khớp, xin xem vỉ; tính lại mg/kg. Câu hỏi 'gia đình còn lo gì' mới lộ lý do thật: sợ thuốc hại.",
+  "Từ chối xét nghiệm: hỏi lý do, tư vấn, ghi hồ sơ, xác định đúng người đại diện, có phương án thay thế với mốc hẹn; không ép, cũng không buông.",
+  "Đòi truyền dịch: từ chối kèm lý do của chính đứa trẻ này và tiêu chí quay lại, không tranh luận chuyện hàng xóm.",
+  "Không đỡ: xét lần lượt chẩn đoán thiếu, thuốc sai, không tuân thủ, biến chứng; thuốc giảm đau che dấu khớp làm lượt đầu nhẹ hơn thật.",
+  "Chuyển tuyến kịp thời: biết tiêu chí, gửi đúng chuyên khoa, kèm mốc thời gian và những gì chưa loại trừ."
+ ],
+ "diem_nho": [
+  "Viêm khớp tự phát thiếu niên: dưới 16 tuổi, viêm khớp trên 6 tuần, đã loại trừ nguyên nhân khác (QĐ 3312 mục 1.1).",
+  "Cứng khớp buổi sáng, không chịu đi, đổi hành vi ở trẻ có thể là viêm khớp (QĐ 3312 mục 1.5).",
+  "Viêm màng bồ đào mạn trong bệnh này thường không triệu chứng: phải tầm soát bằng khám mắt chuyên khoa (ACR 2019).",
+  "Diclofenac ở trẻ: 2 mg/kg/ngày (QĐ 361; QĐ 3312); viên 50 mg ngày hai lần cho bé 25 kg là gấp đôi.",
+  "Có sổ mũi, ho, khàn tiếng: thường không test liên cầu (IDSA 2012 viêm họng); QĐ 5643 cho phép coi viêm họng đỏ ở trẻ trên 3 tuổi như liên cầu khi không xét nghiệm.",
+  "Bạch hầu: giả mạc dai, dính, bóc chảy máu; khởi phát có thể chỉ sốt nhẹ, sổ mũi, hạch nhỏ (QĐ 2957 mục 3.1)."
+ ],
+ "nguon": [
+  "QĐ 5643/QĐ-BYT 2015 – Tai Mũi Họng (TL-0130): Viêm mũi họng cấp tính, Viêm V.A cấp và mạn tính, Viêm họng cấp tính",
+  "QĐ 2957/QĐ-BYT 2020 – Bạch hầu (TL-0129): mục 3–5",
+  "IDSA 2012 – Streptococcal pharyngitis (TL-0158); IDSA 2025 – clinical scoring systems (TL-0140), Bảng 3",
+  "WHO AWaRe 2022 (TL-0018): Pharyngitis tr. 46–54",
+  "WHO 2013 – Pocket book of hospital care for children (TL-0250): mục 4.4, 6.9, 6.11, Bảng 7, Bảng 20, Phụ lục 2",
+  "QĐ 3312/QĐ-BYT 2015 – Bệnh thường gặp ở trẻ em (TL-0037): Viêm khớp tự phát thiếu niên",
+  "QĐ 361/QĐ-BYT 2014 – Cơ xương khớp (TL-0286): viêm khớp thiếu niên, khớp háng thoáng qua, nguyên tắc dùng NSAID",
+  "QĐ 292/QĐ-BYT 2024 – Tay chân miệng (TL-0239): mục 3.2.1 (trần paracetamol)",
+  "NICE NG143 – Fever in under 5s (TL-0262): nguy cơ ở trẻ dưới 3 tháng",
+  "Luật Khám bệnh, chữa bệnh số 15/2023/QH15 (TL-0007): Điều 8, 13, 15, 40",
+  "ACR 2021 – Juvenile idiopathic arthritis, oligoarthritis (Onel KB et al.) – nguồn bổ sung tự tìm: https://pmc.ncbi.nlm.nih.gov/articles/PMC10161784/",
+  "ACR 2019 – JIA-associated uveitis screening (Angeles-Han ST et al.) – nguồn bổ sung tự tìm: https://pmc.ncbi.nlm.nih.gov/articles/PMC6777949/"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-25. Yếu tố khởi phát sổ cái 'sau sinh' không hợp bệnh nhi: chuyển thành mẹ bé vừa sinh em, bé sang ở nhà bà ngoại (đổi nếp sinh hoạt, chậm phát hiện khớp đau).",
+  "Chẩn đoán thứ hai (viêm khớp tự phát thiếu niên) chọn để khớp biến 'thuốc giảm đau khớp tự mua' và 'nghi tác dụng phụ'. Lượt 1 cho về vì viêm khớp chưa đủ 6 tuần, chưa có dấu hiệu khẩn; chuyển ngay chấm a.",
+  "Mâu thuẫn đã có trong sổ: kháng sinh viêm họng đỏ ở trẻ trên 3 tuổi; trần paracetamol ở trẻ; diclofenac ở trẻ (QĐ 361).",
+  "Thiếu nguồn: thuốc bảo vệ dạ dày cho trẻ sau NSAID; số lần nhỏ mũi; thời hạn cụ thể phải tới chuyên khoa. Âm thanh tim, phổi dùng tệp chung người lớn/trẻ em."
+ ]
+}
