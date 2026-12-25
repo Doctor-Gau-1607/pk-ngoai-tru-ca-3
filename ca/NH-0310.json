@@ -1,0 +1,619 @@
+{
+ "ma_ca": "NH-0310",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_viem_tai_giua_cap_so_sinh",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Viêm tai giữa cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm xương chũm",
+   "Viêm màng não"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Trẻ nhũ nhi (sơ sinh 23 ngày tuổi)",
+  "yeu_to_khoi_phat": "Sau nhiễm siêu vi (mẹ cảm 6 ngày nay, bé nghẹt mũi, hắt hơi từ 4 ngày trước)",
+  "thuoc_dang_dung": "Paracetamol liều cao kéo dài, ở mẹ đang cho con bú (4 g/ngày từ sau sinh vì đau vết khâu, thêm viên cảm có paracetamol 6 ngày nay, tổng 5,5 g/ngày); bé không uống thuốc gì",
+  "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân (mẹ sợ mình đã lây cảm cho con và sẽ lây thêm, đang định ngưng cho bú, uống thuốc gấp đôi cho mau khỏi)"
+ },
+ "benh_nhan": {
+  "ten": "Đinh Khải Phong",
+  "tuoi": 0.06,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi (sơ sinh 23 ngày tuổi)",
+  "can_nang": 4.0,
+  "chieu_cao": 53,
+  "xung_ho": "Bé trai 23 ngày tuổi, chỉ bú, ngủ, khóc. Bà nội (bà Lợi, 56 tuổi) bế bé và trả lời trước: gọi bác sĩ là 'bác sĩ', xưng 'tui', gọi cháu là 'thằng Tí' hoặc 'thằng nhỏ', gọi con dâu là 'mẹ nó'. Mẹ (chị Vy, 27 tuổi) đeo khẩu trang, ngồi cách một ghế, xưng 'em', gọi con là 'con' hoặc 'Phong'.",
+  "tinh_cach": "Bà Lợi: nhanh miệng, thương cháu, tin kinh nghiệm nuôi ba đứa con; chắc chắn là do sữa mẹ 'tắc, nóng', hay trả lời khi bác sĩ hỏi mẹ. Chị Vy: sinh con đầu lòng, mệt, còn đau vết khâu tầng sinh môn, sổ mũi; nói nhỏ, hay nhìn mẹ chồng; sợ mình lây bệnh cho con. Được hỏi riêng và được trấn an thì kể rất cụ thể: giờ bú, bên nào, tư thế nào, uống thuốc gì.",
+  "kieu_nhieu": "Thân nhân trả lời thay: bà nội trả lời thay cả bé lẫn mẹ, kể theo suy đoán ('nó chê vú trái', 'sữa bên đó tắc', 'mẹ nó ít sữa'), không biết số phút mỗi cữ, tư thế bú, thuốc mẹ đang uống. Muốn có thông tin đúng phải hỏi thẳng mẹ, và khi hỏi về thuốc, sức khỏe, nỗi lo thì mời bà ra ngoài hoặc hỏi riêng. Bà không chống đối, chỉ cần được giao việc (giữ cháu, lấy vỉ thuốc trong giỏ).",
+  "nguoi_nha": "Bà nội (bà Lợi) và mẹ bé (chị Vy)",
+  "ten_nguoi_nha": "Bà nội (bà Lợi); mẹ bé (chị Vy) đi cùng",
+  "ngoai_hinh": {
+   "da": "#f0c9a8",
+   "toc": "#1f1713",
+   "kieuToc": "tre",
+   "ao": "#eef2e6",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#d9a982",
+    "toc": "#3a322d",
+    "kieuToc": "bui",
+    "ao": "#8a6f9e",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé trai 23 ngày tuổi, hai hôm nay cứ bú vú trái là khóc, nghẹt mũi; bà nội xin coi cháu và xin thuốc thông sữa cho mẹ",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám đa khoa chỉ có xét nghiệm cơ bản (công thức máu, CRP, AST/ALT, đường huyết mao mạch, tổng phân tích nước tiểu); không X-quang, siêu âm, CT, nội soi; không cấy vi khuẩn, không chọc hút tai giữa, không chọc dò tủy, không định lượng paracetamol máu; không có bác sĩ Tai mũi họng. Bệnh viện Nhi tỉnh (có Tai mũi họng) và Bệnh viện Đa khoa tỉnh cùng khu, cách 30 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai 23 ngày tuổi, cân 4,0 kg. Bà nội bế cháu vào trước, mẹ đi sau, đeo khẩu trang, ngồi cách một ghế. Sinh hiệu: nhiệt độ nách 36,9 °C, mạch 142 l/p, nhịp thở 44 l/p, SpO₂ 98%. Bé đang ngủ trên tay bà.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho Phong về uống kháng sinh như trẻ lớn hoặc dặn theo dõi: bé mới 23 ngày, các hướng dẫn kê thuốc cho về chỉ bắt đầu từ 1 tháng (Italian Consensus 2025, NICE NG91), 2 tháng (WHO chương 6) hoặc 6 tháng (AAP 2013), và không ai lấy được mủ tai để biết vi khuẩn trong khi trẻ dưới 2 tháng có cả trực khuẩn gram âm đường ruột (Turner 2002: 7%). Bà tiếp tục xoa vú, mẹ tối nay cai sữa và vẫn uống 5,5 g paracetamol mỗi ngày; tổn thương gan có thể tiến đến suy gan (QĐ 3610/2015, giai đoạn 2–3) mà không ai đo lại. Nếu đêm bé li bì, bỏ bú, nhà cách bệnh viện 30 km.",
+    "theo_doi": "Giữ bé vài giờ ở phòng khám rồi cho về nếu vẫn tỉnh, không sốt: vài giờ yên ổn không thay được soi tai chuyên khoa, lấy mủ và dùng kháng sinh, vì ở tuổi này nhiều bé không sốt (Turner 2002) và dấu hiệu nặng rất kín (WHO Pocket book 2013 mục 3.6). Thêm nửa ngày chờ cũng là nửa ngày mẹ chưa được định lượng paracetamol và truyền N-acetylcystein, thuốc giải giảm hiệu quả khi dùng muộn (QĐ 3610/2015 mục 4.3).",
+    "nhap_vien": "Nhận bé nằm lại chính phòng khám đa khoa này: không có giường sơ sinh, không có Tai mũi họng, không chọc hút tai, không cấy được, nên nằm đây vẫn không biết vi khuẩn và cuối cùng vẫn phải chuyển, mất thêm cả đêm. Mẹ cũng không được định lượng paracetamol máu tại đây (QĐ 3610/2015 mục 4.3.2), còn bệnh viện tỉnh làm được cả hai mẹ con cùng lúc."
+   },
+   "loi_mo": "Bác sĩ coi giùm thằng cháu tui. Hai bữa nay nó chê vú bên trái, đưa vô là khóc ưỡn người. Chắc sữa bên đó của mẹ nó tắc hay nóng. Bác sĩ cho mẹ nó thuốc gì thông sữa đi.",
+   "sinh_hieu": {
+    "mach": 142,
+    "ha": "Không đo",
+    "nhiet": "36,9 (nách)",
+    "nhip_tho": 44,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bà nội nói thay: 'Hai bữa nay nó chê vú bên trái, đưa vô là khóc ưỡn người, bên phải thì bú được. Chắc sữa bên đó của mẹ nó tắc hay nóng.' Kèm nghẹt mũi. Bà xin thuốc thông sữa.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (qua lời người khác)"
+    },
+    {
+     "id": "ba_chua",
+     "noi_dung": "Bà đã chườm ấm, xoa bóp vú trái cho mẹ hai lần, nhà còn định mua lá về đắp. Mẹ không sốt, vú không đỏ đau.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Cách xử trí ở nhà theo suy đoán của bà"
+    },
+    {
+     "id": "bu_theo_ben",
+     "noi_dung": "Mẹ kể: bé bú 8–9 cữ/ngày như trước. Bên phải bú liền khoảng 15 phút. Bế ngang bú vú trái (bé nằm nghiêng bên phải) thì mút được vài hơi rồi ưỡn người, khóc, nhả. Đêm qua mẹ thử ôm nách bên trái (thân bé kẹp dưới nách, tai phải không bị tì) thì bé bú êm 10 phút. Đặt nằm nghiêng phải ngủ cũng khóc, bế đứng áp ngực thì nín.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi thẳng mẹ: mỗi cữ bú mấy phút, bên nào, bế tư thế nào, bé khóc lúc nào; hoặc hỏi 'đổi tư thế thì bé có bú không'.",
+     "k": 1,
+     "y": "Đau phụ thuộc tư thế: chìa khóa của ca không điển hình"
+    },
+    {
+     "id": "nghet_mui",
+     "noi_dung": "Từ 4 ngày trước bé nghẹt mũi, hắt hơi, chảy mũi trong; bú phải dừng lại thở. Chưa ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhiễm siêu vi hô hấp trên đi trước"
+    },
+    {
+     "id": "khong_sot",
+     "noi_dung": "Không sốt. Mẹ có nhiệt kế điện tử (mua để đo cho mình) và đo nách bé sáng, tối từ hôm kia: 36,7–37,0 °C. Không co giật, không tím, không ngưng thở, không nôn vọt; tự thức đòi bú; không lạnh tay chân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không sốt, không hạ thân nhiệt, chưa có dấu bệnh nặng"
+    },
+    {
+     "id": "nuoc_tieu_phan",
+     "noi_dung": "Khoảng 7 tã ướt/ngày như tuần trước. Đi phân vàng sệt 3–4 lần/ngày. Ngày thứ 10 cân 3,6 kg, hôm nay 4,0 kg.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Lượng bú chung còn đủ"
+    },
+    {
+     "id": "tai_ngoai",
+     "noi_dung": "Tai không chảy mủ, chảy nước; sau tai không sưng, không đỏ. Mẹ để ý bé hay cựa đầu khi bị chạm vào má phải.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không chảy tai, không dấu xương chũm"
+    },
+    {
+     "id": "sinh",
+     "noi_dung": "Sinh thường đủ 39 tuần, nặng 3,4 kg, khóc ngay. Mẹ không sốt khi sinh, không dùng kháng sinh, rách tầng sinh môn độ II khâu tại viện. Mẹ con ra viện sau 2 ngày. Đã tiêm viêm gan B và BCG, chưa nằm viện lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử chu sinh"
+    },
+    {
+     "id": "me_cam",
+     "noi_dung": "Mẹ đau họng, sổ mũi, đau người từ 6 ngày trước, không sốt. Bà nội nói 'nó hơi sổ mũi chút thôi'. Mẹ bế và cho bú suốt, mới đeo khẩu trang từ hôm kia.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguồn lây siêu vi trong nhà"
+    },
+    {
+     "id": "tro",
+     "noi_dung": "Bé hay nấc, trớ một ít sữa sau bú vài lần/ngày, từ tuần đầu, không tăng. Bà cho là 'đầy hơi'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Trớ sinh lý (gây nhiễu)"
+    },
+    {
+     "id": "thuoc_be",
+     "noi_dung": "Bé không uống thuốc gì, chỉ bú mẹ hoàn toàn. Bà định mua gói paracetamol cho cháu nhưng chưa mua.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bé chưa dùng thuốc"
+    },
+    {
+     "id": "thuoc_me",
+     "noi_dung": "Từ hôm sinh, mẹ uống paracetamol 500 mg, mỗi lần 2 viên, 4 lần/ngày vì đau vết khâu (4 g/ngày). Sáu ngày nay thêm 'viên cảm' của tiệm thuốc, vỉ ghi mỗi viên có paracetamol 500 mg, 1 viên × 3 lần/ngày. Tổng 11 viên 500 mg, 5,5 g/ngày. Mẹ không biết viên cảm cũng là paracetamol. Đơn ra viện chỉ ghi vài ngày, mẹ tự mua thêm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi riêng mẹ: đang uống thuốc gì, mỗi lần mấy viên, ngày mấy lần, từ khi nào; xin xem vỉ thuốc và đọc thành phần từng loại.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Paracetamol liều cao kéo dài ở mẹ, hai biệt dược trùng hoạt chất"
+    },
+    {
+     "id": "me_met",
+     "noi_dung": "Hai ngày nay mẹ buồn nôn, chán ăn, mỗi bữa chỉ vài muỗng cháo; mẹ nghĩ do cảm. Không đau hạ sườn phải rõ, không vàng mắt. Không uống rượu, không bệnh gan. Mẹ nặng khoảng 50 kg.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi sức khỏe của chính mẹ: ăn uống, buồn nôn, đau bụng.",
+     "k": 1,
+     "y": "Mẹ ăn kém (yếu tố nguy cơ) và triệu chứng tiêu hóa khi đang quá liều"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Mẹ sợ mình đã lây cảm cho con ('con bệnh là tại em'), sợ lây thêm cho con và chồng. Mẹ uống thêm viên cảm cho mau khỏi, định tối nay cai vú trái rồi cai luôn, cho bà nuôi bằng sữa hộp và mình ngủ phòng riêng. Đến khám chủ yếu để hỏi: 'Em có được bế con, cho con bú nữa không?'",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ chỉ nói khi được hỏi riêng 'chị lo điều gì nhất' hoặc khi bác sĩ hỏi vì sao đeo khẩu trang, ngồi xa con.",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Lý do thật: sợ lây bệnh cho người thân"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 4,0 kg. Nhiệt độ nách 36,9 °C (nhiệt kế điện tử). Da hồng, không vàng, không tím, chi ấm, mao mạch hồi sắc dưới 2 giây. Khi cởi áo bé thức, khóc to, cử động tứ chi đều. Đặt nghiêng phải thì khóc tăng, bế đứng áp ngực thì nín.",
+     "k": 1,
+     "hien": "Cân 4,0 kg, nách 36,9 °C. Da hồng, chi ấm. Bé thức khi cởi áo, khóc to, cử động đều. Đặt nghiêng phải thì khóc, bế đứng thì nín."
+    },
+    "hong_tai_mui": {
+     "a": "Tai phải: ống tai hẹp, lấy nhẹ ít bã nhờn thì thấy màng nhĩ đục vàng, phồng ở nửa sau, mất tam giác sáng và mốc cán búa, chỉ hồng nhạt chứ không đỏ rực, chưa thủng. Tai trái: màng nhĩ xám, thấy cán búa, không phồng. Ống tai hai bên không mủ, không nề. Sau tai hai bên không sưng, không đỏ, rãnh sau tai còn rõ, vành tai không bị đẩy ra trước; ấn vùng chũm bé không khóc thêm. Mũi nghẹt nhẹ, dịch nhầy trong. Họng không loét, không giả mạc.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Niêm mạc miệng, lưỡi hồng, không mảng trắng bám (không tưa), không loét, không chồi răng. Ngậm ngón tay đeo găng mút đều.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng, mềm. Cổ mềm. Không hạch cổ, hạch sau tai. Mặt cân đối khi khóc, mắt nhắm kín hai bên.",
+     "k": 1,
+     "hien": "Thóp phẳng, mềm. Cổ mềm. Mặt cân đối khi khóc."
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nhìn theo mặt người trong chốc lát, trương lực bình thường, Moro đối xứng, phản xạ bú và nắm tốt. Không co giật, không run, tiếng khóc không the thé.",
+     "k": 1,
+     "hien": "Tỉnh, trương lực bình thường, Moro đối xứng, bú và nắm tốt."
+    },
+    "tim": {
+     "a": "Tim đều 142 l/p, T1 T2 rõ, không âm thổi. Mạch bẹn hai bên bắt rõ.",
+     "k": 0,
+     "hien": "Tim đều, 142 l/p. Mạch bẹn rõ.",
+     "media": [
+      {
+       "vi_tri": "Bờ trái xương ức",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 44 l/p, không rút lõm lồng ngực, không rên, không cánh mũi phập phồng. Rì rào phế nang rõ hai bên, không ran; có tiếng khụt khịt truyền từ mũi.",
+     "k": 1,
+     "hien": "Nhịp thở 44 l/p. Không rút lõm lồng ngực, không rên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, gan mấp mé bờ sườn, lách không sờ thấy. Rốn đã rụng, khô, không đỏ.",
+     "k": 0
+    },
+    "da": {
+     "a": "Da hồng, không ban, không mụn mủ, không xuất huyết. Không vàng da. Vùng tã không đỏ.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Xương đòn hai bên liền, không lạo xạo, không khối can. Hai tay, hai chân cử động đối xứng, vận động thụ động không làm bé khóc thêm. Đầu quay được cả hai bên, không khối cơ ức đòn chũm.",
+     "k": 0
+    },
+    "quan_sat_bu_me": {
+     "a": "Vú phải, bế ngang (bé nằm nghiêng trái): ngậm bắt đúng, mút nuốt đều trên 10 phút. Vú trái, bế ngang (bé nằm nghiêng phải): ngậm đúng, sữa xuống tốt, sau vài nhịp bé ưỡn người, khóc, nhả. Vú trái, ôm nách (tai phải không bị tì): bé bú êm, nuốt đều. Bé bỏ tư thế, không bỏ bầu vú.",
+     "k": 1,
+     "hien": "Vú phải: bú đều trên 10 phút. Vú trái bế ngang: vài nhịp rồi ưỡn người, khóc, nhả. Vú trái ôm nách: bú êm."
+    },
+    "vu": {
+     "a": "Khám vú của MẸ (xin phép chị Vy): hai vú mềm, không cục cứng, không đỏ nóng, núm vú không nứt, vắt sữa ra dễ cả hai bên. Không có dấu hiệu tắc tia hay viêm vú.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 4,0 kg (lúc sinh 3,4 kg; ngày thứ 10: 3,6 kg), dài 53 cm, vòng đầu 36,5 cm. Tăng khoảng 30 g/ngày trong 13 ngày qua.",
+     "k": 0,
+     "hien": "Cân 4,0 kg, dài 53 cm, vòng đầu 36,5 cm."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "BC 11,4 G/L (neu 36%, lym 52%) · Hb 142 g/L · TC 340 G/L",
+     "bang": {
+      "wbc": 11.4,
+      "neu_pct": 36.0,
+      "neu": 4.1,
+      "lym_pct": 52.0,
+      "lym": 5.93,
+      "mono_pct": 9.0,
+      "mono": 1.03,
+      "eos_pct": 2.5,
+      "eos": 0.29,
+      "baso_pct": 0.5,
+      "baso": 0.06,
+      "rbc": 4.3,
+      "hgb": 142,
+      "hct": 0.42,
+      "mcv": 97.7,
+      "mch": 33.0,
+      "mchc": 338,
+      "rdw": 15.5,
+      "plt": 340
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn; khoảng tham chiếu cho sơ sinh: không có trong tài liệu đã tải.",
+     "n": "Số bạch cầu không loại được viêm tai do vi khuẩn: hơn 70% sơ sinh, nhũ nhi nhỏ cấy mủ tai dương tính vẫn có bạch cầu bình thường (Berkun 2008). Không được chờ kết quả rồi mới chuyển."
+    },
+    "crp": {
+     "v": "u",
+     "r": "CRP 4 mg/L",
+     "bang": {
+      "crp": 4
+     },
+     "n": "Bình thường cũng không cho phép điều trị ở nhà kiểu trẻ lớn. Làm được thì ghi vào giấy chuyển; không trì hoãn chuyển."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Nước tiểu hứng bằng túi: bạch cầu âm tính, nitrit âm tính, protein âm tính.",
+     "bang": {
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính"
+     },
+     "n": "Nhiễm trùng tiểu kèm theo gặp 8,8% nhũ nhi dưới 12 tuần bị viêm tai (Sakran 2006). Mẫu túi chỉ để tầm soát; bệnh viện lấy lại nếu cần."
+    },
+    "glu_mm": {
+     "v": "n",
+     "r": "Đường huyết mao mạch 4,4 mmol/L.",
+     "n": "Bé tỉnh, bú đủ cữ: không cần."
+    },
+    "liver": {
+     "v": "u",
+     "r": "Lấy máu cho MẸ (chị Vy đồng ý, đăng ký khám như một người bệnh): AST 58 U/L, ALT 71 U/L. Bé không uống paracetamol nên không lấy AST/ALT cho bé.",
+     "n": "Trên 50 IU/l ở người dùng paracetamol quá liều là nguy cơ cao, cần dùng N-acetylcystein ngay (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3). Lấy máu song song lúc làm giấy chuyển, không làm chậm việc đi."
+    },
+    "paracetamol_mau": {
+     "v": "u",
+     "r": "Phòng khám không định lượng được paracetamol máu.",
+     "thay_the": "liver",
+     "n": "Mẹ cần định lượng tại bệnh viện (QĐ 3610/2015 mục 4.3.2). Tại đây hỏi kỹ số viên, làm AST/ALT."
+    },
+    "cay": {
+     "v": "a",
+     "r": "Phòng khám không cấy được (máu, mủ tai).",
+     "n": "Bé không sốt, tỉnh: cấy máu do bệnh viện quyết. Cấy dịch tai giữa (chọc hút) là thứ quý nhất, làm ở nơi có Tai mũi họng."
+    },
+    "cho_dich_nao_tuy": {
+     "v": "n",
+     "r": "Phòng khám không chọc dò tủy được.",
+     "n": "Hiện không sốt, không dấu màng não. Bệnh viện quyết theo diễn tiến; Bitar 2012 nêu chỉ cần khảo sát nhiễm khuẩn toàn thân ở bé có vẻ nhiễm độc."
+    },
+    "nhi_luong": {
+     "v": "n",
+     "r": "Phòng khám không có máy đo nhĩ lượng.",
+     "n": "Giá trị nhĩ lượng đồ ở sơ sinh: không có trong tài liệu đã tải."
+    },
+    "oae_abr": {
+     "v": "n",
+     "r": "Phòng khám không đo được.",
+     "n": "Đo sau khi hết viêm, do bệnh viện hẹn; không phải việc của hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tai giữa cấp tai phải ở sơ sinh 23 ngày tuổi, thể không điển hình (không sốt, không chảy tai, đau khi nằm nghiêng phải nên bỏ bú tư thế đó), sau viêm mũi họng do siêu vi lây trong nhà",
+     "ok": 1,
+     "n": "Màng nhĩ phải đục, phồng, mất tam giác sáng và mốc (QĐ 5643/2015, Viêm tai giữa cấp trẻ em mục 3.1.1; WHO Pocket book 2013 mục 6.7.2). Không sốt không loại trừ: ở bé dưới 2 tháng bị viêm tai, sốt trên 38 °C chỉ gặp 70% (Turner 2002). Nghẹt mũi sau mẹ cảm: viêm vòm mũi họng lan qua vòi nhĩ (QĐ 5643 mục 2)."
+    },
+    {
+     "t": "Mẹ (chị Vy): dùng paracetamol quá liều điều trị kéo dài (5,5 g/ngày, khoảng 110 mg/kg/ngày), ăn kém, AST/ALT tăng nhẹ: nguy cơ tổn thương gan",
+     "ok": 1,
+     "n": "Trên 4 g/ngày lặp lại ở người lớn là quá liều điều trị (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3). Đây là vấn đề của người thứ hai trong phòng khám, không phải của bé."
+    },
+    {
+     "t": "Viêm xương chũm",
+     "n": "Sau tai không sưng đỏ, không phập phều, vành tai không bị đẩy ra trước (QĐ 5643/2015, Viêm xương chũm cấp mục 3.1.1). Bệnh này luôn đi kèm viêm tai giữa cấp (mục 1) nên phải dặn theo dõi."
+    },
+    {
+     "t": "Viêm màng não",
+     "n": "Không sốt, không hạ thân nhiệt, thóp phẳng, tỉnh, khóc bình thường, bú đủ cữ (WHO Pocket book 2013 mục 3.9: ngủ gà, co giật, thóp phồng, kích thích, khóc the thé). Ở sơ sinh khám lâm sàng không loại được tuyệt đối, bệnh viện theo dõi tiếp."
+    },
+    {
+     "t": "Đau khi bú do vú mẹ (tắc tia sữa, viêm vú, ít sữa vú trái)",
+     "n": "Vú mẹ mềm, sữa ra đều; bé bú êm vú trái khi đổi sang ôm nách. Vấn đề là tư thế của bé, không phải bầu vú."
+    },
+    {
+     "t": "Tưa miệng",
+     "n": "Miệng không mảng trắng, không loét, mút đều."
+    },
+    {
+     "t": "Gãy xương đòn hoặc chấn thương sản khoa làm đau khi nằm nghiêng",
+     "n": "Xương đòn liền, tay cử động đối xứng, vận động thụ động không đau; đau mới có 2 ngày, sau nghẹt mũi."
+    },
+    {
+     "t": "Viêm mũi họng siêu vi đơn thuần",
+     "n": "Giải thích được nghẹt mũi nhưng không giải thích được đau theo tư thế và màng nhĩ phồng (QĐ 5643/2015 mục 3.2 phân biệt cả viêm màng nhĩ đơn thuần)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhận ra viêm tai giữa cấp ở bé 23 ngày tuổi: không áp dụng cách xử trí của trẻ lớn (cho kháng sinh uống về nhà, theo dõi chờ), dù bé không sốt và trông khỏe",
+     "v": "c",
+     "n": "AAP 2013 chỉ áp dụng cho trẻ 6 tháng–12 tuổi; WHO Pocket book 2013 chương 6 (tr. 149) và phần điều trị ngoại trú viêm tai là cho trẻ 2 tháng–5 tuổi, bé dưới 2 tháng theo chương 3; Italian Consensus 2025 áp dụng từ 1 tháng tuổi. Không hướng dẫn đã tải nào cho phép tự điều trị ở nhà tại tuổi này."
+    },
+    {
+     "t": "Chuyển trong ngày đến Bệnh viện Nhi tỉnh (có Tai mũi họng) để nhập viện theo dõi, lấy dịch tai giữa cấy nếu được và điều trị kháng sinh; gọi báo trước, mẹ đi cùng cho bú",
+     "v": "c",
+     "n": "Trẻ nhũ nhi nhỏ bị viêm tai thường cần nằm viện dùng kháng sinh tĩnh mạch chờ kết quả cấy dịch tai (Bitar 2012); nên dùng kháng sinh kinh nghiệm kể cả khi không sốt và xét nghiệm bình thường (Berkun 2008). Nằm viện cũng để bác sĩ Tai mũi họng xác nhận, vì trong một nghiên cứu, bác sĩ nhi chỉ nhận ra 45% số bé sau đó được chuyên khoa chẩn đoán viêm tai giữa (Berkun 2008)."
+    },
+    {
+     "t": "Kháng sinh uống ngoại trú, tái khám sau 24 giờ, chỉ khi đã được chuyên khoa xác nhận, xét nghiệm bình thường, bé vẫn khỏe và có thể quay lại ngay",
+     "v": "a",
+     "n": "Nozicka 1999 (bé 2–8 tuần không sốt, không nhiễm độc, đã chọc hút tai và khảo sát nhiễm khuẩn) cho rằng đây có thể là một lựa chọn; mẫu chỉ 40 bé, chưa đủ để thay nhập viện. Không phải việc của phòng khám không có Tai mũi họng."
+    },
+    {
+     "t": "Không tiêm kháng sinh tại phòng khám vì bé khỏe, không dấu hiệu nguy hiểm, đường đi 30 km: để bệnh viện lấy bệnh phẩm trước; nếu xuất hiện dấu hiệu bệnh nặng thì tiêm liều đầu rồi chuyển gấp",
+     "v": "c",
+     "n": "QĐ 2341/2024, Bảng kiểm 1 mục 19a: liều kháng sinh tiêm bắp đầu tiên dành cho bé 0–2 tháng được phân loại bệnh nặng. Khi có dấu nặng: ampicillin cộng gentamicin (WHO Pocket book 2013 mục 3.6, 3.8). Cấy trước khi dùng kháng sinh khi có thể (WHO mục 3.8)."
+    },
+    {
+     "t": "Tiêm bắp liều đầu ampicillin cộng gentamicin tại phòng khám rồi mới chuyển",
+     "v": "a",
+     "n": "Bé hiện không thuộc nhóm bệnh nặng (QĐ 2341/2024 mục 2.2.2); tiêm sớm làm giảm giá trị cấy dịch tai. Không sai nặng nếu đường đi bị chậm (WHO Pocket book 2013 mục 3.14 có liều)."
+    },
+    {
+     "t": "Hỏi thẳng mẹ, hỏi riêng khi cần: diễn biến bú theo bên và tư thế, thuốc mẹ đang uống, sức khỏe của mẹ, điều mẹ lo nhất",
+     "v": "c",
+     "n": "Bà nội trả lời thay nên mất hết dữ kiện then chốt. NICE NG143 mục 1.5.24: lo lắng và hoàn cảnh gia đình là một yếu tố khi quyết định cho bé nằm viện."
+    },
+    {
+     "t": "Ngưng ngay mọi thuốc có paracetamol của mẹ (cả viên cảm), giữ lại vỉ thuốc và ghi số viên đã uống",
+     "v": "c",
+     "n": "5,5 g/ngày vượt cả trần 4 g/24 giờ (QĐ 361/2014, Hướng dẫn thuốc giảm đau mục 3.1, tr. 202; QĐ 3610/2015, Các trường hợp đặc biệt mục 3) lẫn mức thận trọng hơn 3 g/ngày (QĐ 3610/2015 mục 6; QĐ 361 bảng liều bậc 1). Đang tăng men gan thì chống chỉ định (QĐ 361 mục 3.1). Mục 6 của QĐ 3610 còn dặn tránh dùng nhiều biệt dược cùng có paracetamol."
+    },
+    {
+     "t": "Làm AST/ALT cho mẹ và cho mẹ khám ngay trong ngày tại khoa người lớn của Bệnh viện Đa khoa tỉnh: định lượng paracetamol, bilirubin, đông máu, N-acetylcystein",
+     "v": "c",
+     "n": "QĐ 3610/2015, Ngộ độc paracetamol: người dùng quá liều kéo dài đến viện cần lấy paracetamol máu, AST, ALT, bilirubin, prothrombin và dùng ngay N-acetylcystein trong khi chờ (mục Một số đối tượng có nguy cơ cao; mục 4.3.2); AST/ALT trên 50 IU/l là nguy cơ cao. Hai bệnh viện cùng khu nên mẹ con đi một chuyến."
+    },
+    {
+     "t": "Khuyên mẹ tiếp tục cho bú, đeo khẩu trang và rửa tay khi chăm con, không ngủ riêng, không tự cai sữa; nói rõ viêm tai sau cảm là chuyện thường, không phải lỗi của mẹ",
+     "v": "c",
+     "n": "Khuyến khích bú mẹ hoàn toàn để giảm viêm tai giữa (AAP 2013, KAS 6C). Viêm mũi họng lây qua nước bọt, nước mũi khi nói, ho, hắt hơi (QĐ 5643/2015, Viêm mũi họng cấp mục 2) nên mẹ đeo khẩu trang, rửa tay. Lượng paracetamol qua sữa ít hơn nhiều liều dùng cho trẻ (LactMed); nếu bệnh viện truyền N-acetylcystein, có thể vắt bỏ sữa 30 giờ sau truyền (LactMed) và cho bé sữa đã vắt trước hoặc sữa thay thế trong lúc đó."
+    },
+    {
+     "t": "Ghi giấy chuyển: tuổi, cân, tai phải, giờ khởi phát, nhiệt độ, lượng bú và tã, mẹ cảm 6 ngày, thuốc của mẹ, kết quả xét nghiệm đã có; dặn giữ ấm và dấu hiệu phải dừng xe đi cấp cứu gần nhất",
+     "v": "c",
+     "n": "QĐ 2341/2024, Bảng kiểm 1 mục 19a (giữ ấm khi chuyển); các dấu hiệu nguy hiểm theo WHO Pocket book 2013 mục 3.6."
+    },
+    {
+     "t": "Nhỏ mũi natri clorid 0,9% trước cữ bú",
+     "v": "a",
+     "n": "Vệ sinh mũi bằng dung dịch NaCl 0,9% có trong QĐ 3312/2015 (bài Cúm, cúm thông thường) và QĐ 5643/2015; chưa có hướng dẫn đã tải viết riêng cho sơ sinh."
+    },
+    {
+     "t": "Kê amoxicillin uống rồi cho về, hẹn tái khám vài ngày",
+     "v": "w",
+     "n": "Không có liều kháng sinh uống cho viêm tai giữa dưới 1 tháng trong tài liệu đã tải (NICE NG91 2018 Bảng 1 bắt đầu từ 1 tháng); không lấy được vi khuẩn; bỏ sót cả vấn đề gan của mẹ."
+    },
+    {
+     "t": "Cho về theo dõi chờ 48–72 giờ vì bé không sốt",
+     "v": "w",
+     "n": "Theo dõi chờ chỉ dành cho trẻ từ 6 tháng (AAP 2013; Italian Consensus 2025, khuyến cáo 1.1 dùng kháng sinh ngay dưới 6 tháng)."
+    },
+    {
+     "t": "Kê paracetamol cho bé uống giảm đau tại nhà",
+     "v": "w",
+     "n": "Che mất dấu sốt ở tuổi mà sốt là dấu nguy hiểm (NICE NG143 mục 1.2.12); không có liều paracetamol giảm đau cho sơ sinh trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê thuốc thông sữa, chườm xoa vú và hẹn lại, coi là tắc tia sữa",
+     "v": "w",
+     "n": "Khám vú bình thường, bé bú vú trái tốt khi đổi tư thế. Bỏ qua viêm tai giữa ở trẻ sơ sinh."
+    },
+    {
+     "t": "Đồng ý cho mẹ ngưng bú, cách ly mẹ khỏi con để khỏi lây",
+     "v": "w",
+     "n": "Ngược với khuyến khích bú mẹ (AAP 2013 KAS 6C); bé đã nhiễm rồi, cách ly không chữa được gì."
+    },
+    {
+     "t": "Chích rạch màng nhĩ tại phòng khám",
+     "v": "a",
+     "n": "QĐ 5643/2015 mục 4.3.1 có nêu chỉ định chích rạch; thủ thuật cần người thạo và để bệnh viện quyết, nhất là ở sơ sinh."
+    },
+    {
+     "t": "Để mẹ tiếp tục uống paracetamol và viên cảm như cũ cho mau khỏi",
+     "v": "h",
+     "n": "Uống lặp lại quá liều điều trị có thể gây suy gan và tử vong (QĐ 3610/2015, Ngộ độc paracetamol, mục 5 và Các trường hợp đặc biệt mục 3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tai giữa cấp tai phải (màng nhĩ đục, phồng), chưa thủng",
+     "Ở sơ sinh 23 ngày tuổi (cân 4,0 kg), thể không điển hình: không sốt, không chảy tai, biểu hiện bằng đau khi nằm nghiêng phải nên 'chê' vú trái",
+     "Sau viêm mũi họng do siêu vi lây từ mẹ trong nhà",
+     "Chưa có viêm xương chũm, chưa có dấu viêm màng não; chưa có dấu hiệu bệnh nặng nhưng chưa loại hết nhiễm khuẩn kèm theo",
+     "Mẹ (người thứ hai): paracetamol quá liều điều trị kéo dài (5,5 g/ngày) kèm ăn kém, AST 58/ALT 71 U/L",
+     "Nỗi lo thật của mẹ: sợ lây bệnh cho con, đang định ngưng bú và tự uống thêm thuốc"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: tách người trả lời (hỏi thẳng mẹ) → hỏi bú theo từng bên, từng tư thế; mũi; sốt đo bằng nhiệt kế; tiền sử sinh; người bệnh trong nhà; hỏi riêng mẹ về thuốc, sức khỏe, nỗi lo → khám toàn thân, tai hai bên và sau tai, miệng, thóp, thần kinh, phổi, xương đòn, quan sát bú ở cả hai tư thế, vú mẹ → xét nghiệm chỉ để hỗ trợ → chẩn đoán → chuyển tuyến.",
+     "Điểm bản lề: bé không 'chê vú trái' mà chê tư thế nằm nghiêng phải. Đổi sang ôm nách thì vẫn bú vú trái. Bà giải thích bằng sữa nên dễ đi lạc sang tắc tia sữa. Cơ chế đau tai phụ thuộc tư thế là suy luận lâm sàng, không có trong tài liệu đã tải; bằng chứng quyết định là soi tai.",
+     "Không điển hình ở đây là gì: thể mô tả trong QĐ 5643/2015 mục 3.1.1 là trẻ sổ mũi rồi đau tai nhiều và sốt cao 40 °C (văn bản ghi rõ đó là thể điển hình, bệnh cảnh đổi theo tuổi). Bé này không sốt: ở trẻ dưới 2 tháng bị viêm tai có chọc hút, sốt trên 38 °C gặp 70% (Turner 2002), sốt 66% ở trẻ dưới 12 tuần (Sakran 2006).",
+     "Soi tai sơ sinh khó: ống tai hẹp, nhiều bã. Phải làm sạch rồi mới kết luận. Trong một nghiên cứu, bác sĩ nhi chỉ chẩn đoán được 45% số bé sau đó được Tai mũi họng xác nhận (Berkun 2008). Viêm tai giữa được xác nhận khi màng nhĩ đỏ, viêm, phồng, đục hoặc thủng chảy mủ (WHO Pocket book 2013 mục 6.7.2); chưa có tiêu chuẩn riêng cho sơ sinh trong tài liệu đã tải.",
+     "Loại viêm xương chũm: không sưng, đỏ sau tai, không đẩy vành tai (QĐ 5643/2015, Viêm xương chũm mục 3.1.1). Loại viêm màng não trên lâm sàng: tỉnh, thóp phẳng, khóc bình thường, không co giật (WHO Pocket book 2013 mục 3.9), nhưng ở sơ sinh phải theo dõi tiếp.",
+     "Nhiễm khuẩn nặng kèm theo: ở trẻ dưới 2 tháng bị viêm tai, nhiễm khuẩn nặng gặp 4% và không bé nào không sốt mắc (Turner 2002). Nozicka 1999 cũng thấy mọi bé không sốt có cấy máu, nước tiểu, dịch não tủy âm tính. Đó là lý do chuyển hôm nay, không phải chuyển cấp cứu, và không cần chọc dò tủy tại chỗ.",
+     "Công thức máu và CRP bình thường không đổi hướng: hơn 70% bé cấy mủ tai dương tính có bạch cầu bình thường (Berkun 2008).",
+     "Người bệnh thứ hai: mẹ uống 4 g/ngày từ sau sinh, thêm 1,5 g/ngày từ viên cảm, tổng 5,5 g/ngày (khoảng 110 mg/kg/ngày với 50 kg), trong 48 giờ là 11 g. QĐ 3610/2015 (Đánh giá yếu tố nguy cơ, người lớn) ghi 'ít nhất 6 gram' với thời gian uống từ 48 giờ trở lên (không nói rõ tổng hay mỗi ngày), và 'trên 4 g/ngày ở người có yếu tố nguy cơ'; nhịn đói là yếu tố nguy cơ, mà mẹ đang ăn rất ít."
+    ],
+    "phan_tich_xu_tri": [
+     "Vì sao chuyển: phòng khám không có Tai mũi họng, không cấy được, không chọc hút tai; hướng dẫn đã tải không có cách tự điều trị ở nhà cho viêm tai dưới 1 tháng. Phần xử trí lồng ghép 0–2 tháng của QĐ 2341/2024 không có mục về tai, nên 'chưa có dấu bệnh nặng' không phải là giấy phép điều trị tại nhà. Trực khuẩn gram âm gặp 7% (đường ruột, Turner 2002) đến 10,5% (Berkun 2008), H. influenzae tiết beta-lactamase gặp một phần (Sakran 2006): nên có bệnh phẩm để chọn thuốc.",
+     "Nhập viện hay ngoại trú ở bé dưới 2 tháng còn chưa thống nhất (Bitar 2012 nêu rõ). Thận trọng hơn: nhập viện kháng sinh tĩnh mạch chờ cấy dịch tai (Bitar 2012; Sakran 2006 dùng ampicillin cộng gentamicin). Lựa chọn khác ở bé 2–8 tuần không sốt: kháng sinh uống và theo dõi sát (Nozicka 1999, mẫu nhỏ). Bé 23 ngày, nhà cách bệnh viện 30 km: chọn nhập viện.",
+     "Kháng sinh tại phòng khám: không, vì bé chưa có dấu bệnh nặng và cần giữ cho lần cấy. Nếu trên đường hoặc tại phòng khám xuất hiện bỏ bú, li bì, sốt trên 38 °C, hạ thân nhiệt, thở từ 60 lần/phút thì xử trí như bệnh nặng: tiêm ampicillin cộng gentamicin, chuyển gấp (QĐ 2341/2024 mục 2.2.2, Bảng kiểm 1 mục 19a; WHO mục 3.6).",
+     "Mẹ: ngưng paracetamol, làm AST/ALT, đi khám người lớn ngay. QĐ 3610/2015 nêu dùng ngay N-acetylcystein trong khi chờ kết quả ở người dùng quá liều kéo dài; đồ thị Rumack–Matthew không áp dụng cho uống nhiều lần. Hiệu quả N-acetylcystein giảm dần khi dùng muộn (mục 4.3).",
+     "Lý do thật: trả lời thẳng câu 'em có được cho con bú nữa không' là được, có khẩu trang và rửa tay. Nếu phải truyền N-acetylcystein thì bàn với bác sĩ bệnh viện về việc vắt bỏ sữa trong 30 giờ (nguồn bổ sung LactMed: chưa có dữ liệu, đây là gợi ý thận trọng).",
+     "Không điều trị thay: không thuốc thông sữa, không paracetamol cho bé, không thuốc nhỏ tai tự mua. Ăn nói với bà: khen bà để ý sớm chuyện bú, giao bà việc giữ cháu và mang vỉ thuốc, để mẹ được nói."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Bé: không kê kháng sinh, không kê hạ sốt tại phòng khám",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không dùng",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Chỉ tiêm liều đầu nếu xuất hiện dấu bệnh nặng",
+      "so_ngay": "Đến khi bệnh viện khám",
+      "ghi_chu": "Kháng sinh tiêm trước chuyển dành cho bé 0–2 tháng bệnh nặng (QĐ 2341/2024, Bảng kiểm 1 mục 19a). Liều nếu cần, bé 4,0 kg tuần thứ 4: ampicillin 50 mg/kg = 200 mg; gentamicin 7,5 mg/kg = 30 mg (WHO Pocket book 2013 mục 3.14, tr. 69, 71)."
+     },
+     {
+      "thuoc": "Tại bệnh viện (bác sĩ bệnh viện quyết): ampicillin cộng gentamicin, chỉnh theo cấy dịch tai",
+      "ham_luong": "Ampicillin lọ 250 mg; gentamicin 80 mg/2 mL pha loãng 10 mg/mL",
+      "lieu": "Ampicillin 200 mg (50 mg/kg) mỗi 8 giờ; gentamicin 30 mg (7,5 mg/kg) một lần/ngày",
+      "duong": "Tiêm tĩnh mạch hoặc tiêm bắp",
+      "thoi_diem": "Sau khi lấy bệnh phẩm",
+      "so_ngay": "WHO: nhiễm khuẩn nặng ở sơ sinh ít nhất 7–10 ngày; số ngày cho viêm tai đơn thuần ở sơ sinh: không có trong tài liệu đã tải",
+      "ghi_chu": "Phác đồ Sakran 2006 dùng cho bé dưới 12 tuần bị viêm tai; liều theo WHO 2013 mục 3.14 (tuần 2–4), thời gian theo WHO 2013 mục 3.8."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% nhỏ mũi",
+      "ham_luong": "Lọ 10 mL",
+      "lieu": "Vài giọt mỗi bên mũi (số giọt cụ thể: không có trong tài liệu đã tải)",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Trước cữ bú khi nghẹt",
+      "so_ngay": "Đến khi hết nghẹt",
+      "ghi_chu": "Nhỏ mũi dung dịch NaCl 0,9% (QĐ 3312/2015, bài Cúm; QĐ 5643/2015 nhỏ, rửa mũi bằng nước muối sinh lý)."
+     },
+     {
+      "thuoc": "Mẹ: ngưng paracetamol và viên cảm có paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "Ngưng hẳn cho đến khi bác sĩ người lớn khám",
+      "duong": "Uống (đang ngưng)",
+      "thoi_diem": "Ngay",
+      "so_ngay": "Theo kết quả AST/ALT, paracetamol máu",
+      "ghi_chu": "Đang dùng 5,5 g/ngày, vượt 4 g/ngày (QĐ 3610/2015, Các trường hợp đặc biệt mục 3; QĐ 361/2014 mục 3.1, chống chỉ định khi đang tăng men gan). Không tự thay bằng thuốc giảm đau khác; đau vết khâu kéo dài cần bác sĩ sản khám (không có trong tài liệu đã tải)."
+     },
+     {
+      "thuoc": "Mẹ, tại bệnh viện: N-acetylcystein truyền tĩnh mạch (bác sĩ người lớn chỉ định)",
+      "ham_luong": "Lọ 5 g/25 mL",
+      "lieu": "Phác đồ 20 giờ, mẹ 50 kg: 150 mg/kg (7,5 g) trong 30 phút, rồi 50 mg/kg (2,5 g) trong 4 giờ, rồi 100 mg/kg (5 g) trong 16 giờ",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Ngay, trong khi chờ kết quả",
+      "so_ngay": "Theo paracetamol máu và ALT",
+      "ghi_chu": "QĐ 3610/2015 mục 4.3.2 và quy trình truyền tĩnh mạch 20 giờ: ngừng khi paracetamol máu dưới 20 mg/L và ALT bình thường hoặc giảm."
+     }
+    ],
+    "dan_do": [
+     "Đi Bệnh viện Nhi tỉnh ngay hôm nay. Con nhỏ quá nên viêm tai phải được bác sĩ Tai mũi họng khám, lấy mủ xét nghiệm và dùng thuốc trong viện, kể cả khi con không sốt (Bitar 2012; Berkun 2008).",
+     "Trên đường hoặc bất cứ lúc nào: ghé ngay cơ sở gần nhất nếu con bỏ bú cả hai bên, li bì khó đánh thức hoặc chỉ cử động khi lay, co giật, thở từ 60 lần một phút trở lên hoặc rút lõm ngực, sốt trên 38 °C hoặc người lạnh dưới 35,5 °C, tím (WHO Pocket book 2013 mục 3.6; QĐ 2341/2024 mục 2.2.2).",
+     "Báo bác sĩ ngay nếu tai chảy mủ, sau tai sưng đỏ, vành tai bị đẩy ra, thóp phồng, khóc the thé liên tục (QĐ 5643/2015; WHO mục 3.9).",
+     "Tiếp tục bú mẹ. Bú vú trái thì ôm nách cho tai phải không bị tì. Mẹ đeo khẩu trang, rửa tay trước khi bế và cho bú (AAP 2013 KAS 6C; QĐ 5643 Viêm mũi họng cấp mục 2).",
+     "Mẹ ngưng tất cả thuốc có paracetamol, đi khám khoa người lớn cùng ngày, mang theo vỉ thuốc và nói đúng số viên đã uống. Mẹ vào cấp cứu ngay, không chờ lượt, nếu đau hạ sườn phải, nôn liên tục, vàng mắt vàng da, lơ mơ (QĐ 3610/2015, các giai đoạn ngộ độc).",
+     "Bà giúp: giữ cháu, nấu cho mẹ ăn đủ bữa, không mua thêm thuốc cảm hay thuốc hạ sốt cho mẹ hoặc cháu khi chưa hỏi bác sĩ. Con bị không phải lỗi của mẹ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Phong được nhập Bệnh viện Nhi tỉnh ngay chiều đó. Bác sĩ Tai mũi họng thấy màng nhĩ phải phồng, chọc hút được mủ rồi mới tiêm ampicillin cộng gentamicin. Cấy máu, nước tiểu không mọc; dịch tai mọc H. influenzae tiết beta-lactamase nên ngày thứ 3 bệnh viện đổi kháng sinh. Bé không sốt lần nào, nhưng đến ngày thứ 6 mới hết khóc khi nằm nghiêng phải, chậm hơn dự kiến, và ra viện sau 10 ngày. Bốn tuần sau còn dịch sau màng nhĩ, không viêm cấp, được hẹn theo dõi và đo nghe. Mẹ sang khoa người lớn cùng ngày, được truyền N-acetylcystein; ALT cao nhất 96 U/L rồi về bình thường sau một tuần. Trong lúc truyền và 30 giờ sau đó mẹ vắt bỏ sữa, rồi cho bú lại và thôi định cai sữa.",
+ "nhieu": [
+  "Thân nhân trả lời thay: bà nội kể 'chê vú trái, sữa tắc', không biết số phút mỗi cữ, tư thế bú, thuốc mẹ uống; phải hỏi thẳng mẹ và hỏi riêng khi cần.",
+  "Thuốc đang dùng (ở mẹ): hai biệt dược cùng có paracetamol, tổng 5,5 g/ngày, mẹ không biết viên cảm là paracetamol.",
+  "Lý do thật: mẹ sợ đã lây bệnh cho con, định ngưng bú, ngủ riêng, uống thuốc gấp đôi cho mau khỏi; bà lại đến xin thuốc thông sữa."
+ ],
+ "bai_hoc_bien": [
+  "Trẻ sơ sinh viêm tai giữa có thể không sốt, không chảy tai; dấu hiệu là thay đổi cách bú, khóc khi nằm một bên. Hỏi từng bên vú, từng tư thế rồi soi tai.",
+  "Người trả lời thay chỉ kể suy đoán của họ. Người nuôi trực tiếp (mẹ) mới biết giờ bú, tư thế, thuốc, nhiệt độ; hãy hỏi thẳng người đó.",
+  "Tuổi quyết định hướng dẫn nào được dùng: AAP 2013, WHO chương 6, NICE NG91 không dùng được cho bé dưới 1 tháng như cho trẻ lớn.",
+  "Thuốc đang dùng của người mẹ cho bú cũng là tiền sử của ca; tính tổng paracetamol từ mọi biệt dược, hỏi số viên mỗi ngày.",
+  "Nỗi lo thật (sợ lây cho con) quyết định người mẹ có tiếp tục cho bú hay không; trả lời thẳng là một phần của điều trị.",
+  "Phòng khám không cấy, không chọc hút được thì 'chuyển tuyến' chính là cách lấy xét nghiệm cần thiết."
+ ],
+ "diem_nho": [
+  "Viêm tai giữa cấp: màng nhĩ đỏ, viêm, phồng, đục hoặc thủng chảy mủ (WHO Pocket book 2013 mục 6.7.2); bệnh cảnh đổi theo tuổi (QĐ 5643/2015 mục 3.1.1).",
+  "Dưới 2 tháng bị viêm tai: sốt chỉ 70%, gram âm đường ruột 7%, nhiễm khuẩn nặng 4% và không gặp ở bé không sốt (Turner 2002).",
+  "Dấu hiệu bệnh nặng 0–2 tháng: bỏ bú hoặc bú kém, co giật, thở nhanh, rút lõm ngực nặng, sốt hoặc hạ thân nhiệt, chỉ cử động khi kích thích (QĐ 2341/2024 mục 2.2.2).",
+  "Đo thân nhiệt bé dưới 4 tuần: nhiệt kế điện tử ở nách (NICE NG143 mục 1.1.2).",
+  "Paracetamol lặp lại quá liều ở người lớn: hơn 4 g/ngày, nhất là khi nhịn đói; AST/ALT trên 50 IU/l cần N-acetylcystein ngay (QĐ 3610/2015). Men gan đang tăng thì chống chỉ định paracetamol (QĐ 361/2014, thuốc giảm đau mục 3.1).",
+  "Người bú mẹ: paracetamol là lựa chọn giảm đau tốt ở liều thường, lượng vào sữa ít hơn nhiều liều dùng cho trẻ (LactMed); nguy cơ ở đây là gan của mẹ."
+ ],
+ "nguon": [
+  "QĐ 5643/2015 – Bộ Y tế, Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng – TL-0130 – Viêm tai giữa cấp trẻ em (mục 1–6, tr. 210–214), Viêm xương chũm cấp trẻ em (tr. 195), Viêm mũi họng cấp (mục 2)",
+  "WHO 2013 – Pocket book of hospital care for children, ấn bản 2 – TL-0250 – mục 3.6, 3.8, 3.9, 3.14, chương 6 mở đầu, 6.7.2",
+  "QĐ 2341/2024 – Bộ Y tế, Hướng dẫn xử trí lồng ghép bệnh trẻ em (IMCI), kho tltk-10000-ca – mục 2.2.2, Bảng kiểm 1 mục 19a",
+  "AAP 2013 – The diagnosis and management of acute otitis media – TL-0271 – phạm vi 6 tháng–12 tuổi, KAS 6C",
+  "Italian Consensus 2025 – Antibiotic treatment of acute and recurrent otitis media in children, kho tltk-10000-ca – phạm vi từ 1 tháng, khuyến cáo 1.1",
+  "NICE NG91 2018 – Otitis media (acute): antimicrobial prescribing, kho tltk-10000-ca – mục 1.1.2, 1.1.14, Bảng 1",
+  "NICE NG143 – Fever in under 5s – TL-0262 – mục 1.1.2, 1.2.12, 1.5.24",
+  "QĐ 3610/2015 – Bộ Y tế, Hướng dẫn chẩn đoán và xử trí ngộ độc – TL-0035 – Ngộ độc paracetamol (mục 4.3, Các trường hợp đặc biệt mục 3, mục 5, 6)",
+  "QĐ 361/2014 – Bộ Y tế, Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp – TL-0286 – Hướng dẫn sử dụng thuốc giảm đau, bảng bậc 1 và mục 3.1 (tr. 202)",
+  "QĐ 3312/2015 – Bộ Y tế, bệnh thường gặp ở trẻ em, kho tltk-10000-ca – nhỏ mũi NaCl 0,9% (bài Cúm)",
+  "Nguồn bổ sung tự tìm: Turner D và cs, Pediatr Infect Dis J 2002;21:669-74 – https://pubmed.ncbi.nlm.nih.gov/12237601/ (tóm tắt)",
+  "Nguồn bổ sung tự tìm: Berkun Y và cs, Arch Dis Child 2008;93:690-4 – https://pubmed.ncbi.nlm.nih.gov/18337275/ (tóm tắt)",
+  "Nguồn bổ sung tự tìm: Bitar và cs, J Paediatr Child Health 2012;48:435-8 – https://pubmed.ncbi.nlm.nih.gov/22107109/ (tóm tắt)",
+  "Nguồn bổ sung tự tìm: Sakran W và cs, Int J Pediatr Otorhinolaryngol 2006;70:613-7 – https://pubmed.ncbi.nlm.nih.gov/16154644/ (tóm tắt)",
+  "Nguồn bổ sung tự tìm: Nozicka CA và cs, Pediatr Emerg Care 1999;15:252-4 – https://pubmed.ncbi.nlm.nih.gov/10460078/ (tóm tắt)",
+  "Nguồn bổ sung tự tìm: LactMed, Acetaminophen – https://www.ncbi.nlm.nih.gov/books/NBK501194/ ; Acetylcysteine – https://www.ncbi.nlm.nih.gov/books/NBK500931/ (trích ngắn)",
+  "Không có trong tài liệu đã tải: tiêu chuẩn soi tai riêng cho sơ sinh; liều kháng sinh uống và số ngày cho viêm tai dưới 1 tháng; khoảng tham chiếu công thức máu sơ sinh; cơ chế đau tai phụ thuộc tư thế bú; thuốc giảm đau thay thế cho mẹ đang cho bú bị tổn thương gan."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 25/12/2026. Đã tra tai-lieu/mau_thuan.md: dùng lại mục NH-0322 (viêm tai giữa dưới 1 tháng không sốt: nhập viện chấm c, ngoại trú kèm xét nghiệm và tái khám 24 giờ chấm a, cho về không xét nghiệm chấm w), NH-0355 (chích rạch chấm a), paracetamol người lớn (HH-1269, DL-0302: trên 4 g là quá liều, AST/ALT > 50 cần NAC).",
+  "Khác NH-0342 (cùng chẩn đoán, sơ sinh, có paracetamol): ở ca này bé không sốt, không uống thuốc; paracetamol liều cao đặt ở MẸ đang cho con bú vì mẹ là người dùng thật (đau vết khâu, cảm), gắn với lý do thật (sợ lây cho con) và tránh trùng NH-0342. Bé không dùng thuốc nên không tính mg/kg paracetamol cho bé.",
+  "Yếu tố 'co_co_do: Không': bé chưa có dấu nguy hiểm; vẫn chuyển vì tuổi và vì phòng khám không xác nhận, không cấy được. Vấn đề gan của mẹ là chuyện của người khác, không đổi trường sổ cái.",
+  "Không dùng tệp ảnh da. Âm thanh tim dùng AT-TIM-NHANH-01 (mạch 142), tần số ghi bằng chữ; phổi dùng AT-PHOI-BT-NL-01. Không cần mục danh mục mới."
+ ]
+}
