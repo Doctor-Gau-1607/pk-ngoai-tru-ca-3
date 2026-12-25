@@ -1,0 +1,512 @@
+{
+ "ma_ca": "DL-0090",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "DL_viem_da_tiep_xuc",
+ "so_cai": {
+  "chuyen_khoa": "Da liễu",
+  "chan_doan_dich": "Viêm da tiếp xúc",
+  "chan_doan_phai_loai_tru": [
+   "Chàm",
+   "Nấm da",
+   "Zona"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Sau lao động ngoài trời nắng (bé theo bà ngoại ra vườn làm cỏ giữa trời nắng gắt, chơi trong bụi cỏ, dây leo)",
+  "thuoc_dang_dung": "Thuốc dạ dày tự mua (gói gel của bà ngoại, bà bôi lên chỗ ngứa)",
+  "ly_do_that_su_den_kham": "Khó khăn tài chính, ngại xét nghiệm",
+  "loai_ket_cuc": "Biến chứng do bỏ sót"
+ },
+ "benh_nhan": {
+  "ten": "Trương Thảo Nhi",
+  "tuoi": 4,
+  "gioi": "Nữ",
+  "nghe": "Trẻ mẫu giáo",
+  "can_nang": 15,
+  "chieu_cao": 101,
+  "xung_ho": "Bé 4 tuổi xưng 'con', gọi bác sĩ là 'bác', chỉ đáp ngắn khi được hỏi thẳng (vd 'Con ngứa lắm'). Mẹ là người kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em'.",
+  "tinh_cach": "Mẹ 28 tuổi, làm công theo ngày ở vườn cà phê, thật thà, nói nhỏ, hay hỏi giá, sợ bị bảo làm xét nghiệm. Bé ngồi trong lòng mẹ, hay đưa tay gãi cẳng tay, sợ người lạ lúc đầu rồi quen.",
+  "kieu_nhieu": "Ở xa, khó tái khám: mẹ nhắc 'nhà em cách đây hơn bốn chục cây đường đèo, không xuống lại được đâu', xin thuốc 'mạnh cho mau hết' và kê luôn cho nhiều ngày. Mẹ chỉ kể thuốc mua ở quầy; việc bà ngoại bôi gói thuốc dạ dày chỉ nói khi hỏi cụ thể về mọi thứ đã bôi, đắp, kể cả đồ trong nhà.",
+  "nguoi_nha": "Mẹ bé, chị Nguyễn Thị Hường, đưa bé đi bằng xe máy. Hầu hết câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha); khi bác sĩ hỏi thẳng bé thì bé đáp ngắn (nguoi_noi = benh_nhan). Bà ngoại (bà Tư) đón bé ở lớp, trông buổi chiều và cuối tuần, ở nhà.",
+  "ten_nguoi_nha": "Mẹ bé (chị Hường)",
+  "ngoai_hinh": {
+   "da": "#e4ac84",
+   "toc": "#1c1310",
+   "kieuToc": "tre",
+   "ao": "#f2a65a",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#d49a70",
+    "toc": "#20150f",
+    "kieuToc": "bui",
+    "ao": "#6f8f78",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Ngứa, nổi đỏ ở tay chân năm ngày, bôi thuốc ngoài quầy không bớt",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Cơ sở không có máy siêu âm."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái 4 tuổi, 15 kg, 101 cm, mẹ chở xe máy từ xã xa tới vì ngứa và nổi đỏ ở tay chân năm ngày. Bé tỉnh, ngồi trong lòng mẹ, hay gãi cẳng tay. Sinh hiệu: mạch 102 l/p, nhiệt 36,8 °C, nhịp thở 24 l/p, SpO₂ 99%, huyết áp không đo.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện bé Nhi là quá tay: bé tỉnh, không sốt, ăn chơi bình thường, tổn thương khu trú và đốm bội nhiễm nhỏ. QĐ 4416 chỉ dùng corticoid toàn thân khi tổn thương rộng trên 20% hoặc ở mặt, bàn tay, bàn chân, sinh dục, và kháng sinh toàn thân khi chốc nhiều, lan tỏa. Nằm viện, tiêm truyền không thêm lợi ích cho bé 4 tuổi mà mẹ mất công làm, tốn tiền, sau này càng ngại đưa con đi khám.",
+    "chuyen_tuyen": "Chuyển bé lên Da liễu tỉnh hôm nay để làm test áp là thêm một chặng đường, một khoản tiền mà mẹ không có, cho một đợt đầu có dị nguyên nghi rõ và tránh được. Test áp dùng tìm dị nguyên (QĐ 4416, mục 2.1.2), để dành khi tái phát; lúc đó ngưng corticoid bôi vùng thử 7–14 ngày trước (ESCD 2026, mục 2.2.1). Mẹ dễ bỏ về và tiếp tục bôi theo quầy thuốc.",
+    "theo_doi": "Giữ bé lại theo dõi tại phòng khám vài giờ không có ích: bé không sốt, không có dấu hiệu nguy hiểm, viêm da tiếp xúc khu trú không diễn tiến theo giờ. Mẹ sẽ lỡ chuyến về, tốn thêm tiền ăn xăng, mà thứ cần làm là giải thích, kê đúng thuốc và tờ dặn để bé được theo dõi ở nhà."
+   },
+   "loi_mo": "Dạ bác ơi, cháu nhà em ngứa tay ngứa chân mấy bữa nay, ra quầy người ta nói giời leo mà bôi hoài không bớt. Nhà em xa lắm, bác cho thuốc mạnh một lần luôn nha, em khó xuống lại.",
+   "sinh_hieu": {
+    "mach": 102,
+    "ha": "Không đo",
+    "nhiet": "36,8",
+    "nhip_tho": 24,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé ngứa, đỏ ở cẳng tay phải năm ngày nay, sau lan thêm cẳng chân phải. Quầy thuốc trong xã nói là giời leo, mẹ mua tuýp thuốc bôi hai ngày rồi mà không đỡ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, diễn tiến"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Chủ nhật trời nắng gắt, bé theo bà ngoại ra vườn sau nhà làm cỏ cả buổi: chơi trong bụi cỏ, dây leo, ôm mấy bó lá bà cắt; bé mặc áo cộc tay, quần đùi. Chiều thứ Hai cẳng tay phải ngứa, đỏ thành vệt, rồi cẳng chân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc cây cỏ, hoàn cảnh và thời điểm khởi phát"
+    },
+    {
+     "id": "cam_giac",
+     "noi_dung": "Ngứa là chính, bé gãi cả lúc ngủ, có đêm dậy một lần. Không kêu bỏng rát, đau nhói hay tê trước khi nổi ban; không né khi chạm vào da lành quanh đó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngứa hay đau (phân biệt zona)"
+    },
+    {
+     "id": "con_tiep_xuc",
+     "noi_dung": "Chiều nào bé cũng còn theo bà ra vườn, vẫn chơi chỗ bụi cỏ, dây leo đó. Hôm qua cẳng chân nổi thêm mấy vệt. Mẹ chưa nghĩ đến chuyện đó vì chiều nào bà cũng dắt đi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi từ lúc nổi ban bé còn ra vườn, còn đụng cây đó không, hoặc hỏi ai trông bé ban ngày và bé chơi ở đâu.",
+     "k": 1,
+     "y": "Còn tiếp xúc căn nguyên"
+    },
+    {
+     "id": "gel_da_day",
+     "noi_dung": "Bà ngoại lấy gói thuốc dạ dày dạng sữa bà tự mua uống, bôi lên chỗ ngứa 'cho mát da' từ thứ Ba, ngày hai ba lần; khô lại thành lớp trắng, bé gãi bong ra. Bà không cho bé uống thuốc đó.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ đầu tiên chỉ kể tuýp ở quầy thuốc. Chỉ nói khi bác sĩ hỏi có bôi, đắp gì lên da không, kể cả lá cây, mẹo dân gian hay thuốc của người lớn trong nhà.",
+     "k": 1,
+     "y": "Thuốc bôi, mẹo dân gian (thuốc đang dùng)"
+    },
+    {
+     "id": "thuoc_quay",
+     "noi_dung": "Mẹ đưa tuýp thuốc quầy thuốc bán: nhãn ghi aciclovir, bôi ngày bốn năm lần từ thứ Tư. Không uống thuốc gì, không kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đã dùng: aciclovir theo chẩn đoán 'giời leo'"
+    },
+    {
+     "id": "vay_vang",
+     "noi_dung": "Sáng nay một đốm ở cẳng tay rỉ chút nước vàng rồi đóng vảy vàng, bé gãi trầy. Móng tay bé để dài.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu bội nhiễm"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Bé không sốt, ăn uống, chơi và đi tiểu bình thường, không đau khớp, không đau đầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Toàn thân, dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "trong_nha",
+     "noi_dung": "Bà ngoại cũng nổi hai vệt đỏ ngứa ở cẳng tay sau buổi làm cỏ đó. Bố mẹ, em bé hàng xóm, các bạn ở lớp không ai bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người cùng tiếp xúc (chống lại zona và bệnh lây)"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Bé chưa từng mắc thủy đậu, chưa chàm sữa, da không khô, không khò khè hay viêm mũi dị ứng; nhà không ai bị hen, chàm. Không dị ứng thuốc. Tiêm chủng theo lịch.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơ địa, tiền sử thủy đậu"
+    },
+    {
+     "id": "chanh_nang",
+     "noi_dung": "Bà không hái chanh, không vắt chanh, không xịt thuốc trừ sâu hay diệt cỏ ở vườn mấy tuần nay.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Chanh, hóa chất nông nghiệp (viêm da do ánh sáng, do hóa chất)"
+    },
+    {
+     "id": "tam",
+     "noi_dung": "Chiều nào về mẹ tắm cho bé bằng xà phòng cục và nước giếng; không đổi loại xà phòng, không đeo vòng, không mặc đồ mới.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiếp xúc khác trong nhà"
+    },
+    {
+     "id": "o_xa",
+     "noi_dung": "Nhà ở xã cách phòng khám hơn bốn chục cây đường đèo, đi xe máy hơn một giờ; xe khách mỗi ngày một chuyến. Trạm y tế xã cách nhà chừng 4 cây, mẹ có điện thoại chụp được ảnh và dùng Zalo, sóng lúc được lúc không.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Khoảng cách, khả năng tái khám và liên lạc"
+    },
+    {
+     "id": "chi_phi",
+     "noi_dung": "Mẹ chỉ mang hơn hai trăm nghìn, trừ tiền xăng. Mẹ sợ nhất bị bắt xét nghiệm máu, cấy da hay siêu âm vì người quầy thuốc dặn 'không đỡ thì phải đi xét nghiệm nhiều thứ'; chỉ mong lấy đúng thuốc rồi về.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi điều mẹ lo hay ngại, nói về tiền hoặc xét nghiệm, hay khi giải thích lần này có cần làm xét nghiệm không.",
+     "k": 1,
+     "y": "Lý do thật: khó khăn tài chính, ngại xét nghiệm"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Bà bắt bé kiêng cá khô, tôm, trứng từ thứ Hai vì sợ 'đồ tanh làm ngứa'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Kiêng ăn theo quan niệm dân gian"
+    },
+    {
+     "id": "lop_hoc",
+     "noi_dung": "Cô giáo hỏi bé nổi vậy có lây không, nếu lây thì ở nhà. Mẹ lo vì ở nhà trông con là mất công làm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Sức ép đi học, sợ lây"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, chơi được, không mệt, không vẻ đau. Da niêm hồng. Hạch nách và hạch bẹn không to. Không phù. Nhiệt 36,8 °C.",
+     "k": 1
+    },
+    "da": {
+     "a": "Cẳng tay phải: nhiều đốm, mảng đỏ hơi gồ, ranh giới khá rõ, đường kính khoảng 5–20 mm, rải rác, vài đốm kéo dài thành vệt chếch, trên mặt có sẩn và mụn nước rất nhỏ; một đốm nằm riêng ở rìa cụm có vảy tiết vàng nhỏ, xung quanh đỏ nhẹ, không sưng nóng lan. Mụn nước không mọc thành chùm lõm giữa, không xếp thành dải theo một dây thần kinh. Cẳng chân phải: ba vệt đỏ dài 3–6 cm có sẩn, vài vết cào xước. Không lớp vảy hình vòng, không lành giữa. Da mặt, thân mình, nếp gấp, bàn tay, bàn chân, vùng sinh dục không tổn thương. Tổng diện tích khoảng vài phần trăm (ước lượng bằng mắt).",
+     "k": 1,
+     "hien": "Cẳng tay phải: vài đốm và vệt đỏ hơi gồ cỡ 0,5–2 cm, có sẩn li ti, một đốm ở rìa cụm đóng vảy vàng nhỏ. Cẳng chân phải: ba vệt đỏ dài 3–6 cm, có vết gãi.",
+     "media": [
+      {
+       "vi_tri": "Cẳng tay phải",
+       "id": "HA-DA-1261",
+       "chu": "Nhiều đốm đỏ hơi gồ rải rác ở cẳng tay, vài đốm kéo dài, một đốm có vảy vàng nhỏ."
+      }
+     ]
+    },
+    "da_dau_mong": {
+     "a": "Móng tay dài, có đất dưới móng. Da đầu không vảy, không tổn thương.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Mặt, mi mắt không đỏ, không phù. Không sờ thấy hạch cổ.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "soi_nam": {
+     "v": "a",
+     "r": "Soi tươi KOH vảy da mép đốm đỏ: không thấy sợi nấm.",
+     "n": "Không bắt buộc: khởi phát cấp, không tổn thương vòng, lành giữa (QĐ 4416, Bệnh da do nấm sợi mục 2.1). Nếu còn nghi thì soi tươi là xét nghiệm rẻ và đủ (mục 2.2)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "BC 8,9 G/L · Neutrophil 42% · Lympho 47% · Mono 7% · Eosinophil 4% · Hb 118 g/L · TC 320 G/L",
+     "bang": {
+      "wbc": 8.9,
+      "neu_pct": 42,
+      "lym_pct": 47,
+      "mono_pct": 7,
+      "eos_pct": 4,
+      "hgb": 118,
+      "plt": 320
+     },
+     "n": "Không cần: chẩn đoán dựa vào lâm sàng và yếu tố tiếp xúc (QĐ 4416, Viêm da tiếp xúc mục 2.1.3, 2.2.3); bé không sốt, tổn thương khu trú. Tốn tiền, thêm một lần chích."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 3 mg/L",
+     "bang": {
+      "crp": 3
+     },
+     "n": "Không đổi xử trí: bội nhiễm chỉ là một đốm vảy, nhìn thấy trên lâm sàng."
+    },
+    "test_ap": {
+     "v": "n",
+     "r": "Cơ sở không làm test áp; muốn làm phải gửi Da liễu tuyến tỉnh.",
+     "n": "Test áp xác định dị nguyên (QĐ 4416, mục 2.1.2) nhưng đợt đầu, dị nguyên nghi rõ và tránh được thì chưa cần; nếu tái phát mới làm, ngưng corticoid bôi vùng thử 7 ngày (nhẹ, trung bình) hoặc 14 ngày (mạnh) trước đó (ESCD 2026, mục 2.2.1)."
+    },
+    "cay_dich_da": {
+     "v": "n",
+     "r": "Nhuộm Gram: cầu khuẩn Gram dương; kết quả cấy phải chờ vài ngày.",
+     "n": "Chốc chẩn đoán chủ yếu dựa vào lâm sàng; cấy khi ca khó (QĐ 4416, Chốc mục 2.2, 2.3)."
+    },
+    "tzanck": {
+     "v": "n",
+     "r": "Không thấy tế bào đa nhân khổng lồ.",
+     "n": "Không cần: phân bố và triệu chứng không gợi ý herpes, zona (QĐ 4416, Zona mục 2.1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm da tiếp xúc cấp (kích ứng hoặc dị ứng, chưa phân biệt được), nghi do cây cỏ ở vườn, khu trú cẳng tay và cẳng chân phải, còn đang tiếp xúc",
+     "ok": 1,
+     "n": "Ngứa, mảng đỏ, sẩn, mụn nước ở da hở sau buổi chơi trong cỏ, dây leo; bà cùng làm cũng nổi vệt tương tự; vệt ở cẳng chân gợi ý tiếp xúc cây (DDG 2022, mục 1.3.2). Chẩn đoán dựa vào lâm sàng và yếu tố tiếp xúc (QĐ 4416, mục 2.1.3, 2.2.3). Kích ứng và dị ứng biểu hiện giống nhau, khó phân biệt (mục 2.2.1)."
+    },
+    {
+     "t": "Bội nhiễm nông (chốc hóa) khu trú ở một đốm cẳng tay",
+     "ok": 1,
+     "n": "Vảy tiết vàng trên đốm đã gãi trầy (QĐ 4416, Chốc mục 2.1: vảy tiết màu vàng mật ong); một đốm, không sốt, không hạch: mới ở mức khu trú."
+    },
+    {
+     "t": "Zona",
+     "n": "Loại trừ: zona là đám mụn nước lõm giữa như chùm nho theo đường dây thần kinh, thường một bên, hay bỏng rát đau trước (QĐ 4416, Zona mục 2.1); bé ngứa, tổn thương tuy cùng bên phải nhưng ở cả tay và chân, không theo một dải thần kinh, chưa từng thủy đậu, bà cũng nổi tương tự, aciclovir 2 ngày không đổi."
+    },
+    {
+     "t": "Nấm da",
+     "n": "Loại trừ: nấm sợi là mảng hình tròn hoặc nhiều cung, có vảy, lành giữa, lan dần (QĐ 4416, Bệnh da do nấm sợi mục 2.1); đây là tổn thương cấp 5 ngày, vệt, mụn nước li ti. Soi tươi nếu còn nghi."
+    },
+    {
+     "t": "Chàm (viêm da cơ địa)",
+     "n": "Loại trừ: viêm da cơ địa mạn, hay tái phát, thường có cơ địa dị ứng, ở trẻ hay ở khoeo, nếp khuỷu, mi mắt, cổ, cẳng tay, ít ở mặt duỗi (QĐ 4416, Viêm da cơ địa mục 1.1, 2.1); bé mắc lần đầu, không cơ địa, khởi phát ngay sau tiếp xúc."
+    },
+    {
+     "t": "Viêm da tiếp xúc do ánh sáng liên quan thực vật",
+     "n": "Ít nghĩ: loại này bỏng rát, giống bỏng nắng, để lại tăng sắc tố lâu; hay sau chanh, cần tây, cải dại (QĐ 4416, Viêm da tiếp xúc do ánh sáng mục 1.3, 2.1.1). Bé ngứa, vườn không chanh, nhưng trời nắng nên vẫn dặn theo dõi thâm."
+    },
+    {
+     "t": "Sẩn ngứa do côn trùng đốt",
+     "n": "Ít nghĩ: không có nốt đốt rời rạc, vệt khớp với chỗ chạm cây. Viêm da do côn trùng (kiến ba khoang): không có bài riêng trong tài liệu đã tải, chưa loại hẳn, xử trí tương tự."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích cho mẹ bằng lời dễ hiểu: da viêm do chạm cây cỏ, không phải giời leo, không lây; lần này không cần xét nghiệm hay siêu âm; kể rõ thuốc nào cần mua và thuốc nào bỏ",
+     "v": "c",
+     "n": "Chẩn đoán dựa vào lâm sàng và yếu tố tiếp xúc (QĐ 4416, mục 2.1.3, 2.2.3); zona khác (mục Zona 2.1). Hiểu rõ thì mẹ không còn sợ tốn tiền và chịu làm theo. Gỡ lo lắng là kỹ năng giao tiếp."
+    },
+    {
+     "t": "Ngừng tiếp xúc: không cho bé chơi trong bụi cỏ, dây leo ở vườn tới khi lành; ra ngoài mặc áo dài tay, quần dài mỏng; rửa sạch da và thay đồ ngay khi chạm cây; bà tìm và chỉ lại cây đã chạm",
+     "v": "c",
+     "n": "Tìm và loại bỏ căn nguyên là nguyên tắc đầu tiên (QĐ 4416, mục 3.1, 4); tránh nghiêm ngặt tác nhân là chìa khóa (DDG 2022, mục 3.2). Rửa sau chạm và đồ che là lời khuyên thực hành."
+    },
+    {
+     "t": "Ngừng bôi gói thuốc dạ dày và tuýp aciclovir; rửa nhẹ bằng nước sạch, xà phòng dịu, không chà xát; cắt ngắn móng tay",
+     "v": "c",
+     "n": "Đồ bôi không có chỉ định: thêm chất lạ lên da đang viêm có thể gây mẫn cảm (thuốc bôi là một nhóm dị nguyên, QĐ 4416, mục 1.3); aciclovir không có tác dụng vì không phải zona. Cắt móng: tránh tự lây do gãi (QĐ 4416, Chốc mục 3.1)."
+    },
+    {
+     "t": "Corticoid bôi hiệu lực thấp đến trung bình (vd betamethason valerat 0,1% kem) lớp mỏng 1–2 lần/ngày lên mảng đỏ, không bôi đốm còn vảy vàng; đánh giá sau 7 ngày, tối đa 2 tuần",
+     "v": "c",
+     "n": "Corticoid bôi là đầu tay (DDG 2022, mục 3.3.1.2), trẻ em chọn TIX ≥ 2 (mục 3.3.4.1). QĐ 4416 mục 3.2.1 cho mặt duỗi dùng loại mạnh 2–4 tuần hoặc tới khi lành (người bệnh chung, không tách trẻ em); ca chọn loại trung bình và mốc ngắn cho bé 4 tuổi. Không bôi đốm vảy khi chưa bong là lựa chọn của ca."
+    },
+    {
+     "t": "Xử lý đốm bội nhiễm: đắp gạc nước muối sinh lý 0,9% cho bong vảy, bôi mupirocin hoặc acid fusidic 2 lần/ngày khoảng 7 ngày; hoặc chất sát khuẩn tại chỗ (hydrogen peroxid 1%, thuốc tím pha loãng)",
+     "v": "c",
+     "n": "QĐ 4416, Chốc mục 3.2.1: đắp nước muối, mupirocin/acid fusidic/retapamulin 2 lần/ngày thường 7 ngày; NICE NG153 2020 (mục 1.1.2–1.1.3, Bảng 2) ưu tiên hydrogen peroxid 1% bôi 2–3 lần/ngày, hoặc acid fusidic 2% 3 lần/ngày, 5 ngày; DDG 2022 (mục 3.3.1.7) ưu tiên sát khuẩn khi viêm da tiếp xúc bội nhiễm. Ghi cả các cách (sổ mâu thuẫn DL-0101)."
+    },
+    {
+     "t": "Dưỡng ẩm, làm mềm không hương liệu (vaseline) nhiều lần trong ngày lên vùng da khô và quanh tổn thương",
+     "v": "c",
+     "n": "Chăm sóc da nền là thành phần chính trong viêm da tiếp xúc (DDG 2022, mục 3.3.1.1); dưỡng ẩm dùng nhiều lần (QĐ 4416, mục 3.2.1). Da đang rỉ nước thì dùng dạng lỏng hoặc kem (DDG 2022, mục 3.3.1.1)."
+    },
+    {
+     "t": "Đưa mẹ tờ dặn viết sẵn và số điện thoại: khi nào quay lại ngay; hẹn trạm y tế xã xem lại sau 3 ngày, gửi ảnh qua điện thoại nếu khó đi; tái khám sau 7 ngày hoặc khi tái phát",
+     "v": "c",
+     "n": "Ở xa nên phải có lưới an toàn bằng giấy. Bội nhiễm có thể thành viêm mô bào, viêm bạch mạch nếu không điều trị (QĐ 4416, Chốc mục 2.1). Mốc 3 và 7 ngày là lựa chọn của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cetirizin siro 2,5 mg buổi tối (tối đa 5 mg/ngày) nếu ngứa làm bé mất ngủ",
+     "v": "a",
+     "n": "Kháng histamin uống để giảm ngứa (QĐ 4416, mục 3.2.1). Trẻ 2–5 tuổi: cetirizin 2,5–5 mL/ngày siro 5 mg/5 mL (QĐ 3942/2014, Bảng 3). Chấp nhận, không bắt buộc."
+    },
+    {
+     "t": "Corticoid bôi loại mạnh (vd betamethason dipropionat 0,05%) lớp mỏng vài ngày trên mảng đỏ",
+     "v": "a",
+     "n": "QĐ 4416, mục 3.2.1 cho phép loại mạnh ở mặt duỗi; trẻ em ưu tiên TIX ≥ 2 (DDG 2022, mục 3.3.4.1), teo da và giãn mạch là tác dụng phụ (mục 3.2.1). Chấp nhận, không chọn."
+    },
+    {
+     "t": "Soi tươi tìm nấm nếu còn nghi",
+     "v": "a",
+     "n": "Không bắt buộc; rẻ, chỉ khi hình thái chưa rõ (QĐ 4416, Bệnh da do nấm sợi mục 2.2)."
+    },
+    {
+     "t": "Bôi tiếp aciclovir, hoặc cho uống aciclovir vì sợ giời leo",
+     "v": "w",
+     "n": "Không phù hợp zona: ngứa, không theo dải thần kinh, cả tay và chân (QĐ 4416, Zona mục 2.1). Tốn thêm tiền, kéo dài việc không tìm căn nguyên."
+    },
+    {
+     "t": "Kháng sinh uống (cephalexin, amoxicillin) cho chắc",
+     "v": "w",
+     "n": "Kháng sinh toàn thân chỉ khi tổn thương nhiều, lan tỏa (QĐ 4416, Chốc mục 3.2.2); đây là một đốm nhỏ, không sốt."
+    },
+    {
+     "t": "Kem 'ba trong một' (corticoid rất mạnh, kháng nấm, kháng sinh) hoặc clobetasol bôi rộng cho mau hết",
+     "v": "w",
+     "n": "Không biết căn nguyên thì không trộn thuốc; corticoid rất mạnh ở trẻ chấm w (sổ mâu thuẫn DL-0085); teo da, giãn mạch (QĐ 4416, mục 3.2.1)."
+    },
+    {
+     "t": "Cho prednisolon uống hoặc tiêm corticoid để hết nhanh",
+     "v": "w",
+     "n": "Chỉ khi trên 20% diện tích hoặc liên quan mặt, bàn tay, bàn chân, sinh dục (QĐ 4416, mục 3.2.1); trẻ em chỉ khi rõ rệt, dai dẳng, tối đa 7 ngày (DDG 2022, mục 3.3.4.3). Bé không chạm ngưỡng."
+    },
+    {
+     "t": "Làm nhiều xét nghiệm máu, cấy, test áp ngay hôm nay để 'chắc chắn'",
+     "v": "w",
+     "n": "Chẩn đoán dựa vào lâm sàng và yếu tố tiếp xúc (QĐ 4416, mục 2.1.3); đẩy chi phí, mẹ có thể bỏ về không lấy thuốc."
+    },
+    {
+     "t": "Cho bé kiêng cá, tôm, trứng 'đồ tanh' tới khi hết ngứa",
+     "v": "w",
+     "n": "Đây là viêm do tiếp xúc ngoài da, không phải dị ứng thức ăn; kiêng nhiều thực phẩm khi chưa có bằng chứng dị ứng chấm w (sổ mâu thuẫn NH-1001)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm da tiếp xúc cấp (kích ứng hoặc dị ứng, chưa phân biệt được), nghi do cây cỏ ở vườn, khu trú cẳng tay và cẳng chân phải, khoảng vài phần trăm diện tích da; chưa xác định được cây nào.",
+     "Bội nhiễm nông (chốc hóa) khu trú ở một đốm cẳng tay, không sốt, không hạch, chưa viêm mô bào.",
+     "Yếu tố kéo dài: bé vẫn ra vườn mỗi chiều; bà bôi gói thuốc dạ dày; quầy thuốc gán 'giời leo' và bán aciclovir bôi.",
+     "Đã loại trừ: zona, nấm da, chàm (viêm da cơ địa). Ít nghĩ: viêm da do ánh sáng liên quan thực vật, côn trùng đốt.",
+     "Bối cảnh: nhà xa, mẹ ngại xét nghiệm vì tiền."
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: lý do khám và diễn tiến → ngứa hay đau → chơi ở đâu, chạm cây gì, khi nào nổi → còn tiếp xúc không → đã bôi gì (kể cả đồ trong nhà) → người cùng tiếp xúc → cơ địa, thủy đậu → điều mẹ ngại → khám da toàn thân, hạch → chẩn đoán → xử trí.",
+     "Vì sao viêm da tiếp xúc: mảng đỏ, sẩn, mụn nước li ti, ngứa nhiều ở da hở, xuất hiện khoảng một ngày rưỡi sau buổi chơi trong cỏ, vệt ở cẳng chân gợi ý chạm cây (DDG 2022, mục 1.3.2); bà cùng làm cũng nổi. Chẩn đoán dựa vào lâm sàng và yếu tố tiếp xúc (QĐ 4416, mục 2.1.3, 2.2.3). Muốn phân biệt kích ứng với dị ứng cần test áp (mục 2.2.2), không cần ở đợt đầu.",
+     "Vì sao không phải zona: zona là chùm mụn nước lõm giữa theo dây thần kinh, thường một bên và đau rát trước (QĐ 4416, Zona mục 2.1); ở trẻ nhỏ tổn thương ít, tiến triển nhanh. Bé tuy chỉ bên phải nhưng nổi ở cả tay và chân, ngứa, chưa từng thủy đậu, bà cũng nổi: khó là zona.",
+     "Vì sao không phải nấm hay chàm: nấm sợi hình tròn hoặc nhiều cung, lành giữa, lan dần (QĐ 4416, Bệnh da do nấm sợi mục 2.1); viêm da cơ địa mạn, tái phát, thường có cơ địa (QĐ 4416, Viêm da cơ địa mục 1.1, 2.1).",
+     "Không bỏ sót: một đốm đã vảy vàng là bội nhiễm (QĐ 4416, Chốc mục 2.1). Không soi kỹ sẽ chỉ kê corticoid rồi để nhiễm khuẩn lan. Không có siêu âm không cản trở: ổ mủ sâu đánh giá bằng sờ tìm chỗ phập phều, đỏ lan, đau."
+    ],
+    "phan_tich_xu_tri": [
+     "Trọng tâm là bỏ cái đang làm bệnh: cỏ cây, gói thuốc dạ dày, aciclovir (QĐ 4416, mục 3.1; DDG 2022, mục 3.2). Kê thuốc mà bé vẫn ra vườn thì dễ tái phát.",
+     "Corticoid bôi: QĐ 4416 mục 3.2.1 cho loại mạnh 1–2 lần/ngày, 2–4 tuần ở mặt duỗi (không tách trẻ em); DDG 2022 mục 3.3.4.1 yêu cầu loại TIX ≥ 2 ở trẻ em và lưu ý hấp thu toàn thân. Ca chọn loại trung bình, hẹn 7 ngày, tối đa 2 tuần; loại mạnh ngắn ngày vẫn chấp nhận.",
+     "Đốm bội nhiễm: ba cách đều dùng được: mupirocin, acid fusidic bôi 2 lần/ngày khoảng 7 ngày (QĐ 4416, Chốc mục 3.2.1); acid fusidic 3 lần/ngày hoặc hydrogen peroxid 1% 2–3 lần/ngày, 5 ngày (NICE NG153, Bảng 2); ưu tiên sát khuẩn vì sợ kháng thuốc (DDG 2022, mục 3.3.1.7). Chỉ uống kháng sinh khi nhiều, lan tỏa (mục 3.2.2 bài Chốc).",
+     "Ở xa và ít tiền: chọn thuốc rẻ, ít đợt đi lại, tờ dặn viết tay, số điện thoại, trạm y tế xã xem lại. Không ép xét nghiệm vì không đổi điều trị hôm nay."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ngừng gói thuốc dạ dày bôi da và tuýp aciclovir",
+      "ham_luong": "—",
+      "lieu": "Không dùng nữa",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "—",
+      "ghi_chu": "Loại căn nguyên, không bôi đồ không có chỉ định (QĐ 4416, Viêm da tiếp xúc mục 3.1, 1.3)."
+     },
+     {
+      "thuoc": "Betamethason valerat kem",
+      "ham_luong": "0,1% (kem)",
+      "lieu": "Lớp mỏng chỉ trên mảng đỏ, không bôi đốm còn vảy, mặt, nếp gấp, sinh dục",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Buổi tối sau tắm; thêm buổi sáng nếu còn ngứa nhiều (1–2 lần/ngày)",
+      "so_ngay": "7 ngày rồi đánh giá, tối đa 2 tuần",
+      "ghi_chu": "Trẻ em chọn TIX ≥ 2 (DDG 2022, mục 3.3.4.1); QĐ 4416 mục 3.2.1 dùng loại mạnh 2–4 tuần ở mặt duỗi. Betamethason valerat 0,1% kem: Class 5, trung bình (AAD-NPF 2021, Table 2)."
+     },
+     {
+      "thuoc": "Mupirocin mỡ (hoặc acid fusidic kem)",
+      "ham_luong": "2%",
+      "lieu": "Chấm mỏng lên đốm vảy vàng",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Sáng, tối sau khi làm bong vảy",
+      "so_ngay": "7 ngày (QĐ 4416); 5 ngày, 3 lần/ngày (NICE NG153)",
+      "ghi_chu": "QĐ 4416, Chốc mục 3.2.1; NICE NG153, Bảng 2. Dùng ngắn để giảm kháng thuốc (NICE NG153); DDG 2022 mục 3.3.1.7 ưu tiên chất sát khuẩn."
+     },
+     {
+      "thuoc": "Nước muối sinh lý",
+      "ham_luong": "0,9%",
+      "lieu": "Thấm gạc đắp đốm vảy cho mềm rồi lau nhẹ",
+      "duong": "Đắp ngoài da",
+      "thoi_diem": "Trước khi bôi thuốc đốm vảy, ngày 2 lần",
+      "so_ngay": "Tới khi hết vảy",
+      "ghi_chu": "QĐ 4416, Chốc mục 3.2.1: đắp nước muối, Jarish hoặc gạc mỡ vaselin khi nhiều vảy. Tần suất 2 lần/ngày là lựa chọn của ca."
+     },
+     {
+      "thuoc": "Vaseline (petrolatum) hoặc kem dưỡng không hương liệu",
+      "ham_luong": "—",
+      "lieu": "Lớp mỏng quanh tổn thương và vùng da khô",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Nhiều lần trong ngày, sau tắm",
+      "so_ngay": "Đến khi da lành",
+      "ghi_chu": "QĐ 4416, mục 3.2.1; DDG 2022, mục 3.3.1.1."
+     },
+     {
+      "thuoc": "Cetirizin siro (chỉ khi ngứa làm mất ngủ)",
+      "ham_luong": "5 mg/5 mL",
+      "lieu": "2,5 mL (2,5 mg), tối đa 5 mL/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Tối đa 5–7 ngày (lựa chọn của ca)",
+      "ghi_chu": "QĐ 3942/2014, Bảng 3: trẻ 2–5 tuổi 2,5–5 mL/ngày; QĐ 4416, mục 3.2.1."
+     }
+    ],
+    "dan_do": [
+     "Bé không chơi trong bụi cỏ, dây leo ở vườn cho đến khi da lành; ra vườn thì mặc áo dài, quần dài; chạm cây thì rửa sạch, thay đồ ngay.",
+     "Không bôi gói thuốc dạ dày, thuốc 'giời leo', lá cây hay thuốc người lớn lên da bé.",
+     "Cắt ngắn móng, nhắc bé không gãi; không nặn, không cạy vảy.",
+     "Quay lại ngay (hoặc ra trạm y tế xã) nếu: sốt, đỏ lan nhanh hoặc sưng nóng đau quanh đốm, có mủ, vệt đỏ chạy lên trên, nổi hạch, vảy vàng lan thêm, mụn nước thành chùm đau một bên, ban lan lên mặt, bàn tay, vùng kín, hoặc bé li bì, bỏ ăn.",
+     "Sau 3 ngày nhờ trạm y tế xã xem hoặc gửi ảnh; sau 7 ngày chưa đỡ thì tái khám. Tái phát nhiều lần thì nhờ chuyển Da liễu làm test áp (QĐ 4416, mục 2.1.2).",
+     "Chốc dễ tự lây sang chỗ da khác (QĐ 4416, Chốc mục 2.1): dùng khăn riêng, rửa tay cho bé; hỏi cô giáo thì nói đây là viêm da do chạm cây, đốm vảy đang được bôi thuốc. Ăn uống bình thường, không cần kiêng đồ tanh."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Điểm gãy nằm trước lượt khám: thấy mảng đỏ có mụn nước thì quầy thuốc gán 'giời leo' và bán aciclovir, không ai hỏi bé chạm cây gì, không ai hỏi nhà đã bôi gì; bé vẫn ra vườn, gói thuốc dạ dày nằm trên da, một đốm bị gãi và bội nhiễm (biến chứng do bỏ sót). Lần này bé được giải thích đúng, bỏ cả hai thứ bôi, nghỉ vườn, bôi corticoid trung bình và thuốc kháng khuẩn lên đốm vảy. Sau ba ngày bé ngủ được, vảy bong; y sĩ trạm xã xem lại thấy không lan. Sau một đến hai tuần da phẳng (kích ứng lành sau vài ngày hoặc vài tuần ngừng tiếp xúc, QĐ 4416, mục 2.2.1), còn vài vệt thâm nhạt (viêm da tiếp xúc có thể để lại tăng hoặc giảm sắc tố sau viêm, DDG 2022, mục 1.3.2). Chi phí thấp hơn mẹ lo: không xét nghiệm, không phải đi lần hai vì biến chứng. Mốc ngày là mô tả minh họa. Nếu đốm vảy bị bỏ qua hay bé tiếp tục ra vườn, chốc có thể lan (QĐ 4416, Chốc mục 2.1).",
+ "nhieu": [
+  "Chẩn đoán 'giời leo' của quầy thuốc: mụn nước ở một bên tay dễ neo vào zona; thực tế bé ngứa, nổi cả chân và bà ngoại cũng nổi.",
+  "Gói thuốc dạ dày của bà bôi lên da: mẹ không nghĩ là 'thuốc', chỉ kể khi hỏi mọi thứ đã bôi.",
+  "Nhà xa hơn bốn chục cây: mẹ xin thuốc mạnh, nhiều ngày, không muốn tái khám.",
+  "Ngại xét nghiệm vì ít tiền: mẹ nói như đang chỉ cần thuốc, dễ làm bác sĩ kê vội mà bỏ hỏi.",
+  "Kiêng 'đồ tanh' và lo lây của cô giáo: thu hút chú ý vào thức ăn và lây nhiễm thay vì cây cỏ."
+ ],
+ "bai_hoc_bien": [
+  "Hỏi hoàn cảnh tiếp xúc bằng tiếng người nhà: chiều nào bé chơi đâu, chạm cây gì, mặc gì; và bé CÒN chạm không. Loại bỏ căn nguyên là bước đầu (QĐ 4416, mục 3.1).",
+  "Hỏi mọi thứ đã bôi, kể cả đồ trong tủ của người lớn: ở trẻ nhỏ, người trông thường tự chế 'thuốc bôi'. Đơn mới chỉ có ích khi bỏ được lớp cũ.",
+  "Khi có đốm vảy vàng trên nền viêm da, tìm bội nhiễm và xử trí riêng (QĐ 4416, mục 3.2.1: kháng sinh khi có bội nhiễm); đừng để chẩn đoán đầu tiên đóng hồ sơ.",
+  "Nhà xa thì 'chắc tay' không phải là thuốc mạnh hơn mà là lưới an toàn: dấu hiệu nguy hiểm viết giấy, trạm xã, gửi ảnh.",
+  "Không đủ tiền thì nói trước lý do không cần xét nghiệm; viêm da tiếp xúc chẩn đoán bằng lâm sàng và yếu tố tiếp xúc (QĐ 4416, mục 2.1.3)."
+ ],
+ "diem_nho": [
+  "Viêm da tiếp xúc dị ứng cấp: dát đỏ ranh giới rõ, phù nề, mụn nước, sẩn, ngứa; kích ứng khu trú đúng chỗ tiếp xúc, hai loại khó phân biệt (QĐ 4416, mục 2.1.1, 2.2.1). Vệt ở cẳng chân gợi ý chạm cây (DDG 2022, mục 1.3.2).",
+  "Điều trị: bỏ căn nguyên, corticoid bôi theo vị trí, dưỡng ẩm, Jarish cho vùng rỉ, kháng histamin giảm ngứa, kháng sinh nếu bội nhiễm; toàn thân khi trên 20% hoặc mặt, bàn tay, bàn chân, sinh dục (QĐ 4416, mục 3.1, 3.2.1).",
+  "Zona: chùm mụn nước lõm giữa theo dây thần kinh, thường một bên, đau rát (QĐ 4416, Zona mục 2.1). Nấm: hình vòng lành giữa (Bệnh da do nấm sợi mục 2.1).",
+  "Chốc khu trú: vảy vàng mật ong; mupirocin/acid fusidic 2 lần/ngày, thường 7 ngày; kháng sinh uống khi nhiều, lan tỏa (QĐ 4416, Chốc mục 2.1, 3.2.1, 3.2.2)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 4416/QĐ-BYT 2023 (TL-0397) – Viêm da tiếp xúc mục 1.1–1.3, 2.1.1–2.1.4, 2.2.1–2.2.4, 3.1, 3.2.1, 4; Viêm da tiếp xúc do ánh sáng mục 1.3, 2.1.1; Chốc mục 2.1–2.4, 3.1, 3.2.1, 3.2.2; Zona mục 2.1; Bệnh da do nấm sợi mục 2.1, 2.2; Viêm da cơ địa mục 1.1, 2.1.",
+  "DDG 2022 – German S1 guideline: Contact dermatitis (TL-0422) – mục 1.3.2 (hình thái), 3.2, 3.3.1.1, 3.3.1.2, 3.3.1.7, 3.3.4.1, 3.3.4.3. ESCD 2026 – Diagnostic patch testing (TL-0401) – mục 2.2.1.",
+  "Bộ Y tế – QĐ 3942/QĐ-BYT 2014 – Kháng histamin H1 thế hệ 2, Bảng 3. NICE NG153 2020 – Impetigo (TL-0428) – mục 1.1.2, 1.1.3, Bảng 2. AAD-NPF 2021 (TL-0425) – Table 2 (hiệu lực corticoid bôi).",
+  "Ảnh: SCIN (Google Research & Stanford), case 4554657738494117603; minh họa, không phải ảnh bé trong ca.",
+  "Không có trong tài liệu đã tải: viêm da do kiến ba khoang; tác hại của gel thuốc dạ dày bôi da; mốc tái khám, số ngày cetirizin; cách rửa da sau chạm cây."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-26, viết: Sonnet). Biến chuyển hợp tuổi: 'sau lao động ngoài trời nắng' = bé theo bà ngoại làm cỏ giữa nắng; 'thuốc dạ dày tự mua' = gói gel của bà bôi lên da. Lý do thật = ngại xét nghiệm (su_that chi_phi, giau). Ở xa = xu_tri lưới an toàn. Không siêu âm = khoa_cls. Biến chứng do bỏ sót = bội nhiễm sau khi quầy thuốc bỏ sót tiếp xúc.",
+  "Đã đọc: QĐ 4416 (TL-0397) Viêm da tiếp xúc, do ánh sáng, Chốc, Zona, Nấm sợi, Viêm da cơ địa; DDG 2022 mục 1.3.2, 2.4, 3.2, 3.3.1–3.3.4; ESCD 2026 mục 2.2.1; NICE NG153 2020; QĐ 3942 Bảng 3; AAD-NPF 2021 Table 2.",
+  "Mâu thuẫn theo mục cũ: hiệu lực corticoid bôi cho trẻ (DL-0085, DL-0083), corticoid toàn thân (DL-0085), kháng sinh bôi so với sát khuẩn (DL-0101, NH-1196 và mục mupirocin). Ảnh HA-DA-1261 (SCIN) minh họa cẳng tay, bên phải/trái không kiểm được từ ảnh; cẳng chân mô tả bằng chữ."
+ ]
+}
