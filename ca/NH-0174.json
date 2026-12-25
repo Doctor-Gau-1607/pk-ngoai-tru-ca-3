@@ -1,0 +1,853 @@
+{
+ "ma_ca": "NH-0174",
+ "phien_ban_kho": "0.3",
+ "benh": "NH_nkhh_tren_cap_hoc_sinh",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Nhiễm khuẩn hô hấp trên cấp (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Viêm tai giữa cấp"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Hai chẩn đoán cùng lúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Sau uống nước không sạch (nước lu múc từ giếng ngập lụt, chưa đun)",
+  "thuoc_dang_dung": "Tự truyền dịch tại nhà (một chai glucose 5% pha vitamin C do hàng xóm truyền tối hôm trước)",
+  "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân (em trai 7 tháng tuổi)",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Phan Trà Giang",
+  "tuoi": 9,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 4",
+  "can_nang": 25,
+  "chieu_cao": 130,
+  "xung_ho": "Bé xưng 'con', gọi 'bác sĩ'. Mẹ xưng 'em', bác sĩ gọi mẹ là 'chị'. Giọng Quảng Nam (ni, nớ, rứa, chi, mô).",
+  "tinh_cach": "Giang hiền, hay mắc cỡ, sợ kim sau lần chích hôm qua. Chị Nhàn, 35 tuổi, bán bánh bèo buổi sáng, tất bật sau lụt, thương con, nói một mạch.",
+  "kieu_nhieu": "Kể lể lộn xộn: chị Nhàn nhảy từ cơn sốt sang chuyện lụt, bánh bèo, o Út, thằng Tí; mốc ngày lẫn lộn và chị giải thích thay con ('chắc ho nhiều nên mỏi bụng', 'truyền vô nên đi tiểu'). Được tóm tắt lại và hỏi theo từng ngày thì chị kể rõ. Giang chỉ nói chuyện đi ngoài khi được hỏi thẳng, nhỏ nhẹ.",
+  "nguoi_nha": "Mẹ, chị Nhàn, đi cùng và trả lời phần lớn (nguoi_noi = nguoi_nha); hỏi thẳng Giang về cảm giác, đi ngoài thì Giang tự trả lời (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Nhàn)",
+  "ngoai_hinh": {
+   "da": "#e9bc94",
+   "toc": "#17110e",
+   "kieuToc": "dai",
+   "ao": "#7fb5a8",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a67c",
+    "toc": "#231812",
+    "kieuToc": "bui",
+    "ao": "#9a6b8f",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé sốt, ho, sổ mũi mấy ngày; tối qua ở nhà đã truyền nước mà chưa hạ",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Thứ Năm. Bé gái 9 tuổi, 25 kg, mẹ đưa đến vì sốt, ho, sổ mũi mấy ngày; mẹ nói tối qua ở nhà đã cho truyền nước. Sinh hiệu: nhiệt 38,4 °C, mạch 112 l/p, huyết áp 98/60 mmHg, nhịp thở 24 l/p, SpO₂ 98%. Bé tỉnh, ngồi co người, nép vào mẹ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Giang tỉnh, uống được, không nôn, chưa mất nước: trẻ lỵ phần lớn điều trị được tại nhà, nhập viện dành cho trẻ li bì, bụng chướng đau, co giật hoặc có bệnh khác cần nằm viện (WHO 2013 mục 5.4; QĐ 3312 Tiêu chảy cấp mục 5.1). Cho bé vào nằm lúc này dễ kéo theo kim truyền mà bé đang rất sợ, chị Nhàn phải bỏ con 7 tháng ở nhà hoặc bồng em vào khoa, nơi nguy cơ lây càng khó kiểm soát.",
+    "chuyen_tuyen": "Chuyển tuyến vì sốt, ho và 'đã truyền mà chưa hạ' là quá tay: nhịp thở 24 l/p, không rút lõm, phổi không ran nên không có viêm phổi (QĐ 101/2014 mục V), và không có dấu hiệu nguy hiểm nào. Cả nhà mất thêm một ngày vừa dọn lụt vừa đi xa, bé có thể bị lấy máu ép, trong khi thuốc cần thiết hôm nay là thuốc uống có ngay ở đây (WHO 2024 khuyến cáo 2).",
+    "theo_doi": "Giữ lại nằm theo dõi và truyền thêm không có lợi: trẻ chưa mất nước chỉ cần uống ORS theo Phác đồ A (QĐ 3312 Tiêu chảy cấp mục 4.1). Bé thêm một lần chích, chỗ tiêm cũ đang đỏ; mẹ tin rằng 'truyền mới khỏi' và lần sau lại nhờ truyền ở nhà."
+   },
+   "loi_mo": "Bác sĩ ơi, coi giùm con em cái phổi với. Nó sốt, ho, sổ mũi mấy bữa ni. Mà nhà em mới lụt, em nghỉ bán bánh bèo dọn miết... à tối qua o Út kế bên qua truyền cho một chai, rứa mà sáng ni vẫn nóng hầm hập. Thằng Tí nhà em cứ đòi chị bồng...",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "98/60",
+    "nhiet": "38,4",
+    "nhip_tho": 24,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet",
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sốt, ho, sổ mũi, đau họng mấy hôm nay. Tối qua hàng xóm truyền một chai nước mà sáng nay vẫn sốt. Mẹ sợ bé viêm phổi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (mẹ kể)"
+    },
+    {
+     "id": "nha_tam",
+     "noi_dung": "Mẹ kể: 'Từ hồi truyền tới giờ nó cứ ra ra vô vô nhà tắm miết. Chắc nước vô nhiều thì đi tiểu nhiều thôi.'",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Chi tiết bị gia đình gán cho chai dịch"
+    },
+    {
+     "id": "hang_ngay_mui_hong",
+     "noi_dung": "Thứ Hai bắt đầu rát họng, hắt hơi, sổ mũi trong rồi hơi đục, sốt 37,8 °C. Lớp có mấy bạn sổ mũi. Nuốt được, không chảy nước dãi, giọng không khàn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi đầu đợt hô hấp trên"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho khan, ít đờm trong, từ thứ Ba. Không khó thở, không khò khè, không thở rít, ho không thành cơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho, khó thở"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Không đau tai, không chảy mủ tai, nghe bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tai"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Thứ Ba chiều sốt lên 38,5 °C, thứ Tư 38,8 °C, lạnh người. Mẹ cho uống gói paracetamol 250 mg, sáng và tối.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt tăng trở lại từ ngày thứ hai"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Mẹ: 'Chắc ho nhiều nên mỏi bụng.' Bé: đau quặn từng cơn từ chiều thứ Ba, quanh rốn rồi lan xuống bên trái dưới; đi ngoài xong đỡ một chút rồi đau lại, cả lúc không ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau bụng quặn"
+    },
+    {
+     "id": "di_ngoai",
+     "noi_dung": "Chiều tối thứ Ba đi lỏng 3 lần, toàn nước. Thứ Tư 6–7 lần, mỗi lần chút xíu, có nhầy trắng lẫn máu đỏ, mót đi hoài mà rặn không ra mấy. Từ nửa đêm đến sáng 4 lần. Bé giấu vì mắc cỡ.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi thẳng bé, nhẹ nhàng, về đi ngoài (mấy lần, phân ra sao, có nhầy, máu không) hoặc hỏi bé vô nhà tắm làm chi.",
+     "y": "Hội chứng lỵ"
+    },
+    {
+     "id": "nuoc",
+     "noi_dung": "Tuần trước lụt, giếng bị ngập, nước đục; nhà múc lên lu cho lắng. Trưa Chủ nhật hết nước đun, bé khát nên múc một ca nước lu uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi nước uống, nguồn nước sau lụt, mấy hôm trước bé uống hay ăn gì lạ.",
+     "y": "Uống nước không sạch"
+    },
+    {
+     "id": "xung_quanh",
+     "noi_dung": "Xóm sau lụt có vài nhà đau bụng đi ngoài. Trong nhà chưa ai, cu Tí đi cầu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Uống được, không nôn, không li bì, không co giật. Tiểu như mọi ngày, nước vàng nhạt. Không phù, không bầm da.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm, mất nước"
+    },
+    {
+     "id": "truyen",
+     "noi_dung": "Một chai glucose 5% 500 ml pha ống vitamin C mua ở tiệm thuốc; o Út (trước phụ việc ở trạm y tế) chích hai lần mới được ở khuỷu tay trái, chảy chừng một tiếng. Không rét run, không nổi ngứa, không khó thở. Chỗ chích còn hơi đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Truyền dịch tại nhà"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Ngoài paracetamol chưa uống kháng sinh, chưa uống thuốc cầm tiêu chảy, không thuốc nam. Mẹ định xin thuốc ho và thuốc 'cho hết đi ngoài'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đã dùng"
+    },
+    {
+     "id": "em_nho",
+     "noi_dung": "Mẹ sợ lây cho cu Tí 7 tháng: hai chị em ngủ chung giường, Giang hay bồng em, đút bột phụ mẹ. Hồi 2 tháng Tí nằm viện vì viêm phổi nên chị ám ảnh. Chị muốn có thuốc để 'hết lây liền'.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chị lo nhất chuyện chi, trong nhà còn ai, ai chăm em.",
+     "y": "Lý do thật: sợ lây bệnh cho người thân"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Bé: 'Con không chích nữa mô, hôm qua đau lắm.' Lấy phân thì bé mắc cỡ, 'con không đi vô cái hũ nớ'. Mẹ: 'Thôi đừng ép nó.'",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi hoặc đề nghị xét nghiệm.",
+     "y": "Từ chối xét nghiệm và lý do"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Trước giờ khỏe, tiêm chủng theo sổ, không dị ứng thuốc, không bệnh gân khớp, không động kinh. Ba tuần trước cân ở trường 25,5 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử, cân trước bệnh"
+    },
+    {
+     "id": "chuyen_lut",
+     "noi_dung": "Lụt trôi mất bầy gà, cái tủ lạnh hư, ba bé đi phụ hồ ở Đà Nẵng cuối tuần mới về, mấy bữa ni không bán được bánh bèo.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Chuyện ngoài lề",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, thỉnh thoảng nhăn mặt ôm bụng. Môi hơi khô, khóc có nước mắt, mắt không trũng, uống nước bình thường (không háo hức), nếp véo da mất nhanh: không đủ dấu hiệu mất nước. Cân 25,0 kg, cao 130 cm.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi đỏ, phù nhẹ, nhầy trong hơi đục. Họng đỏ nhẹ, amidan không to, không mủ, không giả mạc. Màng nhĩ hai bên hồng nhạt, trong, không phồng, di động tốt.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Vài hạch dưới hàm nhỏ, di động, không đau. Cổ mềm.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 24 l/p. Không rút lõm lồng ngực, không thở rít. Rì rào phế nang rõ hai bên, không ran, không giảm thông khí.",
+     "k": 1,
+     "hien": "Nhịp thở 24 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 112 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng không chướng, mềm. Ấn đau dọc đại tràng trái và hố chậu trái, sờ được đại tràng sigma co thành thừng, đau. Không phản ứng thành bụng, điểm McBurney không đau, không sờ thấy khối. Nhu động ruột tăng. Gan lách không to.",
+     "k": 1
+    },
+    "quan_sat_hau_mon": {
+     "a": "Quanh hậu môn đỏ nhẹ, còn dính ít nhầy hồng. Không nứt, không trĩ, không sa trực tràng.",
+     "k": 0
+    },
+    "da": {
+     "a": "Khuỷu tay trái có hai vết kim, quầng đỏ khoảng 1 cm, ấn đau nhẹ; không sưng nóng lan, không sờ thấy thừng tĩnh mạch cứng, không mủ. Da nơi khác không ban, không chấm xuất huyết, không xanh tái.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trả lời đúng, không cứng gáy, không dấu thần kinh khu trú.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cay_phan": {
+     "v": "e",
+     "r": "Bé không chịu lấy phân, mẹ không ép; đã giải thích, vẫn từ chối. Ghi vào hồ sơ. Không có kết quả.",
+     "n": "Nên đề nghị: tiêu chảy phân máu có chỉ định cấy phân (QĐ 3312 Tiêu chảy cấp mục 3.2; IDSA 2017 khuyến cáo 8). Bị từ chối thì ghi nhận, không trì hoãn điều trị; không có kháng sinh đồ nên phải hẹn đánh giá lại sớm."
+    },
+    "soi_phan": {
+     "v": "a",
+     "ab": 0,
+     "r": "Bé lắc đầu khóc, mẹ không đồng ý; đã giải thích, vẫn từ chối. Ghi vào hồ sơ. Không có kết quả.",
+     "n": "QĐ 5642 Lỵ trực khuẩn mục 3.2b: soi tươi thấy hồng cầu, bạch cầu đa nhân. Giúp củng cố nhưng không đổi xử trí hôm nay."
+    },
+    "ctm": {
+     "v": "a",
+     "ab": 0,
+     "r": "Bé lắc đầu khóc, mẹ không đồng ý; đã giải thích, vẫn từ chối. Ghi vào hồ sơ. Không có kết quả.",
+     "n": "QĐ 3312 mục 3.2 chỉ định khi nghi nhiễm khuẩn kèm theo hoặc mất nước nặng; đề nghị được, không ép. Không có kết quả thì xử trí không đổi."
+    },
+    "crp": {
+     "v": "a",
+     "ab": 0,
+     "r": "Bé lắc đầu khóc, mẹ không đồng ý; đã giải thích, vẫn từ chối. Ghi vào hồ sơ. Không có kết quả.",
+     "n": "Như công thức máu (QĐ 3312 mục 3.2)."
+    },
+    "lyte": {
+     "v": "a",
+     "ab": 0,
+     "r": "Bé lắc đầu khóc, mẹ không đồng ý; đã giải thích, vẫn từ chối. Ghi vào hồ sơ. Không có kết quả.",
+     "n": "Đã truyền glucose 5% không có natri, WHO 2013 cảnh báo hạ natri máu khi bù dịch bằng glucose 5%. Bé tỉnh, không mất nước; QĐ 3312 mục 3.2 chỉ định điện giải đồ cho trẻ nằm viện có mất nước hoặc diễn biến không tương xứng."
+    },
+    "flu": {
+     "v": "a",
+     "ab": 0,
+     "r": "Bé không cho ngoáy mũi; mẹ không ép. Không có kết quả.",
+     "n": "Không bắt buộc: bé nhẹ, không yếu tố nguy cơ."
+    },
+    "test_lien_cau": {
+     "r": "Bé không cho ngoáy họng. Không có kết quả.",
+     "n": "Không cần: có ho, sổ mũi gợi ý virus (IDSA 2012 khuyến cáo 4)."
+    },
+    "cxr": {
+     "r": "Hai phổi sáng, không đám mờ, góc sườn hoành nhọn, bóng tim bình thường.",
+     "n": "Không chỉ định: không thở nhanh, không rút lõm, phổi không ran; viêm phổi ở trẻ chẩn đoán chủ yếu bằng lâm sàng (QĐ 101/2014 mục V)."
+    },
+    "abdus": {
+     "r": "Thành đại tràng trái dày nhẹ, nhiều dịch trong lòng ruột. Không hình ảnh lồng ruột, không dịch ổ bụng.",
+     "n": "Không cần: bụng mềm, không khối, không dấu ngoại khoa."
+    },
+    "que_nt": {
+     "r": "Bạch cầu (−), nitrit (−), máu (−), đường (−), ceton (+), tỷ trọng 1,015",
+     "bang": {
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_ery": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "1+",
+      "u_sg": 1.015
+     },
+     "n": "Không cần: không có triệu chứng tiết niệu."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng cấp, nghĩ do virus), ngày thứ 4, chưa biến chứng",
+     "n": "Đau họng, hắt hơi, sổ mũi, ho, niêm mạc mũi xuất tiết, họng đỏ (QĐ 5643 Viêm mũi họng cấp tính mục 3.1.1); virus chiếm 60–80% (mục 2.1.2).",
+     "ok": 1
+    },
+    {
+     "t": "Lỵ (hội chứng lỵ) nghĩ do trực khuẩn Shigella, ngày thứ 3, chưa mất nước (chẩn đoán thứ hai)",
+     "n": "Sốt, đau quặn bụng, mót rặn, phân nhầy lẫn máu (QĐ 5642 Lỵ trực khuẩn mục 3.3a); khoảng 2 ngày sau uống nước lu, trong thời gian ủ bệnh (mục 3.1a). Đại tràng trái đau. Chưa có vi sinh.",
+     "ok": 1
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Nhịp thở 24 l/p, dưới ngưỡng trên 30 l/p của trẻ trên 5 tuổi; không rút lõm, phổi không ran (QĐ 101/2014 mục V); SpO₂ 98%."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Không đau tai; màng nhĩ không phồng, trong, di động: không đủ tiêu chuẩn (AAP 2013 Key Action Statement 1A–1C)."
+    },
+    {
+     "t": "Viêm họng do liên cầu nhóm A",
+     "n": "Ít nghĩ: ho, sổ mũi, amidan không mủ (IDSA 2012 khuyến cáo 4)."
+    },
+    {
+     "t": "Rối loạn tiêu hóa do virus đi kèm cảm lạnh",
+     "n": "Không giải thích được mót rặn và phân nhầy máu."
+    },
+    {
+     "t": "Lỵ amip",
+     "n": "Ít nghĩ: cấp tính, sốt. Không đỡ sau 24–48 giờ kháng sinh thì cân nhắc amip, Giardia (WHO AWaRe 2022 chương 14)."
+    },
+    {
+     "t": "Viêm ruột thừa, lồng ruột",
+     "n": "Đau bên trái, bụng mềm, không phản ứng, không khối. Đau tăng liên tục, bụng chướng thì phải khám lại ngay."
+    },
+    {
+     "t": "Đi tiểu nhiều do truyền dịch, đau cơ bụng do ho",
+     "n": "Hai lời giải thích của gia đình. Tiểu vẫn như mọi ngày; đau quặn cả khi không ho và hết tạm sau khi đi ngoài."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kháng sinh cho lỵ: ciprofloxacin 15 mg/kg/lần × 2 lần/ngày × 3 ngày HOẶC azithromycin 5 ngày (12 mg/kg ngày đầu, rồi 6 mg/kg/ngày)",
+     "v": "c",
+     "n": "Ciprofloxacin đầu tay: QĐ 3312 mục 4.2; WHO 2024 khuyến cáo 2; WHO 2013 mục 5.4. Azithromycin đầu tay: ESPGHAN 2014 Bảng 7; IDSA 2017 khuyến cáo 31 (trẻ em). Khác nhau do thời điểm, vùng và lo ngại fluoroquinolon ở trẻ; theo tình hình kháng thuốc tại chỗ. Không dùng ampicillin, co-trimoxazol theo kinh nghiệm (WHO 2013: kháng rộng rãi)."
+    },
+    {
+     "t": "Bù nước theo Phác đồ A: ORS áp lực thẩm thấu thấp 100–200 ml sau mỗi lần đi lỏng, khoảng 1000 ml/ngày ở nhà, từng ngụm",
+     "v": "c",
+     "n": "QĐ 3312 Tiêu chảy cấp mục 4.1 (trẻ 2–10 tuổi, chưa mất nước)."
+    },
+    {
+     "t": "Bổ sung kẽm 20 mg/ngày × 10–14 ngày (hoặc 10–20 mg/ngày), uống cách ciprofloxacin ít nhất 4 giờ sau kẽm",
+     "v": "c",
+     "n": "20 mg: QĐ 3312 mục 4.3; 10–20 mg: WHO AWaRe 2022 chương 14. Kẽm làm giảm hấp thu fluoroquinolon (QĐ 4815/2020, bảng tương tác)."
+    },
+    {
+     "t": "Tiếp tục ăn bình thường, chia nhiều bữa, không kiêng",
+     "v": "c",
+     "n": "QĐ 3312 mục 4.4."
+    },
+    {
+     "t": "Cảm lạnh: rửa mũi nước muối 0,9%, uống nước ấm; paracetamol 250 mg/lần (10 mg/kg) khi sốt làm bé khó chịu, cách ít nhất 6 giờ",
+     "v": "c",
+     "n": "QĐ 5643 Viêm mũi xoang cấp tính, Phòng bệnh (rỏ mũi NaCl 0,9%); WHO 2013 mục 4.4; liều 10 mg/kg/lần, tối đa 60 mg/kg/ngày (QĐ 5642 Lỵ trực khuẩn mục 4.2c)."
+    },
+    {
+     "t": "Không thêm kháng sinh cho cảm lạnh HOẶC theo QĐ 5643 điều trị như liên cầu (amoxicillin 10 ngày)",
+     "v": "c",
+     "n": "Không kháng sinh: WHO 2013 mục 4.4; dấu hiệu virus rõ nên không cần tìm liên cầu (IDSA 2012 khuyến cáo 4). Kháng sinh: QĐ 5643 Viêm mũi họng cấp tính mục 4.1, 4.3.1 (mọi viêm mũi họng đỏ cấp chưa có xét nghiệm). Liều amoxicillin nếu chọn: 25 mg/kg × 2 lần/ngày, tối đa 500 mg/lần (IDSA 2012 Bảng 2)."
+    },
+    {
+     "t": "Ngưng truyền dịch tại nhà; xem chỗ chích, dặn theo dõi sưng, nóng, đỏ lan, chảy mủ, sốt tăng; giải thích không trách",
+     "v": "c",
+     "n": "Chỉ tiêm khi không dùng được đường khác (TT 51/2017 Điều 4 khoản 1). Truyền tại nhà có nguy cơ nhiễm trùng, phản vệ, viêm tĩnh mạch, rối loạn điện giải, quá tải dịch ở trẻ (Sức khỏe & Đời sống 30/11/2026). Glucose 5% không có natri làm tăng nguy cơ hạ natri máu (WHO 2013, phần bù dịch mất nước)."
+    },
+    {
+     "t": "Tôn trọng việc từ chối xét nghiệm: nói rõ mất gì khi không làm, ghi hồ sơ, thỏa thuận đề nghị lại nếu sau 2 ngày không đỡ",
+     "v": "c",
+     "n": "Trẻ chưa thành niên: người đại diện quyết định (Luật KBCB 15/2023 Điều 15 khoản 3), sau khi được giải thích (Điều 11 khoản 1); mời mẹ ký vào hồ sơ (Điều 13 khoản 1 yêu cầu cam kết bằng văn bản khi từ chối khám, chữa bệnh). Lỵ ở trẻ điều trị được theo lâm sàng (WHO 2013 mục 5.4)."
+    },
+    {
+     "t": "Chặn lây cho em: rửa tay xà phòng sau đi ngoài và trước khi ăn, chế biến; Giang tạm không bồng, đút em; xử lý phân, khử khuẩn bồn cầu; theo dõi Tí; không cho Tí uống kháng sinh phòng",
+     "v": "c",
+     "n": "Lỵ lây qua tay, thức ăn, nước (QĐ 5642 Lỵ trực khuẩn mục 1, 6); rửa tay (IDSA 2017 khuyến cáo 52); người tiếp xúc không triệu chứng không điều trị (khuyến cáo 33)."
+    },
+    {
+     "t": "Đun sôi mọi nước uống; thau rửa, làm trong, khử trùng giếng bằng Cloramin B rồi vẫn đun sôi; báo trạm y tế vì xóm có người đi ngoài sau lụt",
+     "v": "c",
+     "n": "Bộ Y tế (Sức khỏe & Đời sống 12/9/2024): Cloramin B 10 g/m³, nước sau khử trùng vẫn phải đun sôi mới uống. Thông báo dịch theo quy định (QĐ 5642 Lỵ trực khuẩn mục 4.1)."
+    },
+    {
+     "t": "Hẹn đánh giá lại sau 2 ngày, khám lại khi hết đợt thuốc; đến ngay nếu có dấu hiệu nguy hiểm",
+     "v": "c",
+     "n": "WHO 2013 mục 5.4: xem lại sau 2 ngày, không đỡ thì đổi kháng sinh. Dấu hiệu quay lại: QĐ 3312 mục 5.1, 5.2."
+    },
+    {
+     "t": "Men S. boulardii 200–250 mg/ngày × 5–6 ngày",
+     "v": "a",
+     "n": "QĐ 3312 mục 4.5 cho dùng trong tiêu chảy cấp; QĐ 4068 không dùng probiotic khi có hội chứng lỵ. Không bắt buộc."
+    },
+    {
+     "t": "Thuốc cầm tiêu chảy, chống co thắt (loperamid, atropin, hyoscin)",
+     "v": "w",
+     "n": "Không dùng thuốc giảm đau bụng hay giảm số lần đi ngoài cho trẻ lỵ vì làm bệnh nặng thêm (WHO 2013 mục 5.4); không loperamid dưới 18 tuổi (IDSA 2017 khuyến cáo 47). QĐ 5642 mục 4.2c có atropin, nhưng viết cho người lớn."
+    },
+    {
+     "t": "Kê kháng sinh phòng cho em Tí hoặc cả nhà",
+     "v": "w",
+     "n": "IDSA 2017 khuyến cáo 33: không điều trị theo kinh nghiệm người tiếp xúc không triệu chứng."
+    },
+    {
+     "t": "Truyền thêm dịch cho mau khỏe (tại phòng khám hoặc ở nhà)",
+     "v": "w",
+     "n": "Chưa mất nước, uống được (QĐ 3312 mục 4.1); chỉ tiêm khi không dùng được đường khác (TT 51/2017 Điều 4)."
+    },
+    {
+     "t": "Siro ho có codein, thuốc long đờm, thuốc nhỏ mũi co mạch",
+     "v": "w",
+     "n": "WHO 2013 mục 4.4: không dùng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng cấp nghĩ do virus), ngày 4, không biến chứng",
+     "Lỵ, nghĩ do Shigella, ngày 3, chưa mất nước, chưa có vi sinh (chẩn đoán đồng thời)",
+     "Nguồn lây nghi ngờ: nước lu lấy từ giếng ngập lụt, chưa đun",
+     "Đã truyền glucose 5% tại nhà không chỉ định; chỗ chích kích ứng nhẹ",
+     "Bé và mẹ từ chối xét nghiệm (đã giải thích, ghi hồ sơ)",
+     "Nguy cơ lây cho em 7 tháng ngủ chung"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự hỏi: mẹ kể nhảy chuyện thì tóm lại rồi dựng theo ngày ('Thứ mấy bắt đầu? Hôm đó có gì? Hôm sau thêm gì?'). Sau đó hỏi thẳng bé, nhỏ nhẹ, về đi ngoài; hỏi nước uống; hỏi mọi thứ đã cho uống, chích, truyền; cuối cùng hỏi mẹ lo nhất điều gì.",
+     "Cảm lạnh giải thích được đau họng, hắt hơi, sổ mũi, ho và sốt nhẹ hôm đầu (QĐ 5643 Viêm mũi họng cấp tính mục 3.1.1). Viêm phổi và viêm tai giữa loại bằng khám: không thở nhanh, không rút lõm, phổi không ran (QĐ 101/2014 mục V); màng nhĩ không phồng (AAP 2013 Key Action Statement 1A–1C).",
+     "Dữ kiện nào cảm lạnh KHÔNG giải thích được: đau quặn bụng từng cơn, mót rặn, phân nhầy lẫn máu, đại tràng trái đau, sốt tăng lại từ ngày thứ hai. Đó là hội chứng lỵ (QĐ 5642 Lỵ trực khuẩn mục 3.3a), khởi đầu bằng phân nước 1–3 ngày (mục 3.1b). Phần lớn lỵ ở trẻ do Shigella (WHO 2013 mục 5.4).",
+     "Bẫy 'tìm được một bệnh rồi đóng hồ sơ': ba cái cớ có sẵn làm mờ bệnh thứ hai (sốt là do cảm; đau bụng là do ho; vô nhà tắm là do truyền nước). Thấy chẩn đoán đầu hợp lý thì vẫn phải hỏi: còn gì chưa được giải thích?",
+     "Thứ tự khám: toàn trạng và dấu mất nước, họng – tai – mũi, phổi, rồi bụng (bắt buộc khi trẻ đau bụng), quanh hậu môn, chỗ chích.",
+     "Cận lâm sàng: nên đề nghị cấy phân (QĐ 3312 mục 3.2; IDSA 2017 khuyến cáo 8). Bé và mẹ từ chối thì chẩn đoán theo lâm sàng, chấp nhận không biết căn nguyên và kháng sinh đồ, bù lại bằng hẹn đánh giá sớm."
+    ],
+    "phan_tich_xu_tri": [
+     "Kháng sinh: trẻ có máu trong phân cần kháng sinh (WHO 2024 khuyến cáo 2), nhất là khi có sốt, đau bụng, mót rặn (IDSA 2017 khuyến cáo 30). Ciprofloxacin (QĐ 3312 mục 4.2; WHO 2013 mục 5.4) hoặc azithromycin (ESPGHAN 2014 Bảng 7; IDSA 2017 khuyến cáo 31) đều đúng. ESPGHAN 2014 (Bảng 7) ghi ciprofloxacin thường không khuyến cáo cho trẻ, chỉ dùng khi không có lựa chọn khác; WHO AWaRe 2022 lưu ý fluoroquinolon có thể hại gân, thần kinh, đường huyết; azithromycin có thể gây rối loạn nhịp ở người QT dài.",
+     "Liều ciprofloxacin: 15 mg × 25 kg = 375 mg/lần; bảng theo cân của WHO AWaRe 2022 (20–<30 kg) ghi 300 mg/lần. Cả hai đều dẫn được nguồn; ca chọn liều theo mg/kg.",
+     "Kháng sinh cho cảm: QĐ 5643 và các nguồn quốc tế khác nhau, hai cách đều được chấm đúng. Ciprofloxacin không nhằm vào liên cầu, nên đừng coi nó là 'đã lo luôn cái họng'.",
+     "Dịch: chưa mất nước thì ORS uống (QĐ 3312 mục 4.1). Chai glucose 5% đêm qua không thay được ORS vì không có natri, và truyền tại nhà thiếu người, thiếu hộp chống sốc (TT 51/2017 Điều 5 yêu cầu nơi dùng thuốc phải sẵn).",
+     "Từ chối xét nghiệm: thừa nhận bé đau thật hôm qua; nói rõ không chích hôm nay; giải thích không có cấy phân thì phải theo dõi kỹ hơn; thỏa thuận mốc xem lại sau 2 ngày (WHO 2013 mục 5.4). Không dọa, không ép.",
+     "Cho về hay giữ lại: QĐ 3312 mục 5.1 nêu theo dõi tại cơ sở khi sốt cao, nhiễm trùng, nhiễm độc. Bé sốt 38,4 °C, tỉnh, không vẻ nhiễm độc, uống được, mẹ chăm được, nên điều trị tại nhà (WHO 2013 mục 5.4) với hẹn 2 ngày và hạ ngưỡng quay lại.",
+     "Lý do thật (sợ lây cho em): trả lời bằng việc làm cụ thể ở nhà thay vì thuốc. Lỵ lây chủ yếu qua tay và đồ ăn uống; cảm lạnh thì che miệng khi ho, rửa tay, không hôn em."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ciprofloxacin",
+      "ham_luong": "Viên 250 mg",
+      "lieu": "1,5 viên (375 mg = 15 mg/kg) mỗi lần × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "7 giờ và 19 giờ",
+      "so_ngay": "3 ngày",
+      "ghi_chu": "QĐ 3312/2015 Tiêu chảy cấp mục 4.2; WHO 2024 khuyến cáo 2 (WHO AWaRe 2022 theo dải cân: 300 mg). Uống trước kẽm 1–2 giờ hoặc sau kẽm ít nhất 4 giờ (QĐ 4815/2020). Thay thế đúng ngang: azithromycin 300 mg ngày đầu rồi 150 mg/ngày × 4 ngày (ESPGHAN 2014 Bảng 7) hoặc 250 mg/ngày × 4 ngày (WHO AWaRe 2022: 10 mg/kg). Nếu theo QĐ 5643 cho cảm thì thêm amoxicillin 500 mg × 2 lần/ngày × 10 ngày (IDSA 2012 Bảng 2)."
+     },
+     {
+      "thuoc": "Oresol áp lực thẩm thấu thấp",
+      "ham_luong": "Gói pha theo hướng dẫn trên gói",
+      "lieu": "100–200 ml sau mỗi lần đi lỏng, khoảng 1000 ml/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Rải trong ngày, từng ngụm",
+      "so_ngay": "Đến khi hết đi lỏng",
+      "ghi_chu": "QĐ 3312/2015 Tiêu chảy cấp mục 4.1, Phác đồ A."
+     },
+     {
+      "thuoc": "Kẽm (kẽm nguyên tố)",
+      "ham_luong": "Viên hoặc siro, đủ 20 mg",
+      "lieu": "20 mg/lần, 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "13 giờ, giữa hai liều ciprofloxacin",
+      "so_ngay": "10–14 ngày",
+      "ghi_chu": "QĐ 3312/2015 mục 4.3 (WHO AWaRe 2022: 10–20 mg)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Gói 250 mg",
+      "lieu": "1 gói (10 mg/kg), tối đa 4 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt làm bé khó chịu, cách ít nhất 6 giờ",
+      "so_ngay": "Khi cần, trong lúc còn sốt",
+      "ghi_chu": "QĐ 5642/2015 Lỵ trực khuẩn mục 4.2c: 10 mg/kg/lần, 60 mg/kg/ngày."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Chai nhỏ mũi",
+      "lieu": "2–3 giọt mỗi bên rồi xì mũi nhẹ",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "3–4 lần/ngày",
+      "so_ngay": "Đến khi hết sổ mũi",
+      "ghi_chu": "QĐ 5643/2015 (vệ sinh mũi bằng NaCl 0,9%); số giọt, số lần là cách làm thông thường, không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Đến ngay nếu: li bì, co giật, nôn nhiều hoặc nôn hết mọi thứ, không uống được, khát nhiều, mắt trũng, sốt cao hơn, đi ngoài nhiều hơn hoặc nhiều máu hơn (QĐ 3312 mục 5.1–5.2), bụng chướng đau tăng (WHO 2013 mục 5.4).",
+     "Đến ngay nếu tiểu ít hẳn, da xanh, phù, bầm da: lỵ có thể gây suy thận, hội chứng tán huyết urê huyết (QĐ 5642 Lỵ trực khuẩn mục 5a).",
+     "Đến ngay nếu thở nhanh trên 30 l/p, rút lõm ngực (QĐ 101/2014 mục V), đau tai, chảy mủ tai.",
+     "Sau 2 ngày phải đánh giá lại: hết sốt, số lần đi ngoài và máu giảm, ăn được (WHO 2013 mục 5.4).",
+     "Uống đủ kháng sinh, không ngưng sớm khi thấy đỡ, không lấy thuốc thừa cho người khác.",
+     "Nghỉ học đến khi hết sốt và hết đi lỏng; rửa tay kỹ cả sau khi khỏi (IDSA 2017: vẫn có thể lây nhiều tuần).",
+     "Cu Tí mà sốt, tiêu chảy, bú kém, ho hay thở nhanh thì đưa khám ngay, không tự cho uống thuốc của chị."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Thứ Ba tuần sau, mẹ đưa Giang đến khám lại theo hẹn. Qua điện thoại hôm thứ Bảy, mẹ báo bé đã hết sốt, đi ngoài còn 2 lần, không còn máu. Sinh hiệu hôm nay: nhiệt 36,8 °C, mạch 88 l/p, huyết áp 98/60 mmHg, nhịp thở 20 l/p, SpO₂ 99%, cân 25,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển tuyến để 'kiểm tra cho chắc' khi Giang đã hết sốt, phân thành khuôn, lên cân là không có chỉ định: không cần xét nghiệm theo dõi thường quy sau khi hết tiêu chảy (IDSA 2017 khuyến cáo 26). Chị Nhàn mất thêm ngày bán, bé lại đối mặt với kim, và nguồn nước ở nhà vẫn chưa ai đụng tới.",
+    "theo_doi": "Giữ bé lại theo dõi hoặc truyền 'đạm' cho lại sức không giúp gì một trẻ đã ăn uống được; chỉ tiêm khi không dùng được đường khác (TT 51/2017 Điều 4 khoản 1). Một buổi ở phòng khám còn làm lỡ việc chính hôm nay: hỏi kỹ nước uống, kẽm và chuyện phòng lây."
+   },
+   "loi_mo": "Bác sĩ ơi, hắn khỏe rồi, ăn như tằm ăn rỗi. Mà em hỏi cái ni: cho thằng Tí uống ít thuốc phòng được không? Với o Út biểu truyền thêm chai đạm cho con Giang lại sức, được không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "98/60",
+    "nhiet": "36,8",
+    "nhip_tho": 20,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Uống đủ đợt thuốc. Hết sốt từ thứ Sáu, hết đau bụng từ thứ Bảy. Bé nói: 'Con khỏe rồi.'",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến"
+    },
+    {
+     "id": "xin_thuoc",
+     "noi_dung": "Mẹ xin thuốc phòng cho cu Tí và hỏi có nên truyền thêm 'đạm' cho Giang.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Mong muốn hôm nay"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Từ Chủ nhật đi 1 lần/ngày, phân thành khuôn, không nhầy, không máu, hết mót rặn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu chí khỏi đường ruột"
+    },
+    {
+     "id": "ho_mui",
+     "noi_dung": "Hết ho, hết sổ mũi từ Chủ nhật. Không đau tai, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu chí khỏi hô hấp"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn cơm, cháo như trước, uống nước đun sôi, tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Không nổi ban, không đau gân gót, đau khớp; không tim đập bất thường. Chỗ chích hết đỏ từ hôm thứ Sáu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ, chỗ chích"
+    },
+    {
+     "id": "em_ti",
+     "noi_dung": "Cu Tí không sốt, không tiêu chảy, không ho. Mẹ cho hai chị em ngủ riêng, nhắc Giang rửa tay xà phòng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người tiếp xúc"
+    },
+    {
+     "id": "kem",
+     "noi_dung": "Mẹ ngưng kẽm từ hôm qua vì thấy bé khỏi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi kẽm còn uống không, uống được mấy viên.",
+     "y": "Kẽm ngưng sớm"
+    },
+    {
+     "id": "gieng",
+     "noi_dung": "Nước uống cho con thì đun. Nhưng giếng chưa thau rửa, chưa khử trùng vì chờ ba bé về; lu nước vẫn để trong bếp rửa rau, ba về vẫn múc uống; bé khát đôi khi cũng tiện tay.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi cụ thể giếng đã thau rửa, khử trùng chưa, cái lu còn dùng không, ai còn uống nước đó.",
+     "y": "Nguyên nhân nền chưa xử lý"
+    },
+    {
+     "id": "chuyen_nha",
+     "noi_dung": "Ba bé tuần này ở lại làm thêm, mẹ mới bán bánh bèo lại hôm qua, con gà còn sót đẻ được một trứng.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Chuyện ngoài lề",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi, cười nói. Môi niêm mạc ẩm, hồng; không dấu mất nước. Cân 25,5 kg.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Mũi thông, không dịch đục. Họng không đỏ. Màng nhĩ hai bên trong, không phồng.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p. Không rút lõm lồng ngực, không thở rít. Rì rào phế nang rõ hai bên, không ran, không giảm thông khí.",
+     "k": 1,
+     "hien": "Nhịp thở 20 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "Tim đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không điểm đau, không sờ thấy thừng đại tràng. Nhu động ruột bình thường.",
+     "k": 1
+    },
+    "da": {
+     "a": "Hai vết kim ở khuỷu tay trái đã khô, hết quầng đỏ, không đau. Da hồng, không ban, không chấm xuất huyết.",
+     "k": 0
+    },
+    "quan_sat_hau_mon": {
+     "a": "Da quanh hậu môn bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cay_phan": {
+     "r": "Bé vẫn không muốn lấy phân; bác sĩ không yêu cầu. Không có kết quả.",
+     "n": "Không cần: không xét nghiệm kiểm tra thường quy sau khi hết tiêu chảy (IDSA 2017 khuyến cáo 26); một số nơi có quy định riêng cho người chế biến thực phẩm, trẻ đi nhà trẻ."
+    },
+    "ctm": {
+     "r": "Bé lắc đầu khóc, mẹ không đồng ý; đã giải thích, vẫn từ chối. Ghi vào hồ sơ. Không có kết quả.",
+     "n": "Không cần: khỏi trên lâm sàng."
+    },
+    "cxr": {
+     "r": "Không chụp.",
+     "n": "Không chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Lỵ (nghĩ do Shigella) đã khỏi trên lâm sàng; nhiễm khuẩn hô hấp trên cấp đã khỏi",
+     "n": "Hết sốt, hết đau bụng, phân thành khuôn không máu, ăn uống lại, lên cân; hết ho, sổ mũi; khám bình thường (WHO 2013 mục 5.4: dấu cải thiện).",
+     "ok": 1
+    },
+    {
+     "t": "Lỵ thất bại điều trị hoặc kháng thuốc",
+     "n": "Không: đỡ rõ trong 2 ngày và khỏi hẳn (WHO 2013 mục 5.4)."
+    },
+    {
+     "t": "Tiêu chảy do kháng sinh",
+     "n": "Không còn đi lỏng."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Nhịp thở 20 l/p, phổi không ran."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Không đau tai, màng nhĩ bình thường."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận khỏi bằng lâm sàng, ngưng kháng sinh đúng đợt, không cần cấy phân kiểm tra",
+     "v": "c",
+     "n": "IDSA 2017 khuyến cáo 26; WHO 2013 mục 5.4."
+    },
+    {
+     "t": "Uống tiếp kẽm cho đủ 10–14 ngày; ăn thêm một bữa mỗi ngày trong 2–4 tuần",
+     "v": "c",
+     "n": "QĐ 3312 Tiêu chảy cấp mục 4.3, 4.4."
+    },
+    {
+     "t": "Lập kế hoạch cụ thể cho nguồn nước: ai thau rửa, khử trùng giếng và ngày nào; đổ, rửa lu; cả nhà chỉ uống nước đun sôi; nhờ trạm y tế cấp Cloramin B",
+     "v": "c",
+     "n": "Nguyên nhân nền còn nguyên thì dễ mắc lại; theo nguồn Bộ Y tế (Sức khỏe & Đời sống 12/9/2024): thau rửa, làm trong, khử trùng 10 g Cloramin B/m³, vẫn đun sôi."
+    },
+    {
+     "t": "Không cho Tí và người lớn uống kháng sinh phòng; tiếp tục rửa tay, theo dõi em",
+     "v": "c",
+     "n": "IDSA 2017 khuyến cáo 33, 52."
+    },
+    {
+     "t": "Không truyền 'đạm' tại nhà; bù sức bằng ăn uống",
+     "v": "c",
+     "n": "Chỉ tiêm khi không dùng được đường khác (TT 51/2017 Điều 4 khoản 1)."
+    },
+    {
+     "t": "Cho đi học lại; nhắc bé rửa tay sau đi vệ sinh, uống nước đun mang theo",
+     "v": "c",
+     "n": "Đã hết tiêu chảy; vẫn có thể thải mầm bệnh một thời gian (IDSA 2017, phần theo dõi)."
+    },
+    {
+     "t": "Kê thêm một đợt kháng sinh 'cho chắc' hoặc đơn dự phòng mang về",
+     "v": "w",
+     "n": "Không có chỉ định khi đã khỏi; WHO AWaRe 2022 lưu ý tác dụng phụ của fluoroquinolon và azithromycin."
+    },
+    {
+     "t": "Kê kháng sinh phòng cho cu Tí",
+     "v": "w",
+     "n": "IDSA 2017 khuyến cáo 33."
+    },
+    {
+     "t": "Truyền dịch, truyền đạm theo yêu cầu",
+     "v": "w",
+     "n": "Trẻ ăn uống được, không chỉ định (TT 51/2017 Điều 4)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Lỵ (nghĩ do Shigella) khỏi trên lâm sàng sau kháng sinh",
+     "Nhiễm khuẩn hô hấp trên cấp đã khỏi",
+     "Chỗ chích đã lành",
+     "Nguồn nước ô nhiễm chưa xử lý: nguy cơ mắc lại",
+     "Mẹ còn lo lây cho em nhỏ"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự: hỏi từng triệu chứng của cả hai bệnh (sốt, đau bụng, số lần và tính chất phân; ho, mũi, tai), ăn uống, tác dụng phụ, người trong nhà, rồi nguồn nước.",
+     "Tiêu chí khỏi là lâm sàng: hết sốt, hết đau quặn, phân thành khuôn không máu, ăn uống lại, lên cân (WHO 2013 mục 5.4). Hai bệnh phải xác nhận khỏi riêng từng cái.",
+     "Khi nào phải xét nghiệm dù trẻ từng từ chối: không đỡ sau đợt đầu (IDSA 2017 khuyến cáo 27; WHO 2013 mục 5.4) hoặc đi ngoài nhầy máu trở lại (khuyến cáo 8)."
+    ],
+    "phan_tich_xu_tri": [
+     "Đã khỏi thì ngưng kháng sinh đúng hạn; kẽm khác kháng sinh, phải uống đủ 10–14 ngày (QĐ 3312 mục 4.3).",
+     "Việc đáng làm nhất hôm nay là cái giếng và cái lu, không phải thuốc. 'Nước đun cho con' chưa đủ khi trong bếp vẫn có lu nước chưa xử lý mà ai cũng múc.",
+     "Mẹ xin thuốc phòng cho em: nói rõ uống phòng không được khuyến cáo (IDSA 2017 khuyến cáo 33), đưa danh sách dấu hiệu cần đưa em đi khám."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Kẽm (kẽm nguyên tố)",
+      "ham_luong": "Đủ 20 mg",
+      "lieu": "20 mg, 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi trưa",
+      "so_ngay": "Tiếp cho đủ 10–14 ngày kể từ ngày đầu",
+      "ghi_chu": "QĐ 3312/2015 Tiêu chảy cấp mục 4.3."
+     }
+    ],
+    "dan_do": [
+     "Đến ngay nếu sốt, đau bụng, đi lỏng hay có nhầy máu trở lại; mang theo vỏ thuốc đã uống. Lần đó nên lấy phân cấy (IDSA 2017 khuyến cáo 8).",
+     "Giếng: khơi nước đọng, thau rửa, làm trong bằng phèn, khử trùng Cloramin B 10 g/m³, chờ 30 phút; nước vẫn phải đun sôi (nguồn: Bộ Y tế, Sức khỏe & Đời sống 12/9/2024).",
+     "Rửa tay xà phòng sau đi vệ sinh, trước khi ăn, trước khi bồng và đút em (IDSA 2017 khuyến cáo 52).",
+     "Không tự truyền dịch tại nhà; cần truyền hay không do bác sĩ quyết sau khi khám (TT 51/2017 Điều 4 khoản 1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Giếng vẫn chờ ba về mới làm, cái lu vẫn nằm trong bếp. Năm tuần sau, Giang lại sốt, đau quặn bụng, đi ngoài nhầy máu sau mấy hôm uống nước múc từ lu. Lần này chị Nhàn nhớ lời dặn, đưa đi ngay trong ngày; bé chịu tự lấy phân, cấy mọc Shigella sonnei, được điều trị theo kháng sinh đồ và khỏi. Cu Tí không mắc nhờ ngủ riêng và cả nhà giữ rửa tay. Trạm y tế xuống hướng dẫn thau rửa, khử trùng giếng; ba bé làm ngay cuối tuần đó. Bệnh trở lại vì nguyên nhân nền chưa xử lý (nhiều khả năng là tái nhiễm), chưa phải vì lần trước chẩn đoán sai.",
+ "nhieu": [
+  "Kể lể lộn xộn: tóm tắt, hỏi theo mốc ngày, tách lời mẹ suy diễn khỏi điều bé thật sự thấy.",
+  "Chai dịch truyền tại nhà: vừa là nguy cơ cần xử lý, vừa là cái cớ che mất triệu chứng đi ngoài.",
+  "Mẹ xin khám 'cái phổi': đáp bằng khám kỹ và giải thích, không chụp chiều lòng.",
+  "Từ chối xét nghiệm: có lý do thật (đau khi chích, mắc cỡ); thương lượng và có phương án không xét nghiệm.",
+  "Chuyện lụt, gà, bánh bèo: phần lớn ngoài lề, nhưng chuyện lụt dẫn tới nguồn nước."
+ ],
+ "bai_hoc_bien": [
+  "Hai chẩn đoán cùng lúc: sau 'cảm lạnh' phải hỏi 'còn gì chưa giải thích được?'. Đau quặn, mót rặn, phân nhầy máu không thuộc về cảm lạnh.",
+  "Kể lể lộn xộn: dựng dòng thời gian theo ngày, hỏi từng cơ quan, hỏi riêng trẻ những điều trẻ ngại.",
+  "Từ chối xét nghiệm: giải thích, ghi hồ sơ, điều trị theo lâm sàng, rút ngắn hẹn và nêu rõ khi nào đề nghị lại.",
+  "Tự truyền dịch tại nhà: hỏi dịch gì, ai truyền, phản ứng, xem chỗ chích; giải thích mà không trách.",
+  "Lý do thật (sợ lây): biến nỗi lo thành việc làm cụ thể: tay, nước, phân, ngủ riêng, dấu hiệu theo dõi em.",
+  "Đỡ hoàn toàn: khỏi trên lâm sàng thì không cấy kiểm tra; nhưng khỏi bệnh chưa phải là hết nguyên nhân.",
+  "Tái phát: nguồn nước chưa xử lý; lời dặn chung chung không bằng kế hoạch có người làm và ngày làm."
+ ],
+ "diem_nho": [
+  "Hội chứng lỵ: đau quặn bụng, mót rặn, phân nhầy máu (QĐ 5642 Lỵ trực khuẩn mục 3.3a); đa số ở trẻ do Shigella và hầu hết cần kháng sinh (WHO 2013 mục 5.4).",
+  "Kháng sinh: ciprofloxacin 15 mg/kg/lần × 2 lần/ngày × 3 ngày (QĐ 3312 mục 4.2; WHO 2024) hoặc azithromycin (ESPGHAN 2014 Bảng 7; IDSA 2017 khuyến cáo 31).",
+  "Lỵ ở trẻ: không dùng thuốc cầm tiêu chảy, giảm đau bụng (WHO 2013 mục 5.4); xem lại sau 2 ngày.",
+  "Trẻ trên 5 tuổi thở nhanh khi trên 30 l/p (QĐ 101/2014 mục V). Viêm tai giữa cấp cần dấu màng nhĩ, không chỉ sốt (AAP 2013).",
+  "Người tiếp xúc không triệu chứng: không uống kháng sinh phòng (IDSA 2017 khuyến cáo 33)."
+ ],
+ "nguon": [
+  "QĐ 3312/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em – TL-0037: Tiêu chảy cấp mục 3.1–3.2, 4.1–4.5, 5.1–5.2 (tr. 318–324)",
+  "QĐ 5642/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm – TL-0038: Bệnh lỵ trực khuẩn mục 1, 3.1, 3.2, 3.3, 4.1, 4.2c, 5, 6",
+  "QĐ 5643/QĐ-BYT 2015, Tai Mũi Họng – TL-0130: Viêm mũi họng cấp tính mục 2.1.2, 3.1, 4.1, 4.3.1; phòng bệnh (NaCl 0,9%)",
+  "QĐ 101/QĐ-BYT 2014, Viêm phổi cộng đồng ở trẻ em – TL-0243: mục V",
+  "WHO 2013, Pocket book of hospital care for children – TL-0250: mục 4.4, 5.4; phần bù dịch mất nước",
+  "WHO 2024, Guideline on management of pneumonia and diarrhoea in children – TL-0245: khuyến cáo 2",
+  "WHO AWaRe antibiotic book 2022 – TL-0018: chương 14 Acute infectious diarrhoea, Bảng 14.6",
+  "IDSA 2017, Infectious diarrhea – TL-0230: khuyến cáo 8, 26, 27, 30, 31, 33, 47, 52",
+  "ESPGHAN/ESPID 2014, Acute gastroenteritis – TL-0268: mục 9.4, Bảng 7",
+  "IDSA 2012, GAS pharyngitis – TL-0158: khuyến cáo 4, Bảng 2",
+  "AAP/AAFP 2013, Acute otitis media – TL-0271: Key Action Statements 1A–1C",
+  "QĐ 4815/QĐ-BYT 2020 – TL-0128: bảng tương tác thuốc (fluoroquinolon – kẽm); văn bản về viêm phổi người lớn",
+  "QĐ 4068/QĐ-BYT, Quy trình chuyên môn tiêu chảy cấp ở trẻ em (kho cũ): ô [7B]",
+  "TT 51/2017/TT-BYT, Phòng, chẩn đoán và xử trí phản vệ – TL-0014: Điều 4, 5",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 – TL-0007: Điều 11, 13, 15",
+  "Nguồn bổ sung tự tìm: Sức khỏe & Đời sống 30/11/2026, truyền dịch tại nhà https://suckhoedoisong.vn/truyen-dich-tai-nha-bac-si-canh-bao-nhung-he-luy-kho-luong-doi-voi-suc-khoe-169261130112930602.htm",
+  "Nguồn bổ sung tự tìm: Sức khỏe & Đời sống 12/9/2024, vệ sinh giếng nước sau lũ lụt theo hướng dẫn của Bộ Y tế https://suckhoedoisong.vn/ve-sinh-gieng-nuoc-be-chua-xu-ly-moi-truong-sau-lu-lut-theo-huong-dan-cua-bo-y-te-169240912231351176.htm",
+  "KHÔNG CÓ TRONG TÀI LIỆU ĐÃ TẢI: tỉ lệ Shigella kháng ciprofloxacin, azithromycin ở địa phương; thời gian nghỉ học do lỵ; kỹ thuật trấn an trẻ sợ kim"
+ ],
+ "phien_ban_ca": "1 – 2026-12-25",
+ "ghi_chu_bien_tap": [
+  "2026-12-25: viết mới theo đặc tả NH-0174 (NKHH trên cấp + lỵ; 9 tuổi; 2 lượt; từ chối xét nghiệm; tái phát). Chọn lỵ vì hợp nước không sạch, lây cho người thân, và khác cặp chẩn đoán của NH-0114, NH-0134, NH-0154.",
+  "Đã đọc: TL-0037, TL-0038, TL-0130, TL-0243, TL-0250, TL-0245, TL-0018, TL-0230, TL-0268, TL-0158, TL-0271, TL-0128, TL-0014, TL-0007, QĐ 4068; hai bài Sức khỏe & Đời sống.",
+  "Mâu thuẫn dùng theo sổ: kháng sinh tiêu chảy phân máu (TH-0630/NH-0435 mục 4), kẽm, probiotic, thuốc giảm triệu chứng trong lỵ (NH-0458), viêm họng đỏ không xét nghiệm (NH-0199). Không có mâu thuẫn mới.",
+  "Âm thanh tim: lượt 1 mạch 112 dùng AT-TIM-NHANH-01; lượt 2 mạch 88 dùng AT-TIM-BT-NL-01. Chỗ chích chỉ mô tả bằng chữ (không phải dấu hiệu da then chốt).",
+  "Thiếu tài liệu: dữ liệu kháng thuốc Shigella tại địa phương; thời gian cách ly, nghỉ học; số giọt nước muối nhỏ mũi."
+ ]
+}
