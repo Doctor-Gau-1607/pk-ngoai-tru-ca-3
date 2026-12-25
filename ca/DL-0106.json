@@ -1,0 +1,517 @@
+{
+ "ma_ca": "DL-0106",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "DL_viem_da_tiep_xuc",
+ "so_cai": {
+  "chuyen_khoa": "Da liễu",
+  "chan_doan_dich": "Viêm da tiếp xúc",
+  "chan_doan_phai_loai_tru": [
+   "Chàm",
+   "Nấm da",
+   "Zona"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Sau đi du lịch vùng dịch",
+  "thuoc_dang_dung": "Thuốc ho long đờm",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Trần Phương Nghi",
+  "tuoi": 10,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 5, tuần sau thi cuối học kỳ",
+  "can_nang": 30,
+  "chieu_cao": 137,
+  "xung_ho": "Bé 10 tuổi xưng 'con', gọi 'bác sĩ'. Mẹ xưng 'em', bác sĩ gọi mẹ là 'chị'.",
+  "tinh_cach": "Mẹ 36 tuổi, bán xôi sáng, thức dậy từ 3 giờ, nói nhanh, thương con nhưng đang rất mệt. Bé ngoan, ít nói, hay nhìn mẹ trước khi trả lời, sợ bị mẹ mắng vì gãi.",
+  "kieu_nhieu": "Thân nhân trả lời thay: mẹ trả lời hộ cả câu hỏi dành cho con và trả lời theo suy đoán của mình ('dị ứng thuốc ho', 'miếng dán dán ngoài quần'). Bé chỉ gật hoặc nhìn mẹ. Bé nói thật khi bác sĩ nhờ mẹ để con tự trả lời hoặc hỏi riêng, hỏi câu cụ thể, không trách.",
+  "nguoi_nha": "Mẹ bé, chị Lê Thị Thắm, 36 tuổi, đi cùng. Hầu hết câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha). Bé chỉ trả lời khi bác sĩ hỏi thẳng và giữ mẹ lại (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Thắm)",
+  "ngoai_hinh": {
+   "da": "#e5bb98",
+   "toc": "#1c1411",
+   "kieuToc": "dai",
+   "ao": "#d9879b",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a882",
+    "toc": "#241a14",
+    "kieuToc": "bui",
+    "ao": "#6f8f6a",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Một mảng đỏ ngứa ở cẳng chân trái gần một tuần, đêm gãi không ngủ được (mẹ đưa đi khám)",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám đa khoa không có máy siêu âm (nên cũng không có CT, nội soi). Vẫn soi tươi nấm, xét nghiệm máu cơ bản và chụp X-quang được. Bệnh ngoài da này chẩn đoán bằng hỏi và khám."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé Trần Phương Nghi, 10 tuổi, học sinh lớp 5, mẹ đưa đến vì một mảng đỏ ngứa ở cẳng chân gần một tuần, đêm ngủ không yên. Sinh hiệu: mạch 88 l/p, HA 100/62 mmHg, nhiệt độ 36,8 °C, nhịp thở 20 l/p, SpO₂ 99%. Cân nặng 30 kg, chiều cao 137 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển bé đi bệnh viện da liễu tỉnh để 'làm test dị ứng' ngay không giúp gì thêm cho hôm nay: chẩn đoán dựa lâm sàng và yếu tố tiếp xúc, test áp chỉ để tìm dị nguyên (QĐ 4416, Viêm da tiếp xúc mục 2.1.3), còn mảng nhỏ khu trú thì điều trị tại chỗ được (mục 3.2.1). Mẹ phải nghỉ bán, bé mất buổi học sát ngày thi, và nếu không ai hỏi ra miếng dán thì tối nay bé lại dán đúng chỗ đó.",
+    "nhap_vien": "Nhập viện vì sợ 'phát ban sốt xuất huyết' hay 'dị ứng thuốc nặng' là quá tay: bé không sốt, không xuất huyết, chưa đủ chẩn đoán sơ bộ (QĐ 2760/2023, Phụ lục 3), chỉ một mảng khu trú không niêm mạc. Bé phải nằm viện, lấy máu, lỡ ôn thi, mẹ mất thu nhập, và nguyên nhân thật vẫn không được tìm ra.",
+    "theo_doi": "Giữ bé lại phòng khám theo dõi vài giờ, thử máu vì vừa đi vùng dịch không đem lại gì: không sốt thì chưa nghĩ sốt xuất huyết (QĐ 2760/2023, Phụ lục 3), còn viêm da tiếp xúc không diễn tiến trong vài giờ để quyết định khác đi. Gia đình tốn thêm tiền, bé bị lấy máu không cần thiết; điều cần làm ngay là bỏ miếng dán, bôi thuốc và cho về."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu nổi cái đỏ ở chân, ngứa quá trời, đêm gãi hoài. Em chắc nó dị ứng thuốc ho đó, uống mấy bữa là nổi. Bác sĩ đổi thuốc cho cháu, chứ tuần sau nó thi rồi. Để em nói cho, con nhỏ này hỏi nó không biết gì đâu.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "100/62",
+    "nhiet": "36,8",
+    "nhip_tho": 20,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mẹ kể: cẳng chân trái của bé nổi một mảng đỏ khoảng 6 ngày nay, ngứa nhất về tối và đêm, bé gãi nhiều. Không sốt, vẫn đi học, ăn uống bình thường.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời gian, triệu chứng chính là ngứa"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Lúc đầu là một chỗ đỏ tròn cỡ đồng xu có vài hột li ti, ngứa. Mấy hôm nay đỏ sẫm và rộng hơn, quanh mép lấm tấm chấm đỏ, giữa bị gãi trầy. Không đau rát, không tê, trước khi nổi không đau nhói; không có chùm mụn nước; chỗ khác trên người không bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến, hình thái, cảm giác tại chỗ, tiền triệu (phân biệt zona, nấm)"
+    },
+    {
+     "id": "du_lich",
+     "noi_dung": "Cả nhà đi biển 4 ngày, nơi đó lúc ấy đang có dịch sốt xuất huyết. Đi cách đây khoảng 12 ngày, về được 8 ngày. Trong nhà không ai bị sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đi du lịch vùng dịch: mốc thời gian, nguy cơ nhiễm bệnh và các thứ mới tiếp xúc"
+    },
+    {
+     "id": "mieng_dan",
+     "noi_dung": "Trước khi đi, mẹ mua trên mạng một hộp miếng dán chống muỗi hình tròn, mùi sả nồng, không nhãn tiếng Việt rõ thành phần. Mẹ đưa con, dặn 'dán lên quần áo'. Về nhà vẫn dùng vì xóm có người bị sốt xuất huyết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sản phẩm mới tiếp xúc kéo dài: miếng dán chống muỗi (keo dán, tinh dầu)"
+    },
+    {
+     "id": "dan_len_da",
+     "noi_dung": "Bé nói: 'Con dán thẳng lên chân, đúng chỗ này, tại tối con mặc quần đùi, dán vô quần nó rớt. Tối nào con cũng dán đúng chỗ đó, sáng gỡ ra. Tối qua con vẫn dán.' Bé sợ muỗi vì bạn cùng lớp từng nằm viện vì sốt xuất huyết. Mẹ không biết.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Bé chỉ nói khi bác sĩ hỏi thẳng bé (nhờ mẹ để con tự trả lời hoặc hỏi riêng) rằng con dán miếng dán ở đâu, dán lúc nào; hoặc chỉ vào đúng mảng đỏ rồi hỏi bé từng dán gì lên đó, giọng không trách.",
+     "k": 1,
+     "y": "Vị trí tiếp xúc trùng khít tổn thương và còn đang tiếp xúc; phải hỏi riêng trẻ"
+    },
+    {
+     "id": "thuoc_ho",
+     "noi_dung": "Ngày thứ hai đi chơi bé bị ho, sổ mũi. Mẹ mua 'thuốc ho long đờm' ở hiệu thuốc (gói acetylcystein 200 mg), uống ngày 2 gói đến nay đã 10 ngày. Ho đỡ nhiều, chỉ còn ho vài tiếng buổi sáng, không khò khè, không khó thở. Trước đây uống thuốc này chưa bao giờ nổi gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng và bệnh kèm; mẹ nghi là thủ phạm"
+    },
+    {
+     "id": "me_suy_doan",
+     "noi_dung": "Mẹ nói chắc nịch: 'Dị ứng thuốc ho đó bác sĩ, uống được mấy hôm là nổi. Còn miếng dán thì em dặn dán ngoài quần, không dính gì tới da đâu.'",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Nhiễu: người nhà trả lời thay bằng suy đoán, dễ làm bác sĩ bỏ hỏi trẻ"
+    },
+    {
+     "id": "khong_toan_than",
+     "noi_dung": "Từ lúc đi đến giờ không sốt (mẹ có đo), không đau đầu, đau mắt, đau người, không nôn, đau bụng, chảy máu chân răng hay mũi. Không nổi mề đay, không sưng môi, mặt, không loét miệng, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu toàn thân: loại sốt xuất huyết, dị ứng thuốc, nhiễm khuẩn lan"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không hen, không viêm mũi dị ứng, từ nhỏ không bị chàm, da không khô, nếp khuỷu và khoeo chưa bao giờ nổi ban. Bố mẹ không có bệnh dị ứng. Thủy đậu lúc 4 tuổi. Không dị ứng thuốc, thức ăn. Tiêm chủng đủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơ địa dị ứng (chàm), thủy đậu (zona), tiền sử dị ứng"
+    },
+    {
+     "id": "tiep_xuc_khac",
+     "noi_dung": "Có tắm biển, không bị sứa hay con gì đốt. Không đổi sữa tắm, bột giặt. Không nuôi chó mèo. Trong nhà và trong lớp không ai nổi ban giống.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiếp xúc khác, nguồn lây nấm"
+    },
+    {
+     "id": "tu_dieu_tri",
+     "noi_dung": "Mẹ bôi dầu tràm hai tối cho đỡ ngứa, bé kêu rát nên thôi. Chưa bôi corticoid, thuốc nấm hay 'kem trộn'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thuốc và chất đã bôi"
+    },
+    {
+     "id": "mat_ngu",
+     "noi_dung": "Trước đây bé ngủ một mạch từ 9 giờ tối đến 6 giờ sáng. 5 đêm nay ngứa nên trằn trọc, thức 2–3 lần gãi; ban ngày ngáp, hay quên. Đêm nào đỡ ngứa thì ngủ được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất ngủ mới xuất hiện, đi theo ngứa (mất ngủ thứ phát)"
+    },
+    {
+     "id": "thuoc_ngu",
+     "noi_dung": "Mẹ hạ giọng: 'Thiệt ra em muốn xin bác sĩ ít thuốc ngủ cho cháu, loại nhẹ thôi. 3 giờ em phải dậy đồ xôi, nó thức là em thức, nó lại sắp thi. Bà ngoại có hộp thuốc ngủ, em tính bẻ nửa viên cho cháu mà chưa dám.'",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi mẹ còn mong được giúp gì nhất, hỏi đã cho con uống hay định cho uống gì để ngủ, hoặc ghi nhận rằng cả hai mẹ con đang thiếu ngủ.",
+     "k": 1,
+     "y": "Lý do thật đến khám: xin thuốc ngủ; nguy cơ cho trẻ uống thuốc của người lớn"
+    },
+    {
+     "id": "tam_ly",
+     "noi_dung": "Bé nói: ở lớp vui, không bị ai bắt nạt; chỉ lo thi mà buồn ngủ, và sợ muỗi đốt. Không có buồn chán kéo dài.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Rà nguyên nhân khác của mất ngủ ở trẻ"
+    }
+   ],
+   "kham": {
+    "da": {
+     "a": "Đoạn dưới cẳng chân trái, trên cổ chân: một mảng hình bầu dục khoảng 4 × 3 cm, dát đỏ sẫm, hơi phù gồ, bề mặt bóng, ranh giới tương đối rõ, trùng đúng chỗ bé dán miếng dán; giữa có một vết xước thẳng do gãi, vài chấm vảy nhỏ; quanh mảng nhiều chấm đỏ li ti, ấn thì nhạt màu (không phải chấm xuất huyết), dày hơn sát bờ. Không bọng nước, không mụn nước thành chùm, không mủ, không vảy tiết vàng, không vảy viền, không lành giữa, không lichen hóa, ấn không đau. Cẳng chân phải, nếp khuỷu, khoeo, cổ tay, kẽ ngón, thân mình, mặt, niêm mạc: không tổn thương. Không có chấm xuất huyết, không sẩn phù.",
+     "k": 1,
+     "hien": "Đoạn dưới cẳng chân trái, trên cổ chân: một mảng hình bầu dục khoảng 4 × 3 cm, đỏ sẫm, hơi gồ, bề mặt bóng, giữa có một vết xước thẳng; quanh mảng nhiều chấm đỏ nhỏ li ti, ấn thì nhạt màu (ảnh 1). Cẳng chân phải, khuỷu, khoeo, cổ tay, kẽ ngón, thân, mặt, miệng: không tổn thương.",
+     "media": [
+      {
+       "vi_tri": "Đoạn dưới cẳng chân trái, trên cổ chân",
+       "id": "HA-DA-1108",
+       "chu": "Mảng bầu dục đỏ sẫm, hơi gồ, bề mặt bóng, giữa có vết xước thẳng, quanh mảng nhiều chấm đỏ nhỏ li ti."
+      }
+     ]
+    },
+    "da_dau_mong": {
+     "a": "Móng tay dài, có ít vảy da dưới móng (do gãi). Móng chân, da đầu bình thường.",
+     "k": 0
+    },
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, mắt hơi thâm vì thiếu ngủ. Cân nặng 30 kg, cao 137 cm, BMI ≈ 16. Da niêm hồng, không phù, không chấm xuất huyết.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Mặt, mi mắt, môi không phù. Hạch cổ, hạch bẹn trái không to đau.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng hơi đỏ nhẹ, không giả mạc; mũi ít dịch trong. Miệng không loét.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p, không rút lõm ngực; hai phổi trong, không ran, không rít.",
+     "k": 1,
+     "hien": "Nhịp thở 20 l/p, không rút lõm ngực. Hai phổi trong, không ran."
+    },
+    "tim": {
+     "a": "Tim đều, T1 T2 rõ, không tiếng thổi.",
+     "k": 0,
+     "hien": "Tim đều, 88 l/p."
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, gan lách không to.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Trẻ hợp tác, khí sắc bình thường, không lo âu bất thường; lo chủ yếu là thi và muỗi đốt. Trả lời rõ khi mẹ không chen.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "soi_nam": {
+     "v": "u",
+     "r": "Cạo ở mép mảng: không thấy sợi nấm chia đốt, không thấy bào tử.",
+     "n": "Nên làm: mảng tròn – bầu dục dễ nhầm nấm thân, mà viêm da tiếp xúc nằm trong chẩn đoán phân biệt của nấm (QĐ 4416/2023, Bệnh da do nấm sợi mục 2.5). Soi tươi là cận lâm sàng của bệnh (mục 2.2). Biết chắc không có nấm rồi mới bôi corticoid an tâm, vì corticoid bôi có thể gây bội nhiễm nấm (QĐ 4416, Viêm da cơ địa mục 3.2.1)."
+    },
+    "test_ap": {
+     "v": "a",
+     "r": "Chưa làm hôm nay: hẹn chuyên khoa Da liễu sau khi da lành, nếu cần xác định dị nguyên hoặc khi tái phát.",
+     "n": "Chấp nhận hẹn, không làm ngay. Test áp xác định dị nguyên (QĐ 4416, Viêm da tiếp xúc mục 2.1.2, 2.1.3); ở trẻ được khuyến cáo khi nghi viêm da tiếp xúc dị ứng (ESCD 2026 mục 9.1.1). Vùng da đặt test (chuẩn là lưng) không được bôi corticoid 7–14 ngày trước đó (ESCD 2026 mục 8.1)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "BC 7,9 G/L · Neutrophil 52% · Lympho 39% · Eosinophil 3% · Hb 128 g/L · TC 285 G/L",
+     "bang": {
+      "wbc": 7.9,
+      "neu_pct": 52,
+      "lym_pct": 39,
+      "eos_pct": 3,
+      "hgb": 128,
+      "plt": 285
+     },
+     "n": "Không cần: chẩn đoán dựa lâm sàng và yếu tố tiếp xúc (QĐ 4416, Viêm da tiếp xúc mục 2.1.3); không sốt, không bội nhiễm, không xuất huyết."
+    },
+    "ns1": {
+     "r": "NS1 âm tính; IgM, IgG âm tính.",
+     "v": "n",
+     "n": "Không cần: chẩn đoán sơ bộ sốt xuất huyết đòi hỏi sống hoặc đến vùng dịch KÈM sốt (QĐ 2760/2023, Phụ lục 3). Bé về đã 8 ngày, không sốt ngày nào."
+    },
+    "cxr": {
+     "r": "Tim phổi không thấy bất thường.",
+     "v": "n",
+     "n": "Không cần: ho đang đỡ, thở 20 l/p, phổi trong. Ho là nhiễm virus tự khỏi; chỉ tìm nguyên nhân khác khi ho kéo dài từ 14 ngày (WHO Pocket Book 2013, mục 4.4)."
+    },
+    "sinh_thiet_da": {
+     "v": "n",
+     "n": "Không cần: mô bệnh học không phải xét nghiệm thường quy, chỉ giúp chẩn đoán phân biệt khi khó (QĐ 4416, Viêm da tiếp xúc mục 2.2.2). Gây đau và sẹo cho trẻ."
+    },
+    "ige_tong": {
+     "v": "n",
+     "n": "Không cần: viêm da tiếp xúc dị ứng là quá mẫn muộn qua trung gian tế bào, typ IV (QĐ 4416, Viêm da tiếp xúc mục 1.3); IgE không xác định được dị nguyên tiếp xúc."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm da tiếp xúc (nghĩ nhiều thể dị ứng) do miếng dán chống muỗi dán trực tiếp lên da, đoạn dưới cẳng chân trái, giai đoạn cấp – bán cấp, dưới 1% diện tích da, chưa bội nhiễm",
+     "ok": 1,
+     "n": "Mảng đỏ phù, ngứa, đúng chỗ dán; chẩn đoán dựa lâm sàng và yếu tố tiếp xúc (QĐ 4416/2023, Viêm da tiếp xúc mục 2.1.1, 2.1.3). Một số băng dính, chất dẻo, thực vật, dung dịch dầu là dị nguyên (mục 1.3). Mẫn cảm mất 5–21 ngày (mục 1.3): bé dán hằng tối, ngày thứ 6–7 thì nổi. Tổn thương dị ứng đa số vượt khỏi vùng tiếp xúc (mục 2.1.1): hợp với chấm li ti quanh mảng. Kích ứng do bí, ép và tinh dầu vẫn có thể chồng lên, đôi khi rất khó phân biệt (mục 2.2.1)."
+    },
+    {
+     "t": "Viêm da tiếp xúc kích ứng đơn thuần (bí hơi, tinh dầu đậm đặc)",
+     "n": "Kích ứng giới hạn rất rõ, khu trú đúng vùng tiếp xúc và lành nhanh khi ngừng (QĐ 4416, mục 2.2.1). Chưa loại trừ hẳn. Đừng loại bằng bờ rõ hay mờ: QĐ 4416 tả dị ứng cấp cũng ranh giới rõ (mục 2.1.1), DDG 2022 (Bảng 1) thì cho rằng dị ứng thường bờ không rõ và hay lan ra. Xử trí trước mắt giống nhau; muốn phân biệt phải test áp (mục 2.2.2)."
+    },
+    {
+     "t": "Chàm (viêm da cơ địa, chàm đồng tiền)",
+     "n": "Cần ≥ 3 tiêu chuẩn chính và ≥ 3 phụ (Hanifin–Rajka) hoặc ngứa kèm ít nhất 3/5 tiêu chuẩn Anh (QĐ 4416, Viêm da cơ địa mục 2.3). Bé đợt đầu, không khô da, không cơ địa dị ứng, nếp gấp sạch; viêm da cơ địa ở trẻ em ít khi ở mặt duỗi các chi (mục 2.1)."
+    },
+    {
+     "t": "Nấm da (nấm thân)",
+     "n": "Nấm sợi: mảng tròn hay nhiều cung, có vảy, xu hướng lành giữa và lan rộng (QĐ 4416, Bệnh da do nấm sợi mục 2.1). Bé: mảng không vảy viền, không lành giữa (đường ở giữa là vết gãi); soi tươi âm tính (mục 2.2)."
+    },
+    {
+     "t": "Zona",
+     "n": "Trước ban thường 1–5 ngày rát bỏng, đau, dị cảm; sau đó mụn nước, bọng nước thành chùm trên nền đỏ, một bên, theo dây thần kinh (QĐ 4416, Zona mục 2.1). Bé chỉ ngứa, không tiền triệu đau, không mụn nước chùm, một mảng duy nhất đúng chỗ dán. Đã thủy đậu nên không loại zona bằng tiền sử."
+    },
+    {
+     "t": "Dị ứng thuốc long đờm (acetylcystein), kể cả hồng ban nhiễm sắc cố định",
+     "n": "Hồng ban cố định xuất hiện vài giờ đến vài ngày sau dùng thuốc, người bệnh sốt nhẹ, mệt, nhiều ban sẫm màu, tái phát đúng chỗ cũ (QĐ 3942/2014, phần dị ứng thuốc, mục i). Bé: một mảng đúng chỗ dán, không sốt, không mề đay, không niêm mạc. Không đủ để ghi 'dị ứng thuốc' vào hồ sơ."
+    },
+    {
+     "t": "Phát ban trong sốt xuất huyết Dengue (vừa đi vùng dịch về)",
+     "n": "Chẩn đoán sơ bộ cần sống/đến vùng dịch và sốt ≤ 7 ngày kèm ≥ 2 dấu hiệu (QĐ 2760/2023, Phụ lục 3). Bé không sốt, không xuất huyết; ban khu trú một chỗ, ngứa."
+    },
+    {
+     "t": "Chốc hóa (bội nhiễm) vết gãi",
+     "n": "Chốc có bọng nước nông hóa mủ, vảy tiết vàng mật ong (QĐ 4416, Bệnh chốc mục 2.1). Vết xước của bé khô, không mủ, không vảy vàng."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Để bé tự trả lời (mẹ ngồi chờ hoặc hỏi riêng): dán miếng dán ở đâu, tối nào, ngứa và ngủ thế nào, có lo gì",
+     "v": "c",
+     "n": "Người nhà trả lời thay dễ che mất dữ kiện quyết định. Trẻ, dù có cơ địa dị ứng hay không, đều có thể mẫn cảm với vật tiếp xúc da kéo dài (ESCD 2026 mục 9.1.1); người lớn mua và dặn, còn trẻ mới biết mình dùng thế nào."
+    },
+    {
+     "t": "Ngưng ngay miếng dán chống muỗi (không dán sang chỗ khác), ngưng dầu tràm; giữ hộp và vài miếng để mang theo khi tái khám",
+     "v": "c",
+     "n": "Tìm và loại bỏ căn nguyên là nguyên tắc điều trị (QĐ 4416, Viêm da tiếp xúc mục 3.1); không loại được dị nguyên thì bệnh dai dẳng, tái phát (mục 1.1). Tránh nghiêm ngặt là chìa khóa (DDG 2022 mục 3.2)."
+    },
+    {
+     "t": "Corticoid bôi lên mảng 2 lần/ngày, tối đa 14 ngày rồi đánh giá lại: betamethason valerat 0,1% kem (trung bình) hoặc betamethason dipropionat 0,05% kem (mạnh)",
+     "v": "c",
+     "n": "Hai cách: QĐ 4416 (2023, mục 3.2.1) dùng loại mạnh cho mặt duỗi, 1–2 lần/ngày, 2–4 tuần hoặc tới khi lành; DDG 2022 ở trẻ em chọn nhóm có chỉ số điều trị TIX ≥ 2, đủ mạnh trong giai đoạn cấp (mục 3.3.4.1, 3.3.1.2), betamethason-17-valerat 0,1% thuộc nhóm thấp – trung bình (mục 3.3.1.3). Khác nhau vì DDG có mục riêng cho trẻ. Chọn đoạn ngắn 14 ngày; chưa lành thì khám lại mới kéo tiếp, không quá 4 tuần."
+    },
+    {
+     "t": "Loratadin siro 5 mg/5 mL: 10 mL (10 mg) mỗi tối, khoảng 7 ngày, để giảm ngứa; nói rõ đây không phải thuốc ngủ, không tăng liều",
+     "v": "c",
+     "n": "Kháng histamin uống để giảm ngứa (QĐ 4416, mục 3.2.1). Trẻ 6–11 tuổi 5–10 mL/ngày (QĐ 3942/2014, Bảng 3). Loratadin không an thần ở liều thường, liều cao có thể an thần (QĐ 3942/2014, kháng H1 thế hệ 2). Số ngày: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dưỡng ẩm nhiều lần/ngày; khi ngứa đắp khăn sạch thấm ẩm mát thay vì gãi; cắt ngắn móng tay, tắm rửa sạch",
+     "v": "c",
+     "n": "Dưỡng ẩm nhiều lần/ngày (QĐ 4416, Viêm da tiếp xúc mục 3.2.1); đắp ẩm chống ngứa ở trẻ (DDG 2022 mục 3.3.4.1); tắm rửa, cắt móng tay phòng bội nhiễm (QĐ 4416, Bệnh chốc mục 4)."
+    },
+    {
+     "t": "Không kê thuốc ngủ; giải thích mất ngủ do ngứa, trị ngứa là trị mất ngủ; dặn tuyệt đối không cho uống thuốc ngủ của bà và cất hộp thuốc ngoài tầm với",
+     "v": "c",
+     "n": "Trước khi nổi ban bé ngủ tốt. Các thuốc bàn trong khuyến cáo mất ngủ AASM 2017 đều không được phê duyệt cho trẻ em. Kháng histamin không được khuyến cáo để trị mất ngủ (European Insomnia Guideline 2023, khuyến cáo cho người lớn) và không dùng cùng benzodiazepin (QĐ 3942/2014, mục 5a)."
+    },
+    {
+     "t": "Giải thích cho hai mẹ con: ban do miếng dán, không phải dị ứng thuốc ho, không phải sốt xuất huyết; không lây",
+     "v": "c",
+     "n": "Dựa vị trí trùng miếng dán, không sốt và không có ban nơi khác. Ghi nhầm 'dị ứng acetylcystein' sẽ theo bé nhiều năm mà không có bằng chứng."
+    },
+    {
+     "t": "Chỉ cách phòng muỗi thay thế: ngủ màn, mặc quần áo dài tay, đuổi và diệt muỗi trong nhà; không bôi, không dán gì lên vùng đang viêm",
+     "v": "c",
+     "n": "Phòng sốt xuất huyết: ngủ màn, đuổi muỗi, quần áo dài tay, kem chống muỗi (QĐ 2760/2023, Phụ lục 25 mục 3.4). Giữ được mối lo chính đáng của gia đình mà bỏ được dị nguyên."
+    },
+    {
+     "t": "Hẹn tái khám sau 14 ngày; quay lại sớm nếu sốt, mụn nước/bọng nước, mủ hay vảy vàng, ban lan rộng hoặc lên mặt, sưng môi, khó thở, hoặc ho còn quá 14 ngày",
+     "v": "c",
+     "n": "Corticoid bôi 2–4 tuần hoặc tới khi lành (QĐ 4416, mục 3.2.1); mốc 14 ngày: không có trong tài liệu đã tải. Ho từ 14 ngày cần tìm lao, hen, ho gà (WHO Pocket Book 2013, mục 4.4)."
+    },
+    {
+     "t": "Ngưng thuốc long đờm, chăm sóc ho bằng uống nước ấm",
+     "v": "a",
+     "n": "Ho do virus tự khỏi, chỉ cần chăm sóc hỗ trợ; WHO khuyên không dùng thuốc long đờm, thuốc ho có atropin, codein, cồn cho trẻ nhỏ (WHO Pocket Book 2013, mục 4.4, viết cho trẻ 2 tháng – 5 tuổi). Uống nốt vài ngày không sai nặng."
+    },
+    {
+     "t": "Thay loratadin bằng kháng histamin thế hệ 1 (chlorpheniramin) buổi tối để giảm ngứa đêm",
+     "v": "a",
+     "n": "QĐ 3942/2014 nêu kháng H1 thế hệ 1 buổi tối cho ngứa về đêm (ở mày đay), Bảng 2: 2–12 tuổi 0,35 mg/kg/24 giờ. Chỉ để giảm ngứa, không dùng như thuốc ngủ."
+    },
+    {
+     "t": "Hẹn chuyển Da liễu làm test áp sau khi lành nếu tái phát hoặc gia đình cần biết đúng dị nguyên",
+     "v": "a",
+     "n": "Test áp xác định dị nguyên (QĐ 4416, mục 2.1.3); khuyến cáo ở trẻ khi nghi dị ứng tiếp xúc (ESCD 2026 mục 9.1.1) và khi viêm da không đỡ dù điều trị (mục 2.2)."
+    },
+    {
+     "t": "Kê thuốc ngủ, an thần cho bé, hoặc đồng ý cho bé uống nửa viên thuốc ngủ của bà",
+     "v": "w",
+     "n": "Nguyên nhân thức đêm là ngứa chưa được xử trí. Thuốc ngủ bàn trong khuyến cáo AASM 2017 đều không được phê duyệt cho trẻ; thuốc của người lớn không rõ tên, liều, lại dùng cùng kháng histamin (QĐ 3942/2014, mục 5a: không dùng cùng benzodiazepin)."
+    },
+    {
+     "t": "Kết luận dị ứng thuốc ho, chỉ đổi thuốc ho, không hỏi vật tiếp xúc",
+     "v": "w",
+     "n": "Bỏ sót dị nguyên còn dán hằng tối; không loại được dị nguyên thì bệnh dai dẳng, tái phát (QĐ 4416, Viêm da tiếp xúc mục 1.1)."
+    },
+    {
+     "t": "Bôi thuốc kháng nấm hoặc kem phối hợp nhiều thành phần vì tổn thương hình tròn, không soi",
+     "v": "w",
+     "n": "Hình tròn chưa đủ: nấm thân có vảy, lành giữa, lan ra (QĐ 4416, nấm sợi mục 2.1) và cần soi tươi (mục 2.2). Kem nhiều thành phần thêm dị nguyên mới; thuốc bôi (chất màu, kháng sinh) là nhóm dị nguyên (Viêm da tiếp xúc mục 1.3)."
+    },
+    {
+     "t": "Prednisolon uống hoặc tiêm corticoid 'cho mau hết để kịp thi'",
+     "v": "w",
+     "n": "Corticoid toàn thân dành cho tổn thương > 20% diện tích da hoặc mặt, bàn tay, bàn chân, sinh dục (QĐ 4416, mục 3.2.1); ở trẻ chỉ khi nặng, dai dẳng, tối đa 7 ngày (DDG 2022 mục 3.3.4.3). Bé dưới 1%, ở cẳng chân."
+    },
+    {
+     "t": "Kháng sinh uống để phòng bội nhiễm chỗ gãi",
+     "v": "w",
+     "n": "Không có mủ, vảy vàng; kháng sinh chỉ dùng khi có bội nhiễm (QĐ 4416, Viêm da tiếp xúc mục 3.2.1), kháng sinh toàn thân cho chốc khi tổn thương nhiều, lan tỏa (Bệnh chốc mục 3.2.2)."
+    },
+    {
+     "t": "Bôi clobetasol (rất mạnh) kéo dài hoặc để mẹ tự mua bôi tiếp khi hết thuốc",
+     "v": "w",
+     "n": "Trẻ em nên chọn nhóm TIX ≥ 2 (DDG 2022 mục 3.3.4.1); teo da, giãn mạch là tác dụng phụ hay gặp (mục 3.3.1.2). Clobetasol 0,05% thuộc nhóm mạnh nhất (AAD-NPF 2021, bảng hiệu lực)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm da tiếp xúc, nghĩ nhiều thể dị ứng (chưa loại kích ứng phối hợp), giai đoạn cấp – bán cấp",
+     "Vị trí, mức độ: một mảng 4 × 3 cm đoạn dưới cẳng chân trái; dưới 1% diện tích da; không mặt, bàn tay, bàn chân, sinh dục; chưa bội nhiễm",
+     "Dị nguyên nghi: miếng dán chống muỗi (keo dán, tinh dầu) dán trực tiếp lên da mỗi tối, vẫn đang tiếp xúc; chưa xác nhận bằng test áp",
+     "Hệ quả: mất ngủ thứ phát do ngứa",
+     "Kèm: ho do nhiễm virus đường hô hấp trên đang hồi phục",
+     "Đã loại trừ: chàm (viêm da cơ địa), nấm da, zona, dị ứng thuốc long đờm, phát ban sốt xuất huyết, chốc hóa"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: than phiền và mốc thời gian → hình thái lúc đầu, ngứa hay đau → chuyến đi (ngày đi, ngày về, sốt, vật mới dùng) → thuốc đang uống và chất đã bôi → cơ địa, thủy đậu → giấc ngủ → để bé tự trả lời → hỏi mẹ còn mong gì. Sau đó khám toàn bộ da, họng, phổi; soi tươi.",
+     "Chìa khóa là trùng khít không gian và thời gian: mảng đỏ đúng chỗ dán, nổi sau gần một tuần dán hằng tối, nặng thêm khi còn dán. Viêm da tiếp xúc dị ứng cấp: dát đỏ, phù, mụn nước, sẩn, ngứa (QĐ 4416/2023, Viêm da tiếp xúc mục 2.1.1); chẩn đoán bằng lâm sàng và yếu tố tiếp xúc (mục 2.1.3).",
+     "Mẫn cảm mất 5–21 ngày; người đã mẫn cảm tiếp xúc lại thì phản ứng sau 48–72 giờ (QĐ 4416, mục 1.3). Dị nguyên chính có băng dính, chất dẻo, cao su, thực vật, dung dịch dầu (mục 1.3); mùi thơm là nguồn mẫn cảm đáng chú ý ở trẻ (ESCD 2026 mục 9.1.1). Thành phần cụ thể của miếng dán này không rõ.",
+     "Dị ứng hay kích ứng: kích ứng khu trú đúng vùng tiếp xúc, lành nhanh khi ngừng; dị ứng thường lan quá bờ. Lâm sàng đôi khi rất khó tách (QĐ 4416, mục 2.1.1, 2.2.1), chỉ test áp phân định (mục 2.2.2).",
+     "Ba bệnh phải loại: chàm cần đủ bộ tiêu chuẩn và nền cơ địa (Viêm da cơ địa mục 2.3); nấm có vảy, lành giữa, lan ra, soi thấy sợi (nấm sợi mục 2.1, 2.2); zona đau trước, mụn nước chùm, theo dây thần kinh (Zona mục 2.1).",
+     "Timeout: mảng tròn sau chuyến đi dễ bị gán cho 'côn trùng', 'nấm' hay 'dị ứng thuốc'. Đi vùng dịch là bối cảnh, không phải nguyên nhân của ban: hỏi để loại sốt xuất huyết, và lần ra thứ mới dùng trong chuyến đi.",
+     "Thuốc ho long đờm: ban nổi sau khi uống mấy hôm làm mẹ quy kết. Ban khu trú một chỗ đã dán, không mề đay, không niêm mạc, không sốt nên không phù hợp; vẫn dặn theo dõi ban nơi khác.",
+     "Không có siêu âm không đổi gì: bệnh này không cần hình ảnh; quyết định dựa hỏi, khám và soi tươi."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoại trú: mảng nhỏ, không bội nhiễm, không chạm tiêu chí corticoid toàn thân (QĐ 4416, mục 3.2.1). Không cần nhập viện hay chuyển tuyến.",
+     "Loại dị nguyên quan trọng hơn mọi thuốc (QĐ 4416, mục 3.1; DDG 2022 mục 3.2). Phải nói thẳng 'không dán lên da nữa, không dán sang chỗ khác'.",
+     "Corticoid bôi – hai cách: QĐ 4416 (2023) mục 3.2.1 dùng loại mạnh ở mặt duỗi; DDG 2022 mục 3.3.4.1 chọn nhóm TIX ≥ 2 cho trẻ. Đơn dưới đây dùng betamethason valerat 0,1% kem; betamethason dipropionat 0,05% kem cũng đúng.",
+     "Xin thuốc ngủ: không trách mẹ. Ghi nhận mẹ con đều kiệt sức, chỉ ra bé ngủ tốt trước khi ngứa, hẹn kiểm lại giấc ngủ lúc tái khám; nếu da lành mà vẫn mất ngủ thì đánh giá lại nguyên nhân khác. Câu gợi ý: 'Đêm cháu thức vì ngứa. Mình trị cái ngứa thì cháu ngủ lại; thuốc ngủ của bà không dành cho cháu.'",
+     "Thân nhân trả lời thay: xin phép rõ ràng 'chị để cháu tự kể một chút', hỏi bé câu ngắn, cụ thể, không trách; sau đó tóm tắt lại cho mẹ với sự đồng ý của bé.",
+     "Quỹ đạo: corticoid bôi tới khi lành, thường trong 2–4 tuần (QĐ 4416, mục 3.2.1); có thể còn thâm sau viêm (DDG 2022 mục 1.3.2). Không đỡ hoặc xấu đi: hỏi còn tiếp xúc không, bôi đủ không, soi nấm lại, nghĩ dị ứng với chính thuốc bôi (DDG 2022 mục 3.3.1.2), rồi test áp (ESCD 2026 mục 2.2)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Betamethason valerat (kem)",
+      "ham_luong": "0,1%",
+      "lieu": "Một lớp mỏng phủ mảng đỏ, không bôi ra da lành rộng",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "2 lần/ngày, sáng và tối sau tắm",
+      "so_ngay": "Tối đa 14 ngày, ngừng sớm khi lành; chưa lành thì khám lại",
+      "ghi_chu": "QĐ 4416/2023 mục 3.2.1 (1–2 lần/ngày, 2–4 tuần hoặc tới khi lành; mặt duỗi dùng loại mạnh, nên betamethason dipropionat 0,05% cũng đúng); DDG 2022 mục 3.3.1.3, 3.3.4.1. Chế phẩm bán tại Việt Nam: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Loratadin (siro)",
+      "ham_luong": "5 mg/5 mL",
+      "lieu": "10 mL (10 mg); trẻ 10 tuổi, 30 kg",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày, buổi tối",
+      "so_ngay": "7 ngày, ngưng sớm khi hết ngứa",
+      "ghi_chu": "QĐ 3942/2014 Bảng 3 (6–11 tuổi: 5–10 mL/ngày); QĐ 4416 mục 3.2.1. Không phải thuốc ngủ, không tăng liều. Số ngày: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Kem dưỡng ẩm không hương liệu",
+      "ham_luong": "Loại sẵn có",
+      "lieu": "Bôi lớp mỏng quanh và trên mảng, sau thuốc bôi một lúc",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Nhiều lần/ngày",
+      "so_ngay": "Suốt đợt và vài tuần sau khi lành",
+      "ghi_chu": "QĐ 4416/2023 mục 3.1, 3.2.1. Tên sản phẩm, khoảng cách giữa hai thuốc bôi, thời gian duy trì: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Bỏ hẳn miếng dán chống muỗi loại này, không dán lên da bất cứ chỗ nào; mang hộp theo khi tái khám (QĐ 4416, mục 3.1).",
+     "Bôi thuốc đúng 2 lần mỗi ngày đến khi da lành, không tự ngưng sau vài hôm vì sợ; sợ gì về thuốc thì gọi hỏi. Teo da, giãn mạch là điều cần để ý khi bôi kéo dài (QĐ 4416, mục 3.2.1).",
+     "Ngứa thì đắp khăn ẩm mát, vỗ nhẹ, không gãi; cắt móng tay (DDG 2022 mục 3.3.4.1; QĐ 4416, Bệnh chốc mục 4).",
+     "Không thuốc ngủ, không thuốc của bà; hộp thuốc của bà cất chỗ khóa.",
+     "Phòng muỗi bằng màn, quần dài, dọn nơi đọng nước (QĐ 2760/2023, Phụ lục 25 mục 3.4).",
+     "Khám ngay nếu sốt (nhất là kèm nôn, đau người, nhức hai hố mắt, chấm xuất huyết), mụn nước, mủ, vảy vàng, ban lan rộng, sưng môi, khó thở (QĐ 2760/2023, Phụ lục 3; QĐ 4416, Bệnh chốc mục 2.1).",
+     "Tái khám sau 14 ngày (mốc tự chọn theo liệu trình 2–4 tuần, QĐ 4416 mục 3.2.1); ho còn quá 14 ngày cũng khám lại (WHO Pocket Book 2013, mục 4.4)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ngưng miếng dán, bôi betamethason và uống loratadin: ngứa giảm sau vài ngày, đến đêm thứ tư bé ngủ một mạch, không ai phải dùng thuốc ngủ. Nhưng tái khám ngày 14 mảng vẫn còn hồng, ráp. Hỏi ra: bôi được 4 ngày, thấy đỡ và đọc trên mạng 'corticoid làm mỏng da', mẹ ngưng, chỉ bôi dưỡng ẩm; hai ngày sau ngứa đỏ lại. Bác sĩ giải thích, kiểm lại không còn dán, soi nấm lại âm tính, cho bôi tiếp đúng liều. Đến tuần thứ 5 mảng mới phẳng, hết ngứa, còn vệt thâm (tăng sắc tố sau viêm, DDG 2022 mục 1.3.2; thời gian mờ: không có trong tài liệu đã tải). Liệu trình thông thường là 2–4 tuần hoặc tới khi lành (QĐ 4416, mục 3.2.1); ca này kéo quá khung đó vì ngưng thuốc sớm, còn gia đình thì tưởng 'vài hôm là hết'. Đáng lo hơn là khi dùng đúng, tránh đúng mà vẫn không đỡ: nghĩ còn tiếp xúc ẩn, dị ứng thuốc bôi, chẩn đoán khác, và chuyển test áp.",
+ "nhieu": [
+  "Mẹ trả lời thay và trả lời bằng suy đoán ('dị ứng thuốc ho', 'dán ngoài quần'): phải để bé tự kể.",
+  "Thuốc ho long đờm uống trước khi nổi ban: trùng thời gian, không trùng vị trí.",
+  "Vừa đi vùng dịch sốt xuất huyết: bối cảnh làm cả nhà dùng miếng dán, không phải nguyên nhân trực tiếp của ban.",
+  "Mảng bầu dục có chấm quanh, giữa có vệt xước: dễ tưởng nấm hay côn trùng đốt.",
+  "Dầu tràm bôi hai tối gây rát."
+ ],
+ "bai_hoc_bien": [
+  "Hình dạng và vị trí tổn thương là câu hỏi: 'đúng chỗ này từng có gì chạm vào?'. Sản phẩm 'tự nhiên, mùi sả' vẫn gây viêm da.",
+  "Trẻ 10 tuổi tự khai được: xin mẹ cho con nói, hỏi cụ thể, không trách; dữ kiện quyết định nằm ở trẻ.",
+  "Xin thuốc ngủ cho con thường là tiếng kêu mệt của cả nhà: hỏi nguyên nhân mất ngủ (ngứa), trị nguyên nhân, cảnh báo thuốc ngủ của người lớn trong nhà.",
+  "Đi vùng dịch: hỏi ngày đi, ngày về, sốt, vật mới dùng; đừng gán ban cho dịch khi không có sốt.",
+  "Khỏi chậm: trước khi đổi chẩn đoán, hỏi còn tiếp xúc không và có bôi đủ không (nỗi sợ corticoid).",
+  "Không có siêu âm không ảnh hưởng: viêm da tiếp xúc chẩn đoán bằng lâm sàng và yếu tố tiếp xúc."
+ ],
+ "diem_nho": [
+  "Viêm da tiếp xúc dị ứng: typ IV; mẫn cảm 5–21 ngày, tái tiếp xúc 48–72 giờ; băng dính, cao su, thực vật, dầu là dị nguyên (QĐ 4416, mục 1.3).",
+  "Chẩn đoán: lâm sàng + yếu tố tiếp xúc; test áp tìm dị nguyên (QĐ 4416, mục 2.1.2, 2.1.3).",
+  "Điều trị: loại dị nguyên; corticoid bôi 1–2 lần/ngày 2–4 tuần; dưỡng ẩm; kháng histamin giảm ngứa (QĐ 4416, mục 3).",
+  "Test áp ở trẻ an toàn, chỉ định như người lớn; ngưng corticoid ở vùng test 7 ngày (thấp, trung bình) hoặc 14 ngày (mạnh) (ESCD 2026 mục 9.1.1, 8.1).",
+  "Trẻ em không kê thuốc ngủ cho mất ngủ do ngứa: trị ngứa."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 4416/QĐ-BYT 2023, Hướng dẫn chẩn đoán và điều trị các bệnh da liễu (TL-0397): Viêm da tiếp xúc mục 1.1, 1.3, 2.1, 2.2, 3.1, 3.2.1; Viêm da cơ địa mục 2.1, 2.3, 3.2.1; Bệnh da do nấm sợi mục 2.1, 2.2, 2.5; Zona mục 2.1; Bệnh chốc mục 2.1, 3.2.2, 4.",
+  "DDG – German S1 guideline: Contact dermatitis 2022 (TL-0422): mục 1.3.2, 3.2, 3.3.1.2, 3.3.1.3, 3.3.4.1, 3.3.4.3.",
+  "ESCD – Guideline for Diagnostic Patch Testing 2026 (TL-0401): mục 2.2, 2.2.1, 8.1, 9.1.1.",
+  "AAD-NPF 2021 (TL-0425): bảng phân nhóm hiệu lực corticoid bôi.",
+  "Bộ Y tế – QĐ 3942/QĐ-BYT 2014, dị ứng – miễn dịch lâm sàng: dị ứng thuốc mục i; kháng histamin H1 (Bảng 2, Bảng 3, mục 5a).",
+  "Bộ Y tế – QĐ 2760/QĐ-BYT 2023, sốt xuất huyết Dengue (TL-0029): Phụ lục 3; Phụ lục 25 mục 3.4.",
+  "WHO – Pocket Book of Hospital Care for Children 2013 (TL-0250): mục 4.4.",
+  "AASM 2017, điều trị thuốc mất ngủ mạn (TL-0482); European Insomnia Guideline 2023 (TL-0464).",
+  "Không có trong tài liệu đã tải: thành phần miếng dán chống muỗi bán trên mạng; chế phẩm thuốc tại Việt Nam; số ngày dùng kháng histamin; mốc tái khám; thời gian mờ thâm; phác đồ xử trí mất ngủ do ngứa ở trẻ."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (25/12/2026). Biến sổ cái: du lịch vùng dịch sốt xuất huyết là bối cảnh khiến dùng miếng dán chống muỗi (không gán dịch gây ban); thuốc long đờm = acetylcystein, làm nhiễu dị ứng thuốc; thân nhân trả lời thay = mẹ; muốn thuốc ngủ = mẹ xin cho con; khỏi chậm = mẹ ngưng corticoid ngày 4.",
+  "Hiệu lực corticoid bôi ghi cả hai cách theo mục sổ mâu thuẫn DL-0134; thuốc ngủ cho trẻ chấm w theo mục DL-0083; corticoid toàn thân theo DL-0085.",
+  "Ảnh: HA-DA-1108 (SCIN case -5200291437205241079, cẳng chân, nữ, không rõ tuổi). Đã xem: không mặt, hình xăm, chữ, trang sức.",
+  "Đã đọc: QĐ 4416 (các mục ở nguồn), DDG 2022 mục 1.3, 2.4, 3; ESCD 2026 mục 2.2, 8.1, 9.1; QĐ 3942; QĐ 2760 Phụ lục 3, 25; WHO Pocket Book 4.4."
+ ]
+}
