@@ -1,0 +1,834 @@
+{
+ "ma_ca": "NH-0807",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "NH_sot_phat_ban_virus_hoc_sinh",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Sốt phát ban do virus",
+  "chan_doan_phai_loai_tru": [
+   "Sởi",
+   "Rubella",
+   "Sốt xuất huyết"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Sau sinh",
+  "thuoc_dang_dung": "Thuốc giảm đau khớp tự mua",
+  "ly_do_that_su_den_kham": "Lo lắng về khả năng sinh sản"
+ },
+ "benh_nhan": {
+  "ten": "Phan Ngọc Diễm Quỳnh",
+  "tuoi": 13,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 8",
+  "can_nang": 44,
+  "chieu_cao": 154,
+  "xung_ho": "Bé 13 tuổi xưng 'con', gọi bác sĩ là 'bác sĩ'. Bà nội (bà Hai, 66 tuổi) xưng 'tui', gọi bé là 'con nhỏ' hoặc 'nó'; bác sĩ gọi bà là 'bà'. Mẹ (chị Hường) chỉ nói qua điện thoại khi được gọi.",
+  "tinh_cach": "Bà Hai thương cháu, nói nhanh, tin 'sốt là phải trụ sinh', xót chuyện con dâu hiếm muộn. Quỳnh ít nói trước mặt bà, ngại kể chuyện kinh nguyệt, hỏi riêng thì trả lời rõ.",
+  "kieu_nhieu": "Đòi kháng sinh: bà xin 'trụ sinh', 'chích một mũi' nhiều lần, viện cớ nhà có em bé. Chỉ dịu khi bác sĩ công nhận nỗi lo, giải thích cụ thể và cho hẹn rõ; nói cụt 'không cần' thì bà bảo sẽ ra tiệm mua.",
+  "nguoi_nha": "Bà nội (bà Hai) đi cùng, trả lời phần lớn câu hỏi (nguoi_noi = nguoi_nha). Hỏi thẳng bé thì bé trả lời ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Bà nội (bà Hai)",
+  "ngoai_hinh": {
+   "da": "#efc4a0",
+   "toc": "#17110f",
+   "kieuToc": "dai",
+   "ao": "#ffffff",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d7a67d",
+    "toc": "#b9b9b9",
+    "kieuToc": "bui",
+    "ao": "#6b7f5a",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé gái 13 tuổi sốt 3 ngày, nổi ban ở tay chân, đau khớp; bà nội xin kháng sinh vì nhà có em bé mới sinh",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · ngày thứ 3 của bệnh",
+   "tiep_don": "Bé gái 13 tuổi, học sinh lớp 8, bà nội đưa đến sáng thứ Tư vì sốt, nổi mẩn và đau khớp. Bà xin thuốc 'cho mau hết' vì nhà có em bé mới sinh.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé tỉnh, uống được, không dấu hiệu cảnh báo, có người theo dõi: nằm viện thêm chi phí, bà phải ở lại trong khi nhà đang có mẹ ở cữ và em bé. Phần lớn trường hợp được điều trị ngoại trú (QĐ 2760/2023 mục IV.A). Gia đình vốn không chịu lấy máu dễ xin về và không quay lại.",
+    "theo_doi": "Giữ bé vài giờ không trả lời được câu hỏi nào, vì nguy cơ nằm ở những ngày tới chứ không ở buổi sáng nay. Phòng chờ lại có thể có phụ nữ mang thai, trong khi chưa loại được rubella (QĐ 2354/2013 mục IV). Cái bé cần là lịch khám hằng ngày và dặn dấu hiệu nặng.",
+    "chuyen_tuyen": "Chuyển tuyến chỉ để lấy máu trong khi gia đình đã từ chối thì tốn một ngày đi lại, bé vẫn không được xét nghiệm và bà dễ bỏ luôn, quay ra tiệm thuốc mua tiếp. Bé chưa có dấu hiệu cảnh báo hay bệnh nền để phải chuyển."
+   },
+   "loi_mo": "Dạ, con sốt mấy bữa rồi, nổi mẩn, nhức tay nhức gối nữa. Nội con nói nhà mới có em bé nên xin bác sĩ cho con thuốc trụ sinh cho mau hết.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "104/66",
+    "nhiet": "37,8",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám",
+     "noi_dung": "Bà nội: cháu sốt, nổi mẩn đỏ, kêu đau tay đau gối; nhà đang có em bé mới sinh nên bà muốn bác sĩ cho thuốc mạnh cho mau hết."
+    },
+    {
+     "id": "sot",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngày bệnh và diễn tiến sốt",
+     "noi_dung": "Sốt từ chiều thứ Hai (38,4 °C), hôm sau 38 đến 38,5 °C, sáng nay thứ Tư 38,2 °C lúc 6 giờ. Hôm nay là ngày thứ ba. Kèm nhức đầu, mỏi người, ăn kém."
+    },
+    {
+     "id": "ban",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thứ tự mọc ban",
+     "noi_dung": "Tối qua bé thấy nốt hồng ở cẳng chân, đùi và cánh tay trước, sáng nay thêm ít ở lưng. Mặt, sau tai không có. Ngứa rất ít."
+    },
+    {
+     "id": "khop",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau khớp",
+     "noi_dung": "Từ hôm qua đau các khớp ngón tay, cổ tay và hai gối, cả hai bên. Không sưng, không đỏ, vẫn đi lại và cầm bút được."
+    },
+    {
+     "id": "viem_long",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Viêm long (phân biệt sởi)",
+     "noi_dung": "Không ho, không chảy mũi, không đỏ mắt. Cổ họng hơi khó chịu ngày đầu, nay đỡ."
+    },
+    {
+     "id": "canh_bao",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu cảnh báo Dengue",
+     "noi_dung": "Không đau bụng, không nôn, không chảy máu cam hay chân răng, không đi phân đen. Uống được, sáng nay đã tiểu hai lần. Không li bì."
+    },
+    {
+     "id": "thuoc",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc giảm đau khớp tự mua",
+     "noi_dung": "Bà ra tiệm thuốc đầu ngõ mua 'thuốc đau nhức khớp', đưa vỉ ra thấy ghi ibuprofen 400 mg. Bé uống 2 viên hôm qua, 1 viên lúc 7 giờ sáng nay. Bà định cho uống tiếp ngày 3 viên."
+    },
+    {
+     "id": "khong_aspirin",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "noi_dung": "Không uống aspirin, không thuốc nam, không kháng sinh trong đợt này."
+    },
+    {
+     "id": "amox_thua",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kháng sinh thừa của mẹ",
+     "dieu_kien_lo": "Hỏi trong nhà có thuốc gì, hoặc bà định cho bé uống thêm thuốc gì.",
+     "noi_dung": "Trong tủ còn mấy viên amoxicillin người ta cho mẹ bé sau khi sinh. Bà định tối nay cho bé uống nếu bác sĩ không cho kháng sinh."
+    },
+    {
+     "id": "tiem",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử tiêm sởi, rubella",
+     "dieu_kien_lo": "Hỏi tiêm chủng. Bà chỉ nói 'chích đủ hết'; hỏi cụ thể sổ tiêm thì bà gọi mẹ chụp sổ gửi qua.",
+     "noi_dung": "Sổ tiêm mẹ gửi: vắc xin sởi lúc 9 tháng, vắc xin sởi - rubella lúc 18 tháng. Không tiêm thêm mũi nào sau đó."
+    },
+    {
+     "id": "dich_te",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ sởi, rubella, Dengue",
+     "noi_dung": "Lớp chưa nghe ai mắc sởi hay rubella. Xóm dưới tháng trước có hai người nhập viện vì sốt xuất huyết, nhà nhiều muỗi."
+    },
+    {
+     "id": "em_be",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Sau sinh: trẻ sơ sinh trong nhà",
+     "noi_dung": "Mẹ sinh mổ em trai được 3 tuần, đang ở cữ, bú mẹ. Từ ngày có em, khách tới thăm đông, bé hay bế em, ngủ ít."
+    },
+    {
+     "id": "co_thai",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phụ nữ mang thai đã tiếp xúc",
+     "dieu_kien_lo": "Hỏi ai tới nhà, ai tiếp xúc gần, có ai đang mang thai.",
+     "noi_dung": "Cô Út đang mang thai 11 tuần, lên thăm em bé và ngủ chung giường với bé đêm Chủ nhật, ở tới chiều thứ Hai."
+    },
+    {
+     "id": "lo_sinh_san",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Nỗi lo khả năng sinh sản",
+     "dieu_kien_lo": "Hỏi bà lo nhất điều gì, hoặc khi nghe nhắc tới rubella, thai nghén.",
+     "noi_dung": "Mẹ bé chạy chữa hiếm muộn chín năm mới có em bé. Bà sợ cháu gái 'ban nóng' rồi lại uống thuốc đau khớp thì sau này khó đẻ như mẹ."
+    },
+    {
+     "id": "kinh",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "noi_dung": "Bé có kinh từ năm 12 tuổi, khá đều, lần gần nhất cách đây khoảng ba tuần, không đau bụng nhiều."
+    },
+    {
+     "id": "tien_su",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "noi_dung": "Khỏe, không bệnh mạn, không dị ứng thuốc hay thức ăn. Không ai trong nhà bị lupus hay thấp khớp."
+    },
+    {
+     "id": "tu_choi",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm",
+     "dieu_kien_lo": "Khi bác sĩ đề nghị lấy máu.",
+     "noi_dung": "Bà và mẹ không đồng ý lấy máu vì sợ bé mất sức; bà nói khám bằng mắt với cho thuốc là được."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "k": 1,
+     "a": "Tỉnh, hơi mệt, trả lời rõ. Môi ẩm, tay chân ấm, đổ đầy mao mạch dưới 2 giây, không phù, không vàng da. Nặng 44 kg, cao 154 cm."
+    },
+    "da": {
+     "k": 1,
+     "a": "Nhiều dát và sẩn hồng nhạt nhỏ 1–3 mm, rời rạc ở hai cẳng chân; tương tự nhưng thưa hơn ở đùi, cẳng tay và lưng. Mặt, sau tai, lòng bàn tay, bàn chân không có. Mất khi căng da. Không chấm xuất huyết, không bầm, không bọng nước, không mày đay, không vết loét đen.",
+     "hien": "Nốt hồng nhỏ 1–3 mm rải rác ở cẳng chân, đùi, cẳng tay, lưng; mặt không có; căng da thì mất.",
+     "media": [
+      {
+       "vi_tri": "Cẳng chân",
+       "id": "HA-DA-1151",
+       "chu": "Nhiều nốt hồng nhạt nhỏ, rời rạc trên cẳng chân."
+      }
+     ]
+    },
+    "nghiem_phap_day_that": {
+     "k": 1,
+     "a": "Đếm được 6 chấm xuất huyết/6,25 cm²: âm tính."
+    },
+    "dau_mat_co": {
+     "k": 1,
+     "a": "Không sờ thấy hạch sau tai, hạch chẩm. Vài hạch cổ trước nhỏ dưới 1 cm, mềm, di động. Tuyến mang tai, tuyến giáp không to."
+    },
+    "hong_tai_mui": {
+     "k": 1,
+     "a": "Họng đỏ nhẹ, amidan không to, không giả mạc. Khẩu cái không chấm xuất huyết. Không chảy mũi. Màng nhĩ bình thường."
+    },
+    "rang_ham_mat": {
+     "k": 1,
+     "a": "Niêm mạc má không có hạt Koplik, không loét. Chân răng không chảy máu. Lưỡi, môi bình thường."
+    },
+    "mat": {
+     "k": 1,
+     "a": "Kết mạc không đỏ, không ghèn, không sợ ánh sáng."
+    },
+    "co_xuong_khop": {
+     "k": 1,
+     "a": "Ấn đau nhẹ các khớp bàn ngón, cổ tay và gối hai bên. Không sưng, nóng, đỏ, không tràn dịch. Vận động đủ tầm, đi lại bình thường."
+    },
+    "bung": {
+     "k": 1,
+     "a": "Bụng mềm, không đau hạ sườn phải, gan lách không sờ thấy, không dấu dịch ổ bụng."
+    },
+    "tim": {
+     "a": "Nhịp đều 92 l/p, T1 T2 rõ, không âm thổi.",
+     "hien": "Nhịp đều 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 18, rì rào phế nang êm, không ran, không giảm âm đáy phổi.",
+     "hien": "Nhịp thở 18, lồng ngực di động đều.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, cổ mềm, không dấu màng não, không dấu thần kinh khu trú."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "(Bà không cho lấy máu: 'Con nhỏ đang mệt, lấy máu nữa mất sức. Mẹ nó mổ đẻ mất máu tui còn sợ đây.' Mẹ nghe qua điện thoại cũng xin không làm. Đã giải thích, gia đình vẫn từ chối; ghi vào hồ sơ.)",
+     "n": "Cần đề nghị: sốt ngày 3, phát ban, đau khớp, xóm có sốt xuất huyết. Điều trị ngoại trú thì tái khám và làm xét nghiệm hằng ngày (QĐ 2760/2023 mục IV.A.3a). Gia đình từ chối: giải thích, ghi hồ sơ, theo dõi bằng mạch, huyết áp, dấu hiệu cảnh báo, dây thắt, khám bụng, lượng tiểu; hỏi lại mỗi lần tái khám."
+    },
+    "ns1": {
+     "v": "u",
+     "r": "(Bà không cho lấy máu: 'Con nhỏ đang mệt, lấy máu nữa mất sức. Mẹ nó mổ đẻ mất máu tui còn sợ đây.' Mẹ nghe qua điện thoại cũng xin không làm. Đã giải thích, gia đình vẫn từ chối; ghi vào hồ sơ.)",
+     "n": "NS1 làm được từ ngày 1 đến ngày 7, ưu tiên 5 ngày đầu (QĐ 2760/2023 mục III.1.1). Không lấy được máu nên sốt xuất huyết chưa loại trừ; không bịa kết quả âm tính vào hồ sơ."
+    },
+    "igm_soi": {
+     "v": "a",
+     "r": "(Bà không cho lấy máu: 'Con nhỏ đang mệt, lấy máu nữa mất sức. Mẹ nó mổ đẻ mất máu tui còn sợ đây.' Mẹ nghe qua điện thoại cũng xin không làm. Đã giải thích, gia đình vẫn từ chối; ghi vào hồ sơ.)",
+     "n": "Không bắt buộc vì ít nghĩ sởi. IgM làm từ ngày thứ 3 sau phát ban; PCR dịch tỵ hầu làm sớm, trong 72 giờ đầu từ khi phát ban (QĐ 1019/2025 mục 2.2.3). Nếu dịch tễ đổi thì đề nghị phết tỵ hầu, không cần kim."
+    },
+    "crp": {
+     "v": "n",
+     "n": "Không có ổ nhiễm khuẩn trên lâm sàng; kết quả không đổi xử trí, lại phải lấy máu."
+    },
+    "igm_rubella": {
+     "v": "a",
+     "r": "(Bà không cho lấy máu: 'Con nhỏ đang mệt, lấy máu nữa mất sức. Mẹ nó mổ đẻ mất máu tui còn sợ đây.' Mẹ nghe qua điện thoại cũng xin không làm. Đã giải thích, gia đình vẫn từ chối; ghi vào hồ sơ.)",
+     "n": "Hợp lý vì chưa loại được rubella và có thai phụ tiếp xúc. Gia đình từ chối nên cách ly như rubella (QĐ 2354/2013 mục III.1) và báo thai phụ đi khám."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt phát ban do virus (chưa xác định tác nhân), kèm đau khớp; chưa loại trừ sốt xuất huyết Dengue, cần theo dõi",
+     "ok": 1,
+     "n": "Sốt vừa 3 ngày, ban dát sẩn hồng mất khi căng da, đau khớp nhỏ hai bên, không ổ nhiễm khuẩn, không dấu hiệu cảnh báo. Chẩn đoán lâm sàng, không xét nghiệm."
+    },
+    {
+     "t": "Sởi",
+     "n": "Ít nghĩ: đã tiêm 2 mũi có thành phần sởi, không ho, chảy mũi, đỏ mắt, không Koplik; ban mọc ở chi trước, không đi từ sau tai xuống (QĐ 1019/2025 mục 2.1.1, 2.4.2). Chưa loại tuyệt đối vì có thể không điển hình (mục 2.1.2)."
+    },
+    {
+     "t": "Rubella",
+     "n": "Phải cân nhắc kỹ: sốt nhẹ, ban không theo trình tự, đau khớp đều hợp (QĐ 2354/2013 mục II.1). Ít nghĩ hơn vì đã tiêm 1 mũi sởi - rubella, không hạch sau tai, không dịch tễ. Không xét nghiệm nên chưa loại trừ; vẫn cách ly và báo cô đang mang thai."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Chưa loại trừ: ngày 3, đang bước vào giai đoạn nguy hiểm ngày 3–7, có đau khớp, phát ban, vùng có ca (QĐ 2760/2023 mục II.1, II.2). Hiện dây thắt âm, không dấu hiệu cảnh báo."
+    },
+    {
+     "t": "Ban do thuốc (ibuprofen)",
+     "n": "Bé uống viên đầu trước khi ban mọc nên không bỏ qua được. Ít khả năng vì sốt, đau mỏi có trước khi uống và không mày đay, không tổn thương niêm mạc. Dù sao cũng ngưng."
+    },
+    {
+     "t": "Sốt tinh hồng nhiệt / nhiễm liên cầu",
+     "n": "Ít nghĩ: họng đỏ nhẹ, không mủ amidan, hạch nhỏ không đau, lưỡi bình thường."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về, điều trị ngoại trú; nói rõ đây là chẩn đoán lâm sàng, chưa loại được sốt xuất huyết, nên tái khám mỗi ngày đến khi hết sốt 2 ngày",
+     "v": "c",
+     "n": "Phần lớn sốt xuất huyết điều trị ngoại trú, theo dõi tại y tế cơ sở (QĐ 2760/2023 mục IV.A); tái khám hằng ngày đến khi hết sốt 2 ngày (Phụ lục 21). Bé không sống một mình, gia đình theo dõi được, không béo phì, không bệnh nền (mục IV.A, các chỉ định nhập viện)."
+    },
+    {
+     "t": "Ngưng ngay ibuprofen; không dùng aspirin, analgin; cất vỉ thuốc",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.A.1: không dùng aspirin, analgin, ibuprofen vì có thể gây xuất huyết, toan máu. WHO 2025 mục 4.2.3: không dùng NSAID khi nghi bệnh do arbovirus."
+    },
+    {
+     "t": "Paracetamol 500 mg khi sốt từ 38,5 °C hoặc đau nhiều, cách 4–6 giờ; không quá 60 mg/kg/ngày",
+     "v": "c",
+     "n": "10–15 mg/kg/lần = 440–660 mg; 500 mg ≈ 11,4 mg/kg. Trần 60 mg/kg/24 giờ = 2.640 mg (QĐ 2760/2023 mục IV.A.1; WHO 2025 mục 4.2.1)."
+    },
+    {
+     "t": "Uống nhiều oresol, nước trái cây, cháo loãng; tránh đồ màu nâu, đỏ",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.A.2: khuyến khích uống nhiều; không dùng thực phẩm màu nâu hoặc đỏ để khỏi nhầm khi nôn, đi ngoài."
+    },
+    {
+     "t": "Không kê kháng sinh; dặn không dùng amoxicillin thừa của mẹ; giải thích: 'Cháu sốt do virus, kháng sinh không diệt được virus. Uống vào chỉ thêm tiêu chảy, dị ứng, lần sau khó trị. Tui hẹn khám mỗi ngày, hễ thấy nhiễm khuẩn là cho ngay.'",
+     "v": "c",
+     "n": "Điều trị rubella và sốt phát ban là triệu chứng, hỗ trợ (QĐ 2354/2013 mục III.1). Không điều trị kháng sinh khi không có bệnh nhiễm khuẩn, kể cả khi người bệnh yêu cầu (QĐ 708/2015, phần đề kháng kháng sinh)."
+    },
+    {
+     "t": "Tôn trọng việc từ chối lấy máu: nói rõ cái gì có thể bị bỏ sót, ghi hồ sơ, hẹn hỏi lại, dặn đổi ý thì làm ngay",
+     "v": "c",
+     "n": "Phương án B là khám hằng ngày và dấu hiệu cảnh báo. Mẫu cam kết từ chối xét nghiệm: không có trong tài liệu đã tải; ghi nội dung đã giải thích và người từ chối."
+    },
+    {
+     "t": "Nghỉ học, tránh phụ nữ có thai và trẻ khác, không bế, không ngủ chung với em, đeo khẩu trang đến đủ 7 ngày sau khi phát ban",
+     "v": "c",
+     "n": "Chưa loại rubella: cách ly 7 ngày từ khi phát ban, phụ nữ có thai tuyệt đối không tiếp xúc (QĐ 2354/2013 mục III.1, IV). Mốc này dài hơn mốc 4 ngày của sởi (QĐ 1019/2025 mục 5.1.1) nên bao được cả hai."
+    },
+    {
+     "t": "Báo cô Út (thai 11 tuần) đi khám sản ngay, nói rõ đã tiếp xúc với cháu bị sốt phát ban chưa rõ tác nhân",
+     "v": "c",
+     "n": "Rubella lây từ 1 tuần trước khi phát ban (QĐ 2354/2013 mục I.2); thai phụ nghi nhiễm phải được xét nghiệm (mục II.2). Parvovirus B19 cũng có thể truyền sang thai (CDC, About Parvovirus B19). Bác sĩ sản quyết định xét nghiệm, theo dõi."
+    },
+    {
+     "t": "Trả lời nỗi lo sinh sản: điều nguy hiểm của rubella là mắc khi đang mang thai; tài liệu đã đọc không nói đợt sốt phát ban này làm con gái khó có con; bé đã tiêm ngừa rubella; 3 viên ibuprofen đã ngưng",
+     "v": "c",
+     "n": "Rubella gây hại cho thai nhi (CDC, Rubella Symptoms and Complications); một liều vắc xin cho miễn dịch bền trên 95% (WHO, Rubella fact sheet). Thuốc NSAID có thể làm trễ rụng trứng, liên quan hiếm muộn hồi phục được ở một số phụ nữ (nhãn ibuprofen/famotidine, DailyMed mục 8.3). Sốt phát ban gây vô sinh: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn em bé 3 tuần: sốt từ 38 °C, bú kém, lừ đừ thì đưa đi viện ngay",
+     "v": "a",
+     "n": "Trẻ dưới 3 tháng sốt từ 38 °C thuộc nhóm nguy cơ cao (NICE NG143 mục 1.2.12)."
+    },
+    {
+     "t": "Cho kháng sinh 'phòng bội nhiễm' cho mau khỏi vì nhà có em bé",
+     "v": "w",
+     "n": "Không có bệnh nhiễm khuẩn; kháng sinh không bảo vệ em bé khỏi virus (QĐ 708/2015; QĐ 2354/2013 mục III.1)."
+    },
+    {
+     "t": "Cho uống tiếp ibuprofen để giảm đau khớp, hạ sốt",
+     "v": "h",
+     "n": "Chưa loại sốt xuất huyết: nguy cơ xuất huyết (QĐ 2760/2023 mục IV.A.1; WHO 2025 mục 4.2.3)."
+    },
+    {
+     "t": "Truyền dịch cho lại sức",
+     "v": "w",
+     "n": "Bé uống được, không dấu hiệu cảnh báo: bù bằng đường uống (QĐ 2760/2023 mục IV.A.2)."
+    },
+    {
+     "t": "Cho corticoid uống cho ban mau lặn, đỡ đau khớp",
+     "v": "h",
+     "n": "Không dùng corticoid toàn thân khi chưa loại trừ sởi (QĐ 1019/2025 mục 3.1); còn với sốt xuất huyết, xuất huyết nặng có thể xảy ra ở người dùng corticoid (QĐ 2760/2023 mục II.2.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt phát ban do virus, chưa rõ tác nhân, ngày 3",
+     "Đau khớp kèm theo, không viêm khớp",
+     "Chưa loại trừ sốt xuất huyết Dengue (không dấu hiệu cảnh báo)",
+     "Ít nghĩ sởi, rubella nhưng vẫn cách ly",
+     "Có thai phụ và trẻ sơ sinh tiếp xúc"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi theo thứ tự: ngày sốt, ban mọc ở đâu trước, viêm long, khớp, dấu hiệu cảnh báo, thuốc đã uống, sổ tiêm, dịch tễ, ai trong nhà và ai tới thăm. Rồi khám da, hạch, miệng, khớp, bụng và làm dây thắt.",
+     "Không điển hình: ban mọc ở chi trước trong khi còn sốt, lại đau khớp nhỏ nổi bật. Dễ bị hút vào 'đau khớp' rồi cho thuốc giảm đau và quên sốt xuất huyết.",
+     "Sởi: điển hình có viêm long, Koplik, sốt cao 3–4 ngày rồi ban đi từ sau tai, mặt xuống thân (QĐ 1019/2025 mục 2.1.1). Bé không có các điểm này và đã tiêm 2 mũi.",
+     "Rubella: sốt nhẹ, ban không theo trình tự, hạch, đau khớp (QĐ 2354/2013 mục II.1); hạch sau tai và cổ là dấu đặc trưng nhất (WHO, Rubella fact sheet). Bé không có hạch sau tai và đã tiêm 1 mũi (một liều cho miễn dịch trên 95%, cùng nguồn) nên ít nghĩ, chưa loại. Thứ tự mọc không giúp loại: QĐ 2354 ghi ban không theo trình tự, còn CDC ghi thường bắt đầu ở mặt (CDC, Rubella Symptoms and Complications).",
+     "Đau khớp sau virus còn hợp với parvovirus B19 (CDC, About Parvovirus B19), chưa xác nhận được.",
+     "Sốt xuất huyết: da xung huyết, đau cơ khớp, chấm xuất huyết, dây thắt dương là gợi ý (QĐ 2760/2023 mục II.1.1). Dây thắt chỉ dương khi trên 20 chấm/6,25 cm² (Phụ lục 24 mục I.3.3); âm tính không loại trừ được bệnh."
+    ],
+    "phan_tich_xu_tri": [
+     "Câu hỏi của lượt này: không có xét nghiệm thì giữ an toàn bằng gì. Trả lời: ngưng NSAID, hẹn mỗi ngày, dấu hiệu cảnh báo viết ra giấy, và ngưỡng nhập viện rõ ràng.",
+     "Có một dấu hiệu cảnh báo (đau bụng nhiều, nôn nhiều, chảy máu niêm mạc, lừ đừ, tiểu ít) thì nhập viện, lúc đó xét nghiệm không còn là chuyện tùy chọn (QĐ 2760/2023 mục IV.A.3a; Phụ lục 3).",
+     "Với bà đòi kháng sinh: công nhận nỗi lo cho em bé trước, rồi nói kháng sinh không chặn được virus lây; thứ bảo vệ em là tách giường, khẩu trang, rửa tay.",
+     "Với nỗi lo sinh sản: hỏi ra rồi trả lời đúng mức, không hứa 'chắc chắn không sao'."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg/viên",
+      "lieu": "1 viên/lần (≈ 11,4 mg/kg); không quá 4 viên/24 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt từ 38,5 °C hoặc đau khớp khó chịu; cách nhau ít nhất 4–6 giờ",
+      "so_ngay": "Trong những ngày còn sốt hoặc đau, xem lại mỗi lần tái khám",
+      "ghi_chu": "10–15 mg/kg cách 4–6 giờ, tối đa 60 mg/kg/24 giờ = 2.640 mg (QĐ 2760/2023 mục IV.A.1; WHO 2025 mục 4.2.1). Trần khác nguồn: 3 g/ngày (QĐ 3610/2015, ngộ độc paracetamol mục 6), 4 g/ngày từ 30 kg (WHO AWaRe 2022 Bảng 6.4); 2.640 mg thận trọng nhất."
+     },
+     {
+      "thuoc": "Oresol (ORS)",
+      "ham_luong": "Gói bột, pha đúng lượng nước ghi trên gói",
+      "lieu": "Uống theo nhu cầu, từng ngụm, khuyến khích uống nhiều",
+      "duong": "Uống",
+      "thoi_diem": "Suốt ngày",
+      "so_ngay": "Đến khi hết sốt 2 ngày",
+      "ghi_chu": "QĐ 2760/2023 mục IV.A.2."
+     }
+    ],
+    "dan_do": [
+     "Đến ngay, không chờ hẹn, khi: mệt hơn dù đã bớt sốt, không ăn uống được, nôn nhiều, đau bụng nhiều, tay chân lạnh ẩm, bứt rứt hoặc li bì, chảy máu mũi, miệng, ra huyết âm đạo bất thường, không tiểu trên 6 giờ (QĐ 2760/2023 mục IV.A.3b).",
+     "Tái khám mỗi sáng đến khi hết sốt 2 ngày (QĐ 2760/2023 Phụ lục 21); mang theo giấy ghi giờ đo nhiệt, giờ uống thuốc, số lần tiểu.",
+     "Ngưng ibuprofen, không aspirin; không uống amoxicillin còn thừa.",
+     "Nghỉ học; ngủ màn, diệt muỗi quanh nhà.",
+     "Ở phòng riêng, không bế em, đeo khẩu trang đến đủ 7 ngày sau khi phát ban (QĐ 2354/2013 mục III.1); cô Út đi khám sản ngay và không quay lại thăm trong thời gian này.",
+     "Em bé sốt từ 38 °C, bú kém, lừ đừ: đi viện ngay."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · ngày thứ 10 (một tuần sau)",
+   "tiep_don": "Thứ Tư tuần sau, ngày thứ 10. Bé đã hết sốt, đáng lẽ đi học lại, nhưng bà đưa trở lại vì tay cứng đau và ban nổi lại.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé không sốt, sinh hiệu bình thường, đi lại được: nhập viện không làm đau khớp hết nhanh hơn, tốn tiền, nghỉ học thêm và gia đình vẫn từ chối lấy máu nên khó làm thêm gì. Việc cần là theo dõi có mốc ở ngoại trú.",
+    "chuyen_tuyen": "Khớp mới đau hơn một tuần, không nóng đỏ, không dấu cơ quan khác: chưa đủ thời gian để đặt viêm khớp tự phát (trên 6 tuần, QĐ 3312/2015 mục 1.1). Chuyển ngay làm bà hoảng rằng cháu bị 'bệnh khớp cả đời' đúng với nỗi lo, mà chuyến đi nhiều khả năng chỉ nhận lời hẹn theo dõi.",
+    "theo_doi": "Nằm theo dõi vài giờ ở phòng khám không cho thêm dữ kiện nào về một quá trình tính bằng tuần. Bé mất buổi học, bà mất buổi sáng và dễ quay sang tự mua thuốc vì thấy 'đi khám mà không được gì'."
+   },
+   "loi_mo": "Dạ, con hết sốt mấy bữa rồi, tưởng khỏi, mà giờ mấy ngón tay cứng ngắc, mẩn lại nổi. Nội con nói chắc nhiễm trùng chạy vô khớp, xin bác sĩ chích cho con mũi trụ sinh.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "106/66",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do2",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng mới",
+     "noi_dung": "Hết sốt rồi mà hai hôm nay tay cứng đau, ban lại nổi. Bà cho là 'nhiễm trùng chạy vô khớp', xin chích kháng sinh."
+    },
+    {
+     "id": "dien_tien",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến sau lượt 1",
+     "noi_dung": "Khám đủ mỗi ngày: thứ Năm còn sốt 38 °C, ban lan thêm lên lưng, bụng; thứ Sáu 37,3 °C và từ đó không sốt lại. Không lần nào có dấu hiệu cảnh báo. Đến Chủ nhật ban gần lặn hết, khớp bớt đau nhưng chưa hết hẳn."
+    },
+    {
+     "id": "khop2",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau, cứng khớp",
+     "noi_dung": "Từ thứ Ba, sáng dậy cứng các ngón tay hai bên chừng nửa tiếng, khó cài nút áo, đau cổ tay và gối. Vận động một lúc thì đỡ. Ngón giữa hai tay hơi sưng, không đỏ, không nóng. Không khớp nào đau dữ dội riêng."
+    },
+    {
+     "id": "ban_lai",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ban tái nổi",
+     "noi_dung": "Hai má ửng đỏ từ thứ Hai. Tắm nước nóng, phơi nắng hay chạy thì hai cánh tay, đùi nổi hồng loang lổ, ngồi mát một lúc lại nhạt. Ngứa nhẹ."
+    },
+    {
+     "id": "khong_tim",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc thấp khớp cấp",
+     "noi_dung": "Trước đợt này không đau họng nặng. Không đau ngực, không khó thở, không múa tay chân bất thường, khớp không đau chạy từ chỗ này sang chỗ khác."
+    },
+    {
+     "id": "khong_lupus",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc lupus",
+     "noi_dung": "Không loét miệng, không rụng tóc, không sụt cân, mặt không phù, nước tiểu không bọt, không đỏ."
+    },
+    {
+     "id": "thuoc_ba",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Thuốc khớp của bà",
+     "dieu_kien_lo": "Hỏi kỹ ngoài thuốc bác sĩ dặn có ai cho uống thêm gì, hỏi nhẹ nhàng không trách.",
+     "noi_dung": "Tối qua thấy cháu đau, bà cho một gói 'thuốc khớp' không nhãn mà bà vẫn uống. Bà còn ba gói."
+    },
+    {
+     "id": "para",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "noi_dung": "Paracetamol 500 mg uống đúng như dặn; ba ngày gần đây ngày 1–2 viên, đỡ được vài giờ."
+    },
+    {
+     "id": "co_ut",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thai phụ đã tiếp xúc",
+     "noi_dung": "Cô Út đã đi khám sản ngay hôm sau, được lấy máu, đang chờ trả lời. Cô không sốt, không nổi ban."
+    },
+    {
+     "id": "em_be2",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "noi_dung": "Em bé bú tốt, không sốt. Mẹ khỏe."
+    },
+    {
+     "id": "con_lo",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Nỗi lo của chính bé",
+     "dieu_kien_lo": "Hỏi riêng bé, hỏi con đang lo điều gì.",
+     "noi_dung": "Bé nghe bà nói chuyện với mẹ, sợ mình bị bệnh khớp rồi sau này không sinh con được, phải uống thuốc nhiều năm như mẹ. Hôm qua bé có kinh đúng kỳ mà vẫn lo."
+    },
+    {
+     "id": "tu_choi2",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vẫn từ chối lấy máu",
+     "dieu_kien_lo": "Khi bác sĩ đề nghị xét nghiệm.",
+     "noi_dung": "Vẫn không cho lấy máu: 'hết sốt rồi còn thử chi'. Thử nước tiểu thì được."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "k": 1,
+     "a": "Tỉnh, linh hoạt, không sốt, không phù, niêm mạc hồng. Nặng 43,8 kg."
+    },
+    "da": {
+     "k": 1,
+     "a": "Hai má ửng hồng phẳng, không lan qua sống mũi, không vảy. Cánh tay và mặt trước đùi có dát hồng nhạt nhỏ hợp thành đám loang lổ, ranh giới mờ, xen da thường, mất khi ấn kính. Vài vết gãi nhỏ. Không chấm xuất huyết, không ban vòng, không sẩn đĩa, không nốt dưới da.",
+     "hien": "Hai má ửng hồng; cánh tay, đùi hồng loang lổ, ấn kính thì mất.",
+     "media": [
+      {
+       "vi_tri": "Cánh tay",
+       "id": "HA-DA-1152",
+       "chu": "Đám hồng nhạt loang lổ trên cánh tay."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "k": 1,
+     "a": "Khớp ngón gần 2, 3, 4 hai bên đau khi ấn, ngón giữa sưng nhẹ; cổ tay, gối đau nhẹ. Không nóng đỏ, gối không tràn dịch. Gập duỗi được hết tầm, hơi chậm. Cột sống, háng bình thường."
+    },
+    "tim": {
+     "k": 1,
+     "a": "Nhịp đều 84 l/p, T1 T2 rõ, không âm thổi, không cọ màng tim.",
+     "hien": "Nhịp đều 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "k": 1,
+     "a": "Họng sạch, không loét khẩu cái, amidan không sưng."
+    },
+    "rang_ham_mat": {
+     "a": "Không loét miệng."
+    },
+    "da_dau_mong": {
+     "a": "Tóc không rụng mảng, móng bình thường."
+    },
+    "dau_mat_co": {
+     "a": "Hạch cổ nhỏ dưới 1 cm, không đau; không hạch sau tai."
+    },
+    "bung": {
+     "a": "Bụng mềm, gan lách không to."
+    },
+    "phoi": {
+     "a": "Nhịp thở 18, phổi êm.",
+     "hien": "Nhịp thở 18.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "que_nt": {
+     "v": "u",
+     "r": "Protein, hồng cầu, bạch cầu, nitrit âm tính; tỷ trọng 1,015.",
+     "bang": {
+      "u_sg": 1.015,
+      "u_pro": "Âm tính",
+      "u_ery": "Âm tính",
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_glu": "Âm tính"
+     },
+     "n": "Không phải lấy máu nên gia đình chịu làm. Gái vị thành niên có ban ở má và đau khớp: tìm protein, hồng cầu niệu gợi ý thận trong lupus (QĐ 3312/2015, bài Lupus, mục 2.3–2.4). Âm tính làm yên tâm hơn, không loại trừ."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "(Bà và mẹ vẫn không đồng ý lấy máu: 'hết sốt rồi còn thử chi'. Đã giải thích, ghi nhận từ chối.)",
+     "n": "Hữu ích vì có triệu chứng mới: tìm giảm bạch cầu, tiểu cầu, thiếu máu trong lupus (QĐ 3312/2015, bài Lupus, mục 2.4). Bị từ chối thì ghi hồ sơ, đặt mốc: còn viêm khớp đến lần hẹn thì phải làm."
+    },
+    "mau_lang": {
+     "v": "a",
+     "r": "(Gia đình không đồng ý lấy máu.)",
+     "n": "Là một tiêu chuẩn phụ khi nghĩ thấp khớp cấp (WHO 2013 Bảng 20); lâm sàng ở đây không hợp nên không bắt buộc."
+    },
+    "aslo": {
+     "v": "n",
+     "n": "Không có bệnh cảnh tiêu chuẩn chính của thấp khớp cấp (WHO 2013 mục 6.11)."
+    },
+    "ana": {
+     "v": "n",
+     "n": "Chưa đủ lý do: khớp mới đau hơn một tuần, không dấu cơ quan khác. Đặt ra khi viêm khớp kéo dài hoặc thêm triệu chứng."
+    },
+    "parvo_b19": {
+     "v": "a",
+     "r": "(Bà và mẹ vẫn không đồng ý lấy máu: 'hết sốt rồi còn thử chi'. Đã giải thích, ghi nhận từ chối.)",
+     "n": "Giúp gọi tên tác nhân, không đổi điều trị triệu chứng của bé (CDC, About Parvovirus B19). Có ích hơn cho thai phụ đã tiếp xúc: bác sĩ sản quyết định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt phát ban do virus giai đoạn hồi phục, ban tái nổi và đau khớp, viêm khớp nhẹ sau nhiễm virus (nghĩ nhiều parvovirus B19, chưa xác nhận)",
+     "ok": 1,
+     "n": "Sau đợt sốt đã hết, má ửng đỏ, ban loang lổ đến rồi đi, đau cứng khớp nhỏ đối xứng là hình ảnh hợp với parvovirus B19 (CDC, About Parvovirus B19). Viêm khớp sau nhiễm virus gồm cả parvovirus, rubella (QĐ 3312/2015, bài Viêm khớp tự phát thiếu niên, chẩn đoán phân biệt)."
+    },
+    {
+     "t": "Thấp khớp cấp",
+     "n": "Không hợp: cần 2 tiêu chuẩn chính, hoặc 1 chính 2 phụ, kèm bằng chứng nhiễm liên cầu (WHO 2013 Bảng 20). Tim không âm thổi, không sốt, không đau họng, khớp nhỏ không di chuyển."
+    },
+    {
+     "t": "Lupus ban đỏ hệ thống",
+     "n": "Ít nghĩ: cần ít nhất 4/11 tiêu chuẩn (QĐ 3312/2015, bài Lupus, mục 2.4); ban má không lan sống mũi, không loét miệng, nước tiểu sạch. Chưa có xét nghiệm máu nên phải theo dõi."
+    },
+    {
+     "t": "Viêm khớp tự phát thiếu niên",
+     "n": "Chưa thể đặt: cần viêm khớp kéo dài trên 6 tuần và đã loại nguyên nhân khác (QĐ 3312/2015, bài Viêm khớp tự phát thiếu niên, mục 1.1)."
+    },
+    {
+     "t": "Viêm khớp nhiễm khuẩn",
+     "n": "Không hợp: nhiều khớp nhỏ, không sốt, không nóng đỏ."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Đã qua: hết sốt 5 ngày, không dấu hiệu cảnh báo, đang ngày 10 (QĐ 2760/2023 mục II.3: giai đoạn hồi phục ngày 7–10). Không có NS1, IgM nên căn nguyên không được xác định."
+    },
+    {
+     "t": "Sởi hoặc rubella",
+     "n": "Không hợp diễn tiến: ban sởi nhạt dần, để vết thâm (QĐ 1019/2025 mục 2.1.1); ban rubella bay không để vết (QĐ 2354/2013 mục II.1) và thường chỉ vài ngày (WHO, Rubella fact sheet). Không xét nghiệm nên không khẳng định tuyệt đối."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về; giải thích: đau khớp và ban lúc ẩn lúc hiện là đuôi của đợt virus, khỏi chậm hơn nhưng thường tự hết; hẹn lại sau 2 tuần, ghi nhật ký khớp và ban",
+     "v": "c",
+     "n": "Ban do parvovirus có thể đến rồi đi vài tuần, đau khớp thường 1–3 tuần, có khi hàng tháng; bệnh thường nhẹ, tự khỏi (nguồn: CDC, About Parvovirus B19). Mốc hẹn 2 tuần do bác sĩ chọn."
+    },
+    {
+     "t": "Không kê, không chích kháng sinh; nói: 'Hết sốt, khớp không nóng đỏ, tim nghe bình thường, không giống nhiễm trùng hay thấp tim. Chích lúc này cháu chịu đau, có thể dị ứng mà khớp không nhanh hơn. Sốt lại hay một khớp sưng đỏ thì đem lại ngay.'",
+     "v": "c",
+     "n": "Không điều trị kháng sinh khi không có bệnh nhiễm khuẩn, kể cả khi người bệnh yêu cầu (QĐ 708/2015); thấp khớp cấp đòi bằng chứng nhiễm liên cầu (WHO 2013 Bảng 20)."
+    },
+    {
+     "t": "Ngưng gói 'thuốc khớp' của bà, giữ ba gói còn lại đem đến; không dùng thuốc của người lớn cho cháu",
+     "v": "c",
+     "n": "Thuốc không nhãn, không biết thành phần, có thể chứa NSAID hoặc corticoid; che mất diễn tiến khớp. Thành phần: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giảm đau bằng paracetamol 500 mg khi đau, không quá 4 lần/ngày",
+     "v": "c",
+     "n": "10–15 mg/kg, tối đa 60 mg/kg/ngày (WHO 2025 mục 4.2.1); parvovirus chủ yếu điều trị triệu chứng đau khớp (nguồn: CDC, About Parvovirus B19)."
+    },
+    {
+     "t": "Paracetamol không đủ, đau cản trở học tập: ibuprofen 400 mg sau ăn, ngắn ngày",
+     "v": "a",
+     "n": "Trẻ từ 30 kg dùng liều người lớn 200–400 mg mỗi 6–8 giờ (WHO AWaRe 2022 Bảng 6.4). Giai đoạn nguy hiểm của sốt xuất huyết đã qua, nhưng không có công thức máu nên chỉ dùng khi thật cần, ngưng nếu đau bụng, chảy máu, sốt lại. Số ngày: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn mốc khám ngay và mốc chuyển chuyên khoa: sốt lại, một khớp sưng nóng đỏ, không đi được, đau ngực, khó thở, loét miệng, phù, tiểu bọt hoặc đỏ; viêm khớp kéo dài tới 6 tuần thì khám thấp khớp nhi",
+     "v": "c",
+     "n": "Viêm khớp trên 6 tuần sau khi loại nguyên nhân khác là ngưỡng định nghĩa viêm khớp tự phát thiếu niên (QĐ 3312/2015, mục 1.1); dấu cơ quan là tiêu chuẩn lupus (bài Lupus, mục 2.4)."
+    },
+    {
+     "t": "Cho đi học lại; thể dục, chơi nắng theo sức; ban nổi khi nóng không phải lây lại",
+     "v": "c",
+     "n": "Đã quá 7 ngày cách ly (QĐ 2354/2013 mục III.1). Với parvovirus, khi đã phát ban thì phần lớn hết lây (CDC, Parvovirus B19, infection control)."
+    },
+    {
+     "t": "Nói chuyện riêng với bé và với bà, mẹ về nỗi lo sinh sản; nhắc cô Út tiếp tục theo dõi sản khoa",
+     "v": "c",
+     "n": "Tài liệu đã đọc không nói đau khớp sau virus làm giảm khả năng có con; NSAID dùng ngắn ngày có thể ngưng, ảnh hưởng rụng trứng nếu có thì hồi phục (DailyMed, nhãn ibuprofen/famotidine mục 8.3). Parvovirus, rubella đáng lo khi nhiễm lúc đang mang thai (CDC)."
+    },
+    {
+     "t": "Tiêm kháng sinh (penicillin) vì 'nghi thấp tim'",
+     "v": "w",
+     "n": "Không đủ tiêu chuẩn Jones, không có bằng chứng liên cầu (WHO 2013 Bảng 20)."
+    },
+    {
+     "t": "Cho aspirin trị đau khớp",
+     "v": "h",
+     "n": "Trẻ đang mắc bệnh virus thì tránh aspirin vì hội chứng Reye (QĐ 5642/2015 nêu cho thủy đậu, mục 4.3)."
+    },
+    {
+     "t": "Kê corticoid uống cho hết đau khớp, lặn ban",
+     "v": "w",
+     "n": "Chưa có chẩn đoán viêm khớp tự miễn; corticoid làm mờ triệu chứng cần theo dõi. Chỉ định corticoid cho đau khớp sau virus: không có trong tài liệu đã tải."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt phát ban do virus, ngày 10, hồi phục chậm",
+     "Ban tái nổi khi nóng, má ửng đỏ",
+     "Đau và viêm nhẹ khớp nhỏ đối xứng sau nhiễm virus",
+     "Nghĩ nhiều parvovirus B19, chưa xác nhận",
+     "Đã tự dùng thuốc khớp không rõ loại"
+    ],
+    "phan_tich_chan_doan": [
+     "Triệu chứng mới là dữ kiện đắt nhất, phải trả lời: biến chứng, bệnh thứ hai, do thuốc, hay chính bệnh đó lộ mặt.",
+     "Lần lượt: nhiễm khuẩn khớp (sốt, nóng đỏ), thấp khớp cấp (tim, khớp lớn di chuyển, liên cầu), lupus (da, niêm mạc, thận, máu), viêm khớp tự phát (thời gian), rồi đến hậu virus.",
+     "Má ửng đỏ, ban loang lổ đến rồi đi, đau khớp là bộ ba gợi ý parvovirus B19 (CDC, About Parvovirus B19); ở người lớn và nữ đau khớp hay gặp hơn (CDC, Symptoms and Complications). Lượt 1 chưa có má đỏ nên chỉ gọi là sốt phát ban do virus; cái nhãn đó vẫn đúng.",
+     "Khỏi chậm hơn dự kiến: ban và khớp có thể lai rai vài tuần. Bất thường là khi sốt lại, khớp sưng rõ, thêm cơ quan khác, hoặc kéo tới 6 tuần (mốc của viêm khớp tự phát, QĐ 3312/2015 mục 1.1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Không cần chuyển tuyến hôm nay. Cần một kế hoạch có mốc để 'chờ' không thành 'bỏ quên'.",
+     "Hỏi về thuốc của người nhà ở mọi lần tái khám: đau là lúc người ta lấy thuốc có sẵn cho trẻ.",
+     "Vẫn chưa có xét nghiệm máu: ghi rõ chẩn đoán là lâm sàng, và thỏa thuận trước với bà, mẹ rằng nếu đến lần hẹn (2 tuần, mốc bác sĩ chọn, không lấy từ tài liệu) khớp còn sưng thì sẽ lấy máu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg/viên",
+      "lieu": "1 viên/lần; không quá 4 viên/24 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, cách nhau ít nhất 4–6 giờ",
+      "so_ngay": "Khi còn đau; đau quá 3 ngày liên tục thì báo lại",
+      "ghi_chu": "10–15 mg/kg, tối đa 60 mg/kg/ngày; trẻ không tự dùng quá 3 ngày nếu không hỏi bác sĩ (WHO 2025 mục 4.2.1). Trần khác nguồn: 3 g/ngày (QĐ 3610/2015, ngộ độc paracetamol mục 6), 4 g/ngày từ 30 kg (WHO AWaRe 2022 Bảng 6.4); 60 mg/kg (2.640 mg) thận trọng nhất."
+     }
+    ],
+    "dan_do": [
+     "Khám ngay khi: sốt lại, một khớp sưng nóng đỏ, không đi hoặc không cầm nắm được, đau ngực, khó thở, loét miệng, phù, nước tiểu bọt hoặc đỏ.",
+     "Hẹn sau 2 tuần; chụp ảnh ban, ghi số phút cứng khớp mỗi sáng. Khớp còn viêm khi đó thì làm xét nghiệm máu; tới 6 tuần thì khám thấp khớp nhi (QĐ 3312/2015, mục 1.1).",
+     "Đi học lại được; xin cô cho nghỉ viết lâu khi tay cứng.",
+     "Không tự dùng thuốc khớp của người lớn, không aspirin, không kháng sinh còn thừa.",
+     "Cô Út giữ lịch khám sản, đưa kết quả cho bác sĩ sản đọc."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà giữ lời hẹn, không cho uống amoxicillin thừa, đem ba gói thuốc khớp đến bỏ. Sau 2 tuần khớp không còn sưng, chỉ cứng khoảng 10 phút mỗi sáng nên chưa phải lấy máu; ban chỉ ửng lên sau thể dục; bé đi học, phải xin hoãn bài kiểm tra viết. Đến tuần thứ 5 kể từ ngày sốt mới hết hẳn đau khớp và ban, lâu hơn nhiều so với 'vài bữa' bà chờ đợi; không phải làm xét nghiệm, không phải chuyển khoa. Cô Út được bác sĩ sản theo dõi, lần siêu âm sau thai phát triển bình thường. Em bé không bị bệnh. Tác nhân virus không bao giờ được xác định; hồ sơ ghi chẩn đoán lâm sàng và hai lần gia đình từ chối lấy máu.",
+ "nhieu": [
+  "Bà đòi 'trụ sinh', 'chích một mũi' ở cả hai lượt.",
+  "Thuốc đau khớp tự mua (ibuprofen), rồi gói thuốc khớp không nhãn của bà.",
+  "Đau khớp nổi bật kéo suy nghĩ sang bệnh khớp, dễ quên sốt xuất huyết ở lượt 1.",
+  "Mẹ mới sinh: chuyện em bé che mất câu hỏi về người mang thai tới thăm."
+ ],
+ "bai_hoc_bien": [
+  "Không điển hình: ban mọc ở chi trước, còn sốt, đau khớp nổi bật; vẫn phải đi qua sởi, rubella, sốt xuất huyết bằng tiêm chủng, dịch tễ, thứ tự ban, dấu hiệu cảnh báo.",
+  "Sau sinh: hỏi ai trong nhà mới sinh, ai đang mang thai, ai tới thăm. Người cần được bảo vệ có khi không phải người ngồi trước mặt.",
+  "Từ chối xét nghiệm: giải thích, ghi hồ sơ, phương án B có mốc; không coi như đã loại trừ.",
+  "Đòi kháng sinh: công nhận nỗi lo, nói điều gì bảo vệ được em bé, hẹn ngày xem lại.",
+  "Triệu chứng mới sau sốt: xét lần lượt nhiễm khuẩn, thấp khớp cấp, lupus, viêm khớp mạn, thuốc, rồi mới yên tâm với hậu virus.",
+  "Lý do thật (sợ khó có con) chỉ lộ khi hỏi; trả lời bằng điều có bằng chứng, không hứa quá."
+ ],
+ "diem_nho": [
+  "Chưa loại sốt xuất huyết: chỉ paracetamol, không ibuprofen, aspirin (QĐ 2760/2023 mục IV.A.1).",
+  "Ngoại trú nghi sốt xuất huyết: khám mỗi ngày đến khi hết sốt 2 ngày (QĐ 2760/2023 Phụ lục 21).",
+  "Chưa loại rubella: cách ly 7 ngày từ khi phát ban, tránh thai phụ (QĐ 2354/2013).",
+  "Đau khớp ở trẻ: viêm khớp tự phát thiếu niên chỉ đặt khi trên 6 tuần (QĐ 3312/2015)."
+ ],
+ "nguon": [
+  "QĐ 2760/2023 – Bộ Y tế, Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue (TL-0029): mục II, III.1.1, III.2, IV.A, Phụ lục 3, 21, 24",
+  "WHO 2025 – Guidelines for clinical management of arboviral diseases (TL-0042): mục 4.2.1, 4.2.3",
+  "QĐ 1019/2025 – Bộ Y tế, Hướng dẫn chẩn đoán và điều trị bệnh Sởi (TL-0238): mục 2.1, 2.2.3, 2.4, 3.1, 5.1.1",
+  "QĐ 3312/2015 – Bộ Y tế, bệnh thường gặp ở trẻ em (TL-0037): bài Viêm khớp tự phát thiếu niên, bài Lupus",
+  "QĐ 5642/2015 – Bộ Y tế, bệnh truyền nhiễm (TL-0038): bài Thủy đậu mục 4.3 (aspirin, hội chứng Reye)",
+  "QĐ 708/2015 – Bộ Y tế, Hướng dẫn sử dụng kháng sinh (TL-0015)",
+  "QĐ 3610/2015 – Bộ Y tế, ngộ độc (TL-0035): bài ngộ độc paracetamol mục 6",
+  "WHO AWaRe 2022 – The WHO AWaRe antibiotic book (TL-0018): Bảng 6.4",
+  "WHO 2013 – Pocket book of hospital care for children (TL-0250): mục 6.11, Bảng 20",
+  "NICE NG143 2021 (TL-0262): mục 1.2.12",
+  "Nguồn bổ sung tự tìm – QĐ 2354/QĐ-BYT 2013, chẩn đoán và điều trị rubella (đọc qua bản đăng trên LuatVietnam): https://luatvietnam.vn/y-te/quyet-dinh-2354-qd-byt-bo-y-te-84424-d1.html",
+  "Nguồn bổ sung tự tìm – WHO, Rubella fact sheet: https://www.who.int/news-room/fact-sheets/detail/rubella",
+  "Nguồn bổ sung tự tìm – CDC, Rubella Symptoms and Complications: https://www.cdc.gov/rubella/signs-symptoms/index.html",
+  "Nguồn bổ sung tự tìm – CDC, About Parvovirus B19: https://www.cdc.gov/parvovirus-b19/about/index.html ; Symptoms and Complications: https://www.cdc.gov/parvovirusb19/symptoms-complications.html ; Infection control: https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/parvovirus.html",
+  "Nguồn bổ sung tự tìm – DailyMed, nhãn ibuprofen và famotidine, mục 8.3: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b6895176-efb1-472e-8b6f-2987e8e67684&type=display",
+  "Ảnh da HA-DA-1151, HA-DA-1152: SCIN (Google Research & Stanford), case -4146954066957570440, nhãn Viral Exanthem."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-25 – bản 1, 2 lượt (ve_hen, ve_hen). Không khóa CLS: cơ sở làm được, gia đình từ chối.",
+  "Hư cấu (không trích nguồn): nhân vật, lịch sốt, sổ tiêm, kết quả khám, diễn tiến, kết cục; mốc hẹn 2 tuần.",
+  "Thiếu tài liệu: bài rubella trong kho chỉ có mục lục (dùng QĐ 2354 đọc qua LuatVietnam); căn nguyên, thời gian của sốt phát ban; parvovirus B19 không có trong kho (dùng CDC); liên quan giữa sốt phát ban và vô sinh.",
+  "Ibuprofen ở lượt 2 chỉ để mức a (chưa có công thức máu), không đưa vào đơn chuẩn.",
+  "Ảnh: hai ảnh SCIN là ảnh người khác, da sáng; ảnh 1152 minh họa ban loang lổ, không phải ban lưới điển hình."
+ ]
+}
