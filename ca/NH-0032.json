@@ -1,0 +1,743 @@
+{
+ "ma_ca": "NH-0032",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – 2026-12-25",
+ "benh": "NH_nhiem_khuan_ho_hap_tren_cap",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Nhiễm khuẩn hô hấp trên cấp (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Viêm tai giữa cấp"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "gioi": "Nữ",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Tiếp xúc động vật (chó và đàn gà vịt ở quê ngoại cuối tuần)",
+  "thuoc_dang_dung": "Thuốc đái tháo đường đang dùng (metformin của mẹ đang cho con bú; bé không dùng)",
+  "ly_do_that_su_den_kham": "Muốn được nghỉ khỏi công việc (mẹ cần giấy nghỉ chăm con ốm)",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu"
+ },
+ "benh_nhan": {
+  "ten": "Đoàn Bảo Nghi",
+  "tuoi": 0.67,
+  "gioi": "Nữ",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 8.2,
+  "chieu_cao": 69,
+  "xung_ho": "Bé 8 tháng chưa nói, chỉ khóc và ê a. Mẹ, chị Trịnh Thị Cẩm Loan, 30 tuổi, kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em', gọi con là 'bé Nghi' hoặc 'con em'. Giọng miền Tây: 'hông', 'hà', 'nè', 'ha bác'.",
+  "tinh_cach": "Chị Loan là công nhân xưởng chế biến tôm đông lạnh, hết thai sản và đi làm lại được hai tháng, chồng làm công trình xa. Xởi lởi, hay cười xòa, quen nói 'hông sao đâu'. Hỏi cảm giác chung thì chị cho qua; hỏi bằng thứ đếm được (bú mấy phút, mấy tã, mấy muỗng) thì chị kể rất rõ. Đang thiếu ngủ.",
+  "kieu_nhieu": "Phủ nhận, giảm nhẹ triệu chứng: 'bé nhõng nhẽo thôi', 'vẫn bú được', 'hông sổ mũi hông ho gì hết'. Chị sợ bác sĩ bắt nằm viện (không ai phụ) và sợ bị trách là thuốc của mình làm con bệnh. Chỉ câu hỏi chức năng, cụ thể, không phán xét mới mở được.",
+  "nguoi_nha": "Mẹ bé, chị Cẩm Loan, đi một mình bằng xe máy. Mẹ trả lời thay toàn bộ (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Mẹ bé (chị Loan)",
+  "ngoai_hinh": {
+   "da": "#f1c7a0",
+   "toc": "#2a1d17",
+   "kieuToc": "tre",
+   "ao": "#f6b6c1",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a577",
+    "toc": "#1c130f",
+    "kieuToc": "buoc",
+    "ao": "#7fa7c9",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 8 tháng bú hay nhả, trớ sữa, quấy đêm từ hôm qua; mẹ nghĩ không có gì nặng",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Trạm y tế xã không làm được xét nghiệm nào (không công thức máu, CRP, test nhanh, que thử), không X-quang, siêu âm, CT, nội soi. Có nhiệt kế, ống nghe, đèn soi tai có bóng bóp, cân, thước, máy đo SpO₂ đầu dò trẻ em. Bệnh viện khu vực cách 20 km; quyết định bằng hỏi bệnh, khám và dặn dò."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chiều thứ Ba, chị Loan bế bé gái 8 tháng đến trạm y tế xã vì từ hôm qua bé bú hay nhả ra, trớ sữa, quấy đêm. Cân 8,2 kg. Trạm không làm được xét nghiệm nào.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé thở 42 l/p, SpO₂ 98%, không rút lõm, còn uống được và không có dấu hiệu nguy hiểm: chưa đủ tiêu chuẩn viêm phổi nặng hay bệnh rất nặng để nằm viện (QĐ 101/2014 mục V; WHO 2013 Bảng 7). Chị Loan đi một mình, bé nằm khoa đông trẻ ốm dễ lây thêm, mà chỗ nghẹt mũi làm bé bỏ bú vẫn giải quyết bằng nhỏ và hút mũi. Chị vốn sợ nằm viện, lần sau dễ giấu triệu chứng kỹ hơn.",
+    "chuyen_tuyen": "Chuyển bé đi 20 km chỉ để chụp X-quang và thử máu vì trạm không có là không cần: viêm phổi ở trẻ 2–59 tháng được nhận ra bằng thở nhanh, rút lõm, và bé đang không có (WHO 2013 Bảng 7; QĐ 708/2015 mục 3.1). Phim trong 2–3 ngày đầu còn có thể bình thường (QĐ 101/2014 mục VI), nên không thay được việc khám lại. Mẹ mất thêm một buổi, bé chờ giữa nhiều trẻ bệnh."
+   },
+   "loi_mo": "Bác sĩ ơi, từ hôm qua tới giờ bé nhà em bú cứ nhả ra hoài, trớ mấy lần, đêm khóc hông chịu ngủ. Chắc hông có gì nặng đâu ha bác, bé còn cười với em nè.",
+   "sinh_hieu": {
+    "mach": 142,
+    "ha": "Không đo",
+    "nhiet": "38,1",
+    "nhip_tho": 42,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Từ sáng thứ Hai bé bú hay nhả ra, trớ sữa 2–3 lần, đêm quấy không ngủ; hôm nay đi phân lỏng 2 lần. Mẹ nghĩ bé nhõng nhẽo, hoặc 'bụng dạ'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Tối qua mẹ kẹp nách 38,4 °C, trưa nay 38,0 °C; chưa cho uống thuốc hạ sốt. Lúc đầu mẹ chỉ nói 'ấm đầu chút xíu'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt: có đo không, bao nhiêu"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Bình thường bú mỗi cữ khoảng 15 phút, nay 5–6 phút là nhả ra, há miệng thở rồi mới bú lại. Cháo chỉ 3–4 muỗng (thường nửa chén). 24 giờ qua thay 5 tã ướt (thường 7). Vẫn uống được, không nôn hết mọi thứ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng bú, ăn, tã ướt (hỏi bằng số)"
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Từ hôm qua thở khụt khịt, ngủ há miệng, trong mũi nghe 'khò khò'. Mũi không chảy ra ngoài nên mẹ cho là không sổ mũi. Vài tiếng ho lúc bú sặc, trớ ra có nhớt trắng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nghẹt mũi, tiếng thở, ho"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Không co giật, không li bì khó đánh thức, không tím, không thở rít. Lúc bớt nóng vẫn chơi, cười. Mẹ không thấy ngực lõm hay thở hổn hển khi ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "tai_tieu",
+     "noi_dung": "Không dụi hay kéo tai, không chảy mủ tai. Tiểu vàng nhạt, không khóc khi tiểu, không mùi hôi. Phân lỏng sệt, không máu, bụng không chướng; trớ ra sữa và nhớt, không vọt, không xanh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tai, tiểu, phân, kiểu trớ"
+    },
+    {
+     "id": "lay",
+     "noi_dung": "Ban ngày bé gửi nhóm trẻ gia đình 5 bé; tuần trước có một bé sổ mũi, ho. Ở nhà chưa ai sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc người bệnh"
+    },
+    {
+     "id": "con_vat",
+     "noi_dung": "Chủ nhật về quê ngoại: bé được bế chơi với con chó, ngồi sát chuồng gà vịt (khoảng 30 con thả vườn). Gà vịt khỏe, không con nào ốm hay chết; chó không cắn, không cào bé. Bà ngoại bảo bé 'dính hơi con vật'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc động vật; gà vịt có ốm, chết không"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh đủ tháng 39 tuần, 3,2 kg; bú mẹ hoàn toàn 6 tháng rồi ăn dặm; đã tiêm 3 mũi vắc xin phối hợp lúc 2, 3, 4 tháng. Chưa từng khò khè hay nằm viện, không dị ứng thuốc. Chưa uống thuốc gì đợt này, không mật ong, không thuốc nhỏ mũi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử, tiêm chủng, thuốc bé đã dùng"
+    },
+    {
+     "id": "thuoc_me",
+     "noi_dung": "Mẹ bị đái tháo đường thai kỳ; xét nghiệm đường huyết sau sinh kết luận đái tháo đường típ 2, uống metformin 850 mg × 2 lần/ngày. Nghe chị cùng xưởng nói thuốc qua sữa làm con tụt đường, tiêu chảy, nên từ tối qua chị cho bú bớt, pha thêm sữa công thức (bé bỏ dở) và tự bỏ cữ thuốc tối qua, sáng nay.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Mẹ đang dùng thuốc gì; cách cho bú có đổi không",
+     "dieu_kien_lo": "Hỏi mẹ có bệnh gì, đang dùng thuốc gì; hoặc bé có uống sữa khác không, vì sao đổi cách cho bú."
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Chị đi ca 6 giờ sáng, hai đêm gần như không ngủ; tổ trưởng chỉ cho nghỉ khi có giấy nghỉ hưởng bảo hiểm xã hội. Chị muốn được ở nhà chăm con, nhưng sợ kể bé nặng quá thì bác sĩ bắt nằm viện.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Công việc, người chăm bé, mong muốn hôm nay",
+     "dieu_kien_lo": "Hỏi mẹ đi làm gì, ai trông bé, hôm nay mong được giúp gì, có cần giấy tờ gì không."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, quấy khi khám, mẹ dỗ nín ngay, cười khi được bế. Môi hồng, miệng ướt, khóc có nước mắt, thóp trước phẳng, mắt không trũng, véo da bụng mất ngay, đầu chi ấm, đổ đầy mao mạch dưới 2 giây.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 8,2 kg (sổ tiêm chủng tháng trước 8,15 kg), dài 69 cm. Chưa sụt cân.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Hai hốc mũi đọng nhầy đặc, vảy khô quanh lỗ mũi, niêm mạc đỏ nề; ngậm miệng thì thở khụt khịt. Họng đỏ nhẹ, một vệt nhầy trắng đục chảy từ vòm xuống thành sau; amidan nhỏ, không mủ, không giả mạc. Hai màng nhĩ xám hơi đục, hơi lõm, hồng nhẹ ở viền khi bé khóc, không phồng, không chảy mủ, bóp bóng vẫn di động.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 42 l/p (đếm trọn 1 phút khi bé yên). Không rút lõm lồng ngực, không phập phồng cánh mũi, không thở rên, không thở rít. Trước hút mũi nghe tiếng ồn dội từ mũi họng; sau hút mũi rì rào phế nang đều hai bên, không ran ẩm, không ran rít.",
+     "k": 1,
+     "hien": "Nhịp thở 42 l/p (đếm trọn 1 phút khi bé yên, sau hút mũi). Không rút lõm lồng ngực, không phập phồng cánh mũi.",
+     "media": [
+      {
+       "vi_tri": "Phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Nhịp tim 142 l/p, đều, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim 142 l/p, đều.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh, đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, gan lách không to, ấn không khóc thét.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban, không chấm hay mảng xuất huyết, không vết cắn, cào.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Vài hạch nhỏ góc hàm, mềm, di động. Cổ mềm. Sau tai không sưng đỏ.",
+     "k": 0
+    },
+    "quan_sat_bu_me": {
+     "a": "Bé ngậm bắt vú đúng, mút chưa đầy 2 phút thì nhả ra, há miệng thở, quấy. Sau khi nhỏ nước muối và hút mũi nhẹ, bé bú liền khoảng 8 phút, nuốt đều, không sặc.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "que_nt": {
+     "v": "n",
+     "r": "Trạm không có que thử nước tiểu (không làm được xét nghiệm nào).",
+     "n": "Bé có ổ nhiễm hô hấp rõ: không thử nước tiểu thường quy ở trẻ từ 3 tháng có dấu hiệu của nhiễm khuẩn khác, nhưng còn không khỏe mà chưa chắc chẩn đoán thì cân nhắc (NICE NG224 mục 1.1.4); khi đó chuyển nơi làm được."
+    },
+    "glu_mm": {
+     "v": "n",
+     "r": "Trạm không có máy thử đường huyết mao mạch.",
+     "n": "Bé tỉnh, bú được sau thông mũi; metformin qua sữa rất ít (LactMed/drugs.com; Briggs 2005). Li bì khó đánh thức hoặc co giật thì chuyển gấp, không chờ thử."
+    },
+    "nhi_luong": {
+     "v": "n",
+     "r": "Không có máy đo nhĩ lượng.",
+     "n": "Đèn soi tai có bóng bóp cho thấy màng nhĩ không phồng, còn di động."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng – V.A cấp) nghĩ do virus ở nhũ nhi 8 tháng, biểu hiện không điển hình (bú kém, trớ, đi lỏng, mũi không chảy ra ngoài), không dấu hiệu nguy hiểm, chưa mất nước",
+     "ok": 1,
+     "n": "Sốt, khụt khịt, ngủ há miệng, mũi đọng nhầy, nhầy từ vòm chảy xuống, màng nhĩ xám đục hơi lõm, bú đỡ hẳn sau thông mũi; trẻ cùng nhóm đang sổ mũi (QĐ 5643/2015, Viêm V.A mục 3.1.1.1: trẻ nhỏ ngạt mũi, bỏ ăn, bỏ bú)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Thở 42 l/p, dưới ngưỡng ≥ 50 l/p cho 2–11 tháng (WHO 2013 Bảng 7; QĐ 708/2015 mục 3.1) và dưới > 50 l/p cho 6–12 tháng (NICE NG143 mục 1.2.22); không rút lõm, không ran, SpO₂ 98%."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Màng nhĩ không phồng, không đỏ rực, còn di động, không đau hay chảy mủ tai (AAP 2013 KAS 1A–1C, áp cho trẻ 6 tháng–12 tuổi; QĐ 5643, Viêm tai giữa cấp trẻ em mục 3.1.1)."
+    },
+    {
+     "t": "Viêm tiểu phế quản",
+     "n": "Không ho dai dẳng, không thở nhanh, không rút lõm, không ran rít hay ran nổ (NICE NG9 mục 1.1.3). Mới ngày 2: theo dõi tiếp vì triệu chứng thường đỉnh ngày 3–5 (mục 1.1.2)."
+    },
+    {
+     "t": "Nhiễm khuẩn tiết niệu",
+     "n": "Bé gái sốt nên phải nghĩ tới, nhưng có nguyên nhân hô hấp giải thích được, không khóc khi tiểu (NICE NG224 mục 1.1.4 và Bảng 1). Sốt kéo dài mà hết dấu hiệu hô hấp thì phải thử nước tiểu."
+    },
+    {
+     "t": "Tác dụng phụ của metformin qua sữa mẹ (tiêu chảy, hạ đường huyết)",
+     "n": "Lượng qua sữa dưới 0,5% liều mẹ theo cân (LactMed/drugs.com 2025); 3 trẻ bú mẹ uống metformin có đường huyết bình thường (Briggs 2005). Mẹ uống đã nhiều tháng bé vẫn khỏe, triệu chứng đến cùng sốt."
+    },
+    {
+     "t": "Cúm lây từ gia cầm",
+     "n": "Gà vịt khỏe, không con nào ốm, chết. Tiếp xúc với gia cầm, động vật nhiễm bệnh (sống hoặc chết) hay môi trường nhiễm là nguy cơ chính (WHO, cúm động vật): có thì đổi hẳn xử trí."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhỏ mũi natri clorid 0,9% và hút nhẹ trước mỗi cữ bú và trước khi ngủ; làm mẫu cho mẹ tại trạm",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4 (làm sạch dịch mũi trước cữ bú); QĐ 5643, Viêm V.A cấp mục 4.2 (hút mũi, rỏ mũi để dễ thở); QĐ 3312, bài Cúm (nhỏ mũi NaCl 0,9%)."
+    },
+    {
+     "t": "Tiếp tục bú mẹ, chia nhiều cữ, bú thêm khi sốt; không cắt sữa mẹ vì thuốc tiểu đường của mẹ",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4 (dịch như thường lệ, thêm sữa mẹ khi sốt, uống ít một nhiều lần); ADA 2026 khuyến cáo 15.28 (khuyến khích cho bú ở mọi người mẹ đái tháo đường); LactMed/drugs.com: lượng metformin vào sữa thấp."
+    },
+    {
+     "t": "Khuyên mẹ uống lại metformin đúng đơn, không tự bỏ; giải thích nỗi lo qua sữa; dặn mẹ tái khám đái tháo đường của mình",
+     "v": "c",
+     "n": "Metformin qua sữa thấp, chưa thấy tác hại ở trẻ bú mẹ (LactMed/drugs.com; Briggs 2005). Thận trọng hơn ở sơ sinh, sinh non hoặc mẹ suy thận (LactMed/drugs.com): bé này 8 tháng, đủ tháng."
+    },
+    {
+     "t": "Paracetamol 120 mg/5 mL: 4 mL (96 mg) mỗi lần khi sốt làm bé khó chịu, cách ít nhất 6 giờ, tối đa 4 lần/24 giờ",
+     "v": "c",
+     "n": "AWaRe 2022: 10–15 mg/kg mỗi 6 giờ (6–<10 kg: 100 mg); 96 mg = 11,7 mg/kg, cả ngày ≤ 384 mg, dưới trần 60 mg/kg = 492 mg (QĐ 3312, Co giật do sốt mục 4.1). Ngưỡng dùng: theo mức khó chịu (NICE NG143 mục 1.6.4–1.6.5), hoặc sốt ≥ 39 °C làm bé khó chịu (WHO 2013 mục 4.4), hoặc ≥ 38,5 °C (QĐ 3312, Viêm phổi do vi khuẩn): cả ba cách đều chấp nhận."
+    },
+    {
+     "t": "Không kê kháng sinh",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4 (kháng sinh không hiệu quả, không phòng được viêm phổi); QĐ 5643, Viêm V.A cấp mục 4.1 (chủ yếu điều trị triệu chứng, chỉ dùng khi nghi nhiễm khuẩn hoặc đe dọa biến chứng). Cách theo bài Viêm mũi họng cấp xem mục amoxicillin."
+    },
+    {
+     "t": "Kê amoxicillin theo phác đồ viêm mũi họng cấp của QĐ 5643",
+     "v": "a",
+     "n": "QĐ 5643/2015, Viêm mũi họng cấp tính mục 4.1, 4.3.1 (chưa xét nghiệm thì điều trị như liên cầu, amoxicillin 10 ngày; không nêu tuổi). Có nguồn Bộ Y tế nên không trừ điểm, nhưng không phải lựa chọn chính: nhiều nhầy mũi gợi ý virus, bé đang uống kém."
+    },
+    {
+     "t": "Đếm nhịp thở mẫu cùng mẹ, ghi giấy dấu hiệu phải đi ngay và cách theo dõi tã ướt, lượng bú",
+     "v": "c",
+     "n": "Ngưỡng ≥ 50 l/p (WHO 2013 Bảng 7; QĐ 708 mục 3.1), NICE NG143 ghi > 50 l/p cho 6–12 tháng; dấu hiệu nguy hiểm theo QĐ 2341/2024 (IMCI) và NICE NG143 mục 1.7.2–1.7.3."
+    },
+    {
+     "t": "Hẹn khám lại sau 2 ngày (thứ Năm), đến sớm khi có dấu hiệu nặng",
+     "v": "c",
+     "n": "Mốc 2 ngày là người soạn chọn, sớm hơn mốc 5 ngày nếu không đỡ (WHO 2013 Bảng 7; QĐ 2341 Bảng kiểm 8), vì bé bú giảm, biểu hiện không điển hình và mẹ hay nói giảm."
+    },
+    {
+     "t": "Cấp giấy chứng nhận nghỉ việc hưởng BHXH cho mẹ chăm con ốm ngoại trú, đúng chẩn đoán, số ngày theo tình trạng bé (đến ngày hẹn)",
+     "v": "c",
+     "n": "TT 25/2025/TT-BYT, Điều 10 và Mẫu số 07 (trẻ dưới 7 tuổi ghi tên cha, mẹ; tối đa 30 ngày mỗi lần cấp); Luật BHXH 2024: con dưới 3 tuổi tối đa 20 ngày/năm. Số ngày cho đợt này: không có trong tài liệu, người soạn chọn đến ngày hẹn."
+    },
+    {
+     "t": "Hẹn khám lại sau 5 ngày thay vì 2 ngày, vẫn dặn đủ dấu hiệu nặng",
+     "v": "a",
+     "n": "Đúng mốc WHO 2013 Bảng 7 và QĐ 2341 Bảng kiểm 8, nhưng bé này bú giảm và mẹ hay giảm nhẹ nên hẹn sớm hơn an toàn hơn."
+    },
+    {
+     "t": "Khuyên ngưng bú mẹ, chuyển sữa công thức vì mẹ đang uống metformin",
+     "v": "w",
+     "n": "Trái ADA 2026 khuyến cáo 15.28; lượng thuốc qua sữa thấp (LactMed/drugs.com); bé đang bỏ dở sữa công thức, đổi sữa làm uống càng ít."
+    },
+    {
+     "t": "Cho ibuprofen hạ sốt",
+     "v": "w",
+     "n": "Sốt ngày 2, trạm không loại trừ được sốt xuất huyết: không dùng ibuprofen, aspirin, analgin khi nghi Dengue (QĐ 2760/2023)."
+    },
+    {
+     "t": "Kê thuốc ho có codein, atropin hoặc cồn",
+     "v": "h",
+     "n": "WHO 2013 mục 4.4: có thể gây hại, không dùng."
+    },
+    {
+     "t": "Kê thuốc long đờm, tiêu nhầy để 'cho bé dễ thở'",
+     "v": "w",
+     "n": "WHO 2013 mục 4.4: không dùng thuốc tiêu nhầy cho ho, cảm lạnh; chỗ bé nghẹt là mũi."
+    },
+    {
+     "t": "Kê thuốc nhỏ mũi co mạch hoặc có hoạt chất của người lớn",
+     "v": "w",
+     "n": "WHO 2013 mục 4.4: không dùng thuốc nhỏ mũi có hoạt chất. QĐ 5643 Viêm V.A mục 4.2 có ephedrin 1%, argyron 1% cho trẻ nhỏ: dùng đúng hai thuốc này không bắt buộc và không phải đáp án chính."
+    },
+    {
+     "t": "Ghi khống 'viêm phổi' để mẹ được nghỉ dài ngày",
+     "v": "w",
+     "n": "Bé không thở nhanh, không rút lõm, không ran (WHO 2013 Bảng 7). Giấy phải theo tình trạng thật; ghi khống còn làm người khám sau điều trị sai."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng – V.A cấp) nghĩ do virus, ngày bệnh thứ 2",
+     "Nhũ nhi 8 tháng, biểu hiện không điển hình: bú kém, trớ, đi lỏng, quấy đêm, mũi không chảy ra ngoài",
+     "Không viêm phổi, không viêm tai giữa cấp, không dấu hiệu nguy hiểm toàn thân, chưa mất nước",
+     "Mẹ đái tháo đường típ 2, tự cho bú bớt và bỏ metformin vì hiểu lầm; mẹ cần giấy nghỉ chăm con"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi theo thứ tự: dấu hiệu nguy hiểm → sốt có đo không → bú, ăn, tã bằng con số → mũi, tiếng thở, ho → tai, tiểu, phân → người và vật tiếp xúc → thuốc của bé và của mẹ → mẹ mong gì. Mẹ nói giảm nên câu 'bé bú được không?' cho câu trả lời 'được'; câu 'mỗi cữ mấy phút?' mới lộ bé chỉ còn 5–6 phút.",
+     "Vì sao vẫn nghĩ đường hô hấp trên khi 'không sổ mũi, không ho': ở trẻ nhỏ, V.A cấp biểu hiện bằng ngạt mũi, bỏ ăn, bỏ bú; khám thấy nhầy từ vòm chảy xuống, màng nhĩ xám đục hơi lõm do tắc vòi (QĐ 5643/2015, Viêm V.A mục 3.1.1.1). Bé phải nhả vú để thở; thông mũi xong bú liền 8 phút.",
+     "Trớ và 2 lần phân lỏng dễ kéo sang 'rối loạn tiêu hóa': chưa đủ tiêu chảy (từ 3 lần/ngày trở lên, Quy trình tiêu chảy cấp trẻ em BYT 2024), bụng mềm, không mất nước. QĐ 5643 cũng kể rối loạn đi ngoài trong biến chứng của V.A (Viêm V.A mục 5).",
+     "Cái suýt làm bỏ qua: mẹ có sẵn hai lời giải thích (nhõng nhẽo, sữa có thuốc) và chuyện con vật. Không lời nào giải thích được sốt 38,4 °C kèm mũi đọng nhầy; trong khi nhóm trẻ có bạn đang sổ mũi.",
+     "Loại viêm phổi trên lâm sàng: đếm đủ 1 phút khi bé yên được 42 l/p (< 50: WHO 2013 Bảng 7, QĐ 708 mục 3.1), nhìn 1/3 dưới ngực không lõm, nghe sau hút mũi không ran, SpO₂ 98%.",
+     "Loại viêm tai giữa cấp: cần màng nhĩ phồng vừa–nặng hoặc chảy mủ tai mới, hoặc phồng nhẹ kèm đau tai mới hay đỏ rực, và phải có dịch tai giữa (AAP 2013 KAS 1A–1C). Viền hồng khi khóc không đủ.",
+     "Động vật: câu cần hỏi là gà vịt có ốm, chết không và chó có cắn, cào không. Gà vịt khỏe thì tiếp xúc này không giải thích bệnh; lây từ bạn cùng nhóm hợp lý hơn.",
+     "Metformin của mẹ không phải thủ phạm: lượng qua sữa dưới 0,5% liều mẹ theo cân (LactMed/drugs.com), đường huyết 3 trẻ bú mẹ đo được bình thường (Briggs 2005, trẻ mới sinh). Cái hại thật là mẹ cho bú bớt đúng lúc bé cần bú và bỏ điều trị đái tháo đường."
+    ],
+    "phan_tich_xu_tri": [
+     "Không viêm phổi, không dấu hiệu nguy hiểm: chăm sóc tại nhà (WHO 2013 Bảng 7; QĐ 708 mục 4.1). Không có xét nghiệm không làm đổi quyết định này.",
+     "Thông mũi là việc chính để giữ cữ bú (WHO 2013 mục 4.4); làm mẫu và thấy bé bú lại ngay tại trạm vừa là điều trị vừa là kiểm tra.",
+     "Kháng sinh: không (WHO 2013 mục 4.4; QĐ 5643 Viêm V.A mục 4.1). Bài Viêm mũi họng cấp của cùng QĐ 5643 (mục 4.1) lại cho kháng sinh khi chưa có xét nghiệm, vì nhằm vào liên cầu. Ở trẻ dưới 3 tuổi liên cầu nhóm A ít gặp, IDSA 2012 không khuyến cáo xét nghiệm thường quy. Hai cách được chấm như trên, đáp án chính là không kê.",
+     "Vì biểu hiện lệch chuẩn và trạm không có gì ngoài khám, độ an toàn nằm ở lịch khám lại gần và lời dặn đo được: số lần thở, số tã, số phút bú.",
+     "Giấy nghỉ là nhu cầu chính đáng: cấp đúng bệnh, đúng ngày. Nói thẳng 'bé chưa cần nằm viện' giúp chị Loan yên tâm kể thật."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% nhỏ mũi",
+      "ham_luong": "0,9%, lọ 10 mL",
+      "lieu": "2–3 giọt mỗi bên rồi hút nhẹ",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Trước mỗi cữ bú và trước khi ngủ, khi còn nghẹt",
+      "so_ngay": "Đến khi hết nghẹt mũi",
+      "ghi_chu": "WHO 2013 mục 4.4; QĐ 5643/2015 Viêm V.A mục 4.2; QĐ 3312/2015 bài Cúm. Số giọt: không có trong tài liệu đã tải, người soạn chọn."
+     },
+     {
+      "thuoc": "Paracetamol siro",
+      "ham_luong": "120 mg/5 mL",
+      "lieu": "4 mL (96 mg ≈ 11,7 mg/kg) mỗi lần, tối đa 4 lần/24 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt làm bé quấy, khó chịu; cách ít nhất 6 giờ",
+      "so_ngay": "Chỉ khi còn sốt; khám lại theo hẹn",
+      "ghi_chu": "AWaRe 2022 (10–15 mg/kg mỗi 6 giờ; 6–<10 kg: 100 mg); trần 60 mg/kg/24 giờ (QĐ 3312 Co giật do sốt mục 4.1). Không dùng cùng thuốc khác có paracetamol."
+     }
+    ],
+    "dan_do": [
+     "Mỗi cữ: nhỏ mũi, hút nhẹ, rồi mới cho bú; bú ít một, nhiều lần. Cháo ăn được bao nhiêu thì ăn, không ép.",
+     "Đếm nhịp thở đủ 1 phút khi bé ngủ hoặc nằm yên: từ 50 lần trở lên là đi ngay (WHO 2013 Bảng 7; QĐ 708 mục 3.1; NICE NG143 ghi > 50).",
+     "Đi ngay, ban đêm cũng đi: bỏ bú hoặc không uống được, nôn hết mọi thứ, li bì khó đánh thức, co giật (QĐ 2341/2024 IMCI); ngực lõm, thở rên, tím (WHO 2013 Bảng 7; QĐ 101/2014 mục V); thóp phồng (NICE NG143 mục 1.2.5).",
+     "Xem tã, miệng, nước mắt, thóp: ít tã, miệng khô, khóc không nước mắt, thóp lõm là thiếu nước (NICE NG143 mục 1.7.2).",
+     "Đến khám lại nếu nổi ban ấn không mất, sốt từ 5 ngày, mẹ thấy bé mệt hơn hay lo hơn (NICE NG143 mục 1.7.3).",
+     "Không mật ong (NICE NG120 mục 1.2.1 chỉ nêu cho người trên 1 tuổi), không thuốc ho, không thuốc nhỏ mũi người lớn.",
+     "Nhà ngoại có gà vịt ốm, chết thì không cho bé lại gần và báo trạm ngay.",
+     "Mẹ uống lại metformin đúng đơn, vẫn cho bé bú. Hẹn gặp lại thứ Năm, mang theo sổ tiêm chủng."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 (sau 2 ngày)",
+   "tiep_don": "Thứ Năm, ngày bệnh thứ 4, chị Loan đưa bé Nghi tái khám đúng hẹn. Từ lần trước bé được nhỏ, hút mũi và bú mẹ lại. Cân 8,15 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé đã hết sốt, thở 38 l/p, không rút lõm, bú khá hơn: chảy mũi và ho thêm lúc này không phải tiêu chuẩn nằm viện (QĐ 101/2014 mục V; WHO 2013 Bảng 7). Nằm viện khiến bé xa giấc ngủ quen, dễ lây thêm bệnh, mẹ tốn kém và đơn độc, trong khi việc cần làm vẫn là thông mũi và theo dõi có mốc.",
+    "chuyen_tuyen": "Chuyển đi chụp phim vì 'còn ho, chảy mũi' là quá tay: hầu hết đợt ho, cảm lạnh hết trong 14 ngày, chỉ ho từ 14 ngày mới cần tìm nguyên nhân khác (WHO 2013 mục 4.4), và lúc này bé không thở nhanh, không ran. Mẹ mất thêm một ngày, bé chịu tia X mà hướng xử trí không đổi."
+   },
+   "loi_mo": "Bác sĩ ơi, bé khỏe hơn nhiều rồi, hết nóng, chơi lại rồi. Còn chảy mũi, ho xíu hà, chắc hông sao đâu ha. Bác coi rồi ghi cho em nghỉ luôn tới tuần sau được hông?",
+   "sinh_hieu": {
+    "mach": 128,
+    "ha": "Không đo",
+    "nhiet": "37,3",
+    "nhip_tho": 38,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hết sốt từ sáng thứ Tư đến nay mà không phải uống thêm thuốc hạ sốt, hết đi lỏng. Chảy mũi trong nhiều hơn, có ho.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến từ lần trước"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Bú khoảng 10 phút mỗi cữ (trước bệnh 15 phút), cháo được gần nửa chén; 24 giờ qua 6 tã ướt. Đêm thức 2–3 lần, chủ yếu lúc nghẹt mũi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng bú, ăn, tã, giấc ngủ (hỏi bằng số)"
+    },
+    {
+     "id": "tho",
+     "noi_dung": "Mẹ đếm lúc bé ngủ được 36–40 l/p. Vài cơn ho lúc gần sáng, không tím, không ho rũ rượi; không thấy ngực lõm, không khò khè, không li bì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho, nhịp thở, dấu hiệu nặng"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Từ hôm qua bé sờ tai phải vài lần lúc buồn ngủ; chạm vào tai không khóc, không chảy nước tai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tai"
+    },
+    {
+     "id": "moi",
+     "noi_dung": "Nhóm trẻ thêm một bé ho; nhà chưa ai sốt. Gà vịt bên ngoại vẫn khỏe. Bé đã bú mẹ lại, bỏ sữa công thức; không dùng thuốc ho, mật ong hay kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiếp xúc mới, thuốc đã dùng thêm"
+    },
+    {
+     "id": "thuoc_me",
+     "noi_dung": "Mẹ uống metformin lại nhưng bữa có bữa không. Sáng nay thấy bé đang ngậm vỉ thuốc chị để trên chiếu; đếm lại đủ viên, vỉ không rách, bé không nôn. Chị ngại bị trách nên không kể.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Thuốc của mẹ: uống đều không, để ở đâu",
+     "dieu_kien_lo": "Hỏi mẹ uống thuốc tiểu đường lại đều chưa, thuốc cất ở đâu, bé có với tới không."
+    },
+    {
+     "id": "mong_muon",
+     "noi_dung": "Chồng chưa về được. Chị xin nghỉ tới tuần sau vì sợ nghỉ lắt nhắt bị xưởng trừ chuyên cần.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Mong muốn hôm nay, việc nghỉ làm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi, cười, với tay chụp ống nghe. Miệng ướt, khóc có nước mắt, thóp phẳng.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 8,15 kg (lần trước 8,2 kg).",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Mũi nhiều dịch trong, niêm mạc còn nề nhẹ. Họng hồng, ít nhầy thành sau. Màng nhĩ phải hơi hồng sau khi khóc, vẫn trong, không phồng, bóp bóng di động tốt; màng nhĩ trái xám. Ống tai không mủ; kéo vành tai, ấn sau tai không đau.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 38 l/p (đếm trọn 1 phút khi bé yên). Không rút lõm lồng ngực, không phập phồng cánh mũi. Sau ho và hút mũi, rì rào phế nang đều hai bên, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 38 l/p (đếm trọn 1 phút khi bé yên, sau hút mũi). Không rút lõm lồng ngực, không phập phồng cánh mũi.",
+     "media": [
+      {
+       "vi_tri": "Phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Nhịp tim 128 l/p, đều, không âm thổi.",
+     "k": 0,
+     "hien": "Tim 128 l/p, đều.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết.",
+     "k": 0
+    },
+    "quan_sat_bu_me": {
+     "a": "Sau nhỏ mũi, bé bú liền gần 10 phút, nuốt đều, không nhả ra thở.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "que_nt": {
+     "v": "n",
+     "r": "Trạm không có que thử nước tiểu.",
+     "n": "Đã hết sốt, có nguyên nhân hô hấp rõ (NICE NG224 mục 1.1.4)."
+    },
+    "nhi_luong": {
+     "v": "n",
+     "r": "Không có máy đo nhĩ lượng.",
+     "n": "Soi tai có bóng bóp đủ cho quyết định hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm khuẩn hô hấp trên cấp do virus đang đỡ một phần (ngày 4): hết sốt, bú khá hơn, còn chảy mũi và ho; không viêm phổi, không viêm tai giữa cấp",
+     "ok": 1,
+     "n": "Hết sốt trên 24 giờ, tươi, tăng lượng bú; chảy mũi trong và ho lộ rõ là diễn tiến thường của cảm lạnh, đa số hết trong 14 ngày (WHO 2013 mục 4.4)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Thở 38 l/p < 50, không rút lõm, không ran, SpO₂ 98% (WHO 2013 Bảng 7; QĐ 708 mục 3.1, 4.1)."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Sờ tai nhưng màng nhĩ còn trong, không phồng, di động, không đau khi chạm: không đủ tiêu chuẩn (AAP 2013 KAS 1A–1C)."
+    },
+    {
+     "t": "Viêm tiểu phế quản",
+     "n": "Đang trong đỉnh ngày 3–5 (NICE NG9 mục 1.1.2) nhưng không thở nhanh, không rút lõm, không ran (mục 1.1.3)."
+    },
+    {
+     "t": "Thất bại điều trị sớm / bệnh nặng lên",
+     "n": "Không sốt lại, bú và tã tốt hơn, nhịp thở giảm từ 42 xuống 38: đây là hồi phục chậm bình thường, chưa phải thất bại."
+    },
+    {
+     "t": "Nuốt phải metformin của mẹ",
+     "n": "Đủ số viên, vỉ không rách, bé tỉnh, không nôn: không có bằng chứng đã nuốt. Nguy cơ còn đó nên phải cất thuốc."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tiếp tục chăm sóc tại nhà: nhỏ, hút mũi trước bú và ngủ, bú mẹ nhiều cữ, cho ăn cháo trở lại dần",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4; QĐ 5643 Viêm V.A mục 4.2."
+    },
+    {
+     "t": "Giải thích vì sao chảy mũi, ho nhiều hơn mà vẫn là đỡ, và thời gian còn có thể kéo dài",
+     "v": "c",
+     "n": "Virus thường tự khỏi sau 3–5 ngày (QĐ 5643, Viêm mũi họng cấp mục 5.1); ho, cảm lạnh đa số hết trong 14 ngày, ho từ 14 ngày phải đánh giá lao, hen, ho gà (WHO 2013 mục 4.4)."
+    },
+    {
+     "t": "Không kê kháng sinh",
+     "v": "c",
+     "n": "Đang đỡ, không viêm phổi, không viêm tai; kháng sinh không phòng được viêm phổi (WHO 2013 mục 4.4; QĐ 5643 Viêm V.A mục 4.1)."
+    },
+    {
+     "t": "Kê amoxicillin theo phác đồ viêm mũi họng cấp của QĐ 5643",
+     "v": "a",
+     "n": "QĐ 5643 Viêm mũi họng cấp tính mục 4.1, 4.3.1: có nguồn Bộ Y tế, không trừ điểm; không phải lựa chọn chính vì bé đang đỡ."
+    },
+    {
+     "t": "Dặn lại dấu hiệu đi ngay, nhấn mạnh: sốt trở lại sau khi đã hết, thở nhanh (từ 50 lần/phút) hoặc lõm ngực thì đến ngay, không chờ hẹn",
+     "v": "c",
+     "n": "Bệnh đã giảm lại sốt cao trở lại là yếu tố nguy cơ nặng (QĐ 3312/2015, bài Cúm); thở nhanh, khó thở thì quay lại ngay (WHO 2013 mục 4.4). Mẹ đếm thử và nói lại được."
+    },
+    {
+     "t": "Cất thuốc của mẹ xa tầm với (không để trên chiếu, giường, túi xách mở); bé ngậm, nuốt hoặc thiếu viên thì đến cơ sở y tế ngay",
+     "v": "c",
+     "n": "Nghiên cứu cho thấy nuốt nhầm ≤ 1700 mg metformin ít gây hạ đường huyết ở trẻ khỏe, nhưng trẻ nhỏ nhất trong đó 15 tháng (Spiller 2000): không suy ra cho bé 8 tháng."
+    },
+    {
+     "t": "Cùng mẹ sắp lại giờ uống metformin theo ca làm, hẹn mẹ khám đái tháo đường của mình",
+     "v": "c",
+     "n": "Mẹ đang điều trị đái tháo đường típ 2; bỏ cữ vì quên và sợ. Cho bú vẫn được khuyến khích (ADA 2026 khuyến cáo 15.28); metformin qua sữa thấp (LactMed/drugs.com)."
+    },
+    {
+     "t": "Cấp thêm giấy nghỉ chăm con theo tình trạng (ví dụ thêm 2 ngày), giải thích vì sao chưa ghi trước cả tuần sau; khi cần thì khám lại để cấp tiếp",
+     "v": "c",
+     "n": "TT 25/2025/TT-BYT, Mẫu số 07: số ngày nghỉ căn cứ tình trạng sức khỏe, tối đa 30 ngày mỗi lần cấp; Luật BHXH 2024: con dưới 3 tuổi tối đa 20 ngày/năm. Hai ngày là người soạn chọn."
+    },
+    {
+     "t": "Hẹn khám lại nếu chưa đỡ hẳn trong 5 ngày, đến sớm khi có dấu hiệu",
+     "v": "c",
+     "n": "WHO 2013 Bảng 7 và QĐ 2341 Bảng kiểm 8: khám lại sau 5 ngày nếu không đỡ."
+    },
+    {
+     "t": "Đưa kháng sinh cho mẹ cầm về để tự cho uống 'phòng khi nặng'",
+     "v": "w",
+     "n": "Bé nặng lên cần được khám để phân loại viêm phổi (WHO 2013 Bảng 7); thuốc ở nhà làm mẹ chờ, không phòng được viêm phổi (mục 4.4)."
+    },
+    {
+     "t": "Kê thuốc ho, long đờm, kháng histamin hoặc nhỏ mũi co mạch vì còn ho, chảy mũi",
+     "v": "w",
+     "n": "WHO 2013 mục 4.4: không dùng thuốc ho codein/atropin/cồn, long đờm, nhỏ mũi có hoạt chất."
+    },
+    {
+     "t": "Ghi 'viêm phổi' để cấp giấy nghỉ cả tuần sau",
+     "v": "w",
+     "n": "Không có viêm phổi; giấy phải đúng tình trạng thật (TT 25/2025, Mẫu số 07: mô tả tình trạng sức khỏe, ghi mã ICD-10 và tên bệnh)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm khuẩn hô hấp trên cấp do virus, ngày 4, đỡ một phần",
+     "Không viêm phổi, không viêm tai giữa cấp, không dấu hiệu nguy hiểm, chưa mất nước",
+     "Nguy cơ bé nuốt phải metformin; mẹ uống thuốc không đều"
+    ],
+    "phan_tich_chan_doan": [
+     "So hai lượt bằng số: nhiệt 38,1 → 37,3 °C; thở 42 → 38; bú 5–6 → 10 phút; tã 5 → 6; cân 8,2 → 8,15 kg (gần như không đổi). Hướng đi tốt nhưng chưa về mức trước bệnh: đỡ một phần.",
+     "Mũi chảy ra ngoài và ho rõ hơn không phải nặng lên: lần trước mũi đặc bị tắc ở trong. Bức tranh nay điển hình hơn, củng cố chẩn đoán cũ.",
+     "Sờ tai buộc phải soi lại tai mỗi lần khám: V.A cấp dễ kéo theo viêm tai giữa (QĐ 5643, Viêm V.A mục 5). Màng nhĩ hồng sau khóc mà không phồng, còn di động thì chưa phải viêm tai giữa cấp (AAP 2013 KAS 1A–1C).",
+     "Mẹ lại nói 'khỏe rồi': vẫn hỏi số phút, số tã, số lần thức và tự đếm nhịp thở. Hỏi thêm về thuốc trong nhà mới lộ vỉ metformin trên chiếu."
+    ],
+    "phan_tich_xu_tri": [
+     "Đỡ một phần ở ngày 4 của một đợt cảm: giữ nguyên hướng, không thêm thuốc. Đổi điều trị khi có bằng chứng mới, không phải vì mẹ còn lo hay còn chảy mũi.",
+     "Đỡ không có nghĩa là hết nguy cơ: biến chứng như viêm phổi, viêm tai giữa, viêm xoang vẫn có thể đến sau (QĐ 5643, Viêm mũi họng cấp mục 5.2), nên lời dặn lần này phải rõ như lần đầu.",
+     "An toàn thuốc trong nhà là một phần của lượt khám: bé 8 tháng bò, chụp được vỉ thuốc và đưa vào miệng.",
+     "Giấy nghỉ: cấp theo ngày bệnh thật, hẹn cách xin tiếp nếu cần. Nói rõ từ đầu để chị Loan không thấy mình bị từ chối."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% nhỏ mũi",
+      "ham_luong": "0,9%",
+      "lieu": "2–3 giọt mỗi bên rồi hút nhẹ",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Trước bú và trước khi ngủ",
+      "so_ngay": "Đến khi hết nghẹt mũi",
+      "ghi_chu": "WHO 2013 mục 4.4; QĐ 5643 Viêm V.A mục 4.2; giữ nguyên lượt 1."
+     },
+     {
+      "thuoc": "Paracetamol siro (dự phòng tại nhà)",
+      "ham_luong": "120 mg/5 mL",
+      "lieu": "4 mL (96 mg) mỗi lần, tối đa 4 lần/24 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi sốt làm bé khó chịu, cách ít nhất 6 giờ; sốt lại thì đem bé đi khám",
+      "so_ngay": "Không dùng khi hết sốt",
+      "ghi_chu": "AWaRe 2022; NICE NG143 mục 1.6.4–1.6.5; liều giữ nguyên lượt 1."
+     }
+    ],
+    "dan_do": [
+     "Tiếp tục nhỏ, hút mũi, bú mẹ; bé ăn lại dần, không ép.",
+     "Sốt lại, thở từ 50 lần/phút, lõm ngực, bỏ bú, li bì, tím: đến ngay, không đợi hẹn (WHO 2013 Bảng 7, mục 4.4; QĐ 2341/2024 IMCI).",
+     "Sốt từ 5 ngày hoặc mẹ thấy bé kém hơn thì đến khám (NICE NG143 mục 1.7.3).",
+     "Bé kéo tai, quấy khóc khi nằm, chảy mủ tai: đến khám soi lại tai.",
+     "Ho tới ngày thứ 14 chưa hết thì khám tìm nguyên nhân khác (WHO 2013 mục 4.4).",
+     "Cất metformin và mọi thuốc vào hộp cao, đóng kín; bé ngậm, nuốt hoặc thiếu viên thì đến cơ sở y tế ngay, mang theo vỉ thuốc.",
+     "Mẹ uống metformin đều và đi khám đái tháo đường theo hẹn.",
+     "Cần nghỉ thêm thì đưa bé đến khám lại để cấp giấy theo tình trạng lúc đó."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chiều Chủ nhật, ngày bệnh thứ 7, bé Nghi sốt lại 39,1 °C và bỏ cữ bú. Chị Loan đếm lúc bé thiếp đi được 58 lần/phút, vén áo thấy lõm dưới ngực, không đợi sáng mà chở thẳng đến bệnh viện khu vực. Tại đó SpO₂ 91%, nghe ran ẩm nhỏ hạt đáy phổi phải, X-quang có đám mờ thùy dưới phải: viêm phổi. Bé nằm viện 6 ngày, thở oxy một đêm, dùng kháng sinh tiêm rồi chuyển uống, ra viện khỏe. Hai lần khám ở trạm đúng với dữ kiện lúc đó: không thở nhanh, không rút lõm, không ran, màng nhĩ không phồng. Viêm phổi là biến chứng đã biết của viêm mũi họng (QĐ 5643, mục 5.2) và kháng sinh cho cảm lạnh không phòng được nó (WHO 2013 mục 4.4). Cái giữ được bé là lời dặn đo bằng con số và một người mẹ đã được tin để kể thật.",
+ "nhieu": [
+  "Phủ nhận triệu chứng nặng: mẹ nói 'nhõng nhẽo', 'vẫn bú được'; chỉ câu hỏi đếm được mới lộ cữ bú rút còn 5–6 phút và tã giảm.",
+  "Metformin của mẹ: mẹ tưởng là thủ phạm nên cho bú bớt và bỏ thuốc; lượng qua sữa thấp. Lượt 2 lại là nguy cơ bé ngậm vỉ thuốc.",
+  "Chó và gà vịt ở quê ngoại: không phải nguyên nhân, nhưng phải hỏi gia cầm ốm, chết.",
+  "Đi phân lỏng và trớ sữa kéo suy nghĩ sang đường tiêu hóa.",
+  "Mẹ muốn nghỉ làm: ảnh hưởng cách mẹ kể, không phải triệu chứng của bé."
+ ],
+ "bai_hoc_bien": [
+  "Không điển hình: nhũ nhi cảm có thể đến vì bú kém, trớ, đi lỏng, không thấy chảy mũi; nhìn mũi, thành sau họng, tai và một cữ bú.",
+  "Phủ nhận triệu chứng: đổi câu hỏi cảm giác thành câu hỏi chức năng, và nói trước 'bác chưa định cho bé nằm viện nếu không có dấu hiệu này, này, này'.",
+  "Không xét nghiệm nào: nhịp thở đếm đủ phút, lồng ngực, màng nhĩ, cữ bú là 'xét nghiệm' của trạm.",
+  "Đỡ một phần: so bằng số với lượt trước; giữ hướng khi các số đi đúng chiều, nhưng không nới lời dặn.",
+  "Chống đánh giá theo kết cục: bé vào viện ngày 7 không làm hai quyết định ngày 2 và 4 thành sai; hỏi 'lúc đó có dấu hiệu gì?' trước khi tự trách hay trách đồng nghiệp.",
+  "Thuốc của người chăm cũng là tiền sử của trẻ: qua sữa, qua tay bé, và qua chính sức khỏe của người chăm."
+ ],
+ "diem_nho": [
+  "Thở nhanh 2–11 tháng: ≥ 50 l/p, đếm đủ 1 phút khi trẻ yên (WHO 2013 Bảng 7; QĐ 708/2015 mục 3.1); NICE NG143 dùng > 50 cho 6–12 tháng.",
+  "Viêm tai giữa cấp cần dịch tai giữa kèm màng nhĩ phồng vừa–nặng, chảy mủ tai mới, hoặc phồng nhẹ kèm đau tai mới hay đỏ rực; màng nhĩ đỏ vì khóc chưa đủ (AAP 2013 KAS 1A–1C).",
+  "Cảm lạnh: không kháng sinh, không thuốc ho codein/atropin/cồn, không long đờm, không nhỏ mũi hoạt chất (WHO 2013 mục 4.4).",
+  "Mẹ uống metformin vẫn cho con bú được (LactMed/drugs.com; ADA 2026 khuyến cáo 15.28).",
+  "Giấy nghỉ chăm con ốm: theo Mẫu số 07 TT 25/2025/TT-BYT, tối đa 30 ngày mỗi lần cấp; con dưới 3 tuổi tối đa 20 ngày/năm (Luật BHXH 2024)."
+ ],
+ "nguon": [
+  "QĐ 5643/QĐ-BYT 2015, Tai Mũi Họng (TL-0130): Viêm mũi họng cấp tính mục 4.1, 4.3.1, 5.1–5.2; Viêm V.A cấp mục 3.1.1.1, 4.1–4.2, 5; Viêm tai giữa cấp trẻ em mục 3.1.1",
+  "WHO 2013, Pocket book of hospital care for children (TL-0250): mục 4.2, 4.4, Bảng 7 (tr. 81, 90–91)",
+  "QĐ 708/QĐ-BYT 2015, Sử dụng kháng sinh (TL-0015): Viêm phổi cộng đồng ở trẻ em mục 3.1, 4.1",
+  "QĐ 101/QĐ-BYT 2014, Viêm phổi cộng đồng ở trẻ em (TL-0243): mục V, VI",
+  "QĐ 2341/QĐ-BYT 2024, IMCI (kho cũ): dấu hiệu nguy hiểm, Bảng kiểm 8",
+  "QĐ 3312/QĐ-BYT 2015 (TL-0037): Co giật do sốt mục 4.1; Viêm phổi do vi khuẩn ở trẻ em; Cúm",
+  "QĐ 2760/QĐ-BYT 2023, Sốt xuất huyết Dengue (TL-0029): điều trị triệu chứng",
+  "Quy trình chẩn đoán, điều trị, chăm sóc tiêu chảy cấp ở trẻ em, BYT 2024 (kho cũ)",
+  "WHO AWaRe antibiotic book 2022 (TL-0018): paracetamol ở trẻ em",
+  "AAP/AAFP 2013, Acute otitis media (TL-0271): KAS 1A–1C",
+  "NICE NG143 (TL-0262): mục 1.2.5, 1.2.22, 1.6.4–1.6.5, 1.7.2–1.7.3",
+  "NICE NG9 (TL-0260): mục 1.1.2–1.1.3",
+  "NICE NG224 (TL-0259): mục 1.1.4, Bảng 1",
+  "NICE NG120 2019 (kho cũ): mục 1.2.1",
+  "IDSA 2012, Group A streptococcal pharyngitis (TL-0158): trẻ dưới 3 tuổi",
+  "ADA Standards of Care in Diabetes 2026 (TL-0296): khuyến cáo 15.28",
+  "Nguồn bổ sung tự tìm – LactMed/drugs.com, Metformin while breastfeeding (cập nhật 29/01/2025): https://www.drugs.com/breastfeeding/metformin.htm",
+  "Nguồn bổ sung tự tìm – Briggs GG và cs. Obstet Gynecol 2005;105:1437-41, PubMed 15932841: https://doi.org/10.1097/01.AOG.0000163249.65810.5b",
+  "Nguồn bổ sung tự tìm – Spiller HA và cs. Ann Pharmacother 2000;34:1385-8, PubMed 11144693: https://doi.org/10.1345/aph.10116",
+  "Nguồn bổ sung tự tìm – WHO, Influenza (avian and other zoonotic): https://who.int/news-room/fact-sheets/detail/influenza-(avian-and-other-zoonotic)",
+  "Nguồn bổ sung tự tìm – TT 25/2025/TT-BYT, Điều 10: https://cdn.thuvienphapluat.vn/uploads/tintuc/2025/07/01/tt-25-BYT.pdf ; cách ghi Mẫu số 07: https://hoatieu.vn/bieu-mau/cach-viet-giay-chung-nhan-nghi-viec-huong-bao-hiem-xa-hoi-2162",
+  "Nguồn bổ sung tự tìm (bài tóm tắt, chưa đối chiếu văn bản gốc) – Luật BHXH 2024, thời gian nghỉ chăm con ốm: https://thuvienphapluat.vn/lao-dong-tien-luong/thoi-gian-huong-che-do-con-om-moi-nhat-nam-2026-63248.html"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-25: viết bản 1. Đã đọc: TL-0130 (Viêm mũi họng cấp, Viêm V.A, VTG cấp trẻ em), TL-0250 (mục 4.2, 4.4, Bảng 7, 6.7.2), TL-0015, TL-0243, TL-0037, TL-0029, TL-0018, TL-0271, TL-0158, TL-0262, TL-0260, TL-0259, TL-0296 (mục 15), IMCI 2341/2024, NG120.",
+  "Theo sổ mâu thuẫn: kháng sinh viêm mũi họng nhũ nhi (không kê c, amoxicillin QĐ 5643 a – NH-0224); ngưỡng thở nhanh (NH-0152); hạ sốt (NH-0199 mục 3); ibuprofen khi chưa loại Dengue (HH-0737); thuốc nhỏ mũi hoạt chất (NH-0199). Không có mâu thuẫn mới.",
+  "Thiếu tài liệu: số giọt nước muối; số ngày nghỉ chăm con cho cảm lạnh; mốc tái khám 2 ngày; liều, độc tính metformin nuốt nhầm ở trẻ dưới 15 tháng; an toàn metformin qua sữa và giấy nghỉ BHXH không có trong kho (tìm trên web).",
+  "Bé 8 tháng để khác NH-0192 (mèo, bà ngoại dùng thuốc, 7 tháng): ở đây là mẹ dùng metformin, gà vịt và chó, mẹ xin giấy nghỉ."
+ ]
+}
