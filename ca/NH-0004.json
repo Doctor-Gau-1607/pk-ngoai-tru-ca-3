@@ -1,0 +1,511 @@
+{
+ "ma_ca": "NH-0004",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "NH_nhiem_khuan_ho_hap_tren_cap",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Nhiễm khuẩn hô hấp trên cấp (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Viêm tai giữa cấp"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị (mẹ vừa đổi thuốc chống đông, gia đình cho là vì thế mà bé bệnh)",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng (của mẹ: warfarin uống, trước đó tiêm enoxaparin; bé không dùng thuốc chống đông)",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe (để gửi bé vào nhóm trẻ khi mẹ đi làm lại)",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Tô Minh Châu",
+  "tuoi": 0.5,
+  "gioi": "Nữ",
+  "nghe": "Trẻ nhũ nhi (mẹ là công nhân may)",
+  "can_nang": 7.4,
+  "chieu_cao": 66,
+  "xung_ho": "Bé 6 tháng, chưa nói được. Mẹ (chị Quyên) kể bệnh chính, xưng 'em', gọi 'bác sĩ'. Bà ngoại (bà Sáu) hay chen vào, xưng 'tui', gọi 'bác sĩ'.",
+  "tinh_cach": "Mẹ 29 tuổi, hiền, vội, lo vì thứ Hai tuần sau phải đi làm lại; muốn con hết bệnh thật nhanh. Bà ngoại 58 tuổi thương cháu, tin mẹo dân gian, muốn 'chụp cho chắc'. Bé tỉnh, ọ ẹ, cười khi được nựng, khóc to khi bị soi tai.",
+  "kieu_nhieu": "Tự dùng thuốc 5 ngày: mẹ chỉ kể 'thuốc ho với hạ sốt ở tiệm', không nói có kháng sinh vì sợ bác sĩ la; chỉ lộ khi được hỏi cụ thể từng thuốc hoặc xin xem bịch thuốc. Việc bớt cho bú mẹ cũng không tự kể.",
+  "nguoi_nha": "Mẹ bé (chị Quyên, 29 tuổi) bế con và trả lời chính; bà ngoại (bà Sáu) đi cùng. Mọi câu hỏi do người nhà trả lời (nguoi_noi = nguoi_nha); bé chỉ ọ ẹ, khóc, bú.",
+  "ten_nguoi_nha": "Mẹ bé (chị Quyên) và bà ngoại (bà Sáu)",
+  "ngoai_hinh": {
+   "da": "#f2cdac",
+   "toc": "#231712",
+   "kieuToc": "tre",
+   "ao": "#fbe3a1",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh_thuong",
+   "nguoiNha": {
+    "da": "#e3b08a",
+    "toc": "#241a15",
+    "kieuToc": "dai",
+    "ao": "#8fb8a8",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé gái 6 tháng sổ mũi, nghẹt mũi, khụt khịt mấy ngày nay",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Cơ sở không có máy CT."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái 6 tháng, 7,4 kg, mẹ và bà ngoại đưa đến vì sổ mũi, nghẹt mũi, khụt khịt nhiều ngày. Sinh hiệu: nhiệt 37,2 °C (nách), mạch 128 l/p, nhịp thở 40 l/p, SpO₂ 98%. Bé tỉnh, đang được mẹ bế, há miệng thở lúc nghẹt mũi.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Giữ bé lại phòng khám theo dõi vài giờ không đem thêm thông tin cần thiết: bé thở 40 l/p, không rút lõm, SpO₂ 98%, tỉnh, bú được, tức thuộc nhóm nguy cơ thấp, chăm sóc tại nhà kèm dặn dò (NICE NG143 mục 1.2.7, 1.4.5; WHO 2013 Bảng 7). Bé phải nằm chờ giữa nơi đông người bệnh, mẹ và bà mất thêm một buổi mà kế hoạch vẫn là nhỏ mũi, bú mẹ và theo dõi ở nhà.",
+    "nhap_vien": "Cho bé nhập viện vì \"nhũ nhi khụt khịt, mẹ đang lo\" là quá tay: không có dấu hiệu nguy hiểm, không thở nhanh, không thiếu oxy (WHO 2013 Bảng 7; QĐ 101/2014 mục V). Bé dễ bị xét nghiệm, tiêm kháng sinh không cần thiết, làm tiêu chảy và hăm nặng thêm (AAP 2013: kháng sinh làm tăng tiêu chảy, viêm da tã); chị Quyên phải nghỉ chăm con ngay trước ngày đi làm lại.",
+    "chuyen_tuyen": "Chuyển lên tuyến trên để \"chụp cắt lớp phổi cho chắc\" như bà Sáu muốn là không có chỉ định: trẻ nhóm nguy cơ thấp không làm X-quang, xét nghiệm máu thường quy (NICE NG143 mục 1.5.12), chưa nói đến CT. Gia đình tốn tiền đi lại, chờ đợi ở bệnh viện đông, bé có thể bị chiếu tia X không cần thiết, trong khi điều bé cần (thông mũi, bú đủ, ngừng thuốc không đúng) vẫn chưa được làm."
+   },
+   "loi_mo": "Dạ chào bác sĩ, bé Châu nhà em sổ mũi, nghẹt mũi mấy bữa nay, ngủ cứ khụt khịt, khò khè, bú cũng kém hơn. Bác sĩ coi phổi giùm em.",
+   "sinh_hieu": {
+    "mach": 128,
+    "ha": "Không đo",
+    "nhiet": "37,2 (nách)",
+    "nhip_tho": 40,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé sổ mũi, nghẹt mũi, ho vài tiếng, ngủ khụt khịt, bú kém hơn mọi ngày.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Hôm nay là ngày thứ 6. Đầu tiên hắt hơi, chảy mũi trong; ngày 1–2 sốt, cặp nách cao nhất 38,1 °C; từ ngày 3 không sốt nữa. Mũi đặc dần, trắng đục. Ho vài tiếng nhất là lúc nằm, không ho rũ rượi từng cơn, không tím.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến theo ngày"
+    },
+    {
+     "id": "kho_khe",
+     "noi_dung": "'Khò khè' là tiếng khụt khịt trong mũi, nghe to khi bé ngủ; nhỏ nước muối, hút xong thì êm. Bé chưa bao giờ khò khè trước đây, không thở rít.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khò khè thật hay tiếng mũi"
+    },
+    {
+     "id": "bu_tieu",
+     "noi_dung": "Mỗi cữ bú được vài hơi lại nhả ra há miệng thở, nên bú lắt nhắt. Vẫn chịu bú, không nôn hết mọi thứ, ngày thay 6–7 tã ướt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú, nước tiểu"
+    },
+    {
+     "id": "toan_trang",
+     "noi_dung": "Thức thì vẫn chơi, cười, nhìn theo mẹ. Không co giật, không li bì khó đánh thức, không tím môi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm toàn thân"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Bé hay dụi tai, nhưng trước khi bệnh buồn ngủ cũng dụi vậy. Không chảy mủ tai, không khóc thét về đêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tai"
+    },
+    {
+     "id": "anh_trai",
+     "noi_dung": "Anh Hai 3 tuổi đi mẫu giáo, sổ mũi trước Châu 2 ngày, hay hôn hít em.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguồn lây trong nhà"
+    },
+    {
+     "id": "thuoc_ke",
+     "noi_dung": "Em mua thuốc ở tiệm đầu hẻm: thuốc ho siro với gói hạ sốt paracetamol 80 mg. Gói hạ sốt em cho ngày 3 lần cho chắc, kể cả hôm bé không nóng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đã dùng (kể chưa đủ)"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Trong bịch thuốc còn gói bột cefixim 50 mg, ngày 2 gói, và siro ho có chlorpheniramin + dextromethorphan, ngày 3 lần. Cho từ tối ngày thứ 2 của bệnh, hôm nay là ngày thứ 5. Tiệm bán nói 'uống cho dứt'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi cụ thể tên từng thuốc, hỏi có kháng sinh/gói bột nào không, hoặc xin xem vỏ, bịch thuốc (hỏi nhẹ, không trách).",
+     "k": 1,
+     "y": "Kháng sinh và siro ho tự mua, số ngày"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Hai ba hôm nay đi phân lỏng 3–4 lần một ngày, không máu; đít hơi đỏ. Ngủ nhiều hơn mọi khi nhưng gọi là dậy, dậy thì chơi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ (tiêu chảy, buồn ngủ)"
+    },
+    {
+     "id": "thuoc_me",
+     "noi_dung": "Em bị huyết khối chân hai lần nên phải dùng thuốc chống đông lâu dài. Lúc có bầu tới giờ em tiêm enoxaparin, 10 ngày trước bác sĩ đổi qua uống warfarin, có hẹn thử máu. Đổi được 5 ngày thì con sổ mũi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc của mẹ, 'yếu tố khởi phát' theo gia đình"
+    },
+    {
+     "id": "bot_bu",
+     "noi_dung": "Ba hôm nay bà nói thuốc loãng máu vào sữa làm con bệnh, nên em bớt cho bú, vắt bỏ, dặm sữa công thức. Ban đêm em kê gối cho bé nằm tự bú bình.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi kỹ bú mẹ hay bú bình, hỏi có thay đổi cách cho ăn không, hoặc hỏi chị có lo thuốc của mình qua sữa không.",
+     "k": 1,
+     "y": "Bớt bú mẹ, bú bình nằm"
+    },
+    {
+     "id": "khoi_thuoc",
+     "noi_dung": "Ba bé hút thuốc ngay trong phòng khách, có khi bế con ngay sau khi hút.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Khói thuốc trong nhà"
+    },
+    {
+     "id": "giay",
+     "noi_dung": "Thứ Hai tuần sau em đi làm lại, gửi bé vô nhóm trẻ gần xưởng, cô đòi giấy khám sức khỏe. Em mong bác sĩ ghi giùm là bé khỏe mạnh. Em sợ cô thấy sổ mũi không nhận nên mới mua thuốc cho mau dứt.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi chị còn cần gì nữa, hỏi chuyện đi làm, gửi trẻ, hoặc lúc bác sĩ sắp kết thúc buổi khám.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy chứng nhận sức khỏe"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh đủ tháng 39 tuần, nặng 3,1 kg, không bệnh tim phổi, chưa nằm viện, không dị ứng thuốc. Đã tiêm 3 mũi 5 trong 1 lúc 2, 3, 4 tháng; chưa tiêm cúm, phế cầu.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ba_ct",
+     "noi_dung": "Bà ngoại: 'Cháu khò khè vậy chắc xuống phổi rồi, bác sĩ cho chụp cắt lớp cái phổi cho chắc.'",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Yêu cầu CT của người nhà"
+    },
+    {
+     "id": "mat_ong",
+     "noi_dung": "Bà tính chưng tắc với mật ong cho cháu uống để hết ho, chưa cho.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Mẹo dân gian"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nhìn theo, cười khi được nựng, khóc to khi soi tai. Thóp trước phẳng. Môi hồng, niêm mạc miệng ẩm, khóc có nước mắt, nếp véo da mất nhanh, đổ đầy mao mạch dưới 2 giây: không mất nước, không có dấu hiệu nguy hiểm.",
+     "k": 1
+    },
+    "quan_sat_bu_me": {
+     "a": "Ngậm bắt vú tốt, mút khỏe nhưng được 4–5 nhịp lại nhả ra há miệng thở vì nghẹt mũi. Sau khi nhỏ nước muối và lau, hút nhẹ mũi, bé bú liền một mạch, nuốt đều.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Đếm trọn 1 phút khi bé nằm yên trong lòng mẹ: nhịp thở 40 l/p, không rút lõm lồng ngực, không phập phồng cánh mũi, không thở rên, không thở rít. Trước khi hút mũi có tiếng lọc xọc truyền từ mũi khắp hai bên, hút xong thì mất; rì rào phế nang rõ đều, không ran, không khò khè.",
+     "k": 1,
+     "hien": "Nhịp thở 40 l/p (đếm đủ 1 phút lúc bé nằm yên). Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Sau hút mũi: rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Sau hút mũi: rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Mũi: niêm mạc phù, hai hốc mũi nhiều nhầy trắng đục. Họng hơi đỏ, nhầy chảy từ vòm xuống thành sau; không giả mạc, không chấm mủ; miệng không loét, không mảng nấm. Tai: ống tai sạch; khi bé khóc màng nhĩ hai bên hơi hồng, còn bóng, thấy rõ tam giác sáng, không phồng; bơm hơi (ống soi bơm hơi) di động tốt, không thấy dịch sau màng nhĩ. Sau tai không sưng đau.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 128 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 128 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết, không mảng bầm. Vùng quấn tã hơi đỏ quanh hậu môn, không loét.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Cổ mềm, thóp phẳng, vài hạch cổ nhỏ, di động.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, gan lách không to; âm ruột hơi tăng.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 7,4 kg, dài 66 cm, vòng đầu 42,5 cm; sổ theo dõi ghi tăng cân đều.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "r": "BC 9,4 G/L · Neutrophil 31% · Lympho 59% · Hb 112 g/L · Tiểu cầu 340 G/L",
+     "n": "Không cần: nhóm nguy cơ thấp không xét nghiệm máu thường quy (NICE NG143 mục 1.5.12); viêm mũi họng cấp không cần xét nghiệm (QĐ 5643, Viêm mũi họng cấp tính mục 3.1.2)."
+    },
+    "crp": {
+     "r": "4 mg/L",
+     "n": "Không cần (NICE NG143 mục 1.5.12)."
+    },
+    "cxr": {
+     "r": "Bóng tim không to, không đám mờ nhu mô, không tràn dịch.",
+     "n": "Không cần: chẩn đoán viêm phổi trẻ em chủ yếu dựa lâm sàng (QĐ 101/2014 mục V); không chụp thường quy ở trẻ điều trị ngoại trú (NICE NG143 mục 1.4.6, 1.5.12)."
+    },
+    "pcr_ho_hap": {
+     "r": "Dương tính rhinovirus; âm tính cúm A/B, RSV, SARS-CoV-2.",
+     "n": "Tốn kém, không đổi xử trí ở trẻ ngoài viện, nhóm nguy cơ thấp, hết sốt."
+    },
+    "ua": {
+     "r": "Bạch cầu (-), nitrit (-), máu (-).",
+     "n": "Không cần: sốt nhẹ đã hết, bệnh cảnh chỉ rõ nhiễm khuẩn hô hấp; trẻ từ 3 tháng có dấu hiệu nhiễm khuẩn khác không xét nghiệm nước tiểu thường quy (NICE NG224 mục 1.1.4)."
+    },
+    "nhi_luong": {
+     "v": "a",
+     "r": "Nhĩ đồ dạng A hai bên (không có dịch tai giữa).",
+     "n": "Chấp nhận khi soi tai chưa chắc: chỉ chẩn đoán viêm tai giữa cấp khi có dịch tai giữa, xác định bằng soi bơm hơi và/hoặc nhĩ lượng (AAP 2013 KAS 1C). Soi bơm hơi đã đủ thì không bắt buộc."
+    },
+    "inr": {
+     "r": "INR 1,0 (mẫu máu của bé).",
+     "n": "Không cần: bé không dùng thuốc chống đông; mẹ cho con bú vẫn dùng được warfarin (ESC 2019 thuyên tắc phổi mục 9.3), bé không có chảy máu, bầm."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng – V.A cấp, nghĩ do virus) ở nhũ nhi 6 tháng, chưa biến chứng, không mất nước; kèm phân lỏng, buồn ngủ nhiều khả năng do thuốc tự mua",
+     "ok": 1,
+     "n": "Hắt hơi, chảy mũi trong rồi đục, sốt ngắn, ho ít; nhầy từ vòm chảy xuống (QĐ 5643, Viêm V.A mục 3.1.1.1); không thở nhanh, không rút lõm: \"không viêm phổi (ho, cảm lạnh)\" (QĐ 708/2015, Viêm phổi trẻ em mục 4.1)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Loại: thở 40 l/p < 50 l/p ở 2–<12 tháng, không rút lõm, phổi không ran sau hút mũi, SpO₂ 98% (QĐ 101/2014 mục V; QĐ 708/2015; WHO 2013 Bảng 7)."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Loại: màng nhĩ không phồng, không chảy mủ, di động tốt, không dịch (AAP 2013 KAS 1A–1C); hơi hồng khi khóc không có giá trị chẩn đoán. Dụi tai là thói quen có từ trước."
+    },
+    {
+     "t": "Viêm tiểu phế quản",
+     "n": "Ít nghĩ: không ho dai dẳng kèm thở nhanh/rút lõm và khò khè/ran (NICE NG9 mục 1.1.3); tiếng \"khò khè\" là tiếng mũi, mất sau hút."
+    },
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn",
+     "n": "Chưa đủ: mới ngày 6, đã hết sốt, không xấu lại; chỉ nghĩ khi ≥ 10 ngày không cải thiện hoặc nặng lên rõ (WHO AWaRe 2022, viêm xoang trẻ em)."
+    },
+    {
+     "t": "Phản ứng do thuốc chống đông của mẹ truyền qua sữa",
+     "n": "Loại: diễn tiến là viêm đường hô hấp, có anh trai sổ mũi trước; không chảy máu, bầm; warfarin và heparin trọng lượng phân tử thấp dùng được khi cho con bú (ESC 2019 mục 9.3)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không kê kháng sinh; giải thích đây là cảm lạnh do virus, chưa có dấu hiệu viêm phổi hay viêm tai giữa, không cần chụp phim hay cắt lớp",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4: ho, cảm lạnh không dùng kháng sinh; QĐ 5643 Viêm V.A mục 4.1: kháng sinh khi nghi nhiễm khuẩn hoặc đe dọa biến chứng; NICE NG143 mục 1.5.12 (không X-quang thường quy)."
+    },
+    {
+     "t": "Ngừng ngay cefixim và siro ho có chlorpheniramin – dextromethorphan; không cho mật ong; bỏ thói quen uống hạ sốt \"cho chắc\"",
+     "v": "c",
+     "n": "Không có chỉ định kháng sinh (WHO 2013 mục 4.4); kháng sinh gây tiêu chảy, hăm tã (AAP 2013). Kháng histamin thận trọng ở trẻ dưới 2 tuổi (QĐ 5643, Viêm mũi xoang trẻ em mục 4.2.1); NICE NG120 mục 1.2.1–1.2.2: thuốc ức chế ho không kê đơn chỉ nêu cho người từ 12 tuổi, kháng histamin không giúp ho; mật ong không dùng dưới 1 tuổi (nguy cơ ngộ độc botulinum)."
+    },
+    {
+     "t": "Nhỏ nước muối sinh lý, lau hoặc hút mũi nhẹ trước mỗi cữ bú và trước ngủ (có thể thêm thuốc sát trùng mũi nhẹ theo QĐ 5643)",
+     "v": "c",
+     "n": "QĐ 3312 (Viêm phổi do virus, mục 2.2a): nhỏ nước muối sinh lý trước khi ăn, bú và ngủ; QĐ 5643 Viêm V.A mục 4.2: hút mũi, rỏ mũi, thuốc sát trùng nhẹ (ephedrin 1%, argyron 1%) cho trẻ nhỏ. Cách khác: WHO 2013 mục 4.4 chỉ làm sạch mũi, không dùng thuốc nhỏ mũi có hoạt chất – cả hai cách đều đúng."
+    },
+    {
+     "t": "Cho bú mẹ lại đầy đủ, nhiều cữ, không vắt bỏ; giải thích warfarin của mẹ dùng được khi cho con bú, mẹ không tự bỏ thuốc và giữ hẹn thử máu",
+     "v": "c",
+     "n": "ESC 2019 thuyên tắc phổi mục 9.3: heparin trọng lượng phân tử thấp và warfarin dùng được cho mẹ đang cho con bú (thuốc chống đông uống thế hệ mới thì không); AAP 2013 KAS 6C: bú mẹ hoàn toàn ít nhất 6 tháng; WHO 2013 mục 4.4: cho bú thêm khi bệnh."
+    },
+    {
+     "t": "Paracetamol 100 mg/lần chỉ khi bé sốt và khó chịu (hoặc sốt trên 38 °C), cách ít nhất 6 giờ, tối đa 4 lần/ngày",
+     "v": "c",
+     "n": "AWaRe 2022: 10–15 mg/kg mỗi 6 giờ, 6–<10 kg 100 mg; không quá 60 mg/kg/24 giờ (QĐ 3312, Co giật do sốt mục 4.1). Ngưỡng dùng có hai cách: chỉ khi khó chịu, không lau ấm (NICE NG143 mục 1.6.2–1.6.5) hoặc khi sốt trên 38 °C kèm chườm ấm (QĐ 3312, mục viết cho co giật do sốt); WHO 2013 mục 4.4 dùng khi sốt ≥ 39 °C làm trẻ khó chịu."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đưa đến ngay và hẹn khám lại sau 5 ngày nếu chưa đỡ",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4 và Bảng 7; QĐ 2341/2024 (IMCI): không viêm phổi thì khám lại sau 5 ngày nếu không tiến triển tốt."
+    },
+    {
+     "t": "Giấy khám sức khỏe: nói rõ hôm nay không thể ghi \"khỏe mạnh\"; ghi đúng tình trạng vào phiếu khám, hẹn khám sức khỏe khi bé khỏi",
+     "v": "c",
+     "n": "Luật KBCB 2023 Điều 7 khoản 10 cấm lập giấy tờ khống về kết quả khám; trẻ dưới 6 tuổi khám sức khỏe theo Mẫu số 01 (TT 32/2023, Điều 34, sửa đổi bởi TT 25/2026, hiệu lực 1/7/2026); người có bệnh thì được tư vấn điều trị (TT 32/2023, Điều 37)."
+    },
+    {
+     "t": "Phòng tái phát: rửa tay, hạn chế anh hôn hít khi đang sổ mũi, không hút thuốc trong nhà, bế bé khi bú bình (không kê gối bú nằm), tiêm cúm và phế cầu khi khỏe",
+     "v": "c",
+     "n": "QĐ 5643 Viêm mũi xoang trẻ em mục 6: tránh người đang cảm, rửa tay, tránh khói thuốc; AAP 2013: tránh khói thuốc (KAS 6D), tránh bú bình nằm, vắc xin phế cầu và cúm từ 6 tháng (KAS 6A–6B)."
+    },
+    {
+     "t": "Cho uống tiếp cefixim đủ đợt vì đã lỡ uống",
+     "v": "w",
+     "n": "Kháng sinh không có chỉ định thì ngừng (WHO 2013 mục 4.4); uống tiếp chỉ thêm tiêu chảy, hăm tã (AAP 2013)."
+    },
+    {
+     "t": "Đổi kháng sinh khác hoặc mạnh hơn (amoxicillin, azithromycin) vì 5 ngày chưa hết sổ mũi",
+     "v": "w",
+     "n": "Sổ mũi còn ở ngày 6 là bình thường, đa số đợt cảm hết trong 14 ngày (WHO 2013 mục 4.4). Bài Viêm mũi họng cấp của QĐ 5643 (mục 4.1–4.2) hướng điều trị kháng sinh ngay khi chưa có xét nghiệm (nêu viêm mũi họng đỏ cấp có chấm mủ, bựa trắng); bé không có mủ, và nhũ nhi cảm do virus xử trí theo bài Viêm V.A cấp của cùng QĐ (mục 4.1) – xem phân tích."
+    },
+    {
+     "t": "Nhỏ mũi thuốc co mạch (xylometazolin, oxymetazolin) cho hết nghẹt",
+     "v": "w",
+     "n": "Thuốc chống sung huyết mũi phải thận trọng ở trẻ dưới 2 tuổi (QĐ 5643, Viêm mũi xoang trẻ em mục 4.2.1); WHO 2013 mục 4.4 không dùng thuốc nhỏ mũi có hoạt chất."
+    },
+    {
+     "t": "Khuyên ngừng bú mẹ, chuyển hẳn sữa công thức vì mẹ đang uống warfarin",
+     "v": "w",
+     "n": "Warfarin dùng được khi cho con bú (ESC 2019 mục 9.3); sữa mẹ là dịch phù hợp nhất khi trẻ sốt, bệnh (NICE NG143 mục 1.7.2) và bảo vệ trước viêm tai giữa (AAP 2013 KAS 6C)."
+    },
+    {
+     "t": "Chuyển viện chụp CT ngực theo yêu cầu của bà ngoại",
+     "v": "w",
+     "n": "Không có chỉ định: không dấu hiệu viêm phổi hay bệnh nặng; X-quang cũng không làm thường quy (NICE NG143 mục 1.4.6)."
+    },
+    {
+     "t": "Cho uống tắc chưng mật ong để trị ho",
+     "v": "h",
+     "n": "Mật ong không được dùng cho trẻ dưới 1 tuổi vì nguy cơ ngộ độc botulinum ở nhũ nhi (NICE NG120)."
+    },
+    {
+     "t": "Ghi giấy chứng nhận bé khỏe mạnh cho mẹ kịp nộp nhóm trẻ",
+     "v": "h",
+     "n": "Giấy sai kết quả khám là giấy tờ khống, bị cấm (Luật KBCB 2023 Điều 7 khoản 10) và đưa trẻ đang bệnh vào nhóm trẻ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng – V.A cấp), nghĩ do virus",
+     "Chưa biến chứng: không viêm phổi, không viêm tai giữa cấp",
+     "Không mất nước, không dấu hiệu nguy hiểm",
+     "Đang dùng kháng sinh cefixim và siro ho tự mua (ngày thứ 5), có phân lỏng, buồn ngủ",
+     "Đang bị bớt bú mẹ vì gia đình sợ thuốc chống đông của mẹ"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự: hỏi diễn tiến từng ngày, dấu hiệu nguy hiểm, bú và nước tiểu → đếm nhịp thở trọn 1 phút khi bé nằm yên (QĐ 708/2015, Viêm phổi trẻ em) và nhìn rút lõm trước khi làm bé khóc → làm thông mũi rồi mới nghe phổi → soi tai, họng sau cùng.",
+     "Cảm lạnh do virus: hắt hơi, chảy mũi trong rồi đục, sốt nhẹ 2 ngày rồi hết, ho ít, anh trai sổ mũi trước 2 ngày; khám thấy nhầy từ vòm chảy xuống thành sau họng (QĐ 5643, Viêm V.A mục 3.1.1.1). Viêm mũi họng cấp thông thường không cần xét nghiệm (QĐ 5643, mục 3.1.2).",
+     "Loại viêm phổi: trẻ 2–<12 tháng thở nhanh khi ≥ 50 l/p (QĐ 708/2015; WHO 2013 Bảng 7); bé 40 l/p, không rút lõm, không ran, SpO₂ 98%, hết sốt từ ngày 3 (QĐ 101/2014 mục V).",
+     "Tiếng khụt khịt, \"khò khè\" là tiếng tắc mũi truyền xuống, mất sau hút mũi; viêm tiểu phế quản cần ho dai dẳng kèm thở nhanh hoặc rút lõm và khò khè hoặc ran (NICE NG9 mục 1.1.3).",
+     "Loại viêm tai giữa cấp: cần màng nhĩ phồng vừa–nặng, chảy mủ mới, hoặc phồng nhẹ kèm đau tai mới dưới 48 giờ hay đỏ nhiều, và phải có dịch tai giữa (AAP 2013 KAS 1A–1C). Màng nhĩ hơi hồng khi khóc không giúp chẩn đoán.",
+     "Nhiễu cần gỡ: (1) thuốc đã uống 5 ngày che diễn tiến và thêm triệu chứng mới: phân lỏng sau khi dùng kháng sinh (AAP 2013), buồn ngủ sau siro có kháng histamin; (2) mẹ đổi thuốc chống đông chỉ trùng thời điểm, nguồn lây là anh trai.",
+     "Dừng lại kiểm tra trước khi chốt: điều gì sẽ làm đổi chẩn đoán? Thở ≥ 50 l/p, rút lõm, bỏ bú, li bì, SpO₂ giảm, sốt trở lại, chảy mủ tai – hôm nay không có điều nào (WHO 2013 Bảng 7)."
+    ],
+    "phan_tich_xu_tri": [
+     "Không kháng sinh và ngừng cefixim: ho, cảm lạnh không dùng kháng sinh vì không hiệu quả, không phòng được viêm phổi (WHO 2013 mục 4.4). Mẹ cho thuốc vì muốn kịp ngày gửi trẻ: nói điều đó ra nhẹ nhàng, không trách.",
+     "Hai cách viết trong cùng QĐ 5643/2015: bài Viêm mũi họng cấp (mục 4.1–4.2) hướng dùng kháng sinh ngay khi chưa có xét nghiệm; bài Viêm V.A cấp (mục 4.1) chỉ dùng khi nghi nhiễm khuẩn hoặc đe dọa biến chứng. Với nhũ nhi cảm lạnh do virus, không mủ, không biến chứng, ca theo bài Viêm V.A cấp, phù hợp WHO 2013 mục 4.4.",
+     "Thuốc ho, cảm: kháng histamin thận trọng dưới 2 tuổi (QĐ 5643, Viêm mũi xoang trẻ em mục 4.2.1); thuốc ức chế ho không kê đơn chỉ nêu cho người từ 12 tuổi (NICE NG120 mục 1.2.1), dextromethorphan thuộc diện cảnh báo an toàn của MHRA cho trẻ dưới 12 tuổi (NICE NG120, phần bằng chứng); không mật ong dưới 1 tuổi (NICE NG120). Liều dextromethorphan cho nhũ nhi: không có trong tài liệu đã tải.",
+     "Chăm sóc mũi: hai cách đều đúng – nước muối và làm sạch mũi, thêm thuốc sát trùng nhẹ cho trẻ nhỏ (QĐ 5643/2015) hoặc chỉ làm sạch mũi, không thuốc nhỏ có hoạt chất (WHO 2013 mục 4.4). Khác nhau vì WHO viết cho tuyến nguồn lực thấp và ưu tiên tránh tác hại.",
+     "Hạ sốt: 10–15 mg/kg mỗi 6 giờ (AWaRe 2022), 7,4 kg là 74–111 mg, chọn 100 mg (13,5 mg/kg); 4 lần = 400 mg/24 giờ (54 mg/kg), dưới mức 60 mg/kg (QĐ 3312). Mẹ đã cho 80 mg (khoảng 11 mg/kg) ngày 3 lần cả khi không sốt: liều không quá nhưng không cần (NICE NG143 mục 1.6.5).",
+     "Bú mẹ: bà sợ thuốc \"loãng máu\" qua sữa. Warfarin và heparin trọng lượng phân tử thấp đều dùng được khi cho con bú (ESC 2019 mục 9.3). Giải thích cho cả bà vì bà là người quyết ở nhà; khuyên chị Quyên báo bác sĩ kê đơn là đang cho bú.",
+     "Giấy khám sức khỏe là việc gia đình thật sự cần: không ghi sai, nhưng giúp được bằng phiếu khám hôm nay (chẩn đoán, dặn dò) để mẹ trình nhóm trẻ và hẹn khám sức khỏe khi bé khỏi theo Mẫu số 01 cho trẻ dưới 6 tuổi (TT 32/2023, Điều 34, 36, sửa đổi bởi TT 25/2026). Mẫu số 02 cũ cho mọi người dưới 18 tuổi nay chỉ dùng cho 6 đến dưới 18 tuổi.",
+     "Không CT: cơ sở không có và cũng không cần. Trả lời bà bằng tiêu chí cụ thể (đếm nhịp thở, rút lõm, bú, tỉnh táo) và nói rõ khi nào sẽ chụp phim hoặc chuyển viện: thở ≥ 50 l/p, rút lõm, bỏ bú, li bì (WHO 2013 Bảng 7)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% (nước muối sinh lý nhỏ mũi)",
+      "ham_luong": "Ống hoặc lọ nhỏ mũi 0,9%",
+      "lieu": "Nhỏ vài giọt mỗi bên mũi, sau đó lau hoặc hút nhẹ (số giọt cụ thể không có trong tài liệu đã tải)",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Trước mỗi cữ bú và trước khi ngủ, khi nghẹt",
+      "so_ngay": "Trong lúc còn nghẹt mũi",
+      "ghi_chu": "QĐ 3312 (Viêm phổi do virus mục 2.2a); QĐ 5643 (Viêm V.A mục 4.2); WHO 2013 mục 4.4."
+     },
+     {
+      "thuoc": "Paracetamol (gói 80 mg hoặc siro 120 mg/5 mL)",
+      "ham_luong": "Gói 80 mg hoặc siro 120 mg/5 mL",
+      "lieu": "100 mg/lần (khoảng 4,2 mL siro 120 mg/5 mL); nếu dùng gói thì 1 gói 80 mg (10,8 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi bé sốt và khó chịu (NICE NG143) hoặc sốt trên 38 °C (QĐ 3312); cách nhau ít nhất 6 giờ",
+      "so_ngay": "Khi cần; tối đa 4 lần/24 giờ; sốt từ 5 ngày phải đi khám",
+      "ghi_chu": "AWaRe 2022: 10–15 mg/kg mỗi 6 giờ, 6–<10 kg 100 mg; ≤ 60 mg/kg/24 giờ (QĐ 3312 Co giật do sốt mục 4.1); NICE NG143 mục 1.6.4–1.6.5, 1.7.3."
+     }
+    ],
+    "dan_do": [
+     "Con bị cảm do virus: sổ mũi, ho có thể còn một hai tuần, đa số hết trong 14 ngày (WHO 2013 mục 4.4); riêng triệu chứng cấp thường đỡ sau 3–5 ngày (QĐ 5643). Không cần kháng sinh, không cần chụp cắt lớp.",
+     "Bỏ cefixim và siro ho đã mua, mang bịch thuốc theo mỗi lần đi khám. Không tự mua kháng sinh, thuốc ho, thuốc cảm, thuốc co mạch nhỏ mũi; không cho mật ong dưới 1 tuổi (NICE NG120).",
+     "Nhỏ nước muối, làm sạch mũi trước khi bú và ngủ; cho bú mẹ nhiều cữ, không vắt bỏ sữa vì thuốc warfarin (ESC 2019 mục 9.3). Nếu còn dặm sữa bình thì bế bé, không kê gối cho bú nằm (AAP 2013).",
+     "Sốt lại: cho paracetamol khi bé sốt và khó chịu (NICE NG143 mục 1.6.4–1.6.5) hoặc khi sốt trên 38 °C (QĐ 3312), 100 mg/lần (hoặc 1 gói 80 mg), cách ít nhất 6 giờ, không quá 4 lần/ngày. NICE khuyên không lau ấm; QĐ 3312 cho chườm ấm 32–35 °C. Không cho uống \"cho chắc\" khi không sốt.",
+     "Đưa đến ngay nếu: thở từ 50 lần/phút trở lên khi nằm yên (đếm trọn 1 phút – QĐ 708/2015), rút lõm lồng ngực, thở rít, tím, bỏ bú hoặc không uống được, nôn tất cả, li bì khó đánh thức, co giật (WHO 2013 Bảng 7 và mục 4.2.2; QĐ 708/2015).",
+     "Đến khám lại nếu sốt trở lại sau khi đã hết, sốt từ 5 ngày, nổi ban ấn không mất, ít tã ướt, miệng khô, thóp trũng (NICE NG143 mục 1.7.2–1.7.3), chảy mủ tai (AAP 2013), phân có máu (WHO 2013 mục 5.4).",
+     "Chưa đỡ thì khám lại sau 5 ngày (WHO 2013 Bảng 7; QĐ 2341/2024); ho từ 14 ngày phải khám tìm nguyên nhân khác (WHO 2013 mục 4.4). Phân lỏng, hăm tã phải giảm sau khi ngưng kháng sinh; nếu tăng thì quay lại.",
+     "Giấy khám sức khỏe: khi bé khỏi, đưa bé cùng sổ tiêm chủng đến khám theo Mẫu số 01 cho trẻ dưới 6 tuổi (TT 25/2026/TT-BYT, Phụ lục XXIV). Hôm nay nhận phiếu khám ghi đúng bệnh để trình nhóm trẻ.",
+     "Giảm tái phát: mọi người rửa tay trước khi bế bé, anh Hai đang sổ mũi thì đừng hôn em; ba bé không hút thuốc trong nhà (QĐ 5643; AAP 2013); tiêm cúm, phế cầu khi bé khỏe (AAP 2013 KAS 6A–6B)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ba ngày sau khi ngừng cefixim, phân đặc lại, hăm đỡ; bé bú mẹ lại đầy đủ, chị Quyên thôi vắt bỏ sữa. Khoảng ngày thứ 12 của đợt bệnh hết ho, hết sổ mũi; bé được khám sức khỏe lúc khỏe và vào nhóm trẻ. Năm tuần sau (bé hơn 7 tháng), đi nhóm trẻ được vài tuần thì sốt 38 °C, sổ mũi, ho trở lại. Giữa hai đợt bé khỏi hẳn; khám lần này thở 42 l/p, không rút lõm, màng nhĩ không phồng: một đợt nhiễm virus mới, không phải thất bại điều trị. Chị Quyên không mua kháng sinh, biết đếm nhịp thở và chăm ở nhà. Yếu tố lây còn đó (nhóm trẻ, anh trai, ba bé vẫn hút thuốc ngoài hiên rồi vào bế con), nên được tư vấn lại và hẹn tiêm cúm.",
+ "nhieu": [
+  "Thuốc tự mua 5 ngày (cefixim, siro ho – kháng histamin, hạ sốt đều đặn): làm lệch bệnh cảnh, gây phân lỏng, buồn ngủ.",
+  "Mẹ đổi từ enoxaparin sang warfarin: trùng thời điểm, không phải nguyên nhân; nhưng làm gia đình bớt cho bú.",
+  "Tiếng \"khò khè\" thực ra là tiếng mũi; bà đòi chụp cắt lớp.",
+  "Dụi tai khi buồn ngủ, màng nhĩ hơi hồng khi khóc: không đủ để chẩn đoán viêm tai giữa."
+ ],
+ "bai_hoc_bien": [
+  "Tự dùng thuốc trước khi khám: hỏi từng thuốc, số ngày, xin xem bịch thuốc; người nhà hay kể \"thuốc ho, hạ sốt\" mà bỏ sót kháng sinh.",
+  "Thuốc của mẹ và việc cho bú: hỏi mẹ đang dùng gì khi trẻ bú mẹ; kiểm tra gia đình có tự bớt bú vì sợ thuốc không.",
+  "Lý do thật (giấy khám sức khỏe để gửi trẻ) giải thích vì sao mẹ vội dùng kháng sinh: hỏi \"chị còn cần gì nữa không\"; giúp đúng cách mà không ghi sai.",
+  "Không có CT: thay bằng đếm nhịp thở đủ 1 phút, nhìn rút lõm, quan sát bú và tiêu chí chuyển viện rõ ràng.",
+  "Tái phát sau khi đã khỏi hẳn ở trẻ đi nhóm trẻ thường là đợt nhiễm mới: hỏi khoảng khỏe giữa hai đợt, khám lại từ đầu, xử lý yếu tố lây (nhóm trẻ, anh chị, khói thuốc, tiêm chủng)."
+ ],
+ "diem_nho": [
+  "Thở nhanh: < 2 tháng ≥ 60, 2–<12 tháng ≥ 50, 1–5 tuổi ≥ 40 l/p; đếm trọn 1 phút khi trẻ nằm yên (QĐ 708/2015).",
+  "Cảm lạnh ở nhũ nhi: không kháng sinh, không thuốc ho/cảm; làm thông mũi, bú đủ, theo dõi (WHO 2013 mục 4.4).",
+  "Viêm tai giữa cấp: phải có dịch tai giữa, kèm màng nhĩ phồng vừa–nặng hoặc chảy mủ mới, hoặc phồng nhẹ cộng đau tai mới dưới 48 giờ hay đỏ nhiều (AAP 2013 KAS 1A–1C).",
+  "Kháng histamin, thuốc co mạch mũi thận trọng dưới 2 tuổi (QĐ 5643); mật ong không dùng dưới 1 tuổi (NICE NG120).",
+  "Paracetamol 10–15 mg/kg mỗi 6 giờ (AWaRe 2022), ≤ 60 mg/kg/24 giờ (QĐ 3312).",
+  "Warfarin, heparin trọng lượng phân tử thấp dùng được khi mẹ cho con bú; thuốc chống đông uống thế hệ mới thì không (ESC 2019 mục 9.3)."
+ ],
+ "nguon": [
+  "QĐ 708 – Bộ Y tế, QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh – TL-0015 – Viêm phổi cộng đồng ở trẻ em (mục 3.1, 4.1–4.3)",
+  "QĐ 101 – Bộ Y tế, QĐ 101/QĐ-BYT 2014, Hướng dẫn xử trí viêm phổi cộng đồng ở trẻ em – TL-0243 – mục V, VII.1",
+  "QĐ 5643 – Bộ Y tế 2015, bệnh Tai Mũi Họng – TL-0130 – Viêm mũi họng cấp tính (mục 3–5), Viêm V.A cấp (mục 3.1.1.1, 4), Viêm tai giữa cấp trẻ em (mục 3), Viêm mũi xoang trẻ em (mục 4.2.1, 6)",
+  "QĐ 3312 – Bộ Y tế 2015, bệnh thường gặp ở trẻ em – TL-0037 – Viêm phổi do virus (mục 2.2a), Co giật do sốt (mục 4.1)",
+  "QĐ 2341 – Bộ Y tế 2024, xử trí lồng ghép bệnh trẻ em (IMCI), kho tltk-10000-ca – phần không viêm phổi: ho hoặc cảm lạnh",
+  "Luật Khám bệnh, chữa bệnh 2023 – TL-0007 – Điều 7 khoản 10",
+  "TT 32/2023/TT-BYT – TL-0669 – Điều 37 (khám sức khỏe)",
+  "TT 25/2026/TT-BYT ngày 30/6/2026 (kho tltk-10000-ca; TL-0668 Phụ lục XXIV) – Điều 2 khoản 2–4 (sửa Điều 34, 36 TT 32/2023), Mẫu số 01 cho trẻ dưới 6 tuổi",
+  "WHO 2013 – Pocket book of hospital care for children – TL-0250 – mục 4.4, Bảng 7, mục 5.4",
+  "WHO AWaRe 2022 – AWaRe antibiotic book – TL-0018 – liều paracetamol trẻ em; viêm xoang trẻ em",
+  "AAP 2013 – AAP/AAFP Acute otitis media – TL-0271 – KAS 1A–1C, 6A–6D, phần dự phòng",
+  "NICE NG143 – Fever in under 5s (bản 2025) – TL-0262 – mục 1.2.7, 1.4.5–1.4.6, 1.5.12, 1.6, 1.7",
+  "NICE NG9 – Bronchiolitis in children (kho tltk-10000-ca) – mục 1.1.3",
+  "NICE NG120 – Cough (acute): antimicrobial prescribing (2019, kho tltk-10000-ca) – mục 1.2.1–1.2.2 và phần mật ong",
+  "NICE NG224 – Urinary tract infection in under 16s (2022, kho tltk-10000-ca) – mục 1.1.4",
+  "ESC 2019 – Acute pulmonary embolism – TL-0089 – mục 9.3 (chống đông khi cho con bú)"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 25/12/2026. Biến sổ cái không hợp tuổi: thuốc kháng đông đang dùng và đổi thuốc điều trị được đặt ở người mẹ cho con bú (tiền lệ NH-0005); giấy chứng nhận sức khỏe là để gửi trẻ; nghề là nghề của mẹ.",
+  "Mâu thuẫn đã có trong sổ: thuốc nhỏ mũi có hoạt chất (QĐ 5643 và WHO 2013), ngưỡng hạ sốt và lau ấm (QĐ 3312 và NICE NG143): ghi cả hai, gộp một mục. Kháng sinh cho viêm mũi họng ở nhũ nhi: theo mục sổ (cập nhật 12/10/2026, NH-0152) không áp dụng bài viêm họng trẻ > 3 tuổi, kháng sinh chấm w.",
+  "Chưa có trong tài liệu đã tải: số giọt và số lần nhỏ nước muối, liều dextromethorphan ở nhũ nhi, quy định bắt buộc giấy khám sức khỏe khi vào nhóm trẻ (ca chỉ ghi là nhóm trẻ yêu cầu)."
+ ]
+}
