@@ -1,0 +1,590 @@
+{
+ "ma_ca": "NH-0648",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết 2026-12-25",
+ "benh": "NH_viem_phoi_tre_em",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Viêm phổi trẻ em",
+  "chan_doan_phai_loai_tru": [
+   "Lao",
+   "Dị vật đường thở",
+   "Viêm tiểu phế quản"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Sau ngồi máy tính lâu (bé cùng anh đang ho xem hoạt hình trên máy tính mấy tiếng trong phòng máy lạnh đóng kín)",
+  "thuoc_dang_dung": "Insulin đang dùng (đái tháo đường típ 1: glargine buổi tối, aspart trước bữa ăn)",
+  "ly_do_that_su_den_kham": "Nghi ngờ tác dụng phụ của thuốc (mẹ nghĩ insulin mới đổi làm bé ho, sốt, thở nhanh)",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Lưu Thiên Ân",
+  "tuoi": 3,
+  "gioi": "Nam",
+  "nghe": "Trẻ mẫu giáo",
+  "can_nang": 14.5,
+  "chieu_cao": 96,
+  "xung_ho": "Bé 3 tuổi, ở nhà gọi là Bơ, xưng 'con', gọi bác sĩ là 'bác sĩ', nói câu ngắn. Mẹ là người kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em'.",
+  "tinh_cach": "Mẹ 29 tuổi, công nhân may, thương con, từ đợt bé nằm viện thì rất dễ hoảng: nói run, hỏi dồn, rơm rớm nước mắt, sợ con lại hôn mê vì đường và sợ chính mình tiêm thuốc làm hại con. Bơ sợ áo blouse và kim: thấy bác sĩ tới gần là khóc thét, bấu áo mẹ, 'Không chích!'.",
+  "kieu_nhieu": "Sợ hãi quá mức, cả bé lẫn mẹ. Bé khóc giãy làm nhịp thở, mạch tăng vọt, khó nghe phổi; chỉ nín khi được ngồi trong lòng mẹ, được cầm thử ống nghe, được báo trước việc sắp làm. Mẹ bị hỏi dồn hoặc bị trách thì khóc, đáp 'em không biết', giấu chuyện bỏ liều tiêm; được bác sĩ trấn an, giải thích từng bước thì kể đủ. Mẹ hỏi đi hỏi lại có phải do thuốc không.",
+  "nguoi_nha": "Mẹ bé, chị Nguyệt, 29 tuổi, đưa bé đi một mình. Hầu hết câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha); khi bác sĩ hỏi thẳng bé thì bé trả lời rất ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Nguyệt)",
+  "ngoai_hinh": {
+   "da": "#efc3a0",
+   "toc": "#1a1210",
+   "kieuToc": "tre",
+   "ao": "#e08a5b",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#e3b088",
+    "toc": "#221813",
+    "kieuToc": "dai",
+    "ao": "#6f8fb8",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé ho, sốt, thở nhanh; mẹ sợ do thuốc tiêm tiểu đường mới đổi",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang (nên cũng không có CT, nội soi). Tại chỗ có: đo SpO₂ đầu dò nhi, máy thử đường huyết và ceton máu mao mạch, que thử nước tiểu, test nhanh cúm và SARS-CoV-2, công thức máu, CRP, bicarbonat, máy siêu âm xách tay. Bệnh viện Nhi tỉnh (nơi bé đang theo dõi tiểu đường) cách 20 km, có X-quang."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Sáng thứ Tư. Bé trai 3 tuổi (38 tháng), 14,5 kg, đái tháo đường típ 1 đang tiêm insulin, mẹ đưa đến vì ho, sốt, thở nhanh. Điều dưỡng Linh đo lúc bé đang khóc giãy: nhiệt 38,8 °C, mạch 146 l/p, nhịp thở 54 l/p, SpO₂ 96%. Bé bấu chặt áo mẹ.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Cho Bơ về ngay với amoxicillin mà chưa hỏi ra mũi glargine bỏ tối qua, chưa thử ceton và chưa tiêm bù thì viêm phổi được chữa còn đường huyết thì không. Phần lớn toan ceton ở trẻ đã biết tiểu đường là do bỏ insulin (ISPAD 2022 DKA), mà mẹ đang sợ nên rất dễ bỏ tiếp tối nay. Trẻ dưới 5 tuổi, còn sốt là trường hợp phải được xem xét và điều trị (ISPAD 2022 Sick day mục 2).",
+    "nhap_vien": "Cho nằm viện ngay khi bé SpO₂ 96%, uống được, chưa toan ceton và phòng khám đo được đường, ceton là nhiều hơn mức cần: viêm phổi không nặng điều trị ngoại trú (WHO 2013 mục 4.2.2; QĐ 101 mục VII.1). Bé lại nằm giữa môi trường làm bé hoảng, có nguy cơ lây chéo, mẹ mất ngày công và tin rằng mình đã làm con nguy kịch.",
+    "chuyen_tuyen": "Chuyển lên Bệnh viện Nhi 20 km trước khi làm gì làm chậm liều kháng sinh và insulin bù, bé khóc suốt đường đi. Viêm phổi không nặng xử trí được tại tuyến đầu (WHO 2024; QĐ 101 mục VII.1); việc cần là gọi đội nội tiết của bệnh viện đó, còn chuyển khi có dấu hiệu nặng hoặc toan ceton (ISPAD 2022 DKA).",
+    "cap_cuu": "Xử trí cấp cứu, lập đường truyền cho một trẻ đang sợ kim là không có chỉ định: không thở rên, không rút lõm nặng, không sốc, không li bì, bicarbonat 22 (QĐ 101 mục V.2; ISPAD 2022 DKA). Truyền dịch khi không cần làm bé đau, mẹ hoảng thêm và có thể làm đường huyết khó kiểm soát nếu dùng dịch có đường."
+   },
+   "loi_mo": "Bác sĩ ơi, Bơ nhà em ho mấy bữa, sốt cao, tối qua thở nhanh lắm. Bé bị tiểu đường, mới đổi thuốc tiêm hơn tuần nay... hay là tại thuốc hả bác sĩ? Em sợ quá. Bơ ơi nín đi con, bác sĩ không chích đâu... Bác sĩ đừng chích bé nữa được không, bé sợ lắm.",
+   "sinh_hieu": {
+    "mach": 146,
+    "ha": "Không đo",
+    "nhiet": "38,8",
+    "nhip_tho": 54,
+    "spo2": 96,
+    "canh_bao": [
+     "nhiet",
+     "nhip_tho",
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé ho, chảy mũi nhẹ rồi sốt cao, đêm qua thở nhanh. Bé mới được đổi loại insulin nền chín ngày nay nên mẹ sợ là do thuốc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, nỗi lo do thuốc"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Hôm nay là ngày bệnh thứ 3. Thứ Hai bé ho vài tiếng, sổ mũi trong; thứ Ba sốt 39 °C, ho nhiều hơn, ăn được nửa bữa; đêm thứ Ba mẹ thấy bụng bé phập phồng nhanh khi ngủ. Sáng nay (thứ Tư) còn sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mốc thời gian, sốt, ho, thở nhanh"
+    },
+    {
+     "id": "ho_tho",
+     "noi_dung": "Ho có chút đờm, không thành cơn, không ho rít lên, không khò khè, không thở rít. Không thấy lõm ngực, không rên. Không tím môi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiểu ho, khò khè, gắng sức"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Bé còn uống được, không nôn, không co giật, không li bì, vẫn đòi coi hoạt hình; khát hơn mọi ngày một chút, tiểu nhiều hơn một chút. Không đau bụng. Hơi thở không có mùi trái cây.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm toàn thân, dấu hiệu toan ceton"
+    },
+    {
+     "id": "tiep_xuc",
+     "noi_dung": "Anh Hai 6 tuổi ho, sổ mũi từ thứ Sáu tuần trước, ngủ chung phòng. Lớp mẫu giáo của Bơ tuần này cũng có mấy bạn nghỉ vì sốt ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguồn lây gần"
+    },
+    {
+     "id": "may_tinh",
+     "noi_dung": "Chủ nhật trời mưa, hai anh em ngồi xem hoạt hình trên máy tính gần 4 tiếng trong phòng ngủ đóng kín, bật máy lạnh. Mẹ tin là bé 'nhiễm lạnh vô phổi' vì ngồi máy tính trong máy lạnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Bối cảnh khởi phát (ngồi máy tính lâu, ở kín cạnh người đang ho)"
+    },
+    {
+     "id": "sac",
+     "noi_dung": "Không lần nào bé đang chơi hay đang ăn mà đột nhiên sặc, ho sặc sụa hay tím. Anh Hai có hộp đồ chơi lắp ráp mảnh nhỏ nhưng mẹ cất trên kệ; mẹ không thấy bé ngậm mảnh nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hội chứng xâm nhập (dị vật đường thở)"
+    },
+    {
+     "id": "lao",
+     "noi_dung": "Trong nhà không ai ho kéo dài hay đang trị lao. Bé có sẹo BCG. Trước khi phát hiện tiểu đường bé sụt từ 14 kg còn 13 kg; từ khi tiêm insulin đã lên lại 14,5 kg. Trước đợt này không sốt, không ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ và triệu chứng lao"
+    },
+    {
+     "id": "insulin",
+     "noi_dung": "Đái tháo đường típ 1 phát hiện 6 tuần trước, nằm Bệnh viện Nhi 5 ngày. Đang tiêm glargine 3,5 đơn vị lúc 20 giờ và aspart 0,5–1,5 đơn vị trước 3 bữa chính bằng bút bước 0,5. Chín ngày trước tái khám, bác sĩ đổi insulin nền từ NPH sang glargine. Mẹ có giấy số điện thoại đội nội tiết nhi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phác đồ insulin, ngày đổi thuốc"
+    },
+    {
+     "id": "to_huong_dan",
+     "noi_dung": "Tối qua mẹ đọc tờ giấy trong hộp bút tiêm glargine, thấy ghi 'nhiễm khuẩn đường hô hấp trên' và 'dị ứng toàn thân', lại nghe một chị trong xưởng nói 'thuốc mới hay gây sốt'. Mẹ muốn bác sĩ cho đổi lại thuốc cũ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do thật: nghi tác dụng phụ của thuốc"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không nổi mề đay, không sưng môi, mí mắt, không ngứa. Chỗ tiêm ở đùi và bụng không đỏ, không sưng. Bé chưa dị ứng thuốc nào, từng uống amoxicillin năm ngoái không sao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu dị ứng insulin, tiền sử dị ứng kháng sinh"
+    },
+    {
+     "id": "bo_mui",
+     "noi_dung": "Tối qua mẹ sợ thuốc làm con khó thở nên KHÔNG tiêm mũi glargine lúc 20 giờ. Sáng nay bé chỉ uống nửa hộp sữa nên mẹ cũng chưa tiêm aspart. Mẹ định hỏi bác sĩ rồi mới dám tiêm lại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể và trả lời 'em vẫn tiêm' nếu chỉ hỏi chung 'bé có tiêm đủ không'. Chỉ nói thật khi bác sĩ hỏi cụ thể từng mũi (tối qua mấy giờ, mấy đơn vị; sáng nay đã tiêm chưa) bằng giọng nhẹ, không trách.",
+     "k": 1,
+     "y": "Bỏ liều insulin nền"
+    },
+    {
+     "id": "duong_mau",
+     "noi_dung": "Tuần trước đường huyết thường 6–11 mmol/L. Tối qua 13,5; sáng nay 17,2 mmol/L. Bệnh viện phát que thử ceton nhưng mẹ chưa thử lần nào, sợ thấy kết quả xấu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đường huyết và ceton tại nhà"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Từ chiều qua mẹ cho 3 gói paracetamol 150 mg, cách nhau hơn 6 giờ. Chưa cho kháng sinh, thuốc ho hay thuốc nam.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "so_kim",
+     "noi_dung": "Từ đợt nằm viện (truyền dịch, lấy máu nhiều lần), Bơ thấy người mặc áo trắng là khóc. Mẹ cũng ám ảnh cảnh con lơ mơ trên giường cấp cứu.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tiem_chung",
+     "noi_dung": "Đủ các mũi tiêm chủng mở rộng. Chưa tiêm cúm, chưa tiêm phế cầu dịch vụ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Khóc to khi bác sĩ lại gần, nín dần khi ngồi trong lòng mẹ và được cầm ống nghe. Tỉnh, nhìn theo, không li bì. Môi hơi khô, khóc có nước mắt, chi ấm, đổ đầy mao mạch dưới 2 giây. Không mùi ceton, không thở sâu kiểu Kussmaul. Không mề đay, không ban, không phù môi, mí mắt.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Đếm đủ 60 giây khi bé nín, ngồi trong lòng mẹ: 46 lần/phút, thở nông. Không rút lõm lồng ngực, không thở rên, không phập phồng cánh mũi, không thở rít. Ran nổ nhỏ hạt khu trú đáy phổi trái; bên phải rì rào phế nang rõ. Không ran rít, ran ngáy; gõ không đục.",
+     "k": 1,
+     "hien": "Đếm khi bé nín, ngồi trong lòng mẹ: 46 lần/phút, thở nông. Không rút lõm lồng ngực, không thở rên, không thở rít.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt cuối thì hít vào."
+      },
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim nhanh đều (chậm lại khi bé nín), T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, nhanh.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, amidan không to, không giả mạc. Mũi ít dịch trong, không có dị vật. Màng nhĩ hai bên không đỏ, không phồng.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, gan lách không to.",
+     "k": 0
+    },
+    "da": {
+     "a": "Chỗ tiêm insulin ở đùi và bụng không đỏ, không sưng, không cục cứng. Không mề đay, không ban.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không sưng hạch đáng kể, cổ mềm.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, vận động tứ chi tốt, cổ mềm, không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 14,5 kg, cao 96 cm; đã lấy lại 1,5 kg so với lúc nhập viện vì tiểu đường 6 tuần trước.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "Đường huyết mao mạch 16,8 mmol/L.",
+     "ab": 1,
+     "n": "Bắt buộc: trẻ đái tháo đường đang ốm phải đo đường huyết dày hơn (ADA 2026 mục 6, Intercurrent illness; ISPAD 2022 Sick day mục 2: ít nhất mỗi 1–2 giờ); trẻ thở nhanh nên được thử đường đầu ngón tay (ISPAD 2022 DKA, phần tóm tắt)."
+    },
+    "ketone_mm": {
+     "v": "e",
+     "r": "β-hydroxybutyrat máu 1,1 mmol/L.",
+     "ab": 1,
+     "n": "Bắt buộc: ceton máu tốt hơn ceton niệu, mục tiêu dưới 0,6 mmol/L; trên 1,5 mmol/L dù đã tiêm thêm insulin và bù dịch phải đến chuyên khoa khẩn (ISPAD 2022 Sick day mục 2). Toan ceton khi đường > 11 mmol/L, pH tĩnh mạch < 7,3 hoặc bicarbonat < 18, ceton máu ≥ 3 (ISPAD 2022 DKA): bé chưa đạt."
+    },
+    "flu": {
+     "v": "e",
+     "r": "Test nhanh cúm A/B và SARS-CoV-2: âm tính.",
+     "n": "Bé dưới 5 tuổi và có đái tháo đường, là nhóm nguy cơ cúm nặng: dùng test nhanh sàng lọc (QĐ 1840/2025 mục II.2.1, II.2.3). Nếu dương tính phải cho kháng virus dù cúm nhẹ (mục III.2.1; 15 kg trở xuống: oseltamivir 30 mg × 2 lần/ngày × 5 ngày)."
+    },
+    "bicarbonat": {
+     "v": "a",
+     "r": "Bicarbonat huyết thanh 22 mmol/L.",
+     "n": "Chấp nhận: ≥ 18 mmol/L giúp chắc thêm chưa toan ceton (ISPAD 2022 DKA). Với ceton 1,1 và không thở sâu, không bắt buộc."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Glucose niệu 3+, ceton 1+, bạch cầu và nitrit âm tính.",
+     "n": "Chấp nhận khi không có máy đo ceton máu; ở đây ceton máu vẫn hơn (ISPAD 2022 Sick day)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "BC 16,4 G/L · Neutrophil 70% · Lympho 22% · TC 350 G/L",
+     "bang": {
+      "wbc": 16.4,
+      "neu_pct": 70.0,
+      "lym_pct": 22.0,
+      "plt": 350
+     },
+     "n": "Chấp nhận, không bắt buộc: bạch cầu chỉ làm ở nơi có máy (QĐ 101/2014 mục VI.2); QĐ 708 Phụ lục 1 khuyến cáo 5.5 không dùng để phân biệt vi khuẩn với virus và không làm thường quy."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 44 mg/L",
+     "n": "Chấp nhận, không bắt buộc: CRP thường cao khi viêm phổi do vi khuẩn (QĐ 101 mục VI.2), nhưng QĐ 708 Phụ lục 1 khuyến cáo 5.5: CRP không có ích trong viêm phổi không biến chứng."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "Đáy phổi trái có vùng đông đặc nhỏ dưới màng phổi, có hình phế quản chứa khí; không thấy dịch màng phổi.",
+     "n": "Chấp nhận. WHO 2024 (khuyến cáo 3) chưa khuyến cáo hay phản đối siêu âm phổi để chẩn đoán; chẩn đoán vẫn dựa lâm sàng (QĐ 101 mục V)."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Nếu ở nơi có: đám mờ ranh giới không rõ thùy dưới trái, không tràn dịch.",
+     "n": "Không cần gửi đi chụp. QĐ 101 (mục VI.1) và QĐ 3312 (Viêm phổi do vi khuẩn, mục 2): nơi có máy, X-quang là bằng chứng khách quan. QĐ 708 Phụ lục 1 khuyến cáo 5.2 và WHO 2013 (mục 4.1, tr. 77): viêm phổi không cần nhập viện thì không chụp."
+    },
+    "abg": {
+     "v": "n",
+     "r": "Không thực hiện.",
+     "n": "SpO₂ 96%, ceton 1,1, không thở sâu: lấy khí máu động mạch làm bé đau và sợ thêm mà không đổi xử trí."
+    },
+    "lyte": {
+     "v": "n",
+     "r": "Không thực hiện.",
+     "n": "Điện giải cần khi nghi toan ceton (ISPAD 2022 DKA, xử trí cấp cứu); bé chưa có toan ceton."
+    },
+    "cay": {
+     "v": "n",
+     "r": "Không thực hiện.",
+     "n": "Viêm phổi không nặng điều trị ngoại trú theo lâm sàng (QĐ 101 mục V, VII.1); cấy máu, đờm không đổi xử trí hôm nay."
+    },
+    "xpert_tre": {
+     "v": "n",
+     "r": "Không thực hiện.",
+     "n": "Ho 3 ngày, không tiếp xúc nguồn lây, đã lên cân lại: chưa nghi lao (WHO 2013 Bảng 6; QĐ 162/2024 bảng điểm lao trẻ em)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi cộng đồng không nặng (đáy phổi trái) ở trẻ 3 tuổi đái tháo đường típ 1, kèm tăng đường huyết và ceton máu nhẹ do bỏ liều insulin nền lúc đang nhiễm khuẩn; chưa toan ceton; không có dấu hiệu dị ứng hay tác dụng phụ của insulin",
+     "ok": 1,
+     "n": "Ho, sốt, thở 46 l/p (≥ 40 ở 1–5 tuổi) và ran nổ khu trú (QĐ 101 mục V.1; QĐ 3312 mục 1; WHO 2013 mục 4.2.2). Không nặng: SpO₂ 96%, uống được, tỉnh, không co giật, không thở rên, không rút lõm rất nặng (QĐ 101 mục V.2). Ceton 1,1 mmol/L, bicarbonat và lâm sàng không gợi ý toan ceton."
+    },
+    {
+     "t": "Tác dụng phụ hoặc dị ứng insulin glargine mới đổi gây ho, sốt, thở nhanh",
+     "n": "Tờ thuốc ghi 'nhiễm khuẩn đường hô hấp trên' vì đó là biến cố gặp trong thử nghiệm: trẻ em típ 1 dùng glargine 13,8%, dùng NPH 16,0% (nhãn Lantus, Bảng 4) – không hơn thuốc cũ. Dị ứng toàn thân nặng do insulin có thật nhưng là phản vệ, ban toàn thân, phù mạch, co thắt phế quản (nhãn Lantus mục 5.5, 6.1); bé không có, mà có sốt và ran khu trú của viêm phổi."
+    },
+    {
+     "t": "Nhiễm toan ceton đái tháo đường (thở nhanh do toan)",
+     "n": "Thở nhanh nông, không sâu; không nôn, không đau bụng, tỉnh; bicarbonat 22, ceton 1,1 (< 3 mmol/L) (ISPAD 2022 DKA). Nhưng đang đi đúng hướng đó nếu tiếp tục bỏ insulin."
+    },
+    {
+     "t": "Cảm lạnh hoặc cúm (nhiễm virus đường hô hấp trên) giống anh trai, chưa viêm phổi",
+     "n": "Thở nhanh theo tuổi và ran nổ khu trú là viêm phổi, không còn là cảm lạnh (WHO 2013 Bảng 7). Test cúm âm."
+    },
+    {
+     "t": "Viêm tiểu phế quản",
+     "n": "Viêm tiểu phế quản gặp ở trẻ dưới 2 tuổi, nhiều nhất năm đầu (NICE NG9 2021 mục 1.1.1); bé 3 tuổi, không khò khè, ran nổ một đáy phổi."
+    },
+    {
+     "t": "Dị vật đường thở",
+     "n": "Không có hội chứng xâm nhập, không rít, không giảm thông khí một bên (QĐ 3312 bài Dị vật đường thở mục 3; WHO 2013 mục 4.7.3). Nghĩ lại nếu viêm phổi không đỡ với kháng sinh."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Đái tháo đường làm tăng nguy cơ lao (QĐ 162/2024 mục 1.3) nên phải hỏi; nhưng ho 3 ngày, không nguồn lây, sụt cân trước đây do tiểu đường và đã lên lại: chưa nghi (WHO 2013 Bảng 6: ho > 14 ngày, tiếp xúc lao, chậm lớn hoặc sụt cân)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Trấn an có cấu trúc cả mẹ lẫn bé: gọi tên nỗi sợ, nói trước từng việc, khám trên lòng mẹ, đếm nhịp thở khi bé yên, việc gây đau để sau cùng và chỉ làm khi cần",
+     "v": "c",
+     "n": "Bé khóc làm nhịp thở, mạch tăng giả và mẹ sợ thì giấu thông tin then chốt (liều bỏ). Không cần thêm xét nghiệm chỉ để mẹ yên lòng."
+    },
+    {
+     "t": "Giải thích: bé bị viêm phổi, không phải dị ứng hay tác dụng phụ của insulin mới; không tự ngưng, không tự đổi insulin, luôn tiêm insulin nền kể cả khi bé ăn kém",
+     "v": "c",
+     "n": "Người đang tiêm insulin tích cực không được ngưng hay giữ lại insulin nền dù không ăn (ADA 2026 mục 6; ISPAD 2022 Sick day mục 2). Phần lớn toan ceton ở người đã biết tiểu đường là do bỏ insulin (ISPAD 2022 DKA)."
+    },
+    {
+     "t": "Gọi đội nội tiết nhi ngay trong buổi khám để bù liều glargine đã bỏ và tiêm bổ sung aspart (giai đoạn trăng mật khoảng 0,05–0,1 đơn vị/kg, tức 0,7–1,5 đơn vị), lặp mỗi 2–4 giờ khi còn ceton nhẹ",
+     "v": "c",
+     "n": "Sốt làm đường tăng và cần tăng insulin; liều bổ sung và khoảng cách theo ISPAD 2022 Sick day mục 8.3, 8.3.1. Trẻ dưới 5 tuổi, sốt kéo dài là lý do phải được bác sĩ xem và điều trị (mục 2). Liều glargine bù cụ thể: không có trong tài liệu đã đọc, theo đội nội tiết."
+    },
+    {
+     "t": "Giữ lại theo dõi tại phòng khám 2–3 giờ: đo đường huyết và ceton máu mỗi 1–2 giờ, cho uống từng ít dịch có muối, không đường khi đường còn trên 14 mmol/L, đếm lại nhịp thở và SpO₂; cho về khi ceton giảm, uống được và không có dấu hiệu nặng",
+     "v": "c",
+     "n": "ISPAD 2022 Sick day mục 2 (theo dõi đường và ceton ít nhất mỗi 1–2 giờ), mục 8.2 (dịch uống nên có muối, không glucose khi đường > 14 mmol/L kèm ceton)."
+    },
+    {
+     "t": "Amoxicillin uống, cho liều đầu tại phòng khám: 80 mg/kg/ngày chia 2 lần (600 mg × 2), 5 ngày; hoặc liều thấp 45 mg/kg/ngày chia 3 lần (220 mg × 3) hay 250 mg × 3",
+     "v": "c",
+     "n": "Hai cách đều đúng. 80 mg/kg/ngày chia 2: QĐ 101 mục VII.1.1a, QĐ 3312 mục 4.1.1, WHO 2024 khuyến cáo 1, WHO 2013 mục 4.2.2. 45 mg/kg/ngày chia 3: QĐ 708 mục 5.3b; 250 mg × 3 cho 1–4 tuổi: NICE NG250 Bảng 2 (liều cao hơn được phép). Cho liều đầu tại chỗ, dạy mẹ liều sau (WHO 2013). Bé có bệnh nền nên đủ 5 ngày."
+    },
+    {
+     "t": "Paracetamol 10–15 mg/kg/lần (150 mg) khi bé sốt và khó chịu, cách ít nhất 6 giờ, tối đa 4 lần/24 giờ, không quá 60 mg/kg/ngày",
+     "v": "c",
+     "n": "AWaRe 2022 (10–<15 kg: 150 mg mỗi 6 giờ); trần 60 mg/kg/ngày: QĐ 708 (Viêm màng não mủ, mục 4.2); dùng khi trẻ khó chịu (NICE NG143 mục 1.6.4–1.6.5) hoặc khi sốt ≥ 38,5 °C (QĐ 3312, Viêm phổi do vi khuẩn mục 2.2)."
+    },
+    {
+     "t": "Chăm sóc tại nhà: cho uống đủ, ăn lỏng chia nhiều bữa, thông mũi; không cho thuốc ho, long đờm, thuốc có codein, atropin hay rượu",
+     "v": "c",
+     "n": "QĐ 101 mục VII.1; WHO 2013 mục 4.2.2 (tr. 86–87) tránh thuốc chứa atropin, codein, rượu; mục 4.4 (tr. 91) không dùng thuốc long đờm cho trẻ ho, cảm."
+    },
+    {
+     "t": "Đưa mẹ kế hoạch ngày ốm: insulin nền tiêm đúng giờ, đo đường và ceton máu mỗi 1–2 giờ kể cả ban đêm đến khi hết ceton, gọi đội nội tiết khi đường tăng mãi hoặc không giữ được trên 3,9 mmol/L",
+     "v": "c",
+     "n": "ISPAD 2022 Sick day mục 2; ADA 2026 mục 6 (người có nguy cơ toan ceton cần dụng cụ đo ceton và hướng dẫn ngày ốm)."
+    },
+    {
+     "t": "Dặn quay lại hoặc đến Bệnh viện Nhi ngay khi: không uống được, nôn kéo dài quá 2 giờ, thở sâu hoặc thở gắng sức, rút lõm ngực, tím, li bì, co giật, đau bụng nhiều, ceton máu trên 1,5 mmol/L dù đã tiêm thêm",
+     "v": "c",
+     "n": "Dấu hiệu viêm phổi nặng (QĐ 101 mục V.2; WHO 2013 mục 4.2.1) và ngưỡng ngày ốm (ISPAD 2022 Sick day mục 2)."
+    },
+    {
+     "t": "Hẹn khám lại sau 2–3 ngày (sớm hơn nếu nặng lên), gọi điện hỏi đường và ceton tối nay",
+     "v": "c",
+     "n": "Hai mốc đều đúng: khám lại sau 2 ngày (QĐ 708 Phụ lục 1 khuyến cáo 5.3) hoặc sau 3 ngày (QĐ 101 mục VII.1.2; WHO 2013 mục 4.2.2)."
+    },
+    {
+     "t": "Amoxicillin–clavulanat 80 mg/kg/ngày chia 2 lần, 5 ngày",
+     "v": "a",
+     "n": "Là lựa chọn được liệt kê cho trẻ dưới 5 tuổi (QĐ 101 mục VII.1.1a); bé không cần phổ rộng hơn amoxicillin."
+    },
+    {
+     "t": "Amoxicillin đủ 3 ngày",
+     "v": "a",
+     "n": "WHO 2024 (khuyến cáo 1): chỉ thở nhanh, không rút lõm, nơi HIV thấp dùng 3 ngày; QĐ 101 và QĐ 708 dùng ít nhất 5 ngày. NICE NG250 1.6.4 chỉ dùng 3 ngày cho trẻ không biến chứng, không bệnh nền."
+    },
+    {
+     "t": "Cho nhập viện hoặc chuyển Bệnh viện Nhi",
+     "v": "a",
+     "n": "NICE NG250 1.2.6: cân nhắc chuyển hoặc hỏi ý kiến chuyên khoa nhi. QĐ 708 khuyến cáo 5.3 nêu nhập viện khi có bệnh mạn kèm theo trong mục trẻ có dấu hiệu nặng. Bé không nặng, chưa toan ceton, theo dõi được tại chỗ."
+    },
+    {
+     "t": "Kiểm tra nhà còn glucagon và người lớn biết dùng",
+     "v": "a",
+     "n": "ADA 2026 Bảng 6.7: kê glucagon và tập huấn người thân cho người dùng insulin."
+    },
+    {
+     "t": "Thêm azithromycin hoặc dùng macrolid ngay từ đầu",
+     "v": "w",
+     "n": "Trẻ dưới 5 tuổi: phế cầu, HI hay gặp, đầu tay là amoxicillin; macrolid khi dị ứng beta-lactam, nghi vi khuẩn không điển hình (QĐ 3312 mục 4.1.1) hoặc không đỡ (QĐ 101 mục VII.1.2)."
+    },
+    {
+     "t": "Tiêm ceftriaxon hoặc kháng sinh tiêm ngay",
+     "v": "w",
+     "n": "Viêm phổi không nặng dùng kháng sinh uống (QĐ 101 mục VII.1; WHO 2024); tiêm làm bé sợ thêm mà không lợi hơn."
+    },
+    {
+     "t": "Kê siro ho, thuốc long đờm, thuốc ho có codein",
+     "v": "w",
+     "n": "Tránh thuốc chứa codein, atropin, rượu (WHO 2013 mục 4.2.2, 4.4)."
+    },
+    {
+     "t": "Ngưng glargine (hoặc đổi lại NPH) vì nghi dị ứng, hay giảm mạnh insulin nền vì bé ăn ít",
+     "v": "h",
+     "n": "Không có dấu hiệu dị ứng; ngưng insulin nền đẩy bé tới toan ceton (ADA 2026 mục 6; ISPAD 2022 Sick day mục 2: không bao giờ ngưng insulin)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi cộng đồng ở trẻ 3 tuổi, vị trí lâm sàng đáy phổi trái",
+     "Mức độ: viêm phổi (không nặng): SpO₂ 96%, uống được, tỉnh, không rút lõm, không thở rên",
+     "Đái tháo đường típ 1 mới chẩn đoán 6 tuần, đang tăng đường huyết kèm ceton máu nhẹ, chưa toan ceton",
+     "Yếu tố làm nặng đường huyết: nhiễm khuẩn và bỏ liều glargine tối qua vì sợ tác dụng phụ",
+     "Không có bằng chứng dị ứng hay tác dụng phụ của insulin gây ra triệu chứng hô hấp"
+    ],
+    "phan_tich_chan_doan": [
+     "Chuỗi chẩn đoán viêm phổi: ho và sốt 3 ngày, đếm đúng lúc bé yên được 46 l/p (ngưỡng thở nhanh 1–5 tuổi ≥ 40; QĐ 3312 mục 1; WHO 2013 Bảng 7), ran nổ khu trú đáy trái (QĐ 101 mục V.1). Không cần X-quang để chẩn đoán (QĐ 101 mục V).",
+     "Phải đếm lại: số 54 lúc bé khóc giãy không dùng để phân loại. Ngồi trong lòng mẹ, cho bé cầm ống nghe, quan sát lồng ngực trước khi chạm vào người.",
+     "Phân độ: không có dấu hiệu viêm phổi nặng (bỏ bú/không uống được, li bì, co giật, thở rên, rút lõm rất nặng, tím hoặc SpO₂ < 90%: QĐ 101 mục V.2). Sau 3 tuổi Mycoplasma chiếm khoảng 1/3 nguyên nhân (QĐ 101 mục IV) nên theo dõi đáp ứng; đầu tay dưới 5 tuổi vẫn là amoxicillin.",
+     "Trẻ đái tháo đường thở nhanh: phải tự hỏi 'thở nhanh do phổi hay do toan?'. Đường 16,8, ceton 1,1, bicarbonat 22, thở nông, tỉnh: chưa toan ceton (ISPAD 2022 DKA: đường > 11, pH < 7,3 hoặc HCO₃ < 18, ceton ≥ 3 mmol/L hoặc ceton niệu vừa, nhiều).",
+     "Câu hỏi thật của mẹ là 'thuốc mới có làm con tôi bệnh không'. Glargine: nhiễm khuẩn hô hấp trên trong thử nghiệm trẻ em không nhiều hơn NPH (13,8% so với 16,0%, nhãn Lantus Bảng 4); dị ứng toàn thân nặng là phản vệ, ban toàn thân, phù mạch, co thắt phế quản (mục 5.5, 6.1). Sốt, ran khu trú, anh trai đang ho chỉ về nhiễm khuẩn hô hấp.",
+     "Ngồi máy tính trong phòng máy lạnh không tự gây viêm phổi; điều đáng ghi là 4 giờ trong phòng kín cạnh anh đang ho (nguồn lây khả dĩ).",
+     "Loại trừ: viêm tiểu phế quản (bệnh của trẻ dưới 2 tuổi, NICE NG9 1.1.1; không khò khè); dị vật (không hội chứng xâm nhập, không rít một bên, QĐ 3312); lao (ho 3 ngày, không nguồn lây, sụt cân cũ do đường huyết đã hồi phục; nhớ đái tháo đường là yếu tố nguy cơ, QĐ 162/2024 mục 1.3).",
+     "Dừng lại kiểm tra: nếu sau 2–3 ngày vẫn sốt, thở nhanh, thì nghĩ biến chứng (tràn dịch), tác nhân không điển hình, dị vật hay lao và chuyển viện (QĐ 101 mục VII.1.2; WHO 2013 mục 4.2.2)."
+    ],
+    "phan_tich_xu_tri": [
+     "Nơi điều trị: viêm phổi không nặng điều trị ngoại trú (QĐ 101 mục VII.1; QĐ 3312 mục 4.1; WHO 2013 mục 4.2.2). Cái giữ bé lại vài giờ là đường huyết: mũi glargine bị bỏ, ceton 1,1, trẻ dưới 5 tuổi (ISPAD 2022 Sick day mục 2).",
+     "Thứ tự trong buổi khám: trấn an → gọi nội tiết nhi → tiêm bù theo y lệnh và cho liều amoxicillin đầu → uống dịch → đo lại đường, ceton, nhịp thở, SpO₂ sau 1–2 giờ → mới cho về (đo đường, ceton mỗi 1–2 giờ: ISPAD 2022 Sick day mục 2).",
+     "Kháng sinh: amoxicillin, liều cao 80 mg/kg/ngày (QĐ 101, WHO) hoặc liều thấp hơn (QĐ 708, NICE) đều được chấp nhận; 5 ngày vì có bệnh nền.",
+     "Trả lời câu hỏi thuốc thẳng và cụ thể: thuốc không gây ho sốt này; ngưng insulin mới là điều nguy hiểm. Chỉ cho mẹ dấu dị ứng thật (mề đay lan, sưng môi mắt, khò khè, xỉu) để mẹ có chỗ yên tâm và biết khi nào đi cấp cứu.",
+     "Nếu ceton không giảm dù đã tiêm thêm và uống, nôn kéo dài, thở sâu, li bì, hay bicarbonat < 18: coi là toan ceton, chuyển cấp cứu Bệnh viện Nhi (ISPAD 2022 Sick day; ISPAD 2022 DKA)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin (Lựa chọn A – khuyên dùng)",
+      "ham_luong": "Bột pha hỗn dịch 250 mg/5 mL",
+      "lieu": "600 mg (12 mL)/lần × 2 lần/ngày (≈ 83 mg/kg/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Liều đầu tại phòng khám, sau đó cách 12 giờ",
+      "so_ngay": "5",
+      "ghi_chu": "QĐ 101 mục VII.1.1a; QĐ 3312 mục 4.1.1; WHO 2013 mục 4.2.2 (≥ 40 mg/kg/liều × 2). Uống đủ ngày dù hết sốt."
+     },
+     {
+      "thuoc": "Amoxicillin (Lựa chọn B – liều thấp hơn)",
+      "ham_luong": "Hỗn dịch 250 mg/5 mL",
+      "lieu": "220 mg (4,4 mL) × 3 lần/ngày (45 mg/kg/ngày) hoặc 250 mg (5 mL) × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cách 8 giờ",
+      "so_ngay": "5",
+      "ghi_chu": "QĐ 708 mục 5.3b (45 mg/kg/ngày chia 3, đủ 5–7 ngày); NICE NG250 Bảng 2 (1–4 tuổi 250 mg × 3; NICE ghi 3 ngày cho trẻ không bệnh nền). Chỉ chọn một trong A hoặc B."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Gói bột 150 mg",
+      "lieu": "150 mg/lần (≈ 10 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt làm bé mệt, quấy; cách ít nhất 6 giờ",
+      "so_ngay": "Khi còn sốt; không quá 4 lần/24 giờ",
+      "ghi_chu": "AWaRe 2022 (10–<15 kg: 150 mg mỗi 6 giờ); không quá 60 mg/kg/ngày ≈ 870 mg (QĐ 708). Không cho cùng lúc nhiều thuốc có paracetamol."
+     },
+     {
+      "thuoc": "Insulin aspart bổ sung",
+      "ham_luong": "Bút 100 đơn vị/mL, bước 0,5",
+      "lieu": "Khoảng 1 đơn vị (≈ 0,07 đơn vị/kg), ngoài liều theo bữa",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Ngay tại phòng khám, lặp mỗi 2–4 giờ khi còn ceton, sau khi đo đường và ceton",
+      "so_ngay": "Đến khi hết ceton",
+      "ghi_chu": "ISPAD 2022 Sick day mục 8.3, 8.3.1 (trăng mật 0,05–0,1 đơn vị/kg); liều do đội nội tiết nhi chốt theo đường huyết."
+     },
+     {
+      "thuoc": "Insulin glargine",
+      "ham_luong": "Bút 100 đơn vị/mL",
+      "lieu": "3,5 đơn vị (giữ liều nền; phần bù cho mũi bỏ tối qua theo đội nội tiết)",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "20 giờ mỗi tối (hoặc giờ đội nội tiết chỉnh)",
+      "so_ngay": "Dùng liên tục",
+      "ghi_chu": "Không ngưng dù bé ăn kém (ADA 2026 mục 6; ISPAD 2022 Sick day mục 2)."
+     }
+    ],
+    "dan_do": [
+     "Bé bị viêm phổi nhẹ, điều trị được ở nhà bằng thuốc uống; uống kháng sinh đủ 5 ngày dù hết sốt sớm (QĐ 101 mục VII.1.1a).",
+     "Tối nay và mỗi tối: tiêm glargine đúng giờ. Bé ăn ít cũng không được bỏ mũi nền; không chắc liều thì gọi đội nội tiết, đừng tự ngưng.",
+     "Đo đường và ceton máu mỗi 1–2 giờ (đêm nay đánh thức thử) đến khi ceton dưới 0,6 và đường ổn; ghi ra giấy, mang theo khi tái khám (ISPAD 2022 Sick day mục 2).",
+     "Cho bé uống từng ít một: khi đường còn trên 14 kèm ceton thì uống nước canh hơi mặn, không đường; nếu đường tụt, không giữ được trên 3,9 thì cho uống có đường và gọi đội nội tiết (ISPAD 2022 Sick day mục 2, 8.2).",
+     "Đưa đi ngay: không uống được, nôn quá 2 giờ, thở sâu, rút lõm ngực, tím, li bì, co giật, đau bụng nhiều, ceton trên 1,5 dù đã tiêm thêm; hoặc nổi mề đay lan, sưng môi mắt, khò khè sau tiêm (QĐ 101 mục V.2; ISPAD 2022 Sick day mục 2; dấu dị ứng: nhãn Lantus mục 6.1).",
+     "Khám lại sau 2–3 ngày; còn sốt hoặc còn thở nhanh sau 3 ngày uống thuốc thì phải đánh giá lại (QĐ 708 khuyến cáo 5.3; QĐ 101 mục VII.1.2).",
+     "Khi khỏi, hỏi tiêm vắc xin cúm và phế cầu cho Bơ và cho anh Hai (QĐ 101 mục VIII.3)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Đội nội tiết nhi cho tiêm aspart 1 đơn vị và hướng dẫn bù glargine qua điện thoại. Sau 2 giờ: đường 12,4 mmol/L, ceton máu 0,5 mmol/L, bé uống được gần một cốc nước canh, nhịp thở 42 lúc ngủ, SpO₂ 97% – cho về. Tối đó mẹ tiêm glargine đủ. Ngày thứ 2 dùng amoxicillin bé hết sốt; khám lại ngày thứ 3 thở 30 l/p, còn ít ran; đủ 5 ngày thì hết ran, ăn ngủ bình thường. Đường huyết về mức cũ sau 4 ngày, không lần nào ceton tăng lại. Không có phản ứng gì với glargine; mẹ tiếp tục thuốc mới. Bơ chịu cho nghe phổi khi được tự cầm ống nghe.",
+ "nhieu": [
+  "Mẹ cho là ngồi máy tính trong máy lạnh làm 'lạnh phổi': bối cảnh đáng ghi chỉ là ở kín cạnh anh đang ho.",
+  "Tờ hướng dẫn trong hộp bút ghi 'nhiễm khuẩn đường hô hấp trên, dị ứng': dễ khiến cả nhà đổ cho thuốc.",
+  "Bé khóc làm nhịp thở 54, mạch 146: con số lúc khóc không phải nhịp thở để phân loại."
+ ],
+ "bai_hoc_bien": [
+  "Sợ hãi quá mức: trấn an có cấu trúc (gọi tên nỗi sợ, nói trước, khám trên lòng mẹ) là một phần của khám; đừng làm thêm xét nghiệm đau chỉ để mẹ yên lòng.",
+  "Nghi tác dụng phụ của thuốc: đọc cùng mẹ con số trong tờ thuốc và so với thuốc cũ; trả lời rõ 'không phải do thuốc' kèm dấu dị ứng thật, rồi hỏi ngay mẹ đã bỏ liều nào chưa.",
+  "Trẻ tiểu đường bị nhiễm khuẩn: đo đường và ceton ngay, hỏi từng mũi tiêm, gọi đội nội tiết; kế hoạch ngày ốm là một phần của đơn viêm phổi.",
+  "Không có X-quang: viêm phổi trẻ em chẩn đoán bằng đếm thở đúng cách, nhìn lồng ngực, nghe phổi và SpO₂."
+ ],
+ "diem_nho": [
+  "Thở nhanh 1–5 tuổi: ≥ 40 l/p, đếm đủ 1 phút khi trẻ yên (QĐ 3312; WHO 2013 Bảng 7).",
+  "Viêm phổi trẻ < 5 tuổi: amoxicillin 80 mg/kg/ngày chia 2, 5 ngày (QĐ 101 mục VII.1.1a); liều thấp hơn theo QĐ 708, NICE NG250 cũng được chấp nhận.",
+  "Trẻ tiểu đường ốm: không bao giờ ngưng insulin nền; đo đường và ceton mỗi 1–2 giờ (ISPAD 2022 Sick day mục 2; ADA 2026 mục 6).",
+  "Trẻ thở nhanh mà có tiểu đường: loại toan ceton (đường > 11, HCO₃ < 18 hoặc pH < 7,3, ceton ≥ 3 mmol/L; ISPAD 2022 DKA).",
+  "Tờ thuốc liệt kê biến cố trong thử nghiệm, không chứng minh thuốc gây ra: nhiễm hô hấp trên ở glargine không hơn NPH (nhãn Lantus Bảng 4)."
+ ],
+ "nguon": [
+  "QĐ 101 – Bộ Y tế, QĐ 101/QĐ-KCB 2014, Hướng dẫn xử trí viêm phổi cộng đồng ở trẻ em – TL-0243 – ĐÃ ĐỌC: toàn văn (mục IV, V, VI, VII.1, VIII)",
+  "QĐ 3312 – Bộ Y tế 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em – TL-0037 – ĐÃ ĐỌC: Viêm phổi do vi khuẩn (mục 1–4, tr. 262–264); Dị vật đường thở (mục 2–3, tr. 279–280)",
+  "QĐ 708 – Bộ Y tế 2015, Hướng dẫn sử dụng kháng sinh – TL-0015 – ĐÃ ĐỌC: Viêm phổi trẻ em mục 5.3b; Phụ lục 1 khuyến cáo 5.2, 5.3, 5.5, 5.6, 5.7; Viêm màng não mủ mục 4.2 (trần paracetamol)",
+  "WHO 2024 – Guideline on management of pneumonia and diarrhoea in children up to 10 years – TL-0245 – ĐÃ ĐỌC: bảng khuyến cáo 1–6 (phần viêm phổi)",
+  "WHO 2013 – Pocket book of hospital care for children, ấn bản 2 – TL-0250 – ĐÃ ĐỌC: Bảng 6, 7; mục 4.1, 4.2, 4.4, 4.5.1, 4.7.3",
+  "NICE NG250 2025 – Pneumonia: diagnosis and management – kho cũ – ĐÃ ĐỌC: 1.2.6, 1.6.4–1.6.6, Bảng 2, 1.10",
+  "NICE NG9 2021 – Bronchiolitis in children – TL-0260 – ĐÃ ĐỌC: mục 1.1.1",
+  "NICE NG143 – Fever in under 5s – TL-0262 – ĐÃ ĐỌC: mục 1.6",
+  "QĐ 162/2024 – Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao – TL-0123 – ĐÃ ĐỌC: mục 1.3, bảng điểm lao trẻ em",
+  "QĐ 1840/2025 – Hướng dẫn chẩn đoán và điều trị cúm mùa – TL-0122 – ĐÃ ĐỌC: mục II, III.2.1–2.2",
+  "AWaRe 2022 – WHO AWaRe antibiotic book – TL-0018 – ĐÃ ĐỌC: bảng liều paracetamol trẻ em",
+  "ADA 2026 – Standards of Care in Diabetes, chương 6 – TL-0296 – ĐÃ ĐỌC: Intercurrent illness, Hyperglycemic crises, Bảng 6.7",
+  "ISPAD 2022 DKA – Glaser N và cs., diabetic ketoacidosis and hyperglycemic hyperosmolar state – TL-0075 – ĐÃ ĐỌC: tóm tắt, định nghĩa, yếu tố nguy cơ",
+  "ISPAD 2022 Sick day – Phelan H và cs., Sick day management in children and adolescents with diabetes, Pediatr Diabetes 23:912–925 – nguồn bổ sung tự tìm: https://ispad.org/asset/6551D05A%2D156C%2D4772%2DA32A6D663FCFC2D4 (doi:10.1111/pedi.13415) – đọc qua công cụ đọc web: mục 2, 4, 8",
+  "Nhãn thuốc Lantus (insulin glargine), FDA 2019 – nguồn bổ sung tự tìm: https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/021081s072lbl.pdf – đọc qua công cụ đọc web: mục 5.5, 6.1, Bảng 4"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 25/12/2026. Yếu tố khởi phát 'sau ngồi máy tính lâu' chuyển cho hợp tuổi: hai anh em xem hoạt hình trên máy tính trong phòng máy lạnh kín.",
+  "Ket_luan theo_doi vì bé bỏ liều insulin nền, ceton 1,1, dưới 5 tuổi: theo dõi vài giờ rồi về. Viêm phổi tự thân là ngoại trú.",
+  "Thiết kế khác NH-0616 (cùng insulin, không X-quang): 3 tuổi, mới chẩn đoán, mẹ bỏ liều nền vì nghi tác dụng phụ, bé sợ bác sĩ.",
+  "Chỗ chưa có nguồn trong kho: liều glargine bù cho mũi bị bỏ; thời gian hết triệu chứng ở trẻ đái tháo đường. ISPAD Sick day và nhãn Lantus chỉ đọc qua công cụ đọc web, cần bản PDF để đối chiếu.",
+  "Mâu thuẫn đã theo sổ: liều amoxicillin (HH-0735, NH-0652), 3 hay 5 ngày (HH-0876), hẹn 2 hay 3 ngày (HH-0876), X-quang (NH-0619 mục 2), nhập viện (NH-0619 mục 3; NH-0616), hạ sốt (NH-0199 mục 3)."
+ ]
+}
