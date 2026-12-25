@@ -1,0 +1,819 @@
+{
+ "ma_ca": "NH-0634",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_viem_phoi_so_sinh",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Viêm phổi trẻ em",
+  "chan_doan_phai_loai_tru": [
+   "Lao",
+   "Dị vật đường thở",
+   "Viêm tiểu phế quản"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Trẻ nhũ nhi (bú mẹ)",
+  "yeu_to_khoi_phat": "Tiếp xúc hóa chất (ông nội sơn lại nôi gỗ và cửa sổ bằng sơn dầu pha xăng; bé ngủ trong buồng mới sơn, cửa đóng)",
+  "thuoc_dang_dung": "Vitamin, thực phẩm chức năng (vitamin D3 nhỏ giọt; siro thảo dược 'tăng đề kháng, ngủ ngon' mua trên mạng)",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ (mẹ và bà thức nhiều đêm, muốn xin thuốc cho bé ngủ yên rồi về)"
+ },
+ "benh_nhan": {
+  "ten": "Dương Phước Lộc",
+  "tuoi": 0.04,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi (bú mẹ)",
+  "can_nang": 3.4,
+  "chieu_cao": 51,
+  "xung_ho": "Bé 15 ngày tuổi, chưa nói được. Chị Nhiên (mẹ) kể bệnh, xưng 'em', gọi bác sĩ là 'bác sĩ', gọi con là 'thằng nhỏ' hoặc 'bé Lộc'. Bà nội (bà Tư) đi cùng, xưng 'tui', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Chị Nhiên 26 tuổi, ở nhà vá lưới, con thứ hai, chịu khó, nói thật nhưng đang đuối vì thức đêm. Bà Tư 60 tuổi, xởi lởi, quen nuôi con theo kiểu xưa, nóng ruột vì sợ lỡ chuyến vỏ lãi về.",
+  "kieu_nhieu": "Ở xa, khó tái khám: nhà trong ấp ven rừng đước, đi vỏ lãi rồi xe đò gần 3 tiếng. Gia đình muốn lấy thuốc về ngay trong ngày, bà liên tục nhắc chuyến vỏ lãi 3 giờ chiều và nói khó lên lại. Chuyện xin thuốc ngủ chỉ lộ khi bác sĩ hỏi mẹ mong gì, hỏi giấc ngủ của bé và cả nhà, hoặc khi bàn đến thuốc.",
+  "nguoi_nha": "Chị Nhiên (mẹ) bế bé và trả lời hầu hết; bà Tư (bà nội) chen vào chuyện sơn, chuyện siro và chuyện xe. Bố bé đi ghe biển, không đến.",
+  "ten_nguoi_nha": "Chị Nhiên (mẹ)",
+  "ngoai_hinh": {
+   "da": "#eab995",
+   "toc": "#171210",
+   "kieuToc": "tre",
+   "ao": "#cfe3f2",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a57f",
+    "toc": "#1e1612",
+    "kieuToc": "dai",
+    "ao": "#b58db6",
+    "aoKieu": "blouse",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 15 ngày tuổi khụt khịt, ho, bú ít",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · bé trai 15 ngày tuổi khụt khịt, ho, bú ít",
+   "tiep_don": "Bé trai 15 ngày tuổi, 3,4 kg, mẹ và bà nội bồng lên từ sáng sớm vì khụt khịt, ho, bú ít. Sinh hiệu: nhiệt 37,9 °C (nách), mạch 162 l/p, nhịp thở 66 l/p, SpO₂ 94% khí trời.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Cho bé Lộc về ấp với thuốc uống là để một bé 15 ngày viêm phổi ở nhà, trong khi mọi viêm phổi dưới 2 tháng phải vào bệnh viện (QĐ 708/2015 mục 4.2). Ngay đêm đó bé bỏ bú, thở rên, môi tái, đều là dấu nguy hiểm (WHO Pocket book 2013 mục 3.6). Không còn chuyến vỏ lãi, cả nhà phải thuê xuồng máy đi trong đêm, bé đến viện lại khi đã cần thở oxy.",
+    "theo_doi": "Giữ bé ở phòng khám vài giờ rồi cho về kịp chuyến 3 giờ chiều nghe hợp ý gia đình, nhưng vài giờ yên không đổi được việc bé thuộc nhóm viêm phổi nặng (QĐ 3312/2015, Viêm phổi do vi khuẩn mục 1.2). Kháng sinh tiêm bị chậm, về tới nhà thì bé bú càng ít, không ai đếm được nhịp thở hay đo SpO₂. Hôm sau phải quay lại trong tình trạng mệt hơn, tốn thêm một lượt đường gần 3 giờ.",
+    "chuyen_tuyen": "Chuyển thẳng lên bệnh viện nhi tuyến trên khi bệnh viện này có đủ sơ sinh, oxy, xét nghiệm là kéo thêm nhiều giờ đường cho một bé đang thở 66 l/p, liều kháng sinh đầu bị chậm. Với nhiễm khuẩn nặng sơ sinh, đổi thuốc hoặc chuyển tuyến đặt ra khi không cải thiện sau 2–3 ngày điều trị (WHO Pocket book 2013 mục 3.8); ở đây chưa có lý do đó. Mẹ và bà đi xa nhà hơn, khó có người thay phiên."
+   },
+   "loi_mo": "Bác sĩ ơi, thằng nhỏ khụt khịt mấy bữa nay, giờ ho với bú ít. Má chồng tui nói nó ngộp mùi sơn, bữa hổm ổng sơn lại cái nôi. Bác sĩ coi cho nó chút thuốc ho đem về, nhà tụi tui xa lắm.",
+   "sinh_hieu": {
+    "mach": 162,
+    "ha": "Không đo",
+    "nhiet": "37,9",
+    "nhip_tho": 66,
+    "spo2": 94,
+    "canh_bao": [
+     "nhip_tho"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé 15 ngày tuổi khụt khịt, hắt hơi 3 ngày, ho 2 ngày, từ hôm qua bú ít. Bà nội nói thằng nhỏ 'ngộp mùi sơn', xin thuốc ho về uống.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "ho_tho",
+     "noi_dung": "Ho húng hắng, có đờm lọc xọc trong cổ, không thành cơn rũ rượi. Từ tối qua bé thở nhanh, phập phồng cánh mũi khi bú. Không ngưng thở, không tím, không thở rên, không khò khè hay thở rít.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho, khó thở, ngưng thở, tím, khò khè"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Trước bé bú mỗi cữ 15–20 phút. Từ hôm qua bú chừng 5–7 phút là nhả ra thở rồi mới bú lại, có cữ bỏ dở; từ tối đến sáng ướt 4 tã, ít hơn mọi bữa. Vẫn chịu thức, khóc to khi đói.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú kém: dấu hiệu nguy hiểm ở trẻ dưới 2 tháng (QĐ 2341/2024 mục 2.2.2)"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Từ đêm qua bà sờ thấy ấm, nhà không có cặp nhiệt độ. Không co giật, không ọc hết sữa, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt/hạ thân nhiệt, co giật, nôn, tiêu chảy"
+    },
+    {
+     "id": "sinh",
+     "noi_dung": "Sinh thường đủ 39 tuần ở bệnh viện huyện, nặng 3,2 kg, khóc ngay. Vỡ ối lúc vô phòng sanh, mẹ không sốt, nước ối trong. Bé đã tiêm viêm gan B và BCG trước khi ra viện.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử sinh, yếu tố nguy cơ nhiễm khuẩn sơ sinh, tiêm chủng"
+    },
+    {
+     "id": "chi_na",
+     "noi_dung": "Chị của bé là con Na 3 tuổi, sổ mũi, ho từ 5 ngày trước, hay ôm hôn em.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguồn lây trong nhà"
+    },
+    {
+     "id": "ong_noi",
+     "noi_dung": "Ông nội ở chung, hút thuốc rê, ho khạc đờm cả năm nay, chưa đi thử đàm bao giờ, không sụt cân rõ. Trong nhà chưa ai được chẩn đoán lao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc lao: người lớn ho trên 2 tuần cần được xét nghiệm; khói thuốc trong nhà"
+    },
+    {
+     "id": "sac",
+     "noi_dung": "Bé chỉ bú mẹ, chưa lần nào sặc tím hay đột ngột ho sặc sụa. Hôm kia con Na định đút miếng bánh cho em, mẹ giật lại kịp, bé không ho sặc gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hội chứng xâm nhập: phân biệt dị vật đường thở"
+    },
+    {
+     "id": "son",
+     "noi_dung": "Bốn ngày trước ông nội sơn lại cái nôi gỗ với cửa sổ buồng ngủ bằng sơn dầu pha xăng. Buồng đóng cửa vì muỗi, mùi nồng hai ba bữa. Hôm sau bé bắt đầu hắt hơi nên cả nhà đổ cho mùi sơn.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Yếu tố khởi phát: hơi sơn trùng thời điểm, không giải thích được sốt, ran ẩm, đám mờ phổi"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Bé uống vitamin D3 nhỏ giọt mỗi ngày 1 giọt (400 IU) từ ngày thứ 5. Hai ngày nay bà cho thêm siro thảo dược 'tăng đề kháng, giảm ho, ngủ ngon' mua trên mạng, mỗi lần 1 mL, ngày 2 lần; nhãn ghi có mật ong, lạc tiên. Chưa uống thuốc tây.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vitamin, thực phẩm chức năng đang dùng"
+    },
+    {
+     "id": "o_xa",
+     "noi_dung": "Nhà ở ấp ven rừng đước, đi vỏ lãi rồi xe đò gần 3 tiếng; chuyến vỏ lãi cuối lúc 3 giờ chiều. Bố đi biển cả tháng, ở nhà chỉ có mẹ, bà và ông.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ở xa: ảnh hưởng quyết định nơi điều trị và lời dặn"
+    },
+    {
+     "id": "thuoc_ngu",
+     "noi_dung": "Ba đêm nay bé quấy, ngủ chập chờn, mẹ với bà gần như thức trắng. Chị muốn xin bác sĩ 'thuốc gì cho nó ngủ được' rồi về, vì bà nói con nít quấy cho uống chút siro ngủ là yên.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị mong gì ở lần khám này, hỏi giấc ngủ của bé và cả nhà, hoặc khi bàn đến thuốc điều trị. Ngại nói thẳng vì sợ bị rầy là làm biếng chăm con.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Lý do thật: muốn được cho thuốc ngủ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bé thức, khóc to khi cởi áo, môi và da hồng, không tím, không vàng da rõ. Tay chân ấm, tái tưới máu mao mạch dưới 2 giây. Thân nhiệt nách 37,9 °C.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Đếm 2 lần trọn phút lúc bé nằm yên: 66 và 64 l/p. Cánh mũi phập phồng nhẹ, rút lõm phần dưới lồng ngực mức nhẹ, không thở rên, không thở rít. Ran ẩm nhỏ hạt đáy phổi phải, rải rác đáy trái; không ran rít, ran ngáy; thì thở ra không kéo dài.",
+     "k": 1,
+     "hien": "Nhịp thở 66 l/p (đếm lại 64), cánh mũi phập phồng nhẹ, phần dưới lồng ngực rút lõm nhẹ, không thở rên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran ẩm nhỏ hạt đáy phổi phải."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran ẩm nhỏ hạt thưa ở đáy phổi trái."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 162 l/p, T1 T2 rõ, không âm thổi. Mạch bẹn bắt rõ hai bên.",
+     "k": 0,
+     "hien": "Tim đều, tần số 162 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Mũi có dịch trong hơi đục, hút ra thì thông. Họng không đỏ, không giả mạc, miệng không nấm. Ống tai hẹp, màng nhĩ thấy một phần, không đỏ.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, gan dưới bờ sườn 1,5 cm, lách không sờ thấy. Rốn đã rụng, khô, không đỏ, không chảy mủ.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không mụn mủ, không ban, không vết xước, không vàng da rõ.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Thóp trước phẳng. Trương lực cơ bình thường, phản xạ bú và Moro được, không co giật.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 3,4 kg (lúc sinh 3,2 kg), chiều dài 51 cm, vòng đầu 35 cm.",
+     "k": 0
+    },
+    "quan_sat_bu_me": {
+     "a": "Bé ngậm bắt vú đúng nhưng bú vài phút phải nhả ra thở, phập phồng cánh mũi và rút lõm rõ hơn khi bú; không sặc, không tím. Mẹ đủ sữa.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 16,8 G/L · Neutrophil 62% · Hb 162 g/L · TC 310 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 16.8,
+      "neu_pct": 62.0,
+      "neu": 10.4,
+      "lym_pct": 27.0,
+      "lym": 4.54,
+      "mono_pct": 9.0,
+      "mono": 1.51,
+      "eos_pct": 1.5,
+      "eos": 0.25,
+      "baso_pct": 0.5,
+      "baso": 0.08,
+      "rbc": 4.8,
+      "hgb": 162,
+      "hct": 0.48,
+      "mcv": 100.0,
+      "mch": 33.8,
+      "mchc": 338,
+      "rdw": 15.2,
+      "plt": 310
+     },
+     "n": "Đa nhân trung tính chiếm ưu thế, hợp với viêm phổi do vi khuẩn (QĐ 3312/2015, Viêm phổi do vi khuẩn mục 2). Cờ tham chiếu của máy là của người lớn; khoảng tham chiếu sơ sinh: không có trong tài liệu đã tải."
+    },
+    "crp": {
+     "v": "u",
+     "r": "26 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 26
+     },
+     "n": "CRP tăng gợi ý vi khuẩn (QĐ 3312/2015, Viêm phổi do vi khuẩn mục 2); dùng làm mốc theo dõi, không quyết định nơi điều trị."
+    },
+    "cxr": {
+     "v": "u",
+     "r": "Đám mờ không đều, ranh giới không rõ cạnh rốn phổi và đáy phổi phải, rải rác đáy trái. Không tràn dịch, không tràn khí, không xẹp phổi, không ứ khí khu trú, không thấy vật cản quang. Bóng tim không to.",
+     "ab": 1,
+     "n": "Trẻ viêm phổi cần nhập viện, nơi có điều kiện thì chụp phim thẳng; chụp nghiêng thêm là không cần (QĐ 708/2015, Phụ lục 1, khuyến cáo 5.2). Không chờ phim mới quyết định nhập viện vì chẩn đoán dựa lâm sàng (QĐ 101/2014 mục V)."
+    },
+    "cay": {
+     "v": "e",
+     "r": "Đã lấy 1 mẫu cấy máu trước liều kháng sinh đầu. Kết quả sau 72 giờ: không mọc vi khuẩn.",
+     "n": "Lấy máu cấy trước khi bắt đầu kháng sinh khi làm được (WHO Pocket book 2013 mục 3.8). Cấy âm tính không loại trừ viêm phổi do vi khuẩn (QĐ 708/2015, Viêm phổi cộng đồng ở trẻ em mục 5.1)."
+    },
+    "glu_mm": {
+     "v": "e",
+     "r": "Đường huyết mao mạch 4,1 mmol/L",
+     "bang": {
+      "glu": 4.1
+     },
+     "n": "Trẻ dưới 2 tháng bú kém phải phòng hạ đường huyết (QĐ 2341/2024, Phụ lục 4, Bảng kiểm 1). Hạ đường huyết sơ sinh khi dưới 2,6 mmol/L (QĐ 3312/2015, Hạ đường huyết sơ sinh): bé không hạ."
+    },
+    "pcr_ho_hap": {
+     "v": "a",
+     "r": "RSV, cúm A/B, SARS-CoV-2: âm tính.",
+     "n": "Chấp nhận để phân biệt viêm tiểu phế quản và cách ly; âm tính không loại trừ vi khuẩn."
+    },
+    "cho_dich_nao_tuy": {
+     "v": "a",
+     "r": "Dịch trong, bạch cầu 4/mm³, protein và glucose trong giới hạn phòng xét nghiệm, soi và cấy âm tính.",
+     "n": "WHO Pocket book 2013 mục 3.8 ghi chọc dò tủy sống và cấy máu trước kháng sinh khi làm được; bé tỉnh, thóp phẳng nên để bác sĩ sơ sinh cân nhắc, không được làm chậm kháng sinh."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 3,1 mmol/L, creatinin 45 µmol/L.",
+     "n": "Chấp nhận làm nền khi dùng aminosid; lịch theo dõi chức năng thận ở sơ sinh: không có trong tài liệu đã tải."
+    },
+    "pct": {
+     "v": "a",
+     "r": "Procalcitonin 1,1 ng/mL.",
+     "ab": 1,
+     "n": "Chấp nhận nhưng không bắt buộc; không đổi hướng xử trí."
+    },
+    "abg": {
+     "v": "n",
+     "r": "pH 7,37 · PaCO₂ 38 mmHg · PaO₂ 76 mmHg · HCO₃ 22 mmol/L.",
+     "n": "Không cần: SpO₂ 94% khí trời, không suy hô hấp nặng; lấy máu động mạch gây đau cho bé."
+    },
+    "xpert_tre": {
+     "v": "n",
+     "r": "Không phát hiện M. tuberculosis.",
+     "n": "Chưa cần cho bé: bệnh 3 ngày, chưa rõ có nguồn lây. Cần xét nghiệm đàm cho ông nội trước; nghĩ lao ở bé nếu viêm phổi không đáp ứng kháng sinh 2 tuần (QĐ 162/2024, Bảng 1)."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "Tương tự phim phổi: thâm nhiễm hai đáy, không dị vật.",
+     "n": "Không cần: phim thẳng đủ, CT thêm tia xạ mà không đổi xử trí."
+    },
+    "noi_soi_pq": {
+     "v": "n",
+     "r": "Không thấy dị vật.",
+     "n": "Không cần: không có hội chứng xâm nhập, phim không xẹp phổi hay ứ khí khu trú (QĐ 3312/2015, Dị vật đường thở mục 3.1, 3.3)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi cộng đồng ở trẻ sơ sinh 15 ngày tuổi, xếp mức nặng (tuổi dưới 2 tháng, bú kém), chưa suy hô hấp",
+     "ok": true,
+     "n": "Ho, sốt nhẹ, thở 66 và 64 l/p (ngưỡng dưới 2 tháng ≥ 60 l/p, QĐ 708/2015 mục 3.1), ran ẩm nhỏ hạt, đám mờ trên phim. Mọi viêm phổi dưới 2 tháng đều là nặng, phải điều trị tại bệnh viện (QĐ 708/2015 mục 4.2; QĐ 3312/2015, Viêm phổi do vi khuẩn mục 1.2). Rút lõm nhẹ ở tuổi này chưa đủ giá trị (QĐ 708/2015 mục 3.1)."
+    },
+    {
+     "t": "Viêm tiểu phế quản",
+     "n": "Ít nghĩ dù bé có yếu tố thuận lợi (chị sổ mũi, khói thuốc; QĐ 3312/2015, Viêm tiểu phế quản mục 1.2): không khò khè, không ran rít ran ngáy, phim không ứ khí, bạch cầu trung tính và CRP tăng (tiểu phế quản thường bạch cầu giảm, bình thường hoặc tăng lympho, mục 3.1–3.2). RSV âm tính."
+    },
+    {
+     "t": "Dị vật đường thở / hít sặc",
+     "n": "Không có hội chứng xâm nhập, chưa lần nào ho sặc sụa hay tím; miếng bánh được giật lại kịp. Ran hai bên, phim không xẹp phổi, không ứ khí khu trú (QĐ 3312/2015, Dị vật đường thở mục 3.1, 3.3). Dị vật hay gặp ở trẻ 6 tháng – 5 tuổi (mục 2)."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Bệnh cấp 3 ngày. Nghi lao ở trẻ khi bệnh kéo dài trên 2 tuần, hoặc viêm phổi cấp không đáp ứng kháng sinh 2 tuần (QĐ 162/2024, Bảng 1). Chưa loại được nguồn lây: ông nội ho cả năm, phải thử đàm."
+    },
+    {
+     "t": "Kích ứng đường thở do hơi sơn dầu",
+     "n": "Trùng thời điểm, có thể làm bé khụt khịt, nhưng không giải thích được sốt, thở nhanh ≥ 60, ran ẩm và đám mờ phổi. Chỉ là yếu tố đi kèm, cần dời bé khỏi buồng mới sơn."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết / viêm màng não sơ sinh kèm theo",
+     "n": "Phải để ý vì bé 15 ngày, bú kém: thóp phẳng, tỉnh, trương lực tốt, chưa có dấu màng não. Đã cấy máu, theo dõi sát (WHO Pocket book 2013 mục 3.8)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhập khoa Nhi/Sơ sinh điều trị nội trú ngay, không cho về trong ngày",
+     "v": "c",
+     "n": "Trẻ sơ sinh và dưới 2 tháng: mọi viêm phổi đều nặng, phải vào bệnh viện (QĐ 708/2015 mục 4.2, 5.3a; QĐ 101/2014 mục V.2, VII.2; QĐ 3312/2015, Viêm phổi do vi khuẩn mục 1.2). Bú kém là thêm một dấu hiệu bệnh nặng (QĐ 2341/2024 mục 2.2.2). Nhà xa càng không để ở nhà theo dõi."
+    },
+    {
+     "t": "Cấy máu rồi dùng ngay kháng sinh tiêm ampicillin + gentamicin",
+     "v": "c",
+     "n": "Đầu tay cho nhiễm khuẩn nặng sơ sinh (WHO Pocket book 2013 mục 3.8). Bé 3,4 kg: ampicillin 50 mg/kg (170 mg) mỗi 8 giờ (WHO mục 3.14, tuần 2–4) hoặc mỗi 6 giờ (QĐ 3312/2015 mục 4; QĐ 101/2014 mục VII.2.2); QĐ 708/2015 mục 5.3a ghi 100–150 mg/kg/ngày. Gentamicin 7,5 mg/kg (25 mg) một lần/ngày (WHO; QĐ 3312; QĐ 101) hoặc 5–7,5 mg/kg (QĐ 708)."
+    },
+    {
+     "t": "Theo dõi sát nhịp thở, SpO₂, thân nhiệt, lượng bú; thở oxy gọng mũi khi SpO₂ ≤ 90% hoặc < 90%, hoặc có dấu suy hô hấp nặng",
+     "v": "c",
+     "n": "WHO Pocket book 2013 mục 3.10.3: oxy khi SpO₂ ≤ 90%, thở rên mỗi nhịp, khó bú do suy hô hấp, rút lõm nặng. QĐ 3312/2015, Viêm phổi do vi khuẩn mục 4: SpO₂ < 90%. Hiện 94%, chưa cần oxy."
+    },
+    {
+     "t": "Tiếp tục bú mẹ, bú nhiều cữ ngắn; không bú được thì vắt sữa cho qua ống thông dạ dày",
+     "v": "c",
+     "n": "Bú thường xuyên để tránh hạ đường huyết; không bú được thì cho sữa mẹ vắt qua ống thông mũi – dạ dày (WHO Pocket book 2013 mục 3.10.2)."
+    },
+    {
+     "t": "Ngưng siro thảo dược 'tăng đề kháng, ngủ ngon'; không cho thuốc ngủ, thuốc an thần, thuốc ho; giải thích lý do cho mẹ và bà",
+     "v": "c",
+     "n": "Tránh thuốc không cần thiết, có thể gây hại cho trẻ viêm phổi (WHO Pocket book 2013 mục 4.2.2). Thuốc làm bé ngủ sẽ che ngủ li bì, khó đánh thức – dấu hiệu nguy hiểm (mục 3.6). Thành phần siro mua trên mạng không kiểm chứng được."
+    },
+    {
+     "t": "Nhắc ông nội đi xét nghiệm đàm tìm lao và bỏ hoặc không hút thuốc trong nhà",
+     "v": "c",
+     "n": "Người lớn ho trên 2 tuần là nghi lao (QĐ 162/2024, Bảng 1); trẻ nhỏ là người tiếp xúc cần đặc biệt lưu ý. Khói thuốc làm tăng nguy cơ viêm đường hô hấp ở trẻ (WHO Pocket book 2013 mục 4.2.2)."
+    },
+    {
+     "t": "Làm thông mũi bằng khăn thấm nước se nhỏ (hoặc nước muối sinh lý) trước cữ bú",
+     "v": "a",
+     "n": "WHO Pocket book 2013 mục 4.4: lau sạch dịch mũi trước khi bú bằng khăn vải thấm nước xoắn nhọn."
+    },
+    {
+     "t": "Dùng ceftriaxon ngay từ đầu thay cho ampicillin + gentamicin",
+     "v": "a",
+     "n": "QĐ 3312/2015 mục 4: ceftriaxon dùng khi thất bại hoặc ngay từ đầu (viết chung cho trẻ em); WHO mục 3.8 chọn ampicillin + gentamicin cho sơ sinh."
+    },
+    {
+     "t": "Kê amoxicillin uống, cho về ấp, hẹn tái khám",
+     "v": "h",
+     "n": "Ngoại trú chỉ dành cho viêm phổi không nặng (QĐ 101/2014 mục VII.1); trẻ dưới 2 tháng là viêm phổi nặng (mục V.2)."
+    },
+    {
+     "t": "Cho thuốc ngủ hoặc siro an thần để bé yên, cả nhà đỡ thức",
+     "v": "h",
+     "n": "Bé đang khó thở, quấy có thể vì mệt thở và nghẹt mũi. Thuốc an thần che dấu li bì (WHO mục 3.6). Tài liệu đã tải không có chỉ định thuốc ngủ nào cho sơ sinh."
+    },
+    {
+     "t": "Cho paracetamol hạ sốt thường xuyên",
+     "v": "w",
+     "n": "37,9 °C chưa tới ngưỡng 38,5 °C của QĐ 3312/2015 (mục 4); WHO mục 3.10.4 không dùng paracetamol để hạ sốt ở trẻ nhỏ dưới 2 tháng, chỉ kiểm soát môi trường."
+    },
+    {
+     "t": "Khí dung salbutamol, corticoid",
+     "v": "w",
+     "n": "Không khò khè, không co thắt; salbutamol chỉ dùng khi có co thắt phế quản hay thở rít (QĐ 3312/2015, Viêm tiểu phế quản mục 5.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi cộng đồng ở trẻ sơ sinh 15 ngày tuổi",
+     "Mức nặng: tuổi dưới 2 tháng, bú kém; chưa suy hô hấp (SpO₂ 94%)",
+     "Yếu tố đi kèm: chị gái nhiễm khuẩn hô hấp, khói thuốc và hơi sơn trong nhà",
+     "Việc còn để ngỏ: ông nội ho kéo dài cần xét nghiệm lao"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: đừng dừng ở câu 'ngộp mùi sơn'. Hỏi đủ ho, thở, bú, sốt, co giật, lúc sinh, người ốm trong nhà, sặc, thuốc đang uống; trẻ sơ sinh chỉ nói được qua người nuôi.",
+     "Khám: đếm nhịp thở trọn 1 phút khi bé nằm yên, dưới 2 tháng đếm 2 lần, cả hai ≥ 60 mới có giá trị (QĐ 708/2015 mục 3.1). Rút lõm nhẹ chưa nói lên điều gì ở tuổi này; thở nhanh, ran ẩm, bú kém mới là chìa khóa. Quan sát một cữ bú.",
+     "Cận lâm sàng: công thức máu, CRP, phim phổi, cấy máu, đường huyết (QĐ 3312/2015, Viêm phổi do vi khuẩn mục 2; WHO mục 3.8). Không chờ kết quả mới nhập viện. Nguồn lực đầy đủ không có nghĩa là làm CT, nội soi phế quản hay xét nghiệm lao cho bé khi chưa có lý do.",
+     "Loại trừ: tiểu phế quản (không khò khè, không ran rít, không ứ khí); dị vật (không hội chứng xâm nhập, tuổi chưa cầm nắm); lao (cấp tính, nhưng phải tìm nguồn lây là ông nội); hơi sơn (không gây sốt và đám mờ phổi).",
+     "Dừng lại hỏi: còn gì không khớp? Mẹ xin thuốc ngủ vì bé quấy đêm: quấy, ngủ chập chờn ở bé này nhiều khả năng do nghẹt mũi, mệt thở. Đó là triệu chứng để điều trị bệnh, không phải để gây ngủ."
+    ],
+    "phan_tich_xu_tri": [
+     "Nơi điều trị: nội trú. Viêm phổi dưới 2 tháng luôn nặng (QĐ 708/2015 mục 4.2; QĐ 3312/2015 mục 1.2). Nhà cách 3 giờ đường thủy, bộ, về nhà là mất cơ hội xử trí khi bé trở nặng.",
+     "Kháng sinh: ampicillin + gentamicin tiêm (WHO mục 3.8; QĐ 708/2015 mục 5.3a; QĐ 3312/2015 mục 4). Khác nhau về khoảng cách ampicillin (8 giờ theo WHO bảng liều sơ sinh, thận trọng hơn về tổng liều; 6 giờ theo QĐ 3312 viết chung cho trẻ em) và liều gentamicin (7,5 mg/kg; QĐ 708 cho 5–7,5, mức 5 thận trọng hơn). Cả hai cách đều được.",
+     "Thời gian: 5–10 ngày (QĐ 708/2015 mục 5.3a), ít nhất 5 ngày (QĐ 3312/2015 mục 4; QĐ 101/2014 mục VII.2.2) hoặc ít nhất 7–10 ngày cho nhiễm khuẩn nặng sơ sinh (WHO mục 3.8). Không cải thiện sau 2–3 ngày thì đổi thuốc hoặc chuyển tuyến (WHO mục 3.8).",
+     "Hỗ trợ: oxy theo SpO₂, giữ ấm (phòng ít nhất 25 °C, WHO mục 3.10.1), sữa mẹ, thông mũi. Không thuốc ho, không thuốc ngủ, không siro 'tăng đề kháng'.",
+     "Với mẹ đang đuối: không trách. Nói rõ vì sao không cho thuốc ngủ, và xếp cho chị được ngủ (bà thay phiên, điều dưỡng theo dõi bé ban đêm tại khoa)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ampicillin (tiêm)",
+      "ham_luong": "Lọ 250 mg hoặc 500 mg",
+      "lieu": "50 mg/kg = 170 mg mỗi lần (bé 3,4 kg)",
+      "duong": "Tiêm tĩnh mạch chậm hoặc tiêm bắp",
+      "thoi_diem": "Ngay sau khi lấy máu cấy; mỗi 8 giờ (WHO Pocket book 2013 mục 3.14) hoặc mỗi 6 giờ (QĐ 3312/2015 mục 4; QĐ 101/2014 mục VII.2.2)",
+      "so_ngay": "5–10 ngày (QĐ 708/2015), ít nhất 5 ngày (QĐ 3312/2015) hoặc ít nhất 7–10 ngày (WHO mục 3.8)",
+      "ghi_chu": "Tính theo mg, không tra cột thể tích. QĐ 708/2015 mục 5.3a: 100–150 mg/kg/ngày; 510 mg/ngày (mỗi 8 giờ) nằm trong khoảng này, mỗi 6 giờ là 680 mg/ngày (200 mg/kg)."
+     },
+     {
+      "thuoc": "Gentamicin (tiêm)",
+      "ham_luong": "Ống 80 mg/2 mL, pha loãng thành 10 mg/mL",
+      "lieu": "7,5 mg/kg = 25 mg (WHO mục 3.14; QĐ 3312/2015) hoặc 5–7,5 mg/kg = 17–25 mg (QĐ 708/2015)",
+      "duong": "Tiêm bắp hoặc tiêm tĩnh mạch chậm",
+      "thoi_diem": "Cùng đợt liều đầu ampicillin, sau đó mỗi 24 giờ",
+      "so_ngay": "Cùng đợt với ampicillin",
+      "ghi_chu": "Mức 5 mg/kg thận trọng hơn về độc tính. Pha loãng còn 10 mg/mL (WHO 2013 mục 3.14, ghi chú bảng liều)."
+     },
+     {
+      "thuoc": "Vitamin D3 nhỏ giọt (đang dùng)",
+      "ham_luong": "400 IU/giọt",
+      "lieu": "400 IU/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi ngày, khi bé bú được",
+      "so_ngay": "Tiếp tục",
+      "ghi_chu": "Nhu cầu trẻ dưới 15 tuổi 400 IU/ngày (QĐ 3312/2015, Còi xương mục 1.5). Không cho thêm chế phẩm bổ sung khác."
+     }
+    ],
+    "dan_do": [
+     "Bé còn quá nhỏ, viêm phổi ở tuổi này là bệnh nặng, phải nằm viện tiêm thuốc (QĐ 708/2015 mục 4.2). Thuốc uống đem về không đủ an toàn.",
+     "Trong viện, gọi ngay điều dưỡng nếu bé bỏ bú, ngủ li bì khó đánh thức, thở rên, ngưng thở, tím, co giật, sốt trên 38 °C hay lạnh dưới 35,5 °C (WHO Pocket book 2013 mục 3.6).",
+     "Ngưng siro mua trên mạng. Không cho bé uống gì để ngủ. Đem chai siro cho bác sĩ xem.",
+     "Mẹ ngủ xen kẽ với bà; bé quấy thì ẵm kề da, lau mũi, cho bú, đừng tự cho thuốc.",
+     "Ở nhà: mở cửa buồng cho hết mùi sơn, để nôi khô hẳn mới dùng; ông nội ra ngoài hút thuốc và đi thử đàm ở trạm hoặc bệnh viện trong tuần này."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · khám lại sau ra viện, bé 26 ngày tuổi",
+   "tiep_don": "Bé Lộc, nay 26 ngày tuổi, đã nằm viện 8 ngày vì viêm phổi, ra viện 3 ngày nay, lên khám lại theo hẹn. Sinh hiệu: nhiệt 36,8 °C (nách), mạch 142 l/p, nhịp thở 46 l/p, SpO₂ 98% khí trời.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Giữ bé nằm lại khi đã hết sốt, bú tốt, thở 46 l/p, SpO₂ 98% là quá tay. Bé thêm ngày ở khoa, thêm nguy cơ lây chéo và nhiễm khuẩn bệnh viện (QĐ 3312/2015, Viêm phổi do vi khuẩn mục 4). Mẹ và bà lỡ chuyến về, con Na ở nhà không ai trông.",
+    "chuyen_tuyen": "Chuyển bé lên tuyến trên chụp CT hay soi phế quản để kiểm tra lại không có chỉ định: trẻ đã khỏe không cần cả phim phổi thường (QĐ 708/2015, Phụ lục 1, khuyến cáo 5.2), phổi thông khí đều, không có hội chứng xâm nhập. Bé chịu thêm tia xạ, thủ thuật và nhiều giờ đường, gia đình tốn kém rồi dễ ngại quay lại khi thật sự cần.",
+    "theo_doi": "Lưu bé cả buổi ở phòng khám để đếm nhịp thở lại không thêm thông tin khi mọi mốc khỏi đã đủ (QĐ 3312/2015, tiêu chí xuất viện ở bài Viêm phổi do virus mục 4). Gia đình lỡ chuyến vỏ lãi, phải ngủ lại, mà buổi tư vấn dự phòng vẫn chưa được làm."
+   },
+   "loi_mo": "Dạ tui bồng nó lên coi lại theo hẹn. Nó bú ngon rồi bác sĩ, hết ho luôn. Má chồng tui biểu hỏi coi giờ cho nó uống lại chai siro được chưa, cho nó cứng cáp.",
+   "sinh_hieu": {
+    "mach": 142,
+    "ha": "Không đo",
+    "nhiet": "36,8",
+    "nhip_tho": 46,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do2",
+     "noi_dung": "Bé nằm viện 8 ngày, ra viện 3 ngày nay, lên khám lại theo hẹn. Mẹ nói bé khỏe rồi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám"
+    },
+    {
+     "id": "vien",
+     "noi_dung": "Trong viện tiêm ampicillin và gentamicin đủ 8 ngày; qua ngày thứ 3 bé hết sốt, thở chậm lại, bú khá. Cấy máu không mọc. Không phải thở oxy. Giấy ra viện không kê kháng sinh uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến nội viện, đủ đợt kháng sinh"
+    },
+    {
+     "id": "hien_tai",
+     "noi_dung": "Ở nhà bé bú mẹ mỗi cữ 15–20 phút, khoảng 9–10 cữ một ngày, ướt 7–8 tã. Hết ho, hết khụt khịt, không sốt, không thở nhanh, không sặc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu chí khỏi: ăn uống, sốt, ho, thở"
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Ban đêm bé thức 2–3 cữ đòi bú rồi ngủ lại, ban ngày ngủ nhiều, khi thức thì tỉnh, nhìn mẹ. Bà nội nói phải cho uống siro ngủ thì mẹ mới ngủ được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giấc ngủ sơ sinh, nhu cầu thuốc ngủ"
+    },
+    {
+     "id": "siro",
+     "noi_dung": "Chai siro mua trên mạng còn hơn nửa, bà muốn cho uống lại để bé \"cứng cáp, khỏi bệnh lại\". Vitamin D3 vẫn nhỏ mỗi ngày.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chị nói khi bác sĩ hỏi đang cho bé uống gì thêm, hoặc khi bác sĩ bàn chuyện siro, thuốc bổ; ngại vì bà là người mua.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Thực phẩm chức năng định dùng lại"
+    },
+    {
+     "id": "ong",
+     "noi_dung": "Ông nội đã thử đàm ở bệnh viện: không thấy vi khuẩn lao, bác sĩ nói viêm phế quản mạn do hút thuốc. Ông bớt hút trong nhà nhưng tối vẫn hút ở bộ ván cạnh buồng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả tầm soát lao nguồn lây; khói thuốc còn lại"
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Buồng ngủ đã mở cửa thông gió, sơn khô, hết mùi. Con Na hết sổ mũi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Môi trường trong nhà"
+    },
+    {
+     "id": "duong",
+     "noi_dung": "Về nhà xa, trạm y tế xã cách ấp nửa giờ đi xuồng; mẹ chưa biết khi nào thì phải lên lại bệnh viện.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cần dặn bằng giấy, có đầu mối ở trạm và số điện thoại"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bé tỉnh, khóc to, da môi hồng, tay chân ấm, không vàng da. Nhiệt nách 36,8 °C.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 46 l/p khi nằm yên, không phập phồng cánh mũi, không rút lõm lồng ngực, không thở rên. Rì rào phế nang êm, đều hai bên, hết ran.",
+     "k": 1,
+     "hien": "Nhịp thở 46 l/p, không rút lõm, không thở rên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 142 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 142 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, không âm thổi."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Mũi thông, không dịch. Miệng sạch, không nấm.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, gan lách không to, rốn khô.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Thóp phẳng, trương lực tốt, phản xạ bú mạnh.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 3,75 kg (lúc nhập viện 3,4 kg), chiều dài 52 cm, vòng đầu 36 cm: lên cân tốt.",
+     "k": 1
+    },
+    "quan_sat_bu_me": {
+     "a": "Bé ngậm bắt vú tốt, mút và nuốt đều, bú liền mạch không phải nhả ra thở, bú xong ngủ yên.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "n",
+     "r": "Phổi đã trong, không còn đám mờ.",
+     "n": "Không cần chụp lại khi trẻ đã khỏe và khỏi bệnh; chỉ chụp lại khi tổn thương rộng, dạng tròn, xẹp phổi hoặc triệu chứng còn dai dẳng (QĐ 708/2015, Phụ lục 1, khuyến cáo 5.2)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "BC 10,6 G/L · Neutrophil 34% · Hb 152 g/L · TC 380 G/L",
+     "bang": {
+      "wbc": 10.6,
+      "neu_pct": 34.0,
+      "neu": 3.6,
+      "lym_pct": 54.0,
+      "lym": 5.72,
+      "mono_pct": 8.0,
+      "mono": 0.85,
+      "eos_pct": 3.5,
+      "eos": 0.37,
+      "baso_pct": 0.5,
+      "baso": 0.05,
+      "rbc": 4.6,
+      "hgb": 152,
+      "hct": 0.45,
+      "mcv": 98.0,
+      "mch": 33.0,
+      "mchc": 338,
+      "rdw": 15.0,
+      "plt": 380
+     },
+     "n": "Không cần: lâm sàng đã khỏi, không định đổi xử trí; lấy máu lại chỉ làm bé đau."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 3 mg/L.",
+     "bang": {
+      "crp": 3
+     },
+     "n": "Không cần khi trẻ khỏi về lâm sàng."
+    },
+    "pcr_ho_hap": {
+     "v": "n",
+     "r": "Âm tính.",
+     "n": "Không cần: hết triệu chứng."
+    },
+    "xpert_tre": {
+     "v": "n",
+     "r": "Không phát hiện M. tuberculosis.",
+     "n": "Không cần: bé khỏi với kháng sinh thường, ông nội thử đàm âm tính."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi sơ sinh đã điều trị khỏi (bé 26 ngày tuổi)",
+     "ok": true,
+     "n": "Hết sốt, hết ho, bú tốt, thở 46 l/p, không rút lõm, phổi hết ran, lên cân: đạt đủ các mốc tỉnh táo – ăn uống – sốt – ho – thở – ran (QĐ 3312/2015, Viêm phổi do virus mục 4, tiêu chí xuất viện; bài viêm phổi vi khuẩn không có mục riêng)."
+    },
+    {
+     "t": "Viêm phổi điều trị thất bại hoặc tái phát",
+     "n": "Không: không sốt lại, không thở nhanh, bú tốt. Trẻ còn triệu chứng hay không đáp ứng mới phải đánh giá lại (QĐ 708/2015, Phụ lục 1, khuyến cáo 5.3)."
+    },
+    {
+     "t": "Lao",
+     "n": "Khỏi với kháng sinh thường, lên cân, ông nội thử đàm không thấy vi khuẩn lao (QĐ 162/2024, Bảng 1)."
+    },
+    {
+     "t": "Dị vật đường thở bỏ quên",
+     "n": "Không: không ho kéo dài, phổi thông khí đều hai bên (QĐ 3312/2015, Dị vật đường thở mục 4.1: rì rào phế nang giảm một bên, ho kéo dài, điều trị không đỡ)."
+    },
+    {
+     "t": "Viêm tiểu phế quản mới mắc",
+     "n": "Không khò khè, không ran rít, không chảy mũi. Vẫn phải dặn vì trẻ dưới 6 tháng, khói thuốc là yếu tố nguy cơ (QĐ 3312/2015, Viêm tiểu phế quản mục 1.2)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận khỏi bệnh trên lâm sàng, ngưng ở đó: không kê thêm kháng sinh, cho về",
+     "v": "c",
+     "n": "Đã đủ 8 ngày, đạt mức tối thiểu của cả QĐ 708/2015 (5–10 ngày), QĐ 3312/2015 (≥ 5 ngày) và WHO mục 3.8 (7–10 ngày); bé hết triệu chứng, lên cân."
+    },
+    {
+     "t": "Không chụp X-quang, không xét nghiệm lại",
+     "v": "c",
+     "n": "Trẻ đã khỏe và khỏi bệnh không cần chụp phim theo dõi (QĐ 708/2015, Phụ lục 1, khuyến cáo 5.2)."
+    },
+    {
+     "t": "Bú mẹ hoàn toàn đến 6 tháng, không cho thêm siro thảo dược hay nước gì khác",
+     "v": "c",
+     "n": "Cho bú mẹ hoàn toàn trong 6 tháng đầu, sữa mẹ làm giảm viêm phổi ở trẻ nhỏ (QĐ 101/2014, mục VIII.2). Bỏ chai siro còn lại."
+    },
+    {
+     "t": "Giải thích giấc ngủ của trẻ sơ sinh (thức bú đêm), không dùng thuốc ngủ; xếp người thay phiên cho mẹ",
+     "v": "c",
+     "n": "Bú thường xuyên giúp tránh hạ đường huyết (WHO mục 3.10.2, viết cho sơ sinh đang bệnh). Ngủ li bì khó đánh thức là dấu nguy hiểm (mục 3.6), đừng gây ra bằng thuốc."
+    },
+    {
+     "t": "Dặn dấu hiệu nguy hiểm, đưa giấy ghi và số điện thoại, hẹn trạm y tế xã theo dõi; có dấu nguy hiểm thì đi ngay, không chờ ngày hẹn",
+     "v": "c",
+     "n": "Bú kém, thở nhanh ≥ 60, rút lõm nặng, thở rên, sốt hoặc hạ thân nhiệt, li bì, co giật, tím (WHO mục 3.6; QĐ 2341/2024 mục 2.2.2). Nhà xa nên phải dặn bằng giấy."
+    },
+    {
+     "t": "Ông nội không hút thuốc trong nhà; buồng bé thoáng, không khói bếp, không mùi sơn",
+     "v": "c",
+     "n": "Xử lý yếu tố nguy cơ sau viêm phổi: ô nhiễm không khí trong nhà và cha mẹ, người nhà hút thuốc (WHO Pocket book 2013 mục 4.2.1)."
+    },
+    {
+     "t": "Hẹn kiểm tra cân, dinh dưỡng và tiêm chủng khoảng 2 tuần sau ra viện, làm tại trạm xã",
+     "v": "a",
+     "n": "WHO mục 4.2.1: theo dõi 2 tuần sau xuất viện nếu được, tiêm các mũi đến lịch (viết cho viêm phổi nặng ở trẻ nói chung)."
+    },
+    {
+     "t": "Tiếp tục vitamin D3 400 IU/ngày",
+     "v": "a",
+     "n": "Nhu cầu 400 IU/ngày (QĐ 3312/2015, Còi xương mục 1.5). Mục 6.2 cùng bài ghi bổ sung cho trẻ bú mẹ từ tháng thứ hai; bé đang dùng đúng liều nên tiếp tục được."
+    },
+    {
+     "t": "Kê siro an thần hoặc thuốc kháng histamin cho bé ngủ đêm",
+     "v": "h",
+     "n": "Che dấu li bì và bỏ cữ bú (WHO mục 3.6, 3.10.2); tài liệu đã tải không có chỉ định thuốc ngủ cho sơ sinh."
+    },
+    {
+     "t": "Kê thêm kháng sinh uống 'cho chắc' vì nhà xa",
+     "v": "w",
+     "n": "Không còn dấu hiệu viêm phổi; đã đủ đợt theo cả ba nguồn. Kháng sinh thêm không có lý do chuyên môn."
+    },
+    {
+     "t": "Nhập viện lại để theo dõi thêm",
+     "v": "w",
+     "n": "Không còn tiêu chuẩn viêm phổi nặng nào ngoài tuổi, bệnh đã khỏi."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi sơ sinh đã khỏi sau 8 ngày kháng sinh tiêm",
+     "Đã loại lao nguồn lây (ông nội thử đàm âm tính)",
+     "Nguy cơ còn lại: khói thuốc trong nhà, ý định dùng lại siro, xin thuốc ngủ"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: đối chiếu từng mốc khỏi (bú, sốt, ho, thở) bằng con số: bú mấy phút, mấy cữ, mấy tã. 'Khỏe rồi' chưa đủ.",
+     "Khám: đếm nhịp thở, tìm rút lõm, nghe phổi, cân bé, xem một cữ bú. So với lượt 1: 66 xuống 46 l/p (dưới ngưỡng 60 của QĐ 708/2015 mục 3.1), hết ran, cân tăng từ 3,4 lên 3,75 kg.",
+     "Cận lâm sàng: không cần. Trẻ đã khỏe và khỏi bệnh thì không chụp phim lại (QĐ 708/2015, khuyến cáo 5.2); xét nghiệm không đổi được quyết định.",
+     "Chẩn đoán: khỏi bệnh. Việc còn lại là dự phòng, không phải tìm thêm bệnh."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngưng đúng lúc: bé đã nhận đủ đợt kháng sinh và khỏi; thêm thuốc chỉ thêm tác hại.",
+     "Lần này câu xin thuốc ngủ quay lại dưới dạng 'siro cho cứng cáp, ngủ ngon'. Công nhận chị mệt, giải thích thức bú đêm là bình thường, bàn với bà chia ca. Không tranh cãi chuyện bà mua siro, chỉ xin ngưng.",
+     "Nhà xa: dặn trọn gói hôm nay, có giấy, có số điện thoại, có trạm xã làm đầu mối; nói rõ dấu nào phải đi ngay kể cả ban đêm và đi bằng gì.",
+     "Không hẹn chụp phim lại, không hẹn lên tỉnh chỉ để nghe phổi nếu trạm làm được."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Vitamin D3 nhỏ giọt",
+      "ham_luong": "400 IU/giọt",
+      "lieu": "1 giọt (400 IU)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi ngày",
+      "so_ngay": "Tiếp tục, trạm xã xem lại khi tiêm chủng",
+      "ghi_chu": "Không kháng sinh, không thuốc ho, không thuốc ngủ, không siro khác (QĐ 3312/2015, Còi xương mục 1.5; WHO mục 4.2.2)."
+     }
+    ],
+    "dan_do": [
+     "Đi ngay (kể cả ban đêm) nếu bé bỏ bú hoặc bú rất ít, thở nhanh từ 60 lần/phút, lõm ngực sâu, thở rên, sốt trên 38 °C hoặc lạnh dưới 35,5 °C, ngủ li bì khó đánh thức, co giật, tím (WHO mục 3.6).",
+     "Cách đếm: bé nằm yên, đếm trọn 1 phút; từ 60 trở lên thì đếm lại lần nữa (QĐ 708/2015 mục 3.1).",
+     "Ghi sẵn số điện thoại trạm y tế xã và khoa Nhi vào giấy; hỏi trước ai chạy vỏ lãi được ban đêm.",
+     "Bú mẹ hoàn toàn; bỏ chai siro; bé quấy thì xem có đói, ướt tã, nghẹt mũi, nóng lạnh không.",
+     "Khoảng 2 tuần sau ra viện đến trạm cân bé, xem tiêm chủng (WHO mục 4.2.1). Ông nội hút ngoài sân, tốt nhất là bỏ; tránh để người đang ho sổ mũi ẵm bé, rửa tay thường xuyên (QĐ 3312/2015, Viêm tiểu phế quản mục 6)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé nằm viện 8 ngày, tiêm ampicillin và gentamicin, không phải thở oxy, cấy máu âm tính; hết sốt và thở chậm lại từ ngày thứ 3. Khám lại 3 ngày sau ra viện: khỏi hoàn toàn, bú tốt, lên cân. Ông nội thử đàm không có vi khuẩn lao. Gia đình bỏ chai siro, không dùng thuốc ngủ, mẹ và bà chia ca trông bé.",
+ "nhieu": [
+  "Hơi sơn: trùng thời điểm khởi phát, cả nhà tin bé 'ngộp mùi sơn'; không giải thích được sốt, thở nhanh, ran ẩm và đám mờ phổi.",
+  "Ở xa: áp lực xin thuốc về kịp chuyến vỏ lãi làm người khám dễ hạ ngưỡng nhập viện theo chiều ngược.",
+  "Lý do thật: mẹ kiệt sức, muốn xin thuốc cho bé ngủ; quấy đêm thực ra là một phần của bệnh."
+ ],
+ "bai_hoc_bien": [
+  "Sơ sinh: bệnh sử qua người nuôi; dấu nặng kín, hỏi cữ bú và xem bé bú.",
+  "Điển hình: đi đủ chuỗi hỏi – đếm thở hai lần – nghe phổi – tìm dấu nặng – loại trừ, không nhảy cóc vì thấy quen.",
+  "Đỡ hoàn toàn khi tái khám: xác nhận bằng mốc đo được rồi ngưng thuốc, không chụp phim lại.",
+  "Ở xa, khó tái khám: ngưỡng nhập viện thấp, lời dặn trọn gói bằng giấy, có đầu mối ở trạm.",
+  "Nguồn lực đầy đủ: làm xét nghiệm có ích, biết nói không với CT, nội soi phế quản, Xpert khi chưa có lý do.",
+  "Muốn thuốc ngủ: hỏi ra động cơ, không kê, giải quyết nguyên nhân quấy và sự mệt của người nuôi."
+ ],
+ "diem_nho": [
+  "Dưới 2 tháng: thở nhanh khi ≥ 60 l/p, đếm 2 lần trọn phút; mọi viêm phổi đều nặng, nhập viện (QĐ 708/2015 mục 3.1, 4.2).",
+  "Ở tuổi này rút lõm nhẹ chưa có giá trị, rút lõm mạnh mới tính (QĐ 708/2015 mục 3.1).",
+  "Dấu hiệu bệnh nặng trẻ 0–2 tháng: bỏ bú hoặc bú kém, co giật, thở nhanh, rút lõm nặng, sốt hoặc hạ thân nhiệt, chỉ cử động khi bị kích thích (QĐ 2341/2024 mục 2.2.2).",
+  "Kháng sinh: ampicillin + gentamicin (WHO mục 3.8; QĐ 708/2015 mục 5.3a).",
+  "Không thuốc ngủ, thuốc an thần, thuốc ho cho trẻ sơ sinh đang viêm phổi.",
+  "Khỏi rồi thì không chụp phim theo dõi (QĐ 708/2015, khuyến cáo 5.2)."
+ ],
+ "nguon": [
+  "QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh (TL-0015): Viêm phổi cộng đồng ở trẻ em mục 3.1, 4.2, 5.1, 5.3a; Phụ lục 1 khuyến cáo 5.2, 5.3.",
+  "QĐ 3312/QĐ-BYT 2015 (TL-0037): Viêm phổi do vi khuẩn mục 1, 2, 4; Viêm phổi do virus mục 4; Viêm tiểu phế quản mục 1.2, 3, 5.2, 6; Dị vật đường thở mục 2–4; Hạ đường huyết sơ sinh; Còi xương mục 1.5, 6.2.",
+  "QĐ 101/QĐ-BYT 2014, Viêm phổi cộng đồng ở trẻ em (TL-0243): mục V, VII.1, VII.2.2, VIII.",
+  "WHO, Pocket book of hospital care for children, 2013 (TL-0250): mục 3.6, 3.8, 3.10, 3.14, 4.2.1, 4.2.2, 4.4.",
+  "QĐ 2341/QĐ-BYT 2024, IMCI (kho cũ): mục 2.2.2; Phụ lục 4, Bảng kiểm 1.",
+  "QĐ 162/QĐ-BYT 2024, bệnh lao (TL-0123): Bảng 1."
+ ],
+ "ghi_chu_bien_tap": [
+  "26/12/2026, bản 1. Ca 2 lượt: lượt 1 nhập viện, lượt 2 khỏi, cho về.",
+  "Đã đọc: TL-0015, TL-0037, TL-0243, TL-0250, TL-0123, QĐ 2341/2024.",
+  "Không có trong tài liệu đã tải: khoảng tham chiếu huyết học sơ sinh, lịch theo dõi chức năng thận khi dùng aminosid ở sơ sinh, thuốc ngủ cho sơ sinh, ảnh hưởng của hơi sơn và của siro thảo dược, thời điểm tái khám sau ra viện cho sơ sinh (3 ngày là tự quyết).",
+  "Mâu thuẫn dùng theo sổ (mục NH-0598, NH-0618): khoảng cách ampicillin, liều gentamicin, số ngày kháng sinh.",
+  "Số liệu xét nghiệm, sinh hiệu, diễn tiến nội viện là dữ kiện thiết kế của ca. Không dùng ảnh."
+ ]
+}
