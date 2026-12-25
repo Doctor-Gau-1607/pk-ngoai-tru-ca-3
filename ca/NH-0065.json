@@ -1,0 +1,925 @@
+{
+ "ma_ca": "NH-0065",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – bản đầu (2026-12-25)",
+ "benh": "NH_nhiem_khuan_ho_hap_tren_cap",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Nhiễm khuẩn hô hấp trên cấp (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Viêm tai giữa cấp"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Sau ăn hải sản (mẹ ăn canh nghêu, mực hấp một ngày trước khi bé khụt khịt, đang cho bú)",
+  "thuoc_dang_dung": "Không",
+  "ly_do_that_su_den_kham": "Đọc thông tin trên mạng nên lo lắng",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Tạ Quang Khải",
+  "tuoi": 0.05,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 3.45,
+  "chieu_cao": 51,
+  "xung_ho": "Bé trai 19 ngày tuổi (lượt 1), 21 ngày (lượt 2), chỉ khóc, ngủ, bú. Người kể mặc định: bà ngoại (bà Hạnh) xưng 'tôi', gọi bé là 'thằng cháu', 'nó', gọi mẹ bé là 'má nó', gọi bác sĩ là 'bác sĩ'. Mẹ (chị Ngân) xưng 'em', bác sĩ gọi 'chị'.",
+  "tinh_cach": "Bà ngoại 52 tuổi, bán tạp hóa, lên chăm cữ cho con gái; nói nhanh, tự tin vì đã nuôi ba con, quyết chuyện ăn kiêng trong nhà. Mẹ 24 tuổi, nhân viên bán điện thoại đang nghỉ sinh, con đầu, thức đêm nhiều, hay tra mạng, không muốn cãi mẹ trước mặt người lạ.",
+  "kieu_nhieu": "Thân nhân trả lời thay: hỏi chung thì bà giành trả lời, gạt đi ('bú bình thường', 'không sao đâu') và đổ cho món mẹ ăn. Số cữ bú, tã ướt, nhiệt độ đã đo, chuyện đếm nhịp thở và bài viết trên mạng chỉ ra khi bác sĩ hỏi thẳng mẹ; nỗi sợ thật chỉ lộ khi hỏi riêng chị lo gì. Chuyện bà đang đau họng, sổ mũi chỉ lộ khi hỏi trong nhà ai ốm.",
+  "nguoi_nha": "Bà ngoại (bà Hạnh, 52 tuổi) bế bé và mẹ (chị Ngân, 24 tuổi) cùng đi. Mọi câu trả lời là của người nhà (nguoi_noi = nguoi_nha): mặc định bà nói; khi bác sĩ hỏi thẳng mẹ thì mẹ nói.",
+  "ten_nguoi_nha": "Bà ngoại (bà Hạnh) và mẹ bé (chị Ngân)",
+  "ngoai_hinh": {
+   "da": "#f1c7a6",
+   "toc": "#1a1310",
+   "kieuToc": "tre",
+   "ao": "#fbe3b4",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh_thuong",
+   "nguoiNha": {
+    "da": "#d4a07a",
+    "toc": "#3d332e",
+    "kieuToc": "bui",
+    "ao": "#6f8f7a",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "binh_thuong"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 19 ngày tuổi hắt hơi, khụt khịt hai ngày; bà ngoại nói cháu 'đọng đờm', xin thuốc nhỏ mũi",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · ngày thứ 3 của bệnh (bé 19 ngày tuổi)",
+   "tiep_don": "Bé trai 19 ngày tuổi, 3,45 kg, bà ngoại bế vào, mẹ đi theo sau, đến vì hắt hơi, khụt khịt hai ngày nay. Điều dưỡng Linh đo: nhiệt độ nách 36,8 °C (nhiệt kế điện tử), mạch 142 l/p, nhịp thở 48 l/p, SpO₂ 98%. Bé hồng, đang ngủ; cởi khăn thì thức và khóc to.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé Khải không sốt, bú được, thở dưới 60 và không rút lõm: chưa chạm dấu hiệu nguy hiểm nào (WHO 2013 mục 3.6). Vào khoa lúc này dễ kéo theo lấy máu, đặt kim, chọc dò tủy vốn dành cho sơ sinh có sốt (NICE NG143 mục 1.5.3–1.5.4), thêm nguy cơ nhiễm khuẩn mắc ở bệnh viện (WHO 2013 mục 3.4). Chị Ngân mới sinh phải theo con nằm viện và càng tin bài viết kia nói đúng.",
+    "chuyen_tuyen": "Chuyển lên bệnh viện Nhi chỉ vì 'mới 19 ngày' trong khi không có dấu nguy hiểm (WHO 2013 mục 3.6) là quá tay: bé đi đường, ngồi chờ giữa nhiều trẻ đang ho sốt, gia đình tốn một ngày và tiền bạc. Mẹ sẽ đọc tờ giấy chuyển như lời xác nhận 'viêm phổi', còn câu hỏi về mũi nghẹt, bú và hải sản vẫn chưa ai trả lời."
+   },
+   "loi_mo": "Bác sĩ coi giùm thằng cháu tôi. Hai bữa nay nó khụt khịt, hắt xì, bú cái lại nhả. Tại má nó ăn mực, ăn nghêu đó, nên nó đọng đờm. Bác sĩ cho chai thuốc nhỏ mũi cho thông là được, chớ tôi thấy nó không sao đâu.",
+   "sinh_hieu": {
+    "mach": 142,
+    "ha": "Không đo",
+    "nhiet": "36,8",
+    "nhip_tho": 48,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bà ngoại kể: hai ngày nay cháu hắt hơi, mũi khụt khịt, có ít nước mũi trong, bú vài hơi lại nhả ra. Bà nói cháu 'có đờm' và xin chai thuốc nhỏ mũi cho thông.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, ngày khởi phát"
+    },
+    {
+     "id": "bu_ba",
+     "noi_dung": "Bà trả lời: 'Nó bú bình thường, bú xong ngủ khò. Con nít đứa nào chẳng khụt khịt.' Bà không đếm cữ; ban đêm bà ngủ buồng ngoài.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Lời người trả lời thay",
+     "nhieu": 1
+    },
+    {
+     "id": "bu_me",
+     "noi_dung": "Chị Ngân mở ghi chú điện thoại: 24 giờ qua bú 10 cữ, như mấy hôm trước. Vài cữ phải nhả ra thở một, hai lần rồi ngậm lại bú đến tự nhả. 8 tã ướt, đi tiêu 4 lần phân vàng. Không sặc, không nôn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Bác sĩ hỏi thẳng mẹ (người cho bú, chăm đêm) về số cữ, cách bú, số tã ướt trong 24 giờ.",
+     "k": 1,
+     "y": "Số cữ bú, tã ướt thật"
+    },
+    {
+     "id": "nhiet",
+     "noi_dung": "Bà: 'Sờ mát rượi, sốt gì đâu.' Hỏi có đo không, chị Ngân đáp: đo nách bằng nhiệt kế điện tử 3 lần từ tối qua, được 36,6 đến 37,0 °C, chưa lần nào từ 37,5 °C.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt hay hạ thân nhiệt, đo thế nào"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Bé tự thức đòi bú, khóc to, tay chân cử động đều. Không ngủ li bì khó đánh thức, không co giật, không tím, không thở rên, không nôn vọt, bụng không chướng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm ở sơ sinh"
+    },
+    {
+     "id": "tho",
+     "noi_dung": "Chị Ngân: tối qua bé vừa khóc xong, chị đếm theo đồng hồ điện thoại được 64 lần một phút nên hoảng. Đêm chị thức canh, thấy lúc ngủ bé thở lúc nhanh lúc chậm, có khi ngưng chừng 3 giây rồi tự thở lại, da vẫn hồng, tay chân vẫn nhúc nhích. Không thấy lõm ngực.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi mẹ đêm thấy bé thở ra sao, có ngưng thở hay tím không, ở nhà có đếm nhịp thở không.",
+     "k": 1,
+     "y": "Nhịp thở mẹ đếm, cơn ngưng thở"
+    },
+    {
+     "id": "ho_tai",
+     "noi_dung": "Từ tối qua có vài tiếng ho khan. Không nghe khò khè từ ngực, không thở rít. Không chảy nước, chảy mủ tai, chạm tai không khóc thét. Mắt không ghèn.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Ho, khò khè, tai, mắt"
+    },
+    {
+     "id": "lay",
+     "noi_dung": "Bà ngoại: 'Tôi thì rát cổ, sổ mũi bốn năm bữa nay, chắc trái gió thôi.' Bà vẫn bế, hun má cháu hằng ngày, không đeo khẩu trang. Bố mẹ bé không ốm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi trong nhà ai đang ho, sổ mũi, đau họng, kể cả người đang bế bé.",
+     "k": 1,
+     "y": "Nguồn lây trong nhà"
+    },
+    {
+     "id": "sinh",
+     "noi_dung": "Sinh thường lúc 39 tuần, nặng 3,1 kg, khóc ngay. Nước ối trong, không vỡ ối sớm, mẹ không sốt khi sinh. Đã tiêm vitamin K1, viêm gan B trong 24 giờ đầu và BCG. Rốn rụng ngày thứ 8, khô. Chưa phát hiện bệnh tim, phổi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử chu sinh, tiêm chủng"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Chưa cho bé uống, nhỏ hay xức thứ gì; mẹ không uống thuốc nào. Bà định tối nay hấp tắc với mật ong, đút cháu một muỗng nhỏ 'cho tiêu đờm'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc, mẹo dân gian đã và định dùng"
+    },
+    {
+     "id": "hai_san",
+     "noi_dung": "Ba ngày trước, một ngày trước khi bé khụt khịt, bà nấu canh nghêu, mực hấp cho chị Ngân 'lợi sữa'. Chị không nổi mề đay. Bé không ban, không nôn sau bú, phân không máu. Từ hôm bé khụt khịt, bà bắt chị kiêng đồ biển.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Mẹ ăn gì, bé có dấu hiệu dị ứng không"
+    },
+    {
+     "id": "tra_mang",
+     "noi_dung": "Chị Ngân nói nhỏ: đêm qua đọc trên hội mẹ bỉm một bài viết rằng mẹ ăn hải sản con dễ 'đọng đờm thành viêm phổi', sơ sinh viêm phổi không sốt, chỉ khụt khịt, chậm vài giờ là nguy. Chị sợ mình ăn mà hại con, sợ ngủ quên con ngưng thở. Chính chị đòi đi khám, mẹ chị thì bảo khỏi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi riêng mẹ hoặc hỏi chị lo nhất điều gì, đã đọc hay nghe ai nói gì.",
+     "k": 1,
+     "y": "Lý do thật: đọc trên mạng nên lo"
+    },
+    {
+     "id": "moi_truong",
+     "noi_dung": "Bé nằm phòng đóng kín, quấn hai lớp khăn, đội nón len. Trong nhà không ai hút thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Môi trường chăm sóc, khói thuốc"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cởi khăn thì thức, khóc to, tay chân cử động đều, mẹ bế thì nín và tìm vú. Da hồng, niêm mạc miệng ẩm, không vàng da, tay chân ấm.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 3,45 kg (lúc sinh 3,1 kg), dài 51 cm.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng, mềm. Không sờ thấy hạch. Cổ mềm.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc hai hốc mũi phù nhẹ, ít dịch nhầy trong; sợi bông đặt trước từng lỗ mũi đều lay động. Họng không đỏ, không giả mạc, không mảng trắng. Ống tai hẹp, phần màng nhĩ thấy được không phồng, không đỏ; không chảy mủ, ấn bình tai bé không khóc.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 48 l/p (đếm đủ 1 phút khi bé nằm yên; đếm lại lần hai được 46 l/p). Không rút lõm lồng ngực, không cánh mũi phập phồng, không rên. Rì rào phế nang rõ hai bên, không ran, không khò khè. Trong 3 phút quan sát không có cơn ngưng thở, không tím.",
+     "k": 1,
+     "hien": "Nhịp thở 48 l/p (đếm đủ 1 phút khi bé nằm yên; đếm lại lần hai được 46 l/p). Không rút lõm lồng ngực, không cánh mũi phập phồng, không rên. Trong 3 phút quan sát không có cơn ngưng thở, không tím.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang rõ, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang rõ, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 142 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 142 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, gan lách không to. Rốn đã rụng, khô, quanh rốn không đỏ, không mủ.",
+     "k": 1
+    },
+    "da": {
+     "a": "Da hồng, không ban, không mề đay, không mụn mủ, không chấm xuất huyết.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Đánh thức dễ, trương lực cơ tốt, phản xạ bú, nắm, Moro đầy đủ; thóp không phồng.",
+     "k": 1
+    },
+    "quan_sat_bu_me": {
+     "a": "Ngậm bắt vú tốt, mút và nuốt đều. Khoảng 2 phút thì nhả ra thở, khụt khịt. Sau khi nhỏ NaCl 0,9% và lau mũi bằng bấc, bú liền 12 phút, tự nhả khi no; không sặc, không tím, không vã mồ hôi.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, không ghèn.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Niêm mạc miệng hồng, không tưa lưỡi.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Cử động tay chân đều hai bên, cầm nắn không khóc thét.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Chân ấm, không phù, ấn nhả hồng lại ngay.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch bẹn hai bên rõ, đều.",
+     "k": 0
+    },
+    "tiet_nieu": {
+     "a": "Không cầu bàng quang, tã vừa ướt.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Không thăm trực tràng; nhìn ngoài hậu môn bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "BC 11,2 G/L (Neu 36%, Lym 52%, Mono 9%, Eos 3%) · Hb 165 g/L · TC 320 G/L. (Khoảng tham chiếu sơ sinh: không có trong tài liệu đã tải.)",
+     "n": "Không cần: không sốt, không dấu hiệu nguy hiểm. Viêm mũi họng cấp thông thường không cần xét nghiệm (QĐ 5643, Viêm mũi họng cấp tính mục 3.1.2); lấy máu gây đau mà không đổi xử trí."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 2 mg/L.",
+     "n": "Không cần ở bé không sốt, không dấu nguy hiểm. Công thức máu, CRP, cấy là bộ xét nghiệm cho trẻ dưới 3 tháng CÓ SỐT (NICE NG143 mục 1.5.3)."
+    },
+    "pct": {
+     "v": "n",
+     "r": "Procalcitonin 0,09 ng/mL.",
+     "n": "Không có chỉ định khi không sốt, không nghi nhiễm khuẩn."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Phổi hai bên không thâm nhiễm; bóng tim không to.",
+     "n": "Không chỉ định: không thở nhanh, không rút lõm, phổi trong, SpO₂ 98%. Không chụp chỉ để trấn an; viêm mũi họng thông thường không cần cận lâm sàng (QĐ 5643 mục 3.1.2)."
+    },
+    "sa_phoi": {
+     "v": "n",
+     "r": "Đường màng phổi trượt đều hai bên, không đông đặc, không tràn dịch.",
+     "n": "Không chỉ định: khám phổi bình thường."
+    },
+    "pcr_ho_hap": {
+     "v": "n",
+     "r": "Dương tính rhinovirus/enterovirus; SARS-CoV-2, cúm A/B, RSV âm tính.",
+     "n": "Không cần: không đổi xử trí ở bé nhẹ, không sốt; vẫn phải theo dõi như nhau."
+    },
+    "flu": {
+     "v": "n",
+     "r": "Âm tính.",
+     "n": "Không cần ở bé này."
+    },
+    "ua": {
+     "v": "n",
+     "r": "Không bạch cầu, không hồng cầu, nitrit âm tính (nước tiểu hứng túi).",
+     "n": "Tìm nhiễm khuẩn tiết niệu là việc của trẻ có sốt (NICE NG143 mục 1.5.3)."
+    },
+    "cay": {
+     "v": "n",
+     "r": "Cấy máu: không mọc vi khuẩn (kết quả sau nhiều ngày).",
+     "n": "Dành cho sơ sinh sốt hoặc nghi nhiễm khuẩn (NICE NG143 mục 1.5.3; WHO Pocket book 2013 mục 3.8)."
+    },
+    "cay_nuoc_tieu": {
+     "v": "n",
+     "r": "Không mọc vi khuẩn.",
+     "n": "Không sốt, không có chỉ định."
+    },
+    "cho_dich_nao_tuy": {
+     "v": "n",
+     "r": "Không thực hiện: không có chỉ định.",
+     "n": "Chọc dò tủy đặt ra khi sơ sinh có sốt hoặc nghi nhiễm khuẩn nặng (NICE NG143 mục 1.5.4; WHO 2013 mục 3.8)."
+    },
+    "glu_mm": {
+     "v": "n",
+     "r": "4,6 mmol/L.",
+     "n": "Không cần: bé bú đủ cữ, tỉnh."
+    },
+    "lyte": {
+     "v": "n",
+     "r": "Na 139 · K 5,0 · Cl 104 mmol/L.",
+     "n": "Không có chỉ định: không nôn, không tiêu chảy, bú đủ."
+    },
+    "nhi_luong": {
+     "v": "n",
+     "r": "Không làm: bé không nghi viêm tai.",
+     "n": "Không có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng cấp, nghĩ do virus) ở sơ sinh 19 ngày, chưa sốt, chưa có dấu hiệu nguy hiểm",
+     "ok": 1,
+     "n": "Hắt hơi, khụt khịt, mũi trong ngày thứ 3; người bế bé đang rát cổ, sổ mũi; khám chỉ thấy niêm mạc mũi phù, dịch trong. Viêm mũi họng cấp khởi đầu thường do virus (QĐ 5643, Viêm mũi họng cấp tính mục 2)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Loại lúc này: thở 48 và 46 l/p, dưới ngưỡng 60 (WHO Pocket book 2013 mục 3.6; QĐ 101/2014 ghi > 60); không rút lõm, phổi không ran, SpO₂ 98%, không sốt. Ở trẻ dưới 2 tháng, đã viêm phổi là viêm phổi nặng (QĐ 101/2014 mục V.2), và sơ sinh bệnh nặng có thể không sốt (QĐ 3312, viết cho viêm màng não mủ), nên vẫn phải hẹn xem lại."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Loại: không chảy mủ, ấn bình tai không khóc, phần màng nhĩ thấy được không phồng, không đỏ. Tiêu chuẩn màng nhĩ phồng hoặc mới chảy mủ của AAP 2013 viết cho trẻ 6 tháng–12 tuổi, không riêng cho sơ sinh."
+    },
+    {
+     "t": "Nhiễm khuẩn sơ sinh nặng (nhiễm khuẩn huyết, viêm màng não)",
+     "n": "Chưa có dấu nào: bú được, đánh thức dễ, không co giật, không rên, không rút lõm nặng, không sốt, không hạ nhiệt, không tím (WHO 2013 mục 3.6); không chướng bụng, rốn khô, không mụn mủ (QĐ 315/2015, Nhiễm khuẩn sơ sinh mục 3.1)."
+    },
+    {
+     "t": "Cơn ngừng thở bệnh lý",
+     "n": "Chưa đủ: ngưng chừng 3 giây khi ngủ, tự thở lại, vẫn hồng, vẫn cử động. QĐ 3312 (Bệnh phổi mạn tính ở trẻ sơ sinh) ghi cơn ngừng thở là > 20 giây, hoặc ngắn hơn mà kèm tim < 100 l/p. Trẻ dưới 2 tháng thở không đều nên phải đếm 2 lần (QĐ 708/2015)."
+    },
+    {
+     "t": "Viêm tiểu phế quản giai đoạn sớm",
+     "n": "Chưa đủ: không thở nhanh, không rút lõm, không ran, không khò khè (NICE NG9 mục 1.1.3). Mới ngày thứ 3, bệnh này thường đỉnh ngày 3–5 (mục 1.1.2) nên còn phải theo dõi."
+    },
+    {
+     "t": "Dị ứng đạm hải sản qua sữa mẹ",
+     "n": "Không ủng hộ: chỉ có triệu chứng mũi, không ban, không nôn, phân không máu, lại có người trong nhà đang sổ mũi. Tài liệu đã tải không nói hải sản mẹ ăn gây nghẹt mũi hay 'đờm' ở con."
+    },
+    {
+     "t": "Ngạt mũi do tịt cửa mũi sau hoặc viêm mũi do lậu cầu",
+     "n": "Không: xuất hiện ngày tuổi 17, không phải ngay sau sinh hay 24–48 giờ đầu; hai mũi còn luồng hơi, dịch trong (QĐ 5643, Ngạt mũi mục 2.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi thẳng mẹ, người cho bú và chăm đêm: cữ bú, tã ướt, nhiệt độ đã đo, nhịp thở, cơn ngưng thở; bà bổ sung sau",
+     "v": "c",
+     "n": "Bà trả lời theo cảm giác; số liệu của mẹ mới cho biết bé có dấu nguy hiểm không. Lời người chăm báo sốt phải được coi trọng (NICE NG143 mục 1.1.6)."
+    },
+    {
+     "t": "Hỏi riêng mẹ chị lo nhất điều gì và đã đọc gì; nói rõ phần đúng (sơ sinh có thể bệnh mà không sốt) và phần không có bằng chứng (hải sản thành viêm phổi)",
+     "v": "c",
+     "n": "Sơ sinh nhiễm khuẩn thường biểu hiện nghèo nàn (QĐ 315/2015, Nhiễm khuẩn sơ sinh mục 3.1), có thể không sốt, thậm chí hạ thân nhiệt (QĐ 3312, Viêm màng não mủ mục 2.1.1), nên trả lời bằng việc đã đếm, đã khám và dấu cần canh. Liên hệ hải sản – bệnh của bé: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đo nhiệt độ đúng cách sau khi bớt khăn: nách bằng nhiệt kế điện tử, hoặc hậu môn",
+     "v": "c",
+     "n": "Dưới 4 tuần đo nách bằng nhiệt kế điện tử (NICE NG143 mục 1.1.2); AAP 2021 định nghĩa sốt bằng nhiệt độ hậu môn ≥ 38,0 °C. Hai cách đều chấp nhận."
+    },
+    {
+     "t": "Đếm nhịp thở trọn 1 phút khi bé nằm yên, đếm 2 lần; nhìn rút lõm, đo SpO₂, nghe phổi, khám tai, rốn, da, thóp và xem một cữ bú",
+     "v": "c",
+     "n": "Trẻ dưới 2 tháng phải đếm trọn phút, đếm 2 lần; chỉ rút lõm mạnh mới có giá trị (QĐ 708/2015, Viêm phổi cộng đồng ở trẻ em; QĐ 2341/2024 Bảng kiểm 1). Dấu nguy hiểm: WHO 2013 mục 3.6."
+    },
+    {
+     "t": "Giữ mũi thông trước cữ bú: nhỏ NaCl 0,9%, lau bằng bấc vải, hút nhẹ khi dịch làm bé khó bú; bú mẹ hoàn toàn, cữ ngắn thì cho bú nhiều lần hơn",
+     "v": "c",
+     "n": "Rửa mũi NaCl 0,9%, hút dịch (QĐ 5643, Ngạt mũi mục 4.1); lau mũi bằng bấc vải trước bữa bú (WHO 2013 mục 4.4, chương cho trẻ 2 tháng–5 tuổi); hút đường thở trên khi khó bú do dịch (NICE NG9 mục 1.4.7, viết cho viêm tiểu phế quản); nghẹt mũi thì bú ngắn, nhiều lần (WHO 2013 mục 10.1.1)."
+    },
+    {
+     "t": "Không kê kháng sinh, thuốc ho, long đờm, thuốc nhỏ mũi có hoạt chất; không xét nghiệm, không X-quang; giải thích vì sao",
+     "v": "c",
+     "n": "Cảm ho là bệnh virus tự giới hạn; không kháng sinh, không thuốc ho, tiêu đờm, không thuốc nhỏ mũi có hoạt chất (WHO 2013 mục 4.4). Thể virus thường tự khỏi sau 3–5 ngày (QĐ 5643 mục 5.1) và không cần xét nghiệm (mục 3.1.2). Nguồn lực đầy đủ không phải chỉ định."
+    },
+    {
+     "t": "Can bà không cho bé uống tắc hấp mật ong; dặn không tự cho uống, nhỏ bất cứ thứ gì, kể cả thuốc hạ sốt",
+     "v": "c",
+     "n": "Không cho trẻ dưới 1 tuổi dùng mật ong vì nguy cơ ngộ độc thịt ở trẻ nhỏ (NICE NG120). Không dùng thuốc hạ sốt để kiểm soát sốt ở trẻ dưới 2 tháng (WHO 2013 mục 3.10.4)."
+    },
+    {
+     "t": "Nói với cả nhà: mẹ không phải kiêng hải sản vì bệnh này và không phải lỗi của mẹ; tiếp tục bú mẹ",
+     "v": "c",
+     "n": "Bà mẹ sau sinh không nên ăn kiêng (QĐ 3312, Chảy máu trong sọ ở trẻ em mục 6). CDC: nói chung không cần tránh thức ăn nào khi cho bú, riêng vài loại hải sản nên ăn giới hạn vì thủy ngân (nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Chặn lây: bà đang rát cổ, sổ mũi đeo khẩu trang, rửa tay trước khi bế, không hun cháu; ai khác khỏe thì ưu tiên bế",
+     "v": "c",
+     "n": "Hạn chế tiếp xúc người bệnh, rửa tay, không hút thuốc, bú mẹ (QĐ 3312, Viêm tiểu phế quản cấp mục 6); khẩu trang, vệ sinh tay, bề mặt (QĐ 1840/2025 cúm mùa mục IV.2, áp dụng tương tự cho lây đường hô hấp)."
+    },
+    {
+     "t": "Dặn dấu đi bệnh viện ngay, viết giấy cho cả mẹ và bà: sốt từ 38 °C, người lạnh dưới 35,5 °C, bú kém, li bì, co giật, thở từ 60 l/p, rên, lõm ngực, ngưng thở lâu, tím",
+     "v": "c",
+     "n": "Dấu nguy hiểm (WHO 2013 mục 3.6, ghi sốt > 38 °C; QĐ 2341 mục 2.2.2). Dưới 3 tháng, từ 38 °C là nhóm nguy cơ cao (NICE NG143 mục 1.2.12, mốc thận trọng hơn), phải xét nghiệm tìm nhiễm khuẩn; dưới 1 tháng thì chọc dò tủy và kháng sinh tiêm (mục 1.5.3–1.5.6)."
+    },
+    {
+     "t": "Hẹn khám lại sau 48 giờ, sớm hơn nếu có dấu trên",
+     "v": "c",
+     "n": "Trẻ 0–2 tháng có vấn đề nuôi dưỡng hoặc nhiễm khuẩn tại chỗ được khám lại sau 2 ngày (QĐ 2341 Bảng kiểm 3 và 5); trẻ nhỏ, nhất là dưới 6 tuần, có thể ngưng thở khi ít dấu khác (NICE NG9 mục 1.1.5)."
+    },
+    {
+     "t": "Giải thích thở không đều: đếm khi bé yên, trọn 1 phút, không đếm ngay sau khóc; gọi cấp cứu nếu ngưng thở lâu hoặc kèm tím, mềm người",
+     "v": "a",
+     "n": "Đếm khi nằm yên, đủ 1 phút, 2 lần (QĐ 708/2015). Cơn ngừng thở thật, kể cả chỉ do người chăm kể lại, ở trẻ viêm tiểu phế quản phải chuyển cấp cứu (NICE NG9 mục 1.2.1); ngưng chừng 3 giây, vẫn hồng, tự thở lại thì chưa đạt định nghĩa cơn ngừng thở (QĐ 3312)."
+    },
+    {
+     "t": "Khuyên mặc và đắp vừa đủ, bỏ lệ đóng kín phòng, phòng thoáng nhưng không lùa gió, không hút thuốc trong nhà",
+     "v": "a",
+     "n": "Bỏ tập tục nằm buồng tối, kín gió (QĐ 315/2015, Nhiễm khuẩn sơ sinh mục 5); trẻ sốt không nên ủ quá kín (NICE NG143 mục 1.6.3); giữ trẻ nhỏ khô, đủ ấm (WHO 2013 mục 3.10.1); khói thuốc làm bệnh hô hấp nặng hơn (NICE NG9 mục 1.6.1)."
+    },
+    {
+     "t": "Kê kháng sinh uống (amoxicillin…) 'phòng viêm phổi' vì bé còn nhỏ",
+     "v": "w",
+     "n": "Kháng sinh không tác dụng với cảm do virus, không phòng được viêm phổi (WHO 2013 mục 4.4). Liều uống cho sơ sinh cảm: không có trong tài liệu đã tải. Sơ sinh nghi nhiễm khuẩn thì nhập viện, không kê uống về nhà."
+    },
+    {
+     "t": "Nhỏ mũi naphazolin, xylometazolin cho bé mau thông",
+     "v": "w",
+     "n": "Naphazolin không dùng cho trẻ sơ sinh (QĐ 5643, Ngạt mũi mục 4.1); không dùng thuốc nhỏ mũi có hoạt chất (WHO 2013 mục 4.4)."
+    },
+    {
+     "t": "Cho bé uống tắc hấp mật ong hoặc siro ho 'tiêu đờm'",
+     "v": "h",
+     "n": "Mật ong: nguy cơ ngộ độc thịt ở trẻ dưới 1 tuổi (NICE NG120). Thuốc ho có atropin, codein, cồn có thể gây hại; thuốc tiêu nhầy cũng không dùng (WHO 2013 mục 4.4)."
+    },
+    {
+     "t": "Kê paracetamol cho về để 'phòng sốt' hoặc dặn sốt thì uống rồi theo dõi ở nhà",
+     "v": "w",
+     "n": "Bé không sốt. Không dùng thuốc hạ sốt kiểm soát sốt ở trẻ dưới 2 tháng (WHO 2013 mục 3.10.4; paracetamol uống chỉ từ 2 tháng, mục 10.3); không dùng chỉ để hạ số đo (NICE NG143 mục 1.6.5). Uống vào còn che mất sốt, dấu buộc phải đi viện."
+    },
+    {
+     "t": "Bắt mẹ kiêng hải sản, vắt bỏ sữa hoặc đổi sang sữa công thức",
+     "v": "w",
+     "n": "Không có bằng chứng trong tài liệu đã tải; mất nguồn bảo vệ: bú mẹ đầy đủ là biện pháp dự phòng (QĐ 3312, Viêm tiểu phế quản cấp mục 6) và không nên ăn kiêng sau sinh (QĐ 3312, Chảy máu trong sọ mục 6)."
+    },
+    {
+     "t": "Làm công thức máu, CRP, X-quang, PCR hoặc nhập viện 'cho chắc' vì nguồn lực có đủ và mẹ đang lo",
+     "v": "w",
+     "n": "Không sốt, không dấu nguy hiểm, bú đủ: không có tiêu chí; viêm mũi họng thông thường không cần cận lâm sàng (QĐ 5643 mục 3.1.2). Bộ xét nghiệm dành cho sơ sinh có sốt (NICE NG143 mục 1.5.3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng cấp), nghĩ do virus, ngày thứ 3, khả năng lây từ bà ngoại",
+     "Sơ sinh 19 ngày, đủ tháng: không sốt, không dấu hiệu nguy hiểm, bú đủ; mũi nghẹt làm cữ bú ngắt quãng",
+     "Hiện không có viêm phổi, viêm tai giữa cấp, viêm tiểu phế quản",
+     "Đi kèm: mẹ lo vì đọc bài trên mạng và tự trách chuyện ăn hải sản; bà định cho uống mật ong"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi bà cho bà nói hết → hỏi thẳng mẹ số liệu → hỏi riêng nỗi lo → đo lại nhiệt độ, đếm thở khi yên → khám đủ (mũi, tai, phổi, rốn, da, thóp, xem bú) → quyết định không cần cận lâm sàng → chẩn đoán → xử trí.",
+     "Người trả lời thay nói 'bú bình thường, không sao'. Lời đó có thể đúng, nhưng ở sơ sinh dấu nặng rất kín đáo (bú kém, li bì, hạ thân nhiệt), nên phải có số của người cho bú: 10 cữ, 8 tã ướt, nhiệt độ 36,6–37,0 °C.",
+     "Số 64 lần/phút của mẹ đếm ngay sau khóc. Ngưỡng thở nhanh ở trẻ dưới 2 tháng là từ 60 lần/phút khi đếm trọn 1 phút, nằm yên, đếm 2 lần (QĐ 708/2015; QĐ 101/2014 ghi > 60). Tại phòng khám: 48 rồi 46.",
+     "Ngưng thở: hỏi đủ ba điều: bao lâu, màu da, trương lực. Ngưng chừng 3 giây, hồng, vẫn cử động thì dưới định nghĩa > 20 giây (QĐ 3312) và cũng dưới mốc 5 giây ghi trong mẫu khám sức khỏe trẻ dưới 6 tuổi (TT 25/2026 Mẫu số 01). Ở nhà không đo được tim nên dựa vào màu da, trương lực. Dài hơn, tím hay mềm người thì đổi hẳn hướng.",
+     "Viêm phổi: không thở nhanh, không rút lõm, phổi trong, SpO₂ 98%. Viêm tai giữa: không chảy mủ, màng nhĩ không phồng. Cả hai phải khám lại nếu sốt, bú kém.",
+     "Rà soát trước khi chốt: điều gì chưa khớp? Không có. Điều gì có thể đổi? Bệnh mới ngày 3, viêm tiểu phế quản còn có thể lộ ra trong ngày 3–5 (NICE NG9 mục 1.1.2).",
+     "Hải sản chỉ là mốc thời gian trùng hợp. Nguồn lây hợp lý hơn là người đang rát cổ, sổ mũi bế bé hằng ngày. Không gán nhân quả cho món ăn của mẹ."
+    ],
+    "phan_tich_xu_tri": [
+     "Chăm sóc ngoại trú chỉ đúng khi đủ cả: không sốt (< 38 °C, đo đúng cách), bú tốt, không li bì, thở < 60 đếm 2 lần, không rút lõm mạnh, không cơn ngừng thở, không tím, nhà hiểu dấu nguy hiểm và quay lại được (WHO 2013 mục 3.6; NICE NG143 mục 1.2.12). Thiếu một điều là chuyển sang nhập viện.",
+     "Sốt từ 38 °C ở trẻ dưới 3 tháng là nguy cơ cao (NICE NG143 mục 1.2.12): không hạ sốt rồi theo dõi ở nhà, mà nhập viện làm xét nghiệm; dưới 1 tháng có chọc dò tủy và kháng sinh tiêm (mục 1.5.3–1.5.6). AAP 2021 (trẻ 8–60 ngày, hậu môn ≥ 38,0 °C) cũng đánh giá nhiễm khuẩn, nhóm 8–21 ngày nằm viện theo dõi.",
+     "Nguồn lực đầy đủ không có nghĩa là làm hết. Công thức máu, CRP, X-quang, PCR đều không đổi quyết định hôm nay (QĐ 5643 mục 3.1.2); X-quang để trấn an mẹ còn có thể bị đọc quá thành viêm phổi (NICE NG9 mục 1.3.7, viết cho viêm tiểu phế quản).",
+     "Thuốc: không có thuốc nào cần cho bé. Bà xin thuốc nhỏ mũi: chỉ nước muối; naphazolin không dùng cho sơ sinh (QĐ 5643, Ngạt mũi mục 4.1).",
+     "Trả lời nỗi lo của mẹ bằng ba câu: hôm nay chưa thấy viêm phổi và vì sao; bài viết đúng ở chỗ sơ sinh có thể không sốt; đây là các dấu chị canh và ngày chị quay lại."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Nước muối sinh lý (biện pháp chăm sóc, không phải thuốc điều trị)",
+      "ham_luong": "Natri clorid 0,9%, ống nhỏ mũi",
+      "lieu": "Nhỏ vài giọt mỗi bên rồi lau, hút nhẹ nếu còn bít (số giọt, số lần trong ngày: không có trong tài liệu đã tải)",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Trước cữ bú, khi mũi bít",
+      "so_ngay": "Đến khi hết nghẹt mũi",
+      "ghi_chu": "QĐ 5643 (Ngạt mũi mục 4.1); WHO 2013 mục 4.4 và 10.1.2 (nhỏ nước muối làm mềm nhầy); NICE NG9 mục 1.4.7. Không kê thuốc nào khác cho bé."
+     }
+    ],
+    "dan_do": [
+     "Cháu bị cảm, nhiều khả năng do virus lây từ người lớn. Không có bằng chứng nào nói là tại mẹ ăn hải sản; mẹ cứ ăn đủ chất, không phải kiêng (QĐ 3312), và cho cháu bú tiếp.",
+     "Mũi bít trước cữ bú: nhỏ nước muối, chờ một lát, lau bằng bấc vải; còn bít thì hút nhẹ rồi cho bú. Bú ngắn thì cho bú thêm cữ.",
+     "Không tắc hấp mật ong, không siro ho, không thuốc nhỏ mũi loại khác, không thuốc hạ sốt, không kháng sinh (NICE NG120; WHO 2013 mục 4.4).",
+     "Đi bệnh viện ngay, kể cả nửa đêm: nóng từ 38 °C hoặc lạnh dưới 35,5 °C; bú kém hay bỏ bú; li bì, khó đánh thức; co giật; thở từ 60 lần/phút, rên, lõm ngực; ngưng thở lâu, tím, mềm người; 12 giờ không ướt tã (WHO 2013 mục 3.6; NICE NG143 mục 1.2.12; NG9 mục 1.6.1).",
+     "Mỗi ngày ghi số cữ bú, số tã ướt, nhiệt độ nách. Đếm nhịp thở khi cháu nằm yên, đủ 1 phút; cháu vừa khóc xong thì chờ nín hẳn.",
+     "Bà đeo khẩu trang, rửa tay trước khi bế, chưa hun cháu cho đến khi hết đau họng, sổ mũi.",
+     "Mặc vừa đủ, không quấn quá kín; không ai hút thuốc trong nhà.",
+     "Tái khám sau 48 giờ (QĐ 2341 Bảng kiểm 5), mẹ đi cùng. Đọc được điều gì làm chị sợ thì ghi lại, mang đến hỏi."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau 48 giờ (bé 21 ngày tuổi)",
+   "tiep_don": "Tái khám đúng hẹn sau 48 giờ. Mẹ bế bé vào, bà ngoại đi cùng. Cân 3,52 kg. Điều dưỡng Linh đo: nhiệt độ nách 36,7 °C, mạch 138 l/p, nhịp thở 44 l/p, SpO₂ 99%. Bé thức, hồng, đang tìm vú.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Giữ bé lại theo dõi vài giờ khi mũi đã thông, bú liền, thở 44 và không sốt thì không còn gì để canh. Một sơ sinh ngồi thêm giữa phòng chờ là thêm một lần phơi nhiễm với người đang ho (QĐ 3312 khuyên hạn chế tiếp xúc người bệnh). Chị Ngân sẽ nghĩ bác sĩ vẫn nghi 'phổi còn ủ'.",
+    "chuyen_tuyen": "Chuyển tuyến để chụp phim 'xác nhận khỏi' là quá tay: viêm mũi họng thông thường không cần cận lâm sàng (QĐ 5643 mục 3.1.2), phim ở trẻ nhỏ dễ cho hình giống viêm phổi và kéo theo kháng sinh không cần (NICE NG9 mục 1.3.7, viết cho viêm tiểu phế quản). Gia đình tốn thêm một ngày, còn mẹ học được rằng phải có phim mới được yên tâm."
+   },
+   "loi_mo": "Nó hết trơn rồi bác sĩ, bú như heo con. Vậy mà má nó còn đòi chụp hình phổi cho chắc. Sẵn đây bác sĩ nói giùm, má nó ăn đồ biển lại được chưa, hay kiêng tới đầy tháng?",
+   "sinh_hieu": {
+    "mach": 138,
+    "ha": "Không đo",
+    "nhiet": "36,7",
+    "nhip_tho": 44,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bà ngoại kể: cháu hết trơn rồi, bú như heo con; mà con gái còn đòi chụp hình phổi cho chắc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến theo người trả lời thay"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Chị Ngân: từ sáng hôm qua mũi thông, hết hắt hơi, từ đêm qua không ho tiếng nào. Đo nách ngày hai lần 36,6–36,9 °C. Không chảy mủ tai, không quấy khác thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết triệu chứng từ khi nào, có sốt không"
+    },
+    {
+     "id": "bu_me",
+     "noi_dung": "24 giờ qua bú 10 cữ, mỗi cữ 12–15 phút, không còn phải nhả ra thở. 8 tã ướt, phân vàng, không nôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cữ bú, tã ướt hỏi thẳng mẹ"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Bé thức đòi bú, khóc to. Không li bì, không tím, không rên. Ngủ vẫn có lúc thở nhanh chậm, ngưng một hai giây rồi thở lại, vẫn hồng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm, kiểu thở khi ngủ"
+    },
+    {
+     "id": "cham_soc",
+     "noi_dung": "Mẹ nhỏ nước muối, lau mũi trước cữ bú đúng như dặn; hôm qua mũi thông thì thôi nhỏ. Không cho bé uống thứ gì. Bà đeo khẩu trang khi bế (lúc đầu cằn nhằn), không hun; bà hết rát họng, còn sổ mũi ít.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Làm theo lời dặn, thuốc đã cho, người lây trong nhà"
+    },
+    {
+     "id": "me_lo",
+     "noi_dung": "Chị Ngân: 'Em đỡ lo rồi, nhưng bài đó nói phổi có thể còn ủ mà không sốt. Chụp một tấm cho em chắc được không?' Chị nhận là chụp hay không cũng được nếu bác sĩ chỉ cho chị biết dựa vào đâu mà nói khỏi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi mẹ còn điều gì chưa yên, vì sao muốn chụp phổi.",
+     "k": 1,
+     "y": "Nỗi lo còn lại của mẹ"
+    },
+    {
+     "id": "hai_san",
+     "noi_dung": "Chị vẫn đang kiêng mực, cá biển vì mẹ chị chưa cho ăn; chị thèm nhưng không dám cãi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Mẹ còn kiêng gì"
+    },
+    {
+     "id": "tiem",
+     "noi_dung": "Sổ tiêm có viêm gan B liều sơ sinh và BCG; chưa tới lịch tiêm 2 tháng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiêm chủng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Thức, nhìn theo mặt mẹ, khóc to khi cởi khăn, tay chân cử động đều. Da hồng, niêm mạc miệng ẩm, không vàng da, chi ấm.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 3,52 kg (48 giờ trước 3,45 kg).",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng, mềm. Cổ mềm.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Hai hốc mũi thông, niêm mạc hết phù, sạch dịch. Họng không đỏ, không mảng trắng. Phần màng nhĩ thấy được không phồng, không đỏ; không chảy mủ, ấn bình tai không khóc.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 44 l/p (đếm đủ 1 phút khi bé nằm yên). Không rút lõm lồng ngực, không cánh mũi phập phồng, không rên. Rì rào phế nang rõ hai bên, không ran, không khò khè.",
+     "k": 1,
+     "hien": "Nhịp thở 44 l/p (đếm đủ 1 phút khi bé nằm yên). Không rút lõm lồng ngực, không cánh mũi phập phồng, không rên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang rõ, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang rõ, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 138 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 138 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Rốn khô.",
+     "k": 0
+    },
+    "da": {
+     "a": "Da hồng, không ban, không mụn mủ.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Đánh thức dễ, trương lực tốt, phản xạ bú mạnh.",
+     "k": 1
+    },
+    "quan_sat_bu_me": {
+     "a": "Bú liền 15 phút, mút và nuốt đều, không nhả ra thở, không sặc, tự nhả khi no.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, không ghèn.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Niêm mạc miệng hồng, không tưa lưỡi.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Cử động tay chân đều.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Chân ấm, ấn nhả hồng lại ngay.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch bẹn hai bên rõ.",
+     "k": 0
+    },
+    "tiet_nieu": {
+     "a": "Không cầu bàng quang, tã ướt.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Không thăm trực tràng; nhìn ngoài hậu môn bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "n",
+     "r": "Phổi hai bên không thâm nhiễm; bóng tim không to.",
+     "n": "Không chụp để 'xác nhận khỏi': chẩn đoán khỏi dựa vào bú, thở, nhiệt độ và khám. Không chụp thường quy kể cả ở viêm tiểu phế quản (NICE NG9 mục 1.3.7)."
+    },
+    "sa_phoi": {
+     "v": "n",
+     "r": "Không đông đặc, không tràn dịch.",
+     "n": "Không có chỉ định: phổi trong, thở 44 l/p."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "BC 10,6 G/L (Neu 33%, Lym 55%, Mono 9%, Eos 3%) · Hb 160 g/L · TC 335 G/L.",
+     "n": "Đã khỏi trên lâm sàng, không cần kiểm tra lại. Viêm mũi họng thông thường không cần xét nghiệm (QĐ 5643 mục 3.1.2)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 1 mg/L.",
+     "n": "Đã khỏi trên lâm sàng, không cần kiểm tra lại."
+    },
+    "pct": {
+     "v": "n",
+     "r": "Procalcitonin 0,08 ng/mL.",
+     "n": "Đã khỏi trên lâm sàng, không cần kiểm tra lại."
+    },
+    "pcr_ho_hap": {
+     "v": "n",
+     "r": "Còn phát hiện rhinovirus/enterovirus; SARS-CoV-2, cúm A/B, RSV âm tính.",
+     "n": "Không làm 'âm tính lại': kết quả không đổi xử trí ở bé đã hết triệu chứng."
+    },
+    "flu": {
+     "v": "n",
+     "r": "Âm tính.",
+     "n": "Đã khỏi trên lâm sàng, không cần kiểm tra lại."
+    },
+    "ua": {
+     "v": "n",
+     "r": "Bình thường.",
+     "n": "Đã khỏi trên lâm sàng, không cần kiểm tra lại."
+    },
+    "cay": {
+     "v": "n",
+     "r": "Cấy máu: không mọc vi khuẩn.",
+     "n": "Không sốt, không có chỉ định."
+    },
+    "cay_nuoc_tieu": {
+     "v": "n",
+     "r": "Không mọc vi khuẩn.",
+     "n": "Không sốt, không có chỉ định."
+    },
+    "cho_dich_nao_tuy": {
+     "v": "n",
+     "r": "Không thực hiện: không có chỉ định.",
+     "n": "Không sốt, không dấu thần kinh."
+    },
+    "glu_mm": {
+     "v": "n",
+     "r": "4,8 mmol/L.",
+     "n": "Bú tốt, không cần."
+    },
+    "lyte": {
+     "v": "n",
+     "r": "Na 140 · K 5,1 · Cl 105 mmol/L.",
+     "n": "Không có chỉ định."
+    },
+    "nhi_luong": {
+     "v": "n",
+     "r": "Không làm: không nghi viêm tai.",
+     "n": "Không có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng cấp, nghĩ do virus) đã khỏi, ngày thứ 5",
+     "ok": 1,
+     "n": "Hết nghẹt mũi, hắt hơi, ho; bú liền, không sốt, thở 44 l/p, mũi sạch, phổi trong, tăng cân. Phù hợp diễn tiến tự khỏi sau 3–5 ngày của thể virus (QĐ 5643, Viêm mũi họng cấp tính mục 5.1)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Không: thở 44 l/p, không rút lõm, không ran, SpO₂ 99%, không sốt, bú tốt."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Không: màng nhĩ không phồng, không đỏ, không chảy mủ, ấn tai không khóc."
+    },
+    {
+     "t": "Viêm tiểu phế quản",
+     "n": "Không: ngày 3–5 thường là đỉnh (NICE NG9 mục 1.1.2), đến ngày thứ 5 bé lại hết triệu chứng, không thở nhanh, không rút lõm, không ran, không khò khè (mục 1.1.3)."
+    },
+    {
+     "t": "Nhiễm khuẩn sơ sinh",
+     "n": "Không có dấu hiệu: bú tốt, tỉnh, không sốt, không hạ nhiệt, không chướng bụng, rốn khô (WHO 2013 mục 3.6; QĐ 315/2015)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đánh giá lại như một lần khám đủ: hỏi thẳng mẹ cữ bú, tã, nhiệt độ; đo nhiệt, đếm thở, SpO₂, khám mũi, tai, phổi, cân, xem bú",
+     "v": "c",
+     "n": "'Hết rồi' là lời người trả lời thay; phải kiểm chứng bằng số và khám, nhất là ở sơ sinh (WHO 2013 mục 3.6). Khám lại là để xem cải thiện, nặng thêm hay có vấn đề mới (QĐ 2341 mục 2.1.5)."
+    },
+    {
+     "t": "Kết luận đã khỏi và nói rõ dựa vào đâu: hết triệu chứng, bú trọn cữ, không sốt, thở bình thường, không rút lõm, mũi và tai bình thường, tăng cân",
+     "v": "c",
+     "n": "Tài liệu đã tải không có định nghĩa 'khỏi' riêng cho cảm ở sơ sinh; ghép từ việc hết triệu chứng (QĐ 5643 mục 5.1) và không còn dấu nguy hiểm (WHO 2013 mục 3.6)."
+    },
+    {
+     "t": "Không chụp X-quang, không xét nghiệm kiểm tra sau khỏi",
+     "v": "c",
+     "n": "Viêm mũi họng thông thường không cần cận lâm sàng (QĐ 5643 mục 3.1.2); không chụp phim thường quy kể cả viêm tiểu phế quản vì dễ bị đọc như viêm phổi (NICE NG9 mục 1.3.7)."
+    },
+    {
+     "t": "Không kê thuốc gì thêm (không kháng sinh 'phòng tái', không thuốc bổ phổi); chỉ nhỏ nước muối lại khi mũi bít",
+     "v": "c",
+     "n": "Không còn gì để điều trị; kháng sinh không phòng được viêm phổi (WHO 2013 mục 4.4)."
+    },
+    {
+     "t": "Trả lời nỗi lo còn lại của mẹ: giải thích các dấu vừa khám, dấu nào mới cần khám phổi, thông tin trên mạng nên đem hỏi",
+     "v": "c",
+     "n": "Cha mẹ cần được đưa thông tin an toàn để mang về: dấu cờ đỏ và cách xin giúp đỡ ngay (NICE NG9 mục 1.6.1)."
+    },
+    {
+     "t": "Nói trước mặt bà: mẹ ăn lại hải sản bình thường, ăn chín; chỉ hạn chế loại cá nhiều thủy ngân",
+     "v": "c",
+     "n": "Không ăn kiêng sau sinh (QĐ 3312, Chảy máu trong sọ ở trẻ em mục 6). CDC: nói chung không cần tránh thức ăn nào khi cho bú; một số hải sản ăn giới hạn vì thủy ngân qua sữa (nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Nhắc lại dấu đi viện ngay, đặc biệt sốt từ 38 °C ở trẻ dưới 3 tháng và bú kém, li bì",
+     "v": "c",
+     "n": "NICE NG143 mục 1.2.12; WHO 2013 mục 3.6 (ghi > 38 °C). Khỏi đợt này không làm ngưỡng cao lên."
+    },
+    {
+     "t": "Hẹn tiêm vắc xin đúng lịch (phối hợp lần 1 khi đủ 2 tháng), theo dõi tăng cân",
+     "v": "a",
+     "n": "TT 10/2024/TT-BYT Phụ lục (bản chữ OCR): viêm gan B sơ sinh trong 24 giờ, vắc xin phối hợp lần 1 khi đủ 2 tháng. Kiểm tra tiêm chủng là một bước đánh giá trẻ 0–2 tháng (QĐ 2341 mục 2.2.3)."
+    },
+    {
+     "t": "Dặn bà giữ khẩu trang, rửa tay đến khi hết sổ mũi; đau họng, sốt trở lại thì đi khám",
+     "v": "a",
+     "n": "Hạn chế tiếp xúc người bệnh, rửa tay thường xuyên (QĐ 3312, Viêm tiểu phế quản cấp mục 6)."
+    },
+    {
+     "t": "Cho chụp phim phổi, công thức máu 'để mẹ yên tâm'",
+     "v": "w",
+     "n": "Không có chỉ định (QĐ 5643 mục 3.1.2; NICE NG9 mục 1.3.7); tia xạ, kim chích và kết quả lạc chỗ không làm mẹ yên hơn một lời giải thích rõ."
+    },
+    {
+     "t": "Đồng ý theo bà: mẹ tiếp tục kiêng đồ biển cho đến khi cháu lớn",
+     "v": "w",
+     "n": "Trái lời khuyên không ăn kiêng sau sinh (QĐ 3312) và không có bằng chứng liên quan đợt cảm này."
+    },
+    {
+     "t": "Kê kháng sinh hoặc thuốc ho mang về 'phòng khi tái lại'",
+     "v": "w",
+     "n": "Kháng sinh không tác dụng với virus; không dùng thuốc ho, tiêu đờm (WHO 2013 mục 4.4). Sơ sinh có triệu chứng mới phải được khám, không tự uống."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi họng cấp do virus (nhiễm khuẩn hô hấp trên cấp): đã khỏi, ngày thứ 5",
+     "Sơ sinh 21 ngày: bú mẹ tốt, tăng cân, không dấu hiệu nguy hiểm",
+     "Không viêm phổi, không viêm tai giữa cấp",
+     "Còn lại: mẹ chưa yên vì bài trên mạng; vẫn bị bắt kiêng hải sản"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi thẳng mẹ (hết từ khi nào, bú, tã, nhiệt độ) → đo sinh hiệu → khám mũi, tai, phổi, cân, xem bú → kết luận → xử trí nỗi lo.",
+     "So hai lượt: mũi phù, có dịch → thông, sạch; bú phải nhả ra → bú liền 15 phút; thở 48 → 44; SpO₂ 98 → 99%; cân 3,45 → 3,52 kg; nhiệt độ vẫn bình thường (ngưỡng nguy hiểm theo WHO 2013 mục 3.6).",
+     "Rà soát trước khi đóng hồ sơ: có dữ kiện nào chưa giải thích? Thở không đều, ngưng một hai giây khi ngủ mà vẫn hồng, bú tốt: trẻ dưới 2 tháng thở không đều (QĐ 708/2015), chưa đến mức cơn ngừng thở (> 20 giây, QĐ 3312). Vẫn dặn dấu cấp cứu.",
+     "Viêm tai giữa và viêm phổi là biến chứng gần của viêm mũi họng (QĐ 5643 mục 5.2) nên lần tái khám vẫn khám tai và nghe phổi; cả hai đều bình thường."
+    ],
+    "phan_tich_xu_tri": [
+     "Khỏi là chẩn đoán lâm sàng. Không có phim, máu hay PCR nào cần để xác nhận (QĐ 5643 mục 3.1.2); làm thêm chỉ thêm con số để mẹ lo, không đổi xử trí.",
+     "Không có thuốc nào đang dùng nên không có gì phải ngưng hay giảm liều; nước muối chỉ dùng khi mũi bít.",
+     "Nguồn lực đầy đủ, mẹ xin chụp: từ chối bằng bằng chứng nhìn thấy được (đếm thở cùng mẹ, chỉ lồng ngực không lõm, cho xem bé bú) và nói rõ khi nào sẽ chụp: sốt, thở nhanh, rút lõm, bú kém, khám phổi bất thường.",
+     "Chuyện hải sản cần nói trước mặt bà, vì người quyết mâm cơm là bà. Không chê bà; khen bà đã đeo khẩu trang rồi mới sửa điều kiêng."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Cháu đã khỏi. Hôm nay không cần thuốc, không cần chụp phim, không cần thử máu.",
+     "Mẹ ăn lại cá, mực, nghêu nấu chín bình thường; hạn chế loại cá nhiều thủy ngân (CDC). Tiếp tục cho bú mẹ hoàn toàn trong 6 tháng đầu (QĐ 315/2015, Nhiễm khuẩn sơ sinh mục 5).",
+     "Mũi bít lại thì nhỏ nước muối, lau sạch trước cữ bú; không tự mua thuốc nhỏ mũi, thuốc ho, không mật ong (NICE NG120).",
+     "Đi bệnh viện ngay nếu: nóng từ 38 °C hoặc lạnh dưới 35,5 °C, bú kém, li bì, co giật, thở từ 60 lần/phút, lõm ngực, rên, ngưng thở lâu, tím (NICE NG143 mục 1.2.12; WHO 2013 mục 3.6).",
+     "Không cần hẹn riêng cho đợt cảm này; đi tiêm đúng lịch, vắc xin phối hợp lần 1 khi cháu đủ 2 tháng (TT 10/2024).",
+     "Đọc được điều gì làm chị sợ: đo, đếm như đã tập rồi gọi hoặc đến hỏi, đừng tự kiêng hay tự cho thuốc."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Lượt 1 bé được chăm tại nhà bằng nước muối, lau mũi trước cữ bú và bú mẹ; không thuốc, không xét nghiệm. Sau 48 giờ bé hết triệu chứng, bú 10 cữ, tăng cân. Đến lúc tròn 1 tháng bé nặng khoảng 3,8 kg, bú mẹ hoàn toàn, không tái phát; mẹ ăn lại đồ biển nấu chín, bé không nổi ban hay nôn; bà ngoại hết sổ mũi sau khoảng một tuần (diễn tiến mô phỏng).",
+ "nhieu": [
+  "Bà ngoại trả lời thay, gạt đi ('bú bình thường', 'không sao'): số liệu thật phải lấy từ mẹ.",
+  "Mẹ ăn nghêu, mực trước hôm bé khụt khịt: mốc thời gian trùng hợp, không phải nguyên nhân đã chứng minh.",
+  "Con số 64 lần/phút mẹ đếm ngay sau khi bé khóc, và thở không đều khi ngủ.",
+  "Nguồn lực đầy đủ: phim, máu, PCR đều làm được nhưng không cái nào đổi quyết định."
+ ],
+ "bai_hoc_bien": [
+  "Sơ sinh, điển hình, không cài bẫy: giá trị nằm ở quy trình chặt: đo đúng, đếm thở 2 lần, xem bú, hỏi đủ dấu nguy hiểm rồi mới dám cho về.",
+  "Thân nhân trả lời thay: để bà nói hết, rồi hỏi thẳng người trực tiếp cho bú và chăm đêm; hỏi riêng khi mẹ ngại cãi.",
+  "Sau ăn hải sản: ghi nhận, không gán nhân quả, không bắt kiêng khi không có nguồn; tìm nguồn lây trong nhà.",
+  "Không thuốc đang dùng: vẫn phải hỏi mẹo dân gian định dùng (mật ong) và thuốc mẹ uống khi cho bú.",
+  "Lý do thật là thông tin trên mạng: công nhận phần đúng, sửa phần sai, đưa dấu hiệu và số đo cụ thể thay cho nỗi sợ.",
+  "Đỡ hoàn toàn khi tái khám: xác nhận khỏi bằng lâm sàng, không chụp, không xét nghiệm kiểm tra.",
+  "Nguồn lực đầy đủ: biện luận vì sao không chỉ định."
+ ],
+ "diem_nho": [
+  "Sơ sinh: bú kém, co giật, li bì, thở ≥ 60, rên, rút lõm nặng, sốt, hạ nhiệt < 35,5 °C, tím là dấu nguy hiểm (WHO 2013 mục 3.6).",
+  "Dưới 3 tháng, từ 38 °C là nguy cơ cao (NICE NG143 mục 1.2.12): đi viện, không hạ sốt rồi theo dõi ở nhà.",
+  "Trẻ dưới 2 tháng: đếm thở trọn 1 phút khi nằm yên, đếm 2 lần (QĐ 708/2015).",
+  "Cảm ở trẻ nhỏ: không kháng sinh, không thuốc ho, không thuốc nhỏ mũi có hoạt chất (WHO 2013 mục 4.4); naphazolin không dùng cho sơ sinh (QĐ 5643).",
+  "Không mật ong cho trẻ dưới 1 tuổi (NICE NG120).",
+  "Bà mẹ sau sinh không nên ăn kiêng (QĐ 3312)."
+ ],
+ "nguon": [
+  "WHO 2013 – Pocket book of hospital care for children, ấn bản 2 (TL-0250): mục 3.4, 3.6, 3.8, 3.10.1, 3.10.4, 4.4, 10.1.1, 10.1.2, 10.3",
+  "QĐ 5643/QĐ-BYT 2015 – Bệnh Tai Mũi Họng (TL-0130): Viêm mũi họng cấp tính mục 2, 3.1.2, 5.1, 5.2; Ngạt mũi mục 2.1, 4.1",
+  "QĐ 3312/QĐ-BYT 2015 – Bệnh thường gặp ở trẻ em (TL-0037): Viêm tiểu phế quản cấp mục 6; Bệnh phổi mạn tính ở trẻ sơ sinh mục 2.1; Viêm màng não mủ mục 2.1.1; Chảy máu trong sọ ở trẻ em mục 6",
+  "QĐ 315/QĐ-BYT 2015 – Bệnh sản phụ khoa (kho tltk-10000-ca): Nhiễm khuẩn sơ sinh mục 3.1, 5",
+  "QĐ 2341/QĐ-BYT 2024 – Xử trí lồng ghép bệnh trẻ em (kho tltk-10000-ca): mục 2.1.5, 2.2.2, 2.2.3, Bảng kiểm 1, 3, 5",
+  "QĐ 708/QĐ-BYT 2015 – Sử dụng kháng sinh (TL-0015): Viêm phổi cộng đồng ở trẻ em (đếm nhịp thở, rút lõm)",
+  "QĐ 101/QĐ-BYT 2014 – Viêm phổi cộng đồng ở trẻ em (TL-0243): ngưỡng thở nhanh",
+  "NICE NG143 – Fever in under 5s (TL-0262): mục 1.1.2, 1.1.6, 1.2.12, 1.5.3–1.5.6, 1.6.3, 1.6.5",
+  "NICE NG9 – Bronchiolitis in children (kho tltk-10000-ca): mục 1.1.2–1.1.5, 1.2.1, 1.3.7, 1.4.7, 1.6.1",
+  "NICE NG120 – Cough (acute): antimicrobial prescribing (kho tltk-10000-ca): không mật ong dưới 1 tuổi",
+  "AAP 2021 – Febrile infants 8–60 days (TL-0261): đối tượng và xử trí trẻ có sốt",
+  "AAP/AAFP 2013 – Acute otitis media (TL-0271): tiêu chuẩn chẩn đoán (trẻ 6 tháng–12 tuổi)",
+  "QĐ 1840/QĐ-BYT 2025 – Chẩn đoán, điều trị cúm mùa (TL-0122): mục IV.2 phòng lây",
+  "TT 25/2026/TT-BYT – Mẫu số 01, khám sức khỏe trẻ em dưới 6 tuổi: mục Hô hấp",
+  "TT 10/2024/TT-BYT – Lịch tiêm trong Chương trình tiêm chủng mở rộng (TL-0005, bản chữ OCR)",
+  "Nguồn bổ sung tự tìm: CDC – Maternal Diet and Breastfeeding, https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/maternal-diet.html"
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (25/12/2026). 'Thân nhân trả lời thay' đặt ở bà ngoại; 'sau ăn hải sản' là mẹ đang cho bú ăn nghêu, mực; 'đọc thông tin trên mạng' là lý do thật của mẹ; 'không thuốc đang dùng' (chỉ có mật ong bà định dùng).",
+  "Hai lượt đều ve_hen: lượt 1 đủ điều kiện chăm tại nhà, lượt 2 đã khỏi. Lượt 2 viết theo giả định lượt 1 đã làm đúng đáp án.",
+  "Khác nhau giữa nguồn, ghi cả hai: ngưỡng sốt > 38 °C (WHO) và ≥ 38 °C (NICE, AAP); thở nhanh ≥ 60 (WHO, QĐ 708) và > 60 (QĐ 101); đo nách (NICE) hay hậu môn (AAP).",
+  "Không có trong tài liệu đã tải: số giọt, số lần nhỏ nước muối; khoảng tham chiếu xét nghiệm sơ sinh; liên hệ hải sản mẹ ăn với triệu chứng hô hấp ở con; định nghĩa 'khỏi' cho cảm ở sơ sinh. Các khuyến cáo WHO mục 4.4 và NICE NG9 viết cho nhóm tuổi/bệnh khác, đã ghi chú tại chỗ.",
+  "Kháng sinh uống chấm w: QĐ 5643 (Viêm mũi họng cấp mục 4.1–4.2) viết cho viêm mũi họng đỏ, bé họng không đỏ; theo sổ mâu thuẫn (NH-0217, NH-0224, NH-0297: sơ sinh giữ w).",
+  "Kết quả xét nghiệm trong ca là số mô phỏng. Âm thanh tim phổi dùng tệp chung."
+ ]
+}
