@@ -1,0 +1,907 @@
+{
+ "ma_ca": "NH-0727",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_sot_xuat_huyet_dengue_tre_em",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Sốt xuất huyết Dengue (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Sốt phát ban virus",
+   "Nhiễm khuẩn huyết",
+   "Sởi"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Cơ đỏ ngụy trang",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Sau ăn thức ăn đường phố",
+  "thuoc_dang_dung": "Corticoid tự mua",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ",
+  "loai_ket_cuc": "Biến chứng do bỏ sót"
+ },
+ "benh_nhan": {
+  "ten": "Đinh Quang Vinh",
+  "tuoi": 3,
+  "gioi": "Nam",
+  "nghe": "Trẻ mẫu giáo",
+  "can_nang": 15,
+  "chieu_cao": 97,
+  "xung_ho": "Bé 3 tuổi, tự xưng \"con\", gọi bác sĩ là \"bác sĩ\", chỉ nói vài chữ (vd \"Con nhức mắt\", \"Con đau\"). Mẹ kể bệnh: bác sĩ gọi mẹ là \"chị\", mẹ xưng \"em\". Bà ngoại (lượt 2) xưng \"bà\", gọi bác sĩ là \"bác sĩ\".",
+  "tinh_cach": "Mẹ 29 tuổi, bán bún sáng ở chợ, nói nhanh, mệt rũ vì mất ngủ, hơi bực vì ba nơi nói ba kiểu. Bà ngoại 58 tuổi, thương cháu, tin cháu \"ăn bậy đau bụng\", quen ra nhà thuốc mua thuốc. Bé nhõng nhẽo, bám mẹ.",
+  "kieu_nhieu": "Từng khám ba nơi không khỏi: mẹ trả lời cụt (\"khám rồi, nói rồi\"), muốn có thuốc hơn là bị hỏi lại. Chịu kể kỹ và đưa giấy tờ, túi thuốc khi bác sĩ công nhận công sức đã đi khám, xem tờ xét nghiệm cũ và nói rõ lần này làm gì khác. Thuốc không toa chỉ lộ khi hỏi riêng.",
+  "nguoi_nha": "Mẹ bé, chị Thắm, 29 tuổi. Hầu hết câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha); hỏi thẳng bé thì bé đáp rất ngắn (nguoi_noi = benh_nhan). Lượt 2 có thêm bà ngoại, chỉ trả lời khi được hỏi đến (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Mẹ bé (chị Thắm)",
+  "ngoai_hinh": {
+   "da": "#e7b896",
+   "toc": "#191210",
+   "kieuToc": "tre",
+   "ao": "#7bb274",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a47f",
+    "toc": "#221813",
+    "kieuToc": "bui",
+    "ao": "#8a7fb5",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 3 tuổi sốt, quấy đêm không ngủ; đã khám ba nơi, mẹ xin thuốc cho bé ngủ",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Cả hai lần khám đều vào buổi tối, ngoài giờ: không còn kỹ thuật viên nên không làm được xét nghiệm máu, nước tiểu, X-quang, siêu âm. Còn dùng được: nhiệt kế, ống nghe, huyết áp kế băng quấn trẻ em, SpO₂, cân, máy thử đường huyết mao mạch, bình oxy, bộ truyền và Ringer lactate. Bệnh viện đa khoa huyện cách 4 km nhận xét nghiệm từ 6 giờ 30 sáng (ban đêm chỉ cấp cứu); bệnh viện tỉnh cách 30 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 – Tối thứ Tư",
+   "tiep_don": "19 giờ 30 tối thứ Tư. Mẹ bế bé Vinh, 3 tuổi, 15 kg, đến vì bé sốt từ chiều tối thứ Hai, quấy đêm không chịu ngủ. Mẹ mang theo một túi thuốc và nói đã đi khám ba nơi. Sinh hiệu: nhiệt 39,2 °C, mạch 136 l/p, HA 94/60 mmHg, nhịp thở 30 l/p, SpO₂ 98%. Bé tỉnh, mặt đỏ, bám mẹ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Tối nay bé tỉnh, uống được, tay chân ấm, nhà cách bệnh viện 4 km, có mẹ và bà thay nhau trông, không thuộc nhóm cần nhập viện (QĐ 2760/2023, mục IV.A, Phụ lục 3). Gửi vào viện lúc này là nằm ở khoa Nhi đông giữa mùa dịch, dễ bị cắm kim truyền dù chưa có chỉ định (mục IV.B1.1.4 chỉ truyền khi có dấu hiệu cảnh báo kèm lý do cụ thể). Chị Thắm mất buổi chợ, lại thêm một nơi \"nói một kiểu\".",
+    "chuyen_tuyen": "Bệnh viện tỉnh cách 30 km. Đêm nay chưa có dấu hiệu cảnh báo, không bệnh nền, không béo phì, không phải nhũ nhi, nên SXHD ở mức này được điều trị ngoại trú (QĐ 2760/2023, mục IV.A). Đi xa trong đêm làm cả nhà kiệt thêm, mất người theo dõi liên tục một nơi, và tuyến trên nhiều khả năng cũng cho về.",
+    "cap_cuu": "Truyền dịch hay xử trí cấp cứu cho một bé còn tỉnh, mạch và huyết áp trong giới hạn theo tuổi (QĐ 2760/2023, Phụ lục 22, bảng 2–5 tuổi), uống được là không có chỉ định. Đặt kim truyền làm bé hoảng, có nguy cơ quá tải dịch, và khiến mẹ tin rằng cứ \"vô chai nước\" là yên tâm, không còn cần theo dõi."
+   },
+   "loi_mo": "Bác sĩ ơi, em đưa cháu đi ba chỗ rồi mà chưa hết sốt. Hai đêm nay cháu khóc hoài không ngủ, em cũng không chợp mắt được. Bác sĩ cho cháu tí thuốc gì cho cháu ngủ một giấc đi, chứ sáng 3 giờ em phải dậy nấu bún rồi.",
+   "sinh_hieu": {
+    "mach": 136,
+    "ha": "94/60",
+    "nhiet": "39,2",
+    "nhip_tho": 30,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé sốt cao, quấy, đêm không ngủ. Đã khám ba nơi chưa hết sốt. Mẹ xin thuốc cho bé ngủ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Sốt đột ngột chiều tối thứ Hai (ngày 1), nay là ngày bệnh thứ 3. Sốt 39–40 °C gần như liên tục, uống thuốc thì xuống 38 °C được vài giờ rồi lên lại. Chưa co giật, chưa từng co giật khi sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngày khởi phát, kiểu sốt"
+    },
+    {
+     "id": "ba_noi",
+     "noi_dung": "Tối thứ Hai phòng mạch đầu hẻm: \"viêm họng\", cho amoxicillin và siro paracetamol. Chiều thứ Ba phòng khám gần chợ: thử máu (bạch cầu 5,6 G/L, Hct 35%, tiểu cầu 228 G/L), nói \"rối loạn tiêu hóa do ăn đồ ngoài đường\", cho men vi sinh. Sáng nay trạm y tế: \"sốt siêu vi\", dặn về theo dõi. Mẹ còn giữ tờ xét nghiệm trong túi thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ba nơi đã khám và giấy tờ (không hỏi lại từ đầu, không bắt làm lại việc đã làm)"
+    },
+    {
+     "id": "an_vat",
+     "noi_dung": "Chiều thứ Hai đi chợ với bà, bé ăn cá viên chiên chan tương ớt ở xe đẩy và uống ly đá bào si-rô đỏ. Tối đó sốt. Nhà tin là bé \"ăn bậy bị nhiễm trùng bụng\". Không ai ăn cùng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Ăn thức ăn đường phố (chỉ trùng thời gian)",
+     "nhieu": 1
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Bé quấy, trằn trọc chủ yếu lúc người nóng hầm hập. Uống hạ sốt chừng 1 giờ, người mát bớt thì ngủ được 2–3 tiếng, dậy còn xem điện thoại, đòi sữa, nói chuyện. Không vật vã liên tục, không li bì, gọi là mở mắt nhận ra mẹ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân biệt quấy do sốt với vật vã, lừ đừ, li bì"
+    },
+    {
+     "id": "dau",
+     "noi_dung": "Bé hay kêu \"mỏi chân\", đòi bế không chịu đi, dụi mắt và nói \"nhức mắt\" khi nhìn đèn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau cơ, nhức hai hố mắt"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Nôn 1 lần tối qua và 1 lần sáng nay, đều ngay sau khi uống thuốc. Không kêu đau bụng, sờ bụng không khóc. Không tiêu chảy, đi cầu hôm qua phân vàng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn, đau bụng, tiêu chảy"
+    },
+    {
+     "id": "uong_tieu",
+     "noi_dung": "Ăn được vài muỗng cháo, uống sữa và nước khoảng 700 ml từ sáng. Đi tiểu 4 lần, lần gần nhất lúc 18 giờ, nước hơi vàng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng uống, nước tiểu"
+    },
+    {
+     "id": "xuat_huyet",
+     "noi_dung": "Chưa chảy máu mũi, chân răng. Không nôn ra máu, không đi cầu phân đen. Mẹ không thấy chấm đỏ hay vết bầm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu chảy máu"
+    },
+    {
+     "id": "ho_ban",
+     "noi_dung": "Chảy mũi trong ít, không ho đáng kể, mắt không đỏ kèm ghèn, không nổi ban, không loét miệng. Sổ tiêm: đã tiêm sởi lúc 9 tháng và sởi – rubella lúc 18 tháng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Viêm long, ban, tiêm chủng (loại trừ sởi, phát ban)"
+    },
+    {
+     "id": "thuoc_kham",
+     "noi_dung": "Siro paracetamol 120 mg/5 ml: 7,5 ml mỗi lần, hôm qua 4 lần, hôm nay 3 lần, lần cuối lúc 15 giờ. Amoxicillin từ tối thứ Hai. Men vi sinh. Không nhỏ, không xông, không thuốc nam.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc được kê, liều và giờ"
+    },
+    {
+     "id": "thuoc_mua",
+     "noi_dung": "Tối thứ Ba bà ngoại ra nhà thuốc mua \"thuốc cắt sốt\" không toa: gói paracetamol 250 mg kèm vỉ dexamethason 0,5 mg. Mẹ đã cho nửa viên dexamethason 3 lần (tối thứ Ba, sáng và chiều nay), và 2 gói paracetamol 250 mg trong tối và đêm hôm qua, chồng lên siro.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Corticoid tự mua; paracetamol hai nguồn",
+     "dieu_kien_lo": "Hỏi \"bé uống thuốc gì\" thì chỉ đưa thuốc có toa. Chỉ kể khi bác sĩ hỏi thuốc tự mua ở nhà thuốc, ai khác cho bé uống gì, hoặc xin xem hết các gói, vỉ trong túi."
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Lớp mầm của bé có hai bạn nghỉ vì sốt xuất huyết, tuần trước phường phun thuốc diệt muỗi trong hẻm. Sau nhà có mấy xô hứng nước không đậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ sốt xuất huyết"
+    },
+    {
+     "id": "me_ban",
+     "noi_dung": "Mẹ bán bún sáng ở chợ, 3 giờ dậy nấu. Hai đêm thức trắng, sợ mất khách quen nếu nghỉ. Nếu bác sĩ không cho, mẹ định ghé nhà thuốc hỏi \"siro cho con nít dễ ngủ\".",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do thật: cần bé ngủ để mẹ còn đi bán",
+     "dieu_kien_lo": "Lộ rõ khi bác sĩ hỏi mẹ ngủ nghỉ ra sao, ai trông bé, hoặc mẹ đang lo gì."
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Nhà có mẹ, bé và bà ngoại (58 tuổi). Ban ngày bà trông được, tối mẹ trông. Cách bệnh viện đa khoa huyện 4 km, có xe máy và điện thoại. Tối nay bà ở nhà, không đi cùng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng theo dõi tại nhà"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh đủ tháng, không bệnh tim, thận, hen, máu. Không dị ứng thuốc. Chưa từng bị sốt xuất huyết.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, mặt đỏ, khóc khi bị khám nhưng mẹ dỗ thì nín, nhìn theo điện thoại, trả lời \"con nhức mắt\". Môi hơi khô, khóc có nước mắt. Tay chân ấm, đổ đầy mao mạch 2 giây.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 15 kg, cao 97 cm. Không béo phì.",
+     "k": 1
+    },
+    "nghiem_phap_day_that": {
+     "a": "Dương tính: khoảng 24 chấm xuất huyết/6,25 cm² ở mặt trước cẳng tay.",
+     "k": 1
+    },
+    "da": {
+     "a": "Da mặt, cổ, ngực đỏ xung huyết, ấn mất màu rồi đỏ lại. Không ban sẩn, không chấm xuất huyết tự nhiên, không bóng nước lòng bàn tay, bàn chân.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, amidan không to, không mủ, không giả mạc. Niêm mạc má không có hạt Koplik, không loét. Màng nhĩ hai bên bình thường. Mũi ít dịch trong. Chân răng không rỉ máu.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc hơi đỏ xung huyết, không ghèn, không xuất huyết. Bé nheo mắt khi chiếu đèn.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Hạch cổ không to đáng kể. Cổ mềm.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh (đáp ứng mức A), nhận mẹ, không cứng cổ, không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, ấn sâu bé không nhăn mặt. Gan mấp mé bờ sườn (dưới 2 cm), ấn không đau. Lách không sờ thấy.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim nhanh đều 136 l/p (đang sốt), T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 136 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 30 l/p, không co lõm lồng ngực. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 30 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay rõ, đều.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "ab": 1,
+     "r": "BC 3,4 G/L · Neutrophil 52% · Hb 124 g/L · Hct 37% · TC 128 G/L",
+     "bang": {
+      "wbc": 3.4,
+      "neu_pct": 52,
+      "neu": 1.77,
+      "lym_pct": 38,
+      "lym": 1.29,
+      "mono_pct": 9,
+      "mono": 0.31,
+      "eos_pct": 0.8,
+      "eos": 0.03,
+      "baso_pct": 0.2,
+      "baso": 0.01,
+      "rbc": 4.6,
+      "hgb": 124,
+      "hct": 0.37,
+      "mcv": 80.4,
+      "mch": 27.0,
+      "mchc": 335,
+      "rdw": 13.2,
+      "plt": 128
+     },
+     "n": "Tối nay không làm được; hẹn sáng mai ở bệnh viện huyện. Ở giai đoạn sốt, Hct bình thường, tiểu cầu bình thường hoặc giảm dần, bạch cầu thường giảm (QĐ 2760/2023, mục II.1.2). Tờ xét nghiệm chiều thứ Ba cho Hct 35% làm mốc so sánh, nhưng không thay được xét nghiệm hằng ngày (mục IV.A.3)."
+    },
+    "ns1": {
+     "v": "e",
+     "ab": 1,
+     "r": "NS1 dương tính · IgM âm tính · IgG âm tính",
+     "n": "Tối nay không làm được. NS1 làm từ ngày 1 đến ngày 7, ưu tiên 5 ngày đầu (QĐ 2760/2023, mục III.1.1): làm sáng mai cùng công thức máu."
+    },
+    "liver": {
+     "v": "u",
+     "ab": 1,
+     "r": "AST 86 U/L · ALT 48 U/L",
+     "n": "Hẹn sáng mai: men gan thường tăng trong SXHD (QĐ 2760/2023, mục II.2.2), và bé vừa dùng paracetamol vượt tổng liều ngày."
+    },
+    "test_lien_cau": {
+     "n": "Không cần: họng đỏ nhẹ, không mủ, bệnh cảnh không gợi ý viêm họng liên cầu."
+    },
+    "cxr": {
+     "n": "Không có chỉ định: không ho đáng kể, phổi trong, SpO₂ 98%."
+    },
+    "igm_soi": {
+     "n": "Chưa cần: không ho, không viêm kết mạc có ghèn, không hạt Koplik, không ban (QĐ 1019/2025, mục 2.4.2)."
+    },
+    "cay": {
+     "n": "Không cần tối nay: chưa có dấu hiệu nhiễm khuẩn huyết."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt xuất huyết Dengue chưa có dấu hiệu cảnh báo, ngày bệnh thứ 3 (chẩn đoán lâm sàng, chờ NS1 và công thức máu sáng mai)",
+     "ok": 1,
+     "n": "Vùng có dịch, sốt ≤ 7 ngày kèm ≥ 2 dấu hiệu (nôn, đau cơ, nhức mắt, dây thắt dương tính) (QĐ 2760/2023, Phụ lục 2). Chưa có dấu hiệu cảnh báo."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue có dấu hiệu cảnh báo",
+     "n": "Bé quấy đêm nhưng hạ sốt thì ngủ, chơi, tỉnh; không đau bụng; nôn 2 lần trong một ngày (chưa tới ≥ 3 lần/1 giờ hay ≥ 4 lần/6 giờ); không chảy máu, gan dưới 2 cm, còn tiểu (QĐ 2760/2023, Phụ lục 2)."
+    },
+    {
+     "t": "Sốt phát ban virus",
+     "n": "Chưa có ban. Đau cơ, nhức mắt, dây thắt dương tính và dịch tễ nghiêng về SXHD. SXHD cũng phải phân biệt với sốt phát ban do virus (QĐ 2760/2023, mục III.2), nên chờ NS1 và nhìn diễn tiến."
+    },
+    {
+     "t": "Sởi",
+     "n": "Đã tiêm đủ 2 mũi, không ho, không viêm kết mạc, không hạt Koplik, không ban (QĐ 1019/2025, mục 2.4.2)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Tỉnh, tay chân ấm, mao mạch 2 giây, mạch chưa quá 140 l/p (ngưỡng nhịp nhanh 2–5 tuổi, NICE NG143 Bảng 1), không ổ nhiễm khuẩn. Đánh giá lại mỗi lần khám."
+    },
+    {
+     "t": "Viêm họng do vi khuẩn",
+     "n": "Chẩn đoán của nơi đầu tiên: họng chỉ đỏ nhẹ, không mủ, không hạch; không giải thích được đau cơ, nhức mắt, dây thắt dương tính."
+    },
+    {
+     "t": "Rối loạn tiêu hóa, nhiễm trùng đường ruột do ăn thức ăn đường phố",
+     "n": "Không tiêu chảy, không đau bụng, nôn chỉ sau uống thuốc. Bữa cá viên chỉ trùng thời gian."
+    },
+    {
+     "t": "Tay chân miệng",
+     "n": "Cần nghĩ tới ở trẻ đi lớp mầm (nằm trong chẩn đoán phân biệt, QĐ 2760/2023, mục III.2), nhưng miệng không loét, lòng bàn tay, bàn chân không bóng nước."
+    },
+    {
+     "t": "Viêm não – màng não",
+     "n": "Quấy đêm nhưng tỉnh, cổ mềm, không co giật, hạ sốt thì chơi."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích rõ đang nghĩ tới sốt xuất huyết Dengue, điều trị ngoại trú, hẹn khám và xét nghiệm mỗi ngày; nói rõ ngày 4–5, khi sốt giảm, mới là lúc dễ trở nặng",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục IV.A.3; Phụ lục 22 mục 1.1 (sốc thường xảy ra ngày 4 và 5). Ba nơi trước nói ba kiểu: xem tờ xét nghiệm cũ, giải thích vì sao không mâu thuẫn (xét nghiệm ngày 2 còn bình thường là chuyện thường gặp ở giai đoạn sốt, mục II.1.2)."
+    },
+    {
+     "t": "Đưa phiếu dấu hiệu nặng phải quay lại ngay, dặn cả bà ngoại: bứt rứt, lừ đừ, li bì; đau bụng nhiều; nôn nhiều; tay chân lạnh ẩm; chảy máu; không tiểu trên 6 giờ; hết sốt mà khó chịu hơn; không ăn uống được",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục IV.A.3b, Phụ lục 22 (dấu hiệu nặng). Người trông bé ban ngày không có mặt tối nay nên phải có giấy mang về."
+    },
+    {
+     "t": "Không kê thuốc ngủ, thuốc an thần cho bé; giải thích vì sao, rồi giúp mẹ bằng cách hạ sốt đúng cách và chia ca trông với bà",
+     "v": "c",
+     "n": "Lừ đừ, li bì, vật vã là dấu hiệu cảnh báo (QĐ 2760/2023, Phụ lục 2). Thuốc làm bé ngủ sẽ che mất đúng những dấu hiệu nhà cần nhìn (lập luận từ tài liệu; không có câu nào nói riêng về thuốc ngủ trong SXHD)."
+    },
+    {
+     "t": "Ngưng dexamethason tự mua, nói rõ không mua thêm \"thuốc cắt sốt\"",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục II.2.1: xuất huyết nặng có thể xảy ra ở người dùng corticoid; WHO 2025 mục 4.3: đề nghị không dùng corticoid ở bệnh arbovirus không nặng (khuyến cáo có điều kiện), và ghi rối loạn giấc ngủ, hành vi là tác dụng phụ hay gặp ở trẻ dùng đợt ngắn (mục 4.3.1). Cách ngưng sau 3 liều nhỏ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Paracetamol một chế phẩm duy nhất, 10–15 mg/kg/lần: siro 120 mg/5 ml, 7,5 ml (180 mg) khi sốt ≥ 38,5 °C hoặc khi bé khó chịu vì sốt, cách nhau 4–6 giờ, không quá 60 mg/kg/24 giờ (900 mg); bỏ gói 250 mg",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục IV.A.1 (ngưỡng ≥ 38,5 °C) hoặc NICE NG143 mục 1.6.4–1.6.5 (dùng khi trẻ khó chịu, không chỉ để hạ số đo): cả hai đều chấp nhận; liều theo QĐ 2760 và WHO 2025 Bảng 4-2. Hôm qua bé nhận 4 × 180 + 2 × 250 = 1.220 mg (khoảng 81 mg/kg), vượt trần."
+    },
+    {
+     "t": "Bù dịch bằng đường uống: oresol, nước trái cây, nước cháo loãng pha muối, từng ngụm; ghi lượng uống, đếm số lần tiểu; tránh đồ uống màu đỏ, nâu (kể cả đá bào si-rô)",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục IV.A.2; WHO 2025 mục 4.1.3 (ghi lượng uống; uống đủ thì tiểu ít nhất 4–6 lần/ngày)."
+    },
+    {
+     "t": "Sáng mai làm công thức máu (Hct, tiểu cầu), NS1, men gan ở bệnh viện huyện và tái khám",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục III.1.1 và IV.A.3a."
+    },
+    {
+     "t": "Ngưng amoxicillin",
+     "v": "c",
+     "n": "SXHD chỉ điều trị triệu chứng, bù dịch và theo dõi (QĐ 2760/2023, mục IV.A); trẻ sốt không rõ ổ nhiễm khuẩn không kê kháng sinh uống (NICE NG143 mục 1.4.9)."
+    },
+    {
+     "t": "Lau mát bằng nước ấm khi sốt ≥ 39 °C mà paracetamol chưa hạ",
+     "v": "a",
+     "n": "QĐ 2760/2023, Phụ lục 22 mục 3.2 (nước ấm, không nước đá); NICE NG143 mục 1.6.2 không khuyến cáo lau ấm. Chấp nhận."
+    },
+    {
+     "t": "Kê thuốc ngủ hoặc siro kháng histamin để bé ngủ",
+     "v": "w",
+     "n": "Che dấu hiệu lừ đừ, li bì phải theo dõi (QĐ 2760/2023, Phụ lục 2). Chiều lòng mẹ kiểu này đổi một đêm yên lấy một đêm không ai biết bé đang nặng."
+    },
+    {
+     "t": "Cho tiếp dexamethason hoặc kê corticoid để hạ sốt nhanh",
+     "v": "w",
+     "n": "QĐ 2760/2023, mục II.2.1; WHO 2025 mục 4.3."
+    },
+    {
+     "t": "Ibuprofen hoặc aspirin để hạ sốt, giảm đau",
+     "v": "h",
+     "n": "QĐ 2760/2023, mục IV.A.1: có thể gây xuất huyết, toan máu; WHO 2025 mục 4.2.3 (khuyến cáo mạnh không dùng NSAID)."
+    },
+    {
+     "t": "Đổi kháng sinh mạnh hơn vì sốt chưa hạ",
+     "v": "w",
+     "n": "Không có chỉ định (QĐ 2760/2023, mục IV.A; NICE NG143 mục 1.4.9)."
+    },
+    {
+     "t": "Truyền dịch tối nay cho mau khỏe",
+     "v": "w",
+     "n": "Chỉ truyền khi có dấu hiệu cảnh báo kèm lừ đừ, không uống được, nôn nhiều, đau bụng nhiều, mất nước hoặc Hct cao (QĐ 2760/2023, mục IV.B1.1.4)."
+    },
+    {
+     "t": "Tiêm bắp thuốc hạ sốt",
+     "v": "w",
+     "n": "Tiêm bắp gây tụ máu, dễ nhiễm trùng ở người bệnh SXHD (QĐ 2760/2023, Phụ lục 22, phần chăm sóc)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt xuất huyết Dengue chưa có dấu hiệu cảnh báo, ngày bệnh thứ 3 (giai đoạn sốt)",
+     "Đã tự dùng dexamethason không toa (3 liều)",
+     "Paracetamol hai nguồn, vượt 60 mg/kg/24 giờ hôm qua",
+     "Trẻ 3 tuổi, 15 kg, không bệnh nền, gia đình theo dõi được"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: nghe mẹ nói hết về ba nơi đã khám và xem giấy tờ → ngày sốt đầu tiên → dấu hiệu cảnh báo → mọi thứ đã uống (cả thứ không toa) → dịch tễ → khám, đo mạch, huyết áp, mao mạch → dây thắt.",
+     "Vì sao nghĩ SXHD: lớp học và hẻm đang có ca; sốt cao đột ngột liên tục ngày 3; nhức mắt, đau chân, nôn; da xung huyết; dây thắt dương tính (> 20 chấm/6,25 cm², QĐ 2760/2023, Phụ lục 24; phân độ ở Phụ lục 2).",
+     "Ba chẩn đoán trước (viêm họng, rối loạn tiêu hóa, sốt siêu vi) không sai vô lý ở ngày 1–2: xét nghiệm giai đoạn sốt còn gần bình thường (mục II.1.2). Điều thiếu là chưa ai hẹn kiểm lại mỗi ngày.",
+     "Quấy đêm là chỗ phải hỏi kỹ nhất. Tối nay bé quấy theo cơn sốt, hạ sốt thì ngủ và chơi: chưa phải vật vã. Nếu bứt rứt hay ngủ li bì cả khi người đã mát thì khác hẳn (Phụ lục 2; Phụ lục 22: mệt lả, bứt rứt, khó chịu hơn mặc dù sốt giảm).",
+     "Loại trừ: sởi (đủ 2 mũi, không viêm long, không Koplik); sốt phát ban virus (chưa ban, có dây thắt và dịch tễ SXHD); nhiễm khuẩn huyết (tỉnh, chi ấm, mao mạch 2 giây, không ổ nhiễm)."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoại trú vì chưa có dấu hiệu cảnh báo và không thuộc nhóm cần xem xét nhập viện: nhà gần, có người theo dõi, không nhũ nhi, không béo phì, không bệnh mạn (QĐ 2760/2023, mục IV.A).",
+     "Không có kỹ thuật viên tối nay không làm thay đổi quyết định: phân độ dựa lâm sàng; xét nghiệm hẹn sáng mai.",
+     "Lời xin thuốc ngủ là nhu cầu thật của người mẹ kiệt sức, không phải của bé. Từ chối kèm giải pháp: hạ sốt đúng liều, lau ấm nếu cần, bà trông ca đầu đêm, mẹ ngủ vài giờ. Câu nói gợi ý: \"Chị cần ngủ, em hiểu. Nhưng mấy ngày này bé ngủ li bì là một dấu hiệu nguy hiểm; cho thuốc ngủ thì chị với em không phân biệt được nữa.\"",
+     "Dexamethason và gói paracetamol chỉ lộ khi hỏi thuốc ngoài toa. Không trách bà; thu cả túi thuốc lại và chỉ giữ một chai paracetamol."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol đơn chất, siro",
+      "ham_luong": "120 mg/5 ml",
+      "lieu": "7,5 ml = 180 mg (12 mg/kg, bé 15 kg) mỗi lần",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt ≥ 38,5 °C (QĐ 2760) hoặc khi bé khó chịu vì sốt (NICE NG143 mục 1.6.4); hai lần cách nhau ít nhất 4–6 giờ",
+      "so_ngay": "Đến khi hết sốt; tối đa 4 lần (720 mg, 48 mg/kg) trong 24 giờ, trần 900 mg",
+      "ghi_chu": "QĐ 2760/2023, mục IV.A.1 (10–15 mg/kg/lần, ≤ 60 mg/kg/24 giờ); WHO 2025 Bảng 4-2. Ghi giờ từng liều; không kèm gói hay viên nào khác có paracetamol."
+     },
+     {
+      "thuoc": "Oresol",
+      "ham_luong": "Gói pha theo nhãn",
+      "lieu": "Uống theo nhu cầu, khuyến khích uống nhiều, từng ngụm nhỏ",
+      "duong": "Uống",
+      "thoi_diem": "Suốt ngày, xen sữa, cháo, nước trái cây",
+      "so_ngay": "Đến khi hồi phục",
+      "ghi_chu": "QĐ 2760/2023, mục IV.A.2; WHO 2025 mục 4.1.3. Lượng ml/kg/ngày uống: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Ngưng dexamethason, ngưng amoxicillin, bỏ gói paracetamol; không mua thêm thuốc cắt sốt, thuốc ngủ, không ibuprofen, aspirin (QĐ 2760/2023, mục IV.A.1).",
+     "Sáng mai đem bé đến bệnh viện huyện xét nghiệm và khám; sau đó khám mỗi ngày đến khi hết sốt 2 ngày, hoặc ít nhất đến ngày thứ 7 (QĐ 2760/2023, Phụ lục 22 mục 3.1). Sốt có hết cũng vẫn đi.",
+     "Đi ngay, bất kể giờ nào, nếu: bứt rứt, lừ đừ, ngủ khó đánh thức; đau bụng; nôn nhiều; tay chân lạnh ẩm; chảy máu mũi, chân răng, phân đen; không tiểu trên 6 giờ; hết sốt mà mệt hơn; không ăn uống được (QĐ 2760/2023, mục IV.A.3b, Phụ lục 22).",
+     "Đọc phiếu này cho bà nghe và dán ở chỗ dễ thấy.",
+     "Cho bé nằm màn cả ngày lẫn đêm, đậy hoặc úp các xô nước sau nhà để diệt loăng quăng (QĐ 2760/2023, Phụ lục 25 mục 3.4)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 – Tối thứ Sáu",
+   "tiep_don": "19 giờ 45 tối thứ Sáu. Mẹ bế bé Vinh vào, bà ngoại đi theo. Mẹ nói bé hết sốt từ sáng, chỉ còn khó chịu trong người, không chịu ngủ; bà cho là bụng chưa lành từ bữa ăn vặt hôm đầu tuần. Sinh hiệu: nhiệt 37,1 °C, mạch 152 l/p, HA 94/76 mmHg, nhịp thở 34 l/p, SpO₂ 97%. Bé gục trên vai mẹ.",
+   "ket_luan": "cap_cuu",
+   "neu_sai": {
+    "ve_hen": "Cho về với thuốc ngủ hay oresol nghĩa là để một bé đang sốc ngủ ở nhà. Người nhà sẽ tưởng bé cuối cùng đã yên giấc; huyết áp có thể tụt, mạch không bắt được trong đêm, lúc đó là sốc SXHD nặng với suy tạng và xuất huyết (QĐ 2760/2023, mục II.2.1, IV.C1.2). Đây là ngày bệnh thứ 5, đúng khoảng sốc hay xảy ra (Phụ lục 22 mục 1.1).",
+    "theo_doi": "Giữ bé nằm lại chờ tỉnh hoặc chờ xét nghiệm sáng mai mà không truyền là mất giờ quan trọng nhất. Mạch nhanh, huyết áp kẹt, chi lạnh đã đủ để gọi là sốc và phải bù dịch 20 ml/kg trong giờ đầu (QĐ 2760/2023, mục IV.C1.1.3); phòng khám không đo được Hct nên càng không thể \"theo dõi thêm\".",
+    "nhap_vien": "Viết giấy nhập viện rồi để mẹ chở bé đi bằng xe máy là bỏ trống đúng đoạn nguy hiểm: không oxy, không đường truyền, không ai bắt mạch. Ở tuyến cơ sở phải truyền dịch ngay rồi chuyển nhanh đến bệnh viện gần nhất, tiếp tục truyền trong lúc chuyển (QĐ 2760/2023, Phụ lục 21).",
+    "chuyen_tuyen": "Chuyển thẳng bệnh viện tỉnh cách 30 km khi chưa truyền gì làm chậm dịch hồi sức gần một giờ. Bệnh viện huyện cách 4 km là nơi gần nhất; truyền ở phòng khám trước và trong lúc đi (QĐ 2760/2023, Phụ lục 21)."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu hết sốt từ sáng rồi, mà bốn đêm nay không ngủ được, giờ cứ vặn người rên hoài. Bà nói tại ăn bậy nên cái bụng chưa êm. Lần này bác sĩ cho cháu tí thuốc ngủ đi, cả nhà em chịu hết nổi rồi.",
+   "sinh_hieu": {
+    "mach": 152,
+    "ha": "94/76",
+    "nhiet": "37,1",
+    "nhip_tho": 34,
+    "spo2": 97,
+    "canh_bao": [
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mẹ nói bé hết sốt từ sáng, chỉ còn quấy, không ngủ, rên; bà bảo bụng chưa lành từ bữa cá viên. Mẹ xin thuốc cho bé ngủ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "sot_ngu",
+     "noi_dung": "Lần sốt cuối 38,5 °C lúc 23 giờ đêm qua. Cả đêm bé trằn trọc, gần sáng mới thiếp đi và ngủ tới 10 giờ, lay gọi mới hé mắt rồi ngủ lại. Mẹ mừng tưởng bé ngủ bù.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết sốt; \"ngủ bù\" thật ra là lừ đừ"
+    },
+    {
+     "id": "xn_nam",
+     "noi_dung": "Sáng thứ Năm mẹ đưa bé đến bệnh viện huyện: NS1 dương tính; bạch cầu 3,4 G/L, Hct 37%, tiểu cầu 128 G/L; AST 86, ALT 48 U/L. Bé còn tỉnh, bác sĩ dặn sáng thứ Sáu quay lại thử máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả đã có, Hct và tiểu cầu trước đó"
+    },
+    {
+     "id": "bo_hen",
+     "noi_dung": "Sáng nay không đi tái khám: bé vừa hết sốt và đang ngủ nên không ai muốn đánh thức, mẹ đi bán, bà trông.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lỡ lần kiểm tra ngày 5",
+     "dieu_kien_lo": "Hỏi sáng nay có đi thử máu lại không thì mẹ mới kể, giọng ngại."
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Từ khoảng 11 giờ bé ôm bụng bên phải phía trên, lúc đầu từng cơn, từ chiều đau liên tục, chạm vào là gạt tay. Bà xoa dầu vì nghĩ \"đau bụng do ăn bậy\".",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau bụng nhiều, liên tục, vùng gan"
+    },
+    {
+     "id": "non",
+     "noi_dung": "Từ 13 giờ đến 19 giờ nôn 4 lần, ra nước và cháo, lần cuối trên xe đến đây. Uống vào vài ngụm là ói. Không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số lần nôn trong 6 giờ, khả năng uống"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Lần đi tiểu cuối lúc 10 giờ 30 sáng, ít và sậm. Từ đó đến giờ, hơn 9 tiếng, chưa đi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiểu ít"
+    },
+    {
+     "id": "chi_lanh",
+     "noi_dung": "Từ khoảng 17 giờ tay chân bé lạnh, rịn mồ hôi; lúc vặn vẹo đòi bế, lúc lả đi trên vai mẹ. Bà nói \"hết sốt thì tay chân phải mát\".",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vật vã, lừ đừ, chi lạnh"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Chiều bà lau miệng thấy chân răng rỉ máu một chút. Mẹ mới thấy vài chấm đỏ ở cẳng chân. Không nôn ra máu, không đi cầu phân đen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xuất huyết niêm mạc, da"
+    },
+    {
+     "id": "thuoc_ba",
+     "noi_dung": "Khoảng 14 giờ bà cho bé một gói paracetamol 250 mg và nửa viên dexamethason còn lại trong vỉ \"cho đỡ đau bụng\"; bà không biết mẹ đã ngưng. Không cho ibuprofen, không thuốc ngủ.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Corticoid tự mua lại được dùng",
+     "dieu_kien_lo": "Bà chỉ nói khi bác sĩ hỏi thẳng bà ở nhà đã cho bé uống gì, không tỏ ý trách."
+    },
+    {
+     "id": "me_met",
+     "noi_dung": "Mẹ đã ngưng amoxicillin và thuốc ngoài từ tối thứ Tư, siro paracetamol ghi giờ đầy đủ tới đêm qua. Bốn đêm nay mẹ gần như không ngủ, vẫn đi bán; mẹ chưa hề nghĩ bé đang nặng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Người mẹ kiệt sức"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Lúc vặn người rên, lúc lả đi; gọi mới mở mắt, không nhìn theo điện thoại. Môi khô. Bàn tay, bàn chân lạnh, ẩm; đổ đầy mao mạch 4 giây.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Đáp ứng mức V (chỉ mở mắt khi gọi), xen lúc bứt rứt. Không cứng cổ, đồng tử đều, không dấu khu trú.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay nhanh, nhỏ, 152 l/p. Đo lại huyết áp: 94/76 mmHg, hiệu áp 18.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim nhanh đều 152 l/p, T1 T2 rõ, không âm thổi, không ngựa phi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 152 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 34 l/p, không co lõm. Hai phổi thông khí đều, không ran. (Ghi lại làm mốc trước khi truyền dịch.)",
+     "k": 1,
+     "hien": "Nhịp thở 34 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Gan to 2,5 cm dưới bờ sườn phải, ấn đau, bé gạt tay và nhăn mặt. Bụng hơi chướng, không gồng cứng, không phản ứng dội.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Chân răng cửa dưới rỉ máu nhẹ. Họng đỏ nhẹ, không Koplik.",
+     "k": 1
+    },
+    "da": {
+     "a": "Vài chấm xuất huyết ở mặt trước hai cẳng chân. Không ban dạng sởi.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 15 kg, cao 97 cm (dùng để tính dịch).",
+     "k": 1
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "4,1 mmol/L",
+     "n": "Làm được tại giường bằng máy thử. Trong sốc SXHD phải để ý và điều trị hạ đường huyết nếu có (QĐ 2760/2023, mục IV.C1.1.3). Không để việc này làm chậm truyền dịch."
+    },
+    "ctm": {
+     "v": "e",
+     "ab": 1,
+     "r": "BC 3,2 G/L · Neutrophil 40% · Hb 151 g/L · Hct 45% · TC 44 G/L",
+     "bang": {
+      "wbc": 3.2,
+      "neu_pct": 40,
+      "neu": 1.28,
+      "lym_pct": 50,
+      "lym": 1.6,
+      "mono_pct": 9,
+      "mono": 0.29,
+      "eos_pct": 0.7,
+      "eos": 0.02,
+      "baso_pct": 0.3,
+      "baso": 0.01,
+      "rbc": 5.6,
+      "hgb": 151,
+      "hct": 0.45,
+      "mcv": 80.4,
+      "mch": 27.0,
+      "mchc": 336,
+      "rdw": 13.3,
+      "plt": 44
+     },
+     "n": "Phòng khám không làm được; bệnh viện nhận bé sẽ làm. Hct 45% so với 35% hôm thứ Ba là tăng hơn 20%: cô đặc máu (QĐ 2760/2023, mục II.2.2). Quyết định truyền không đợi con số này."
+    },
+    "liver": {
+     "v": "u",
+     "ab": 1,
+     "r": "AST 236 U/L · ALT 128 U/L",
+     "n": "Làm ở bệnh viện. AST/ALT ≥ 400 U/L là cảnh báo, ≥ 1000 U/L là nặng (QĐ 2760/2023, Phụ lục 2)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 133 · K 4,1 · Cl 101 mmol/L",
+     "n": "Làm ở bệnh viện; khi không cải thiện cần thêm khí máu, đường huyết, lactate (QĐ 2760/2023, mục IV.C1.1.3b)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Dịch tự do ổ bụng lượng vừa, thành túi mật dày 6 mm, tràn dịch màng phổi phải lượng ít.",
+     "n": "Không có người làm siêu âm. Tràn dịch là thoát huyết tương (QĐ 2760/2023, mục II.2.1); lâm sàng đã đủ để xử trí."
+    },
+    "ns1": {
+     "n": "Đã dương tính sáng thứ Năm, không cần làm lại."
+    },
+    "cxr": {
+     "n": "Không cần trước khi chuyển; phổi đang trong."
+    },
+    "cay": {
+     "n": "Không cần ở đây: bệnh cảnh và xét nghiệm đã có hướng rõ về SXHD; không để lấy mẫu làm chậm dịch."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt xuất huyết Dengue nặng: sốc SXHD (mạch nhanh, huyết áp kẹt 94/76), ngày bệnh thứ 5, kèm đau vùng gan, nôn nhiều, xuất huyết niêm mạc",
+     "ok": 1,
+     "n": "Sốc SXHD: mạch nhanh, HA tụt hoặc kẹt ≤ 20 mmHg (QĐ 2760/2023, Phụ lục 22 bảng phân độ); kèm chi lạnh ẩm, mao mạch 4 giây, vật vã xen lừ đừ (mục II.2.1). NS1 dương tính."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue có dấu hiệu cảnh báo, chưa sốc",
+     "n": "Đã quá mức này: hiệu áp 18 mmHg. Huyết áp tâm thu 94 mmHg nằm trong giới hạn theo tuổi nên dễ tưởng chưa sốc."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết, sốc nhiễm khuẩn",
+     "n": "Cũng gây mạch nhanh, chi lạnh, nên phải cân nhắc (QĐ 2760/2023, mục III.2). Nhưng NS1 dương, bạch cầu thấp, tiểu cầu giảm, gan to đau đúng lúc hạ sốt ngày 5 hợp với SXHD."
+    },
+    {
+     "t": "Sốt phát ban virus",
+     "n": "Không giải thích được huyết áp kẹt, gan to đau, chảy máu chân răng; chấm ở cẳng chân là xuất huyết, không phải ban."
+    },
+    {
+     "t": "Sởi",
+     "n": "Đủ 2 mũi, không viêm long, không Koplik, không ban dạng sởi (QĐ 1019/2025, mục 2.4.2)."
+    },
+    {
+     "t": "Đau bụng, nôn do ăn thức ăn đường phố (rối loạn tiêu hóa, ngộ độc thực phẩm)",
+     "n": "Bữa ăn đã 4 ngày trước, không tiêu chảy. Gán đau bụng cho bữa ăn là chỗ cả nhà bỏ sót."
+    },
+    {
+     "t": "Bệnh lý ổ bụng cấp (ruột thừa, lồng ruột)",
+     "n": "Bụng không gồng, không phản ứng dội; đau vùng gan kèm gan to hợp SXHD. Cần bác sĩ bệnh viện khám lại nếu không cải thiện (QĐ 2760/2023, mục III.2)."
+    },
+    {
+     "t": "Quấy, mất ngủ do thiếu ngủ nhiều đêm hoặc do dexamethason",
+     "n": "Không giải thích được chi lạnh, huyết áp kẹt, không tiểu. Rối loạn tri giác ở trẻ đang SXHD phải coi là dấu hiệu nặng cho tới khi chứng minh khác."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhận ra sốc SXHD, báo cả nhà đây là cấp cứu; xử trí ngay, không chờ xét nghiệm",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục II.2.1, IV.C: SXHD nặng phải nhập viện điều trị cấp cứu."
+    },
+    {
+     "t": "Thở oxy gọng mũi 1–6 lít/phút",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục IV.C1.1.2: mọi người bệnh có sốc cần thở oxy gọng kính."
+    },
+    {
+     "t": "Lập đường truyền tĩnh mạch ngoại biên, Ringer lactate hoặc NaCl 0,9% 20 ml/kg/giờ: 15 kg × 20 = 300 ml trong giờ đầu",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục IV.C1.1.3 và Phụ lục 21. Nếu tụt huyết áp nặng (tâm thu < 70 + 2 × tuổi = 76 mmHg) thì truyền 20 ml/kg trong 30 phút; bé 94 mmHg nên dùng tốc độ 1 giờ."
+    },
+    {
+     "t": "Gọi 115, báo trước khoa cấp cứu bệnh viện huyện, chuyển nhanh đến bệnh viện gần nhất, tiếp tục truyền trong lúc chuyển, gửi kèm giờ bắt đầu dịch, sinh hiệu, thuốc đã uống, các tờ xét nghiệm",
+     "v": "c",
+     "n": "QĐ 2760/2023, Phụ lục 21."
+    },
+    {
+     "t": "Theo dõi liên tục mạch, huyết áp và hiệu áp, mao mạch, độ ấm chi, nhịp thở, phổi, nước tiểu trong lúc truyền và chuyển",
+     "v": "c",
+     "n": "QĐ 2760/2023, Phụ lục 20 (mục tiêu hiệu áp ≥ 30 mmHg suốt giai đoạn nguy hiểm)."
+    },
+    {
+     "t": "Thử đường huyết mao mạch, xử trí nếu hạ",
+     "v": "c",
+     "n": "QĐ 2760/2023, mục IV.C1.1.3 (điều trị hạ đường huyết nếu có)."
+    },
+    {
+     "t": "Ngưng hẳn dexamethason, không cho thêm thuốc gì qua miệng khi đang nôn và lừ đừ",
+     "v": "a",
+     "n": "QĐ 2760/2023, mục II.2.1; WHO 2025 mục 4.3."
+    },
+    {
+     "t": "Nói với mẹ và bà vì sao \"ngủ được\", \"hết sốt\" lại là lúc nặng; ghi nhận hai người đã mang bé đi, không trách ai",
+     "v": "c",
+     "n": "QĐ 2760/2023, Phụ lục 22 (bứt rứt, khó chịu hơn mặc dù sốt giảm hoặc hết sốt là dấu hiệu nặng). Bà cần nói thật những gì đã cho uống, điều đó chỉ xảy ra khi không bị quy lỗi."
+    },
+    {
+     "t": "Kê thuốc ngủ, an thần (kể cả siro kháng histamin) theo lời xin rồi cho về",
+     "v": "h",
+     "n": "Bé đang sốc; vật vã là dấu hiệu của sốc, không phải mất ngủ (QĐ 2760/2023, mục II.2.1). Thuốc làm mất dấu hiệu tri giác đang phải theo dõi (lập luận từ tài liệu)."
+    },
+    {
+     "t": "Cho về uống oresol, hẹn sáng mai thử máu",
+     "v": "h",
+     "n": "Sốc SXHD phải cấp cứu (QĐ 2760/2023, mục IV.C)."
+    },
+    {
+     "t": "Giữ lại phòng khám theo dõi, chờ đủ xét nghiệm mới truyền dịch",
+     "v": "h",
+     "n": "Ngoài giờ không có xét nghiệm; sốc được chẩn đoán bằng mạch, huyết áp, mao mạch (QĐ 2760/2023, mục II.2.1; Phụ lục 21)."
+    },
+    {
+     "t": "Ibuprofen giảm đau bụng",
+     "v": "h",
+     "n": "QĐ 2760/2023, mục IV.A.1; WHO 2025 mục 4.2.3."
+    },
+    {
+     "t": "Truyền dung dịch cao phân tử ngay giờ đầu tại phòng khám",
+     "v": "w",
+     "n": "Giờ đầu ở trẻ em dùng Ringer lactate hoặc NaCl 0,9%; theo QĐ 2760/2023, mục IV.C1.1.3b, cao phân tử chỉ dành cho trường hợp không cải thiện; WHO 2025 mục 5.1 đề nghị ưu tiên dịch tinh thể."
+    },
+    {
+     "t": "Tiêm bắp bất kỳ thuốc gì trước khi chuyển",
+     "v": "w",
+     "n": "Gây tụ máu lớn ở người bệnh SXHD (QĐ 2760/2023, Phụ lục 22)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt xuất huyết Dengue nặng: sốc SXHD, huyết áp kẹt (94/76), ngày bệnh thứ 5",
+     "Kèm đau vùng gan, gan 2,5 cm, nôn 4 lần/6 giờ, tiểu ít, chảy máu chân răng, chấm xuất huyết",
+     "NS1 dương tính (sáng thứ Năm)",
+     "Dùng lại dexamethason không toa; bỏ lỡ lần kiểm tra ngày 5"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: nhìn tri giác và sờ tay chân ngay khi bé vào → mao mạch, mạch, huyết áp, tính hiệu áp → rồi mới hỏi đau bụng, nôn, tiểu, chảy máu, thuốc, kết quả cũ.",
+     "Cờ đỏ núp dưới ba lớp vỏ lành tính: \"hết sốt\" (thật ra là vào giai đoạn nguy hiểm), \"ngủ bù rồi quấy vì thiếu ngủ\" (lừ đừ xen vật vã), \"đau bụng do ăn bậy\" (đau vùng gan).",
+     "Con số cần tự tính: 94 − 76 = 18 mmHg. Huyết áp tâm thu còn trong khoảng 80–100 của trẻ 2–5 tuổi (QĐ 2760/2023, Phụ lục 22), mạch 152 vượt khoảng 95–140. Chỉ nhìn số trên thì sẽ lướt qua.",
+     "Điều lẽ ra phải khiến mọi người dừng lại: trẻ SXHD ngày 5, hết sốt mà khó chịu hơn. Đó đúng là câu đầu tiên trong phiếu dấu hiệu nặng.",
+     "Chuỗi bỏ sót: nhiều đêm mất ngủ → sáng thứ Sáu không đánh thức bé đi thử máu → li bì được hiểu là ngủ bù → đau bụng, nôn được gán cho bữa ăn đầu tuần → bà cho lại dexamethason. Lời dặn đúng tối thứ Tư chỉ đến được mẹ, chưa đến được người trông ban ngày."
+    ],
+    "phan_tich_xu_tri": [
+     "Đây là cấp cứu tại chỗ: oxy, đường truyền, dịch, rồi chuyển. Không có kỹ thuật viên thì càng không được chờ xét nghiệm.",
+     "Tính dịch: 15 kg × 20 ml/kg = 300 ml Ringer lactate trong 1 giờ (QĐ 2760/2023, mục IV.C1.1.3). Bé 3 tuổi không béo phì nên dùng cân thật.",
+     "Sau giờ đầu, giảm hay đổi dịch là theo mạch, hiệu áp và Hct ở bệnh viện (cải thiện thì 10 ml/kg/giờ trong 1–2 giờ rồi giảm dần; không cải thiện thì dựa vào Hct) (QĐ 2760/2023, mục IV.C1.1.3a, b). Ghi rõ giờ bắt đầu và lượng đã truyền khi bàn giao.",
+     "Nếu sau giờ đầu không cải thiện và Hct còn cao, có hai cách: chuyển sang cao phân tử 10–20 ml/kg/giờ (QĐ 2760/2023, mục IV.C1.1.3b); hoặc ưu tiên tiếp dịch tinh thể hơn cao phân tử, chọn dịch theo từng người bệnh sau hồi sức ban đầu (WHO 2025, mục 5.1, khuyến cáo có điều kiện, bằng chứng thấp; lý do là cao phân tử nhiều phản ứng nặng hơn mà chưa thấy lợi). Hct ≤ 35% hoặc giảm 20% so với ban đầu thì phải tìm chảy máu để truyền máu (QĐ 2760/2023, mục IV.C1.1.3, b.2).",
+     "Với lời xin thuốc ngủ: trả lời thẳng một câu, \"Bé không phải thiếu ngủ, bé đang sốc\", rồi giao việc cụ thể cho mẹ và bà."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ringer lactate (hoặc NaCl 0,9%)",
+      "ham_luong": "Chai 500 ml",
+      "lieu": "20 ml/kg/giờ = 300 ml trong giờ đầu (bé 15 kg)",
+      "duong": "Truyền tĩnh mạch ngoại biên",
+      "thoi_diem": "Bắt đầu ngay, tiếp tục trên xe chuyển",
+      "so_ngay": "Giờ đầu; sau đó bệnh viện chỉnh theo lâm sàng và Hct",
+      "ghi_chu": "QĐ 2760/2023, mục IV.C1.1.3; Phụ lục 21. Kiểm soát đúng 300 ml, không để chai 500 ml chảy tự do."
+     },
+     {
+      "thuoc": "Oxy",
+      "ham_luong": "Bình oxy, gọng mũi trẻ em",
+      "lieu": "1–6 lít/phút",
+      "duong": "Hít qua gọng mũi",
+      "thoi_diem": "Ngay khi nhận ra sốc, giữ trong lúc chuyển",
+      "so_ngay": "Đến khi bệnh viện đánh giá lại",
+      "ghi_chu": "QĐ 2760/2023, mục IV.C1.1.2. Đích SpO₂ cho lúc chuyển: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Đi bằng xe cấp cứu, mẹ và bà mang theo vỉ dexamethason, các gói thuốc và mọi tờ xét nghiệm.",
+     "Trên đường đi không ép bé ăn uống khi còn nôn và lừ đừ; không tự cho thêm thuốc gì.",
+     "Sau khi ra viện: tiếp tục phòng muỗi cho cả nhà, đậy nắp và súc rửa dụng cụ chứa nước (QĐ 2760/2023, Phụ lục 25 mục 3.4)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé Vinh được thở oxy, truyền Ringer lactate 300 ml và theo xe 115 đến bệnh viện huyện lúc 20 giờ 40; sau giờ đầu mạch còn 134 l/p, huyết áp 96/68 mmHg. Bốn giờ sau huyết áp kẹt lại, Hct 44%, bé phải chuyển sang dung dịch cao phân tử, tiểu cầu xuống 42 G/L, AST cao nhất 310 U/L. Bé ra sốc sau khoảng 24 giờ, không phải truyền máu, ra viện ngày bệnh thứ 10. Sốc là biến chứng của một ngày dấu hiệu cảnh báo bị bỏ sót ở nhà: hết sốt tưởng khỏi, li bì tưởng ngủ bù, đau bụng tưởng do ăn vặt.",
+ "nhieu": [
+  "Bữa cá viên chiên, đá bào si-rô chiều thứ Hai chỉ trùng thời gian với ngày sốt đầu; cả nhà dùng nó để giải thích đau bụng, nôn ở ngày thứ 5.",
+  "Ba nơi khám, ba chẩn đoán, một tờ công thức máu bình thường ở ngày 2: tạo cảm giác \"đã kiểm tra rồi\".",
+  "Họng đỏ nhẹ kéo theo chẩn đoán viêm họng và amoxicillin.",
+  "Cả nhà mất ngủ nên mọi thay đổi giấc ngủ của bé được đọc thành \"quấy\" hoặc \"ngủ bù\"."
+ ],
+ "bai_hoc_bien": [
+  "Cờ đỏ ngụy trang: trẻ SXHD hết sốt mà vật vã, ngủ khó đánh thức, đau bụng, tay chân lạnh là vào giai đoạn nguy hiểm, không phải đang khỏi. Tự đo mạch, huyết áp, tính hiệu áp, bấm mao mạch trước khi nghe giải thích của người nhà.",
+  "Huyết áp \"không thấp\" vẫn có thể là sốc: 94/76 ở trẻ 3 tuổi là hiệu áp 18.",
+  "Lời xin thuốc ngủ cho trẻ đang sốt là câu hỏi về người chăm sóc (ai đang kiệt) và về tri giác của trẻ (quấy kiểu gì), chưa bao giờ chỉ là đơn thuốc.",
+  "Người khám thứ tư nên làm khác: xem giấy tờ cũ, hỏi thuốc ngoài toa, hẹn mốc khám lại có ngày giờ.",
+  "Lời dặn phải tới được người trông trẻ ban ngày; dặn một mình mẹ là chưa đủ."
+ ],
+ "diem_nho": [
+  "Phân độ SXHD: không dấu hiệu cảnh báo · có dấu hiệu cảnh báo (nhập viện) · nặng (sốc, xuất huyết nặng, suy tạng) (QĐ 2760/2023, mục III, Phụ lục 2, 3).",
+  "Dấu hiệu cảnh báo: vật vã, lừ đừ, li bì; đau bụng nhiều liên tục hoặc tăng đau vùng gan; nôn ≥ 3 lần/1 giờ hoặc ≥ 4 lần/6 giờ; xuất huyết niêm mạc; gan to > 2 cm; tiểu ít; Hct tăng kèm tiểu cầu giảm nhanh; AST/ALT ≥ 400 U/L (QĐ 2760/2023, Phụ lục 2).",
+  "Sốc SXHD: mạch nhanh, huyết áp tụt hoặc kẹt ≤ 20 mmHg. Trẻ em giờ đầu: Ringer lactate hoặc NaCl 0,9% 20 ml/kg/giờ, oxy gọng mũi, tuyến cơ sở chuyển nhanh và truyền trên đường (QĐ 2760/2023, mục IV.C1.1, Phụ lục 21).",
+  "Paracetamol 10–15 mg/kg mỗi 4–6 giờ, ≤ 60 mg/kg/24 giờ; không aspirin, analgin, ibuprofen (QĐ 2760/2023, mục IV.A.1).",
+  "Sốc thường xảy ra ngày 4–5; tái khám mỗi ngày đến khi hết sốt 2 ngày hoặc ít nhất đến ngày 7 (QĐ 2760/2023, Phụ lục 22)."
+ ],
+ "nguon": [
+  "QĐ 2760/2023 – Bộ Y tế, Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue (QĐ 2760/QĐ-BYT ngày 04/07/2023): mục II, III, IV.A, IV.B1, IV.C1; Phụ lục 2, 3, 20, 21, 22, 24, 25.",
+  "WHO 2025 – WHO guidelines for clinical management of arboviral diseases: dengue, chikungunya, Zika and yellow fever: mục 4.1.3, 4.2.1 (Bảng 4-2), 4.2.3, 4.3, 4.3.1, 5.1.",
+  "NICE NG143 (2021, cập nhật 2025) – Fever in under 5s: mục 1.4.9, 1.6.2, 1.6.4–1.6.5, Bảng 1.",
+  "QĐ 1019/2025 – Bộ Y tế, Hướng dẫn chẩn đoán và điều trị bệnh Sởi: mục 2.4.2.",
+  "Không có trong tài liệu đã tải: khuyến cáo nói riêng về thuốc ngủ ở trẻ sốt xuất huyết; lượng dịch uống ml/kg/ngày; đích SpO₂ khi chuyển; cách ngưng dexamethason tự mua sau vài liều."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-27: bản 1. Lượt 1 ve_hen (SXHD chưa dấu hiệu cảnh báo, ngày 3); lượt 2 cap_cuu (sốc SXHD, ngày 5). Bỏ sót xảy ra ở nhà giữa hai lượt, không mâu thuẫn đáp án.",
+  "Đã đọc: TL-0029 (QĐ 2760/2023), TL-0042 (WHO 2025), TL-0262 (NICE NG143), TL-0238 (QĐ 1019/2025).",
+  "Trẻ 3 tuổi: lý do 'xin thuốc ngủ' là của người mẹ cần con ngủ để đi bán. Không dùng ảnh da (da không phải dấu hiệu then chốt).",
+  "Thuốc ngủ ở trẻ SXHD: chấm w (lượt 1), h khi đang sốc (lượt 2), là lập luận từ dấu hiệu cảnh báo, không có câu nguồn nói riêng."
+ ]
+}
