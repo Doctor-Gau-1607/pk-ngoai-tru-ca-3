@@ -1,0 +1,831 @@
+{
+ "ma_ca": "NH-1372",
+ "phien_ban_kho": "0.3",
+ "benh": "NH_sot_khong_ro_o",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Sốt không rõ ổ nhiễm (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Nhiễm khuẩn huyết",
+   "SXH",
+   "Nhiễm trùng tiểu"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc dị ứng tự mua",
+  "ly_do_that_su_den_kham": "Muốn được truyền dịch",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Tạ Đăng Khoa",
+  "tuoi": 3,
+  "gioi": "Nam",
+  "nghe": "Trẻ mẫu giáo",
+  "can_nang": 14,
+  "chieu_cao": 95,
+  "xung_ho": "Bé 3 tuổi, xưng 'con', chỉ đáp vài tiếng khi được hỏi thẳng. Mẹ kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em'.",
+  "tinh_cach": "Mẹ 29 tuổi, công nhân may, hiền, hay lo, ngại bị trách. Đang xin nghỉ ca; bà nội dặn đi 'truyền chai nước' cho mau khỏe.",
+  "kieu_nhieu": "Mẹ giấu chuyện bé từng bị nhiễm trùng tiểu: hỏi chung 'bé có bệnh gì trước đây không' thì đáp 'dạ khỏe, không có gì'. Chỉ kể khi bác sĩ hỏi cụ thể về đợt sốt trước, lần khám hay truyền nước trước, bệnh đường tiểu, thuốc kháng sinh đã dùng, hoặc hỏi lại nhẹ nhàng, không trách.",
+  "nguoi_nha": "Mẹ bé, chị Hiền, đi cùng và trả lời hầu hết câu hỏi (nguoi_noi = nguoi_nha). Hỏi thẳng bé thì bé đáp rất ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Hiền)",
+  "ngoai_hinh": {
+   "da": "#f1c7a3",
+   "toc": "#1c1512",
+   "kieuToc": "tre",
+   "ao": "#7fb3d5",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e3b08a",
+    "toc": "#24170f",
+    "kieuToc": "dai",
+    "ao": "#a8bfa0",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé sốt từ chiều qua, nằm nhiều, ăn ít",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · sốt ngày thứ 2",
+   "tiep_don": "Bé trai 3 tuổi, 14 kg, mẹ bế vào phòng khám lúc 10 giờ sáng vì sốt từ chiều qua, nằm nhiều, ăn ít. Sinh hiệu: nhiệt 39,2 °C (nách), mạch 146 l/p, HA 90/55 mmHg, nhịp thở 30 l/p, SpO₂ 98%.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Cho bé Khoa về ngay sau khi khám là vội. Bé uể oải, môi hơi khô, mạch 146 l/p, tức có dấu hiệu nguy cơ trung bình (NICE NG143 Bảng 2), lại ở khu đang có người bị sốt xuất huyết, mà 'lừ đừ' là dấu hiệu cảnh báo của bệnh này (QĐ 2760/2023, Phụ lục 3). Chưa theo dõi thì chưa biết bé uể oải do siro dị ứng hay do bệnh. Nếu là bệnh nặng, mẹ ở nhà dễ tưởng con ngủ vì thuốc và đến muộn.",
+    "nhap_vien": "Cho nhập viện ngay là vội. Sốt 39,2 °C không đủ để xếp bé vào nhóm nặng, vì ở trẻ trên 6 tháng không dùng riêng độ cao nhiệt độ (NICE NG143 mục 1.2.11); bé thức được, không co giật, không nôn mọi thứ, mao mạch 2 giây. Nếu bé lừ đừ thật và nghi sốt xuất huyết thì nhập viện là đúng (QĐ 2760/2023 mục IV.B), nhưng lúc này chưa biết bé lừ đừ hay ngủ vì siro. Vài giờ theo dõi trả lời được câu đó, còn nhập viện ngay làm chị Hiền mất ca làm và bé dễ bị đặt kim truyền không cần thiết.",
+    "chuyen_tuyen": "Chuyển bé lên bệnh viện nhi ngay chưa phải bước đầu tiên: không có dấu hiệu đỏ, công thức máu và nước tiểu làm được tại chỗ, không cần X-quang vì không có dấu hiệu hô hấp (NICE NG143 mục 1.4.6). NICE cho chọn dặn dò an toàn hoặc gửi bác sĩ nhi khi có dấu hiệu nguy cơ trung bình (mục 1.4.4), nên chuyển không phải lỗi nặng, nhưng gia đình tốn đường xa và công nghỉ trong khi vài giờ theo dõi có thể trả lời được câu hỏi chính."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu sốt từ chiều qua, cứ nằm dài không chịu chơi, ăn cũng không chịu. Bác sĩ truyền cho cháu chai nước cho mau khỏe nghen.",
+   "sinh_hieu": {
+    "mach": 146,
+    "ha": "90/55",
+    "nhiet": "39,2",
+    "nhip_tho": 30,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet",
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sốt từ chiều qua, nằm nhiều, ăn ít, chỉ chịu uống từng chút. Mẹ xin truyền nước cho mau khỏe.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, ngày bệnh thứ 2"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Ở nhà đo nách cao nhất 39,3 °C. Đã uống 2 gói paracetamol 150 mg: tối qua 20 giờ và sáng nay 5 giờ. Uống vào hạ còn khoảng 38 °C rồi sốt lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến sốt, thuốc hạ sốt đã dùng"
+    },
+    {
+     "id": "siro",
+     "noi_dung": "Mẹ mua sẵn siro dị ứng ở tiệm thuốc (chai ghi chlorpheniramin 2 mg/5 ml), bình thường chỉ cho uống tối khi bé hắt hơi. Từ chiều qua cho 5 ml mỗi 8 giờ 'cho con ngủ, đỡ mệt', lần cuối 7 giờ sáng nay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc tự mua gây ngủ, liều vượt mức"
+    },
+    {
+     "id": "tri_giac",
+     "noi_dung": "Ngủ nhiều hơn mọi ngày từ tối qua. Gọi thì dậy, nhận ra mẹ, đòi điện thoại một lúc rồi lại nằm. Không co giật, không nói sảng, không khóc thét.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tri giác, dấu hiệu nặng"
+    },
+    {
+     "id": "uong_tieu",
+     "noi_dung": "Uống được từng ít một, không nôn hết. Từ tối qua đến giờ đi tiểu 2 lần, ít hơn mọi ngày, nước tiểu vàng đậm. Đi tiểu không khóc, không rặn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống, tiểu, mất nước, triệu chứng tiết niệu"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Sáng nay nôn 1 lần sau khi uống sữa. Lúc sốt cao kêu đau quanh rốn, hết sốt thì chơi bình thường, không chỉ vào chỗ nào. Đi cầu hôm qua bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn, đau bụng, tiêu hóa"
+    },
+    {
+     "id": "ho_hap",
+     "noi_dung": "Không ho, không sổ mũi, không thở mệt hay rít. Không kêu đau tai, đau họng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tìm ổ nhiễm hô hấp, tai mũi họng"
+    },
+    {
+     "id": "ban",
+     "noi_dung": "Không thấy ban, chấm đỏ, chảy máu mũi hay chân răng. Tay chân không sưng, đi lại được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ban, xuất huyết, xương khớp"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Phường đang có vài người bị sốt xuất huyết, nhà có nhiều muỗi. Lớp mẫu giáo của bé cũng mấy bạn nghỉ sốt. Nhà không đi đâu xa, không ai ho kéo dài.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ sốt xuất huyết"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Khoảng 5 tháng trước bé sốt, đi phòng mạch thử nước tiểu thì bác sĩ nói 'nhiễm trùng tiểu', cho kháng sinh 7 ngày và dặn đi siêu âm. Được 3 ngày bé hết sốt, chị ngưng thuốc, chưa siêu âm. Lần đó còn được truyền một chai nước, về là khỏe, nên lần này chị muốn truyền lại.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chung 'trước đây có bệnh gì' thì đáp 'dạ khỏe'. Kể khi bác sĩ hỏi cụ thể đợt sốt trước, lần truyền nước trước, bệnh đường tiểu hay kháng sinh đã dùng, hoặc nhẹ nhàng hỏi 'lần trước chị truyền nước là bé bị gì'.",
+     "y": "Tiền sử nhiễm trùng tiểu, điều trị dở"
+    },
+    {
+     "id": "tiem_chung",
+     "noi_dung": "Tiêm chủng đúng hẹn theo sổ, không tiêm mũi nào mấy tuần nay. Sinh đủ tháng, phát triển bình thường, chưa co giật, không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử, tiêm chủng"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Trước khi sốt không có gì lạ: không ngã, không đi mưa, không ăn gì khác thường ngoài gói xôi mua trước cổng trường hôm kia mà mẹ cứ nghĩ là thủ phạm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bối cảnh khởi phát",
+     "nhieu": 1
+    },
+    {
+     "id": "truyen",
+     "noi_dung": "Chị xin nghỉ được đúng hôm nay; bà nội dặn 'sốt là phải truyền nước cho mát người'.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Lý do thật: muốn được truyền dịch"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bé nằm tựa vào mẹ, mắt lim dim; gọi thì mở mắt, nhận ra mẹ, đòi bế, nói vài tiếng rồi lại nằm; không cười, ít hoạt động. Khóc to, có nước mắt. Da hồng, không nhợt; môi hơi khô. Thời gian đổ đầy mao mạch 2 giây, đầu chi hơi mát khi đang sốt cao; nếp véo da mất nhanh. 14 kg, 95 cm.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Gọi thì thức, nhìn theo, đồng tử hai bên đều; cổ mềm, không dấu thần kinh khu trú, không co giật.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, amidan không to, không mủ, không loét; hai màng nhĩ bóng, không phồng; mũi sạch.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 30 l/p, không rút lõm lồng ngực, cánh mũi không phập phồng; rì rào phế nang rõ, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 30 l/p. Không rút lõm lồng ngực, cánh mũi không phập phồng.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim nhanh đều 146 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 146 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng; ấn quanh rốn bé không phản ứng đau rõ, không đề kháng; gan lách không to.",
+     "k": 1
+    },
+    "tiet_nieu": {
+     "a": "Ấn hố thắt lưng hai bên bé không khóc hơn; không có cầu bàng quang.",
+     "k": 1
+    },
+    "duong_vat_nieu_dao": {
+     "a": "Bao quy đầu còn hẹp sinh lý, không sưng đỏ, miệng sáo không rỉ dịch.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban, không chấm hay mảng xuất huyết, không vết loét đóng mày, không mụn mủ; không có dấu kim truyền mới.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, không xuất huyết, không ghèn.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Môi hơi khô, không nứt; lưỡi không đỏ dâu; lợi không chảy máu.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Hạch cổ không to, cổ không sưng.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Cử động tứ chi tốt, không sưng khớp, ấn xương dài không đau, đứng được khi được dỗ.",
+     "k": 0
+    },
+    "nghiem_phap_day_that": {
+     "a": "Âm tính.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 10,8 G/L · Neutrophil 66% (7,1 G/L) · Lympho 26% (2,8 G/L) · Hb 121 g/L · Hct 36% · TC 262 G/L",
+     "n": "Cần làm mốc nền khi chưa loại được sốt xuất huyết và nhiễm khuẩn (QĐ 2760/2023, Phụ lục 3; WHO 2013 mục 6.1.1)."
+    },
+    "ns1": {
+     "v": "e",
+     "r": "NS1 âm tính",
+     "n": "Ngày thứ 2 là lúc xét nghiệm kháng nguyên NS1 (QĐ 2760/2023 mục III.1.1: ngày 1–7, ưu tiên 5 ngày đầu). Âm tính chưa loại hẳn, từ ngày 5 mới làm IgM/IgG nếu còn nghi."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Tổng phân tích nước tiểu (giữa dòng): bạch cầu (−), nitrit (−), hồng cầu (−), protein (−), ceton vết",
+     "n": "Phải nghĩ nhiễm trùng tiểu ở mọi trẻ dưới 5 tuổi bị sốt (NICE NG143 mục 1.2.23, 1.5.10; WHO 2013 mục 6.1.1), nhất là khi từng mắc. Trẻ 3 tuổi mà bạch cầu và nitrit đều âm thì coi như không nhiễm trùng tiểu (NICE NG224 Bảng 2)."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Que thử: bạch cầu (−), nitrit (−), ceton vết",
+     "n": "Làm thay tổng phân tích nước tiểu được (NICE NG224 Bảng 2)."
+    },
+    "cay_nuoc_tieu": {
+     "v": "u",
+     "r": "Mẫu giữa dòng lấy trước khi dùng kháng sinh, đã gửi; kết quả sau 48 giờ",
+     "n": "Nên cấy khi trẻ có nguy cơ trung bình (NICE NG224 mục 1.1.21) và từng nhiễm trùng tiểu; lấy trước kháng sinh (mục 1.1.11). NICE Bảng 2 lại ghi không cấy khi que âm cả hai; cấy ở đây là phần thận trọng."
+    },
+    "crp": {
+     "v": "u",
+     "r": "16 mg/L",
+     "n": "Góp thêm, không thay đánh giá lâm sàng. NICE NG143 mục 1.5.10 đưa CRP vào bộ xét nghiệm cho trẻ có dấu vàng khi bác sĩ nhi đánh giá."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "Đường huyết mao mạch 5,1 mmol/L",
+     "n": "Trẻ uể oải, ăn kém: loại hạ đường huyết (QĐ 3312/2015, Nhiễm trùng huyết mục 2.1c)."
+    },
+    "cay": {
+     "v": "a",
+     "r": "Phòng khám không cấy máu tại chỗ; chưa gửi",
+     "n": "Chỉ cần khi nghi nhiễm khuẩn huyết; cấy trước kháng sinh (QĐ 3312/2015, Nhiễm trùng huyết mục 3.1; NICE NG143 mục 1.5.10)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, lách không to; hai thận kích thước bình thường, không ứ nước; bàng quang thành đều",
+     "n": "Không bắt buộc hôm nay; có thể làm vì bé từng nhiễm trùng tiểu mà chưa siêu âm (QĐ 3312/2015, Nhiễm trùng đường tiểu mục 6)."
+    },
+    "flu": {
+     "v": "a",
+     "r": "Cúm A/B, SARS-CoV-2: âm tính",
+     "n": "Không bắt buộc khi không có triệu chứng hô hấp; nếu dương tính vẫn phải xét nhiễm trùng tiểu (NICE NG143 mục 1.5.13)."
+    },
+    "lyte": {
+     "v": "n",
+     "n": "Uống được, mất nước không rõ: chưa cần."
+    },
+    "pct": {
+     "v": "n",
+     "n": "Không đổi quyết định hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt không rõ ổ nhiễm ở trẻ 3 tuổi, ngày thứ 2, nguy cơ trung bình, chưa đủ dấu hiệu nhiễm khuẩn huyết; uể oải có thể do siro chlorpheniramin quá liều; tiền sử 1 lần nhiễm trùng tiểu",
+     "ok": 1,
+     "n": "Sốt chưa tìm ra ổ sau khi hỏi và khám đủ. Nguy cơ trung bình (NICE NG143 Bảng 2): tim 146 l/p (> 140 ở trẻ 2–5 tuổi), ít hoạt động, không cười, môi khô, tiểu ít."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Ít nghĩ: không có dấu hiệu đỏ, mao mạch 2 giây, HA 90/55, bạch cầu 10,8, không ban xuất huyết. Nhưng sốt cao và tim nhanh đã là 2 dấu trong danh sách gợi ý của QĐ 3312/2015 (mục 2.2 ghi 'trên hai dấu hiệu'), nên phải đánh giá lại, không bỏ qua."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Chưa loại được (sốt ngày 2, vùng có ca, nôn 1 lần). NS1 âm, tiểu cầu, Hct bình thường; theo dõi tiếp (QĐ 2760/2023, Phụ lục 3)."
+    },
+    {
+     "t": "Nhiễm trùng tiểu",
+     "n": "Nước tiểu không có bạch cầu, nitrit: coi như không (NICE NG224 Bảng 2); đã gửi cấy vì tiền sử."
+    },
+    {
+     "t": "Viêm màng não",
+     "n": "Cổ mềm, gọi thì thức, không co giật (NICE NG143 mục 1.2.19); phải nhìn lại sau khi ngưng thuốc an thần."
+    },
+    {
+     "t": "Viêm mũi họng hoặc viêm tai giữa cấp",
+     "n": "Họng, màng nhĩ bình thường, không ho, sổ mũi: chưa có ổ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Theo dõi tại phòng khám khoảng 3 giờ: ngưng siro, hạ sốt, cho uống từng ngụm, đo lại mạch, đánh giá lại tri giác, mao mạch, nước tiểu; tỉnh táo và uống được mới cho về, không thì chuyển bệnh viện nhi",
+     "v": "c",
+     "n": "Có dấu hiệu nguy cơ trung bình (NICE NG143 mục 1.2.6, Bảng 2) và 'lừ đừ' là dấu hiệu cảnh báo sốt xuất huyết (QĐ 2760/2023, Phụ lục 3). NICE mục 1.5.14–1.5.15 cân nhắc một khoảng theo dõi, đánh giá lại sau 1–2 giờ (bối cảnh bệnh viện; khoảng 3 giờ ở phòng khám là lựa chọn của ca). Không dựa vào hạ nhiệt để loại bệnh nặng (mục 1.4.8)."
+    },
+    {
+     "t": "Ngưng siro chlorpheniramin; không cho thuốc gây ngủ, không dùng thuốc dị ứng để hạ sốt",
+     "v": "c",
+     "n": "Chai 2 mg/5 ml × 3 lần = 6 mg/24 giờ, tức 0,43 mg/kg, vượt 0,35 mg/kg/24 giờ cho trẻ 2–12 tuổi (QĐ 3942/2014, Kháng histamin H1 thế hệ 1, Bảng 2); thuốc gây buồn ngủ (mục 1b) nên che mất dấu hiệu lừ đừ."
+    },
+    {
+     "t": "Paracetamol 10–15 mg/kg/lần (14 kg: 140–210 mg; dùng gói 150 mg) khi sốt ≥ 38,5 °C hoặc khi bé khó chịu; cách 4–6 giờ, không quá 60 mg/kg/24 giờ",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.A.1: sốt ≥ 38,5 °C, 10–15 mg/kg mỗi 4–6 giờ, ≤ 60 mg/kg/24 giờ. NICE NG143 mục 1.6.4–1.6.5 chỉ dùng khi trẻ khó chịu, không chỉ để hạ số. WHO 2013 mục 10.3: ≥ 39 °C và khó chịu, 15 mg/kg mỗi 6 giờ. Cả ba cách đều được."
+    },
+    {
+     "t": "Cho uống nhiều, chia nhỏ: oresol, nước trái cây, cháo loãng; khuyến khích uống theo nhu cầu cơ bản trở lên",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.A.2; NICE NG143 mục 1.7.2. Nhu cầu dịch cơ bản trẻ 14 kg khoảng 1.200 ml/ngày, thêm khoảng 10% mỗi 1 °C sốt (WHO 2013 mục 10.2)."
+    },
+    {
+     "t": "Không kê kháng sinh; giải thích chưa thấy ổ nhiễm khuẩn",
+     "v": "c",
+     "n": "NICE NG143 mục 1.4.9: không kê kháng sinh uống cho trẻ sốt chưa rõ ổ. Kê lúc này còn làm cấy nước tiểu mất giá trị (NICE NG224 mục 1.1.11)."
+    },
+    {
+     "t": "Không truyền dịch: giải thích bé uống được, không mất nước nặng, đường uống an toàn hơn; hỏi mẹ lo nhất điều gì",
+     "v": "c",
+     "n": "WHO 2013 mục 10.2: nên cho uống; truyền có nguy cơ quá tải dịch, không theo dõi sát được thì chỉ truyền khi mất nước nặng, sốc nhiễm khuẩn, tiêm kháng sinh hoặc không uống được. QĐ 2760/2023 mục IV.A.2 bù dịch sớm đường uống."
+    },
+    {
+     "t": "Khi bé tỉnh và uống được: cho về, hẹn khám lại kèm công thức máu sau 1 ngày (khi còn nghi sốt xuất huyết) hoặc sau 2 ngày nếu còn sốt",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.A.3: tái khám và xét nghiệm hằng ngày. IMCI (QĐ 2341/2024, Phụ lục 4, Bảng kiểm 10): sốt không giống sốt xuất huyết thì khám lại sau 2 ngày nếu còn sốt. Cả hai mốc đều chấp nhận, mốc 1 ngày thận trọng hơn."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đến ngay, viết ra giấy",
+     "v": "c",
+     "n": "QĐ 2760/2023 mục IV.A.3b; NICE NG143 mục 1.7.2–1.7.3 (co giật, ban không mất khi ấn, bé yếu hơn, mẹ lo hơn, sốt từ 5 ngày, khám đêm, giữ ở nhà khi còn sốt)."
+    },
+    {
+     "t": "Lau mát bằng nước ấm khi sốt cao",
+     "v": "a",
+     "n": "QĐ 2760/2023 mục IV.A.1 có lau mát nước ấm; NICE NG143 mục 1.6.2 không khuyến cáo. Được làm nếu bé chịu, không ủ quá ấm."
+    },
+    {
+     "t": "Kê amoxicillin hoặc cefixim 'cho chắc' vì từng nhiễm trùng tiểu",
+     "v": "w",
+     "n": "Nước tiểu âm tính, chưa có ổ nhiễm (NICE NG143 mục 1.4.9; NG224 Bảng 2)."
+    },
+    {
+     "t": "Truyền dịch theo yêu cầu của mẹ",
+     "v": "w",
+     "n": "Không có chỉ định khi uống được (WHO 2013 mục 10.2; QĐ 2760/2023 mục IV.A.2)."
+    },
+    {
+     "t": "Hạ sốt bằng ibuprofen",
+     "v": "w",
+     "n": "Chưa loại sốt xuất huyết: không dùng (QĐ 2760/2023 mục IV.A.1). NICE cho dùng ibuprofen ở trẻ sốt thường, nhưng không xét bối cảnh dengue."
+    },
+    {
+     "t": "Cho aspirin hoặc analgin để hạ sốt nhanh",
+     "v": "h",
+     "n": "Gây xuất huyết, toan máu khi có thể là sốt xuất huyết (QĐ 2760/2023 mục IV.A.1)."
+    },
+    {
+     "t": "Tiếp tục siro dị ứng cho bé ngủ ngon, đỡ mệt",
+     "v": "w",
+     "n": "Che dấu hiệu lừ đừ, li bì; đã vượt mức liều trẻ em (QĐ 3942/2014, Bảng 2 và mục 1b)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt chưa rõ ổ nhiễm ở trẻ 3 tuổi, ngày thứ 2",
+     "Nguy cơ trung bình theo bảng đèn giao thông (tim nhanh, ít hoạt động, môi khô, tiểu ít)",
+     "Uể oải có thể một phần do siro chlorpheniramin quá liều; phải kiểm lại sau khi ngưng",
+     "Chưa loại sốt xuất huyết (dịch tại phường); nhiễm trùng tiểu chưa thấy dù từng mắc",
+     "Không đủ dấu hiệu nhiễm khuẩn huyết, không cần X-quang"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi theo thứ tự: ngày bệnh, thuốc đã uống, tri giác, uống – tiểu, triệu chứng từng ổ, dịch tễ, tiền sử. Mảnh quan trọng nằm ở chai siro và đợt sốt trước: hỏi 'ở nhà cho con uống gì', và khi mẹ nhắc truyền nước thì hỏi ngay 'lần trước truyền là vì sao'.",
+     "Khám: tìm ổ ở cổ (cứng gáy), họng, tai, phổi, bụng, hố thắt lưng, bao quy đầu, da, xương khớp; ghi mạch, nhịp thở, mao mạch, mức tỉnh táo (NICE NG143 mục 1.2.8, 1.2.17).",
+     "Cận lâm sàng: công thức máu, NS1 và nước tiểu là ba việc cần làm; cấy nước tiểu lấy trước kháng sinh; thử đường huyết mao mạch vì bé uể oải, ăn kém. Không cần X-quang, điện giải hay procalcitonin.",
+     "Vì sao là sốt không rõ ổ: không triệu chứng hô hấp, họng và màng nhĩ bình thường, bụng mềm, xương khớp không đau, không ban, nước tiểu âm tính (các nơi cần tìm ổ theo WHO 2013 mục 6.1.1, NICE NG143 mục 1.2.17–1.2.24). Đau bụng quanh rốn, nôn một lần không định vị được ổ nào.",
+     "Vì sao không điển hình: trông mệt hơn một đợt sốt siêu vi thông thường (nằm dài, không cười), nhưng một phần có thể do thuốc gây buồn ngủ. Không được vội kết luận 'do thuốc'; chỉ đúng khi bé tỉnh lại sau khi ngưng và uống được.",
+     "Phân tầng: tim > 140 l/p ở trẻ 2–5 tuổi, giảm hoạt động, không cười, môi khô, tiểu ít là dấu vàng; không có dấu đỏ (thức được, không thở nhanh quá 60, không nếp véo da mất chậm, không ban không mất khi ấn). Không dùng riêng độ cao nhiệt độ ở trẻ > 6 tháng (NICE NG143 mục 1.2.11).",
+     "Nhiễm khuẩn huyết: chưa đủ, nhưng phải theo dõi. Tiêu chuẩn Phoenix 2024 dùng để chẩn đoán rối loạn chức năng cơ quan, không để sàng lọc sớm, nên không lấy điểm Phoenix thấp làm yên tâm.",
+     "Sốt xuất huyết: sống vùng có dịch, sốt ≤ 7 ngày, có nôn, bạch cầu và tiểu cầu còn bình thường vẫn nằm trong tiêu chí nghi ngờ (QĐ 2760/2023, Phụ lục 2–3); NS1 âm ngày 2 chưa loại hẳn. Dấu cảnh báo cần dò: lừ đừ, đau bụng nhiều, nôn nhiều, chảy máu niêm mạc, gan to (QĐ 2760/2023, Phụ lục 3).",
+     "Nhiễm trùng tiểu: tiền sử đã từng làm tăng nghi ngờ (NICE NG224 Bảng 1); nước tiểu sạch bạch cầu, nitrit giúp loại (Bảng 2), cấy gửi để chắc hơn vì bé có nguy cơ trung bình (mục 1.1.21).",
+     "Không có X-quang: không cần cho bé không ho, thở 30 l/p, SpO₂ 98%, phổi sạch (NICE NG143 mục 1.4.6). Nếu sau này có thở nhanh, rút lõm thì chuyển nơi chụp được phim."
+    ],
+    "phan_tich_xu_tri": [
+     "Theo dõi vài giờ là bước then chốt: câu cần trả lời là 'ngưng siro, hạ sốt, bé có tỉnh và uống được không'. Đo lại mạch, mao mạch, tri giác. Không đỡ thì chuyển bệnh viện nhi ngay.",
+     "Nếu sau theo dõi vẫn lừ đừ, hoặc có đau bụng nhiều, nôn nhiều, chảy máu niêm mạc: coi là có dấu cảnh báo sốt xuất huyết và chuyển nhập viện (QĐ 2760/2023, Phụ lục 3, mục IV.B).",
+     "Ngưng siro dị ứng: liều mẹ đang cho 0,43 mg/kg/24 giờ, trên mức 0,35 (QĐ 3942/2014, Bảng 2).",
+     "Kháng sinh không giúp sốt chưa rõ ổ, làm mờ cấy nước tiểu và dễ tạo thói quen tự uống (NICE NG143 mục 1.4.9; NG224 mục 1.1.11).",
+     "Truyền dịch: trả lời bằng tiêu chí (bé uống được, mao mạch bình thường) thay vì từ chối suông; nói nguy cơ quá tải dịch (WHO 2013 mục 10.2). Lần trước bé còn được kê kháng sinh cho nhiễm trùng tiểu, nên không thể nói bé khỏe là nhờ chai nước.",
+     "Hạ sốt: theo QĐ 2760/2023 (≥ 38,5 °C) hoặc NICE (khi khó chịu) đều được; khi chưa loại sốt xuất huyết, chỉ paracetamol.",
+     "Lịch khám lại: hằng ngày khi còn nghi sốt xuất huyết (QĐ 2760/2023) hoặc sau 2 ngày (IMCI) đều được. Ca này hẹn lại sau 2 ngày, kèm thử công thức máu vào ngày mai."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Gói bột 150 mg",
+      "lieu": "150 mg/lần (≈ 10,7 mg/kg; khoảng cho phép 140–210 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt ≥ 38,5 °C hoặc bé khó chịu; cách 4–6 giờ",
+      "so_ngay": "Trong những ngày còn sốt; tối đa 4 lần/24 giờ (600 mg), trần 60 mg/kg = 840 mg",
+      "ghi_chu": "QĐ 2760/2023 mục IV.A.1; NICE NG143 mục 1.6.4–1.6.6 (không phối hợp ibuprofen)."
+     },
+     {
+      "thuoc": "Oresol (dung dịch bù nước uống)",
+      "ham_luong": "Gói pha đúng theo hướng dẫn trên bao bì",
+      "lieu": "Uống từng ngụm theo khát, cùng sữa, cháo, nước trái cây",
+      "duong": "Uống",
+      "thoi_diem": "Suốt ngày, chia nhỏ",
+      "so_ngay": "Trong những ngày còn sốt",
+      "ghi_chu": "QĐ 2760/2023 mục IV.A.2; tránh thực phẩm, đồ uống màu nâu hoặc đỏ."
+     }
+    ],
+    "dan_do": [
+     "Hôm nay ở lại theo dõi; chưa truyền nước vì bé uống được. Ngưng hẳn siro dị ứng.",
+     "Paracetamol gói 150 mg khi sốt ≥ 38,5 °C hoặc bé quấy, cách 4–6 giờ, không quá 4 gói một ngày (dưới trần 60 mg/kg/24 giờ của QĐ 2760/2023). Không dùng ibuprofen, aspirin, analgin.",
+     "Cho uống nhiều, từng ít một; ăn lỏng, chia bữa; bé 14 kg cần khoảng 1,2 lít nước các loại mỗi ngày, nhiều hơn khi sốt (WHO 2013 mục 10.2).",
+     "Đến khám ngay khi: lừ đừ, li bì, vật vã; bứt rứt; không ăn uống được; nôn nhiều; đau bụng nhiều; tay chân lạnh ẩm; chảy máu mũi, miệng; không tiểu trên 6 giờ (QĐ 2760/2023 mục IV.A.3b); co giật, ban không mất khi ấn, hoặc mẹ thấy con yếu hơn (NICE NG143 mục 1.7.3).",
+     "Theo dõi cả ban đêm; cho bé ở nhà khi còn sốt và báo cô giáo (NICE NG143 mục 1.7.2).",
+     "Mai thử lại công thức máu (QĐ 2760/2023 mục IV.A.3); sau 2 ngày khám lại (IMCI, QĐ 2341/2024), sớm hơn nếu có dấu hiệu trên. Mang theo giấy tờ đợt nhiễm trùng tiểu trước."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau 2 ngày (sốt ngày thứ 4)",
+   "tiep_don": "Tái khám theo hẹn. Hôm khám đầu, sau khoảng 3 giờ theo dõi (ngưng siro, uống paracetamol, uống từng ngụm), bé tỉnh, chơi điện thoại, đi tiểu, được cho về. Nay mẹ nói bé đỡ hơn nhưng còn sốt. Sinh hiệu: nhiệt 38,2 °C, mạch 122 l/p, HA 92/56 mmHg, nhịp thở 26 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện lúc này là quá tay: bé tỉnh, chơi được, ăn khá hơn, tiểu bình thường, mạch 122 l/p, công thức máu ổn, chưa sốt đủ 5 ngày, không có dấu hiệu cảnh báo. Đợt sốt đang lui dần thì nằm viện chỉ thêm phơi nhiễm ở khoa đông, tốn công mẹ, và dễ dẫn tới truyền dịch hay kháng sinh không cần thiết (NICE NG143 mục 1.4.5, 1.4.9).",
+    "chuyen_tuyen": "Chuyển tuyến vì 'sốt 4 ngày' chưa đúng mốc: trẻ sốt không rõ ổ chuyển khi có dấu hiệu nặng, sốt từ 5 ngày cần đánh giá Kawasaki (NICE NG143 mục 1.2.14), sốt hằng ngày trên 7 ngày chuyển bệnh viện (IMCI, QĐ 2341/2024). Bé đang đỡ, nước tiểu và công thức máu không gợi ý ổ nặng; chuyển lúc này chỉ tốn đường và công nghỉ của gia đình."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu đỡ rồi, chơi được, mà chiều qua còn sốt hai đợt. Mai em phải đi ca rồi, bác sĩ truyền cho cháu chai nước cho dứt luôn nghen.",
+   "sinh_hieu": {
+    "mach": 122,
+    "ha": "92/56",
+    "nhiet": "38,2",
+    "nhip_tho": 26,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Bé tỉnh táo, chơi lại khi hạ sốt, ăn được khoảng nửa suất. Hôm qua sốt 2 đợt, cao nhất 38,8 °C.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ một phần"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Đã ngưng siro dị ứng. Paracetamol 150 mg 2–3 lần mỗi ngày. Không uống kháng sinh, không truyền nước ở đâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, thuốc đã dùng"
+    },
+    {
+     "id": "canh_bao",
+     "noi_dung": "Không nôn thêm, không đau bụng nhiều, không chảy máu, tiểu khoảng 5 lần hôm qua, nước tiểu nhạt hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu cảnh báo sốt xuất huyết, mất nước"
+    },
+    {
+     "id": "o_moi",
+     "noi_dung": "Không ho, không sổ mũi mới, không đau tai, không tiểu buốt, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ổ nhiễm mới"
+    },
+    {
+     "id": "kawasaki",
+     "noi_dung": "Không đỏ mắt, môi lưỡi không đỏ nứt, không nổi ban, tay chân không sưng, cổ không nổi hạch to.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng Kawasaki trước ngày 5"
+    },
+    {
+     "id": "ctm_hom_qua",
+     "noi_dung": "Hôm qua chị đưa bé thử máu như dặn: bạch cầu 8,1 G/L, tiểu cầu 240 G/L, Hct 36%.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Diễn tiến công thức máu"
+    },
+    {
+     "id": "giay_cu",
+     "noi_dung": "Chị mang tờ giấy phòng mạch lần trước: nước tiểu bạch cầu 3+, nitrit dương tính, kê cefixim; chị thừa nhận mới uống 3 ngày.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Xác nhận tiền sử"
+    },
+    {
+     "id": "me_lo",
+     "noi_dung": "Mai đi ca lại, bà nội trông cháu và cứ hỏi sao không truyền nước.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Lý do thật: muốn được truyền dịch",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, ngồi chơi, cười khi được chọc; môi ẩm, mao mạch 2 giây, đầu chi ấm; cân 13,9 kg.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết, không sưng đỏ bàn tay bàn chân, không bong da.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Môi không nứt, lưỡi không đỏ dâu, lợi không chảy máu.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ to.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, màng nhĩ bình thường, không chảy mũi.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 26 l/p, không rút lõm, phổi không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 26 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 122 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 122 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, gan lách không to.",
+     "k": 1
+    },
+    "tiet_nieu": {
+     "a": "Hố thắt lưng không đau, không cầu bàng quang.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Đi lại, chạy bình thường; không sưng khớp.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh táo, cổ mềm.",
+     "k": 0
+    },
+    "nghiem_phap_day_that": {
+     "a": "Âm tính.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 6,4 G/L · Neutrophil 40% (2,6 G/L) · Lympho 49% (3,1 G/L) · Hb 120 g/L · Hct 36% · TC 231 G/L",
+     "n": "Theo dõi ngày 3–7 của sốt: tiểu cầu, Hct ổn (QĐ 2760/2023 mục IV.A.3)."
+    },
+    "ns1": {
+     "v": "u",
+     "r": "NS1 âm tính",
+     "n": "Ngày 4 vẫn trong khoảng làm NS1; IgM/IgG từ ngày 5 nếu còn nghi (QĐ 2760/2023 mục III.1.1)."
+    },
+    "crp": {
+     "v": "u",
+     "r": "9 mg/L",
+     "n": "Giảm so với 16, hợp với diễn tiến đang lui."
+    },
+    "cay_nuoc_tieu": {
+     "v": "u",
+     "r": "Mẫu ngày khám đầu: không mọc vi khuẩn sau 48 giờ",
+     "n": "Đọc kết quả cấy đã gửi; âm tính khép lại chẩn đoán nhiễm trùng tiểu lần này."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Bạch cầu (−), nitrit (−)",
+     "n": "Không cần làm lại khi nước tiểu lần trước âm và cấy âm."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Bạch cầu (−), nitrit (−)",
+     "n": "Như tổng phân tích nước tiểu."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Hai thận, bàng quang bình thường, không ứ nước",
+     "n": "Vì đợt nhiễm trùng tiểu cũ (QĐ 3312/2015 mục 6); NICE NG224 mục 1.3.3 không làm thường quy."
+    },
+    "cay": {
+     "v": "n",
+     "n": "Không dấu nặng, đang lui: chưa cấy máu."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sốt không rõ ổ nhiễm đang thoái lui, ngày thứ 4, nhiều khả năng do virus; đã ngưng thuốc dị ứng, tỉnh táo; có tiền sử 1 lần nhiễm trùng tiểu",
+     "ok": 1,
+     "n": "Đỡ rõ, tỉnh, công thức máu ổn, cấy nước tiểu âm, chưa đủ 5 ngày."
+    },
+    {
+     "t": "Nhiễm trùng tiểu",
+     "n": "Loại: nước tiểu âm tính, cấy không mọc (NICE NG224 Bảng 2)."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Ít nghĩ: NS1 âm hai lần, tiểu cầu, Hct ổn, không dấu cảnh báo; chỉ khép lại khi hết sốt (QĐ 2760/2023)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Loại: tỉnh, chơi được, mạch 122 l/p, mao mạch 2 giây, bạch cầu, CRP giảm."
+    },
+    {
+     "t": "Bệnh Kawasaki",
+     "n": "Chưa nghĩ: mới ngày 4, không mắt đỏ, môi nứt, ban, phù tay chân, hạch to (NICE NG143 mục 1.2.25)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về chăm sóc tại nhà: paracetamol 150 mg khi sốt ≥ 38,5 °C hoặc khó chịu, uống đủ nước",
+     "v": "c",
+     "n": "Đang đỡ, không dấu nặng (NICE NG143 mục 1.4.5; QĐ 2760/2023 mục IV.A.1–2)."
+    },
+    {
+     "t": "Không kê kháng sinh, không truyền dịch; giải thích đợt sốt đang lui",
+     "v": "c",
+     "n": "NICE NG143 mục 1.4.9 (không kháng sinh khi chưa rõ ổ); WHO 2013 mục 10.2 (uống được thì không truyền)."
+    },
+    {
+     "t": "Hẹn khám lại ngay sáng ngày thứ 5 nếu còn sốt để đánh giá Kawasaki và làm lại máu, nước tiểu",
+     "v": "c",
+     "n": "Sốt từ 5 ngày cần xét Kawasaki (NICE NG143 mục 1.2.14, 1.2.25, 1.7.3)."
+    },
+    {
+     "t": "Theo dõi đến khi hết hẳn sốt; dặn dấu hiệu cảnh báo phải đến ngay",
+     "v": "c",
+     "n": "Còn nghi sốt xuất huyết thì khám lại hằng ngày đến khi hết sốt 2 ngày liên tục (IMCI, QĐ 2341/2024, Phụ lục 4, Bảng kiểm 10); dấu cảnh báo theo QĐ 2760/2023 mục IV.A.3b."
+    },
+    {
+     "t": "Ghi tiền sử nhiễm trùng tiểu vào hồ sơ; dặn lần sốt sau không rõ ổ phải thử nước tiểu sớm, trước khi uống kháng sinh, uống đủ nước, không để táo bón",
+     "v": "c",
+     "n": "NICE NG224 mục 1.1.7 (lý tưởng trong 24 giờ), 1.1.11, 1.1.24, 1.2.10–1.2.11."
+    },
+    {
+     "t": "Cất siro chlorpheniramin; chỉ dùng thuốc dị ứng khi được khám và đúng liều theo cân nặng",
+     "v": "c",
+     "n": "Thuốc gây buồn ngủ, liều mẹ cho đã vượt (QĐ 3942/2014, Kháng histamin H1 mục 1b, Bảng 2)."
+    },
+    {
+     "t": "Hẹn siêu âm thận – bàng quang vì đợt nhiễm trùng tiểu cũ chưa siêu âm",
+     "v": "a",
+     "n": "QĐ 3312/2015 (NTĐT mục 6): siêu âm mọi trẻ nhiễm trùng tiểu. NICE NG224 mục 1.3.3: trẻ trên 6 tháng mắc lần đầu, đáp ứng tốt thì không siêu âm thường quy. Cả hai đều được."
+    },
+    {
+     "t": "Kê kháng sinh vì đã 4 ngày chưa hết sốt",
+     "v": "w",
+     "n": "Không có ổ nhiễm, đang đỡ; cấy âm (NICE NG143 mục 1.4.9)."
+    },
+    {
+     "t": "Truyền dịch theo yêu cầu của mẹ",
+     "v": "w",
+     "n": "Uống được, tiểu bình thường (WHO 2013 mục 10.2)."
+    },
+    {
+     "t": "Cho uống kháng sinh dự phòng nhiễm trùng tiểu",
+     "v": "w",
+     "n": "Không dự phòng thường quy sau lần đầu (NICE NG224 mục 1.2.13); QĐ 3312/2015 (NTĐT mục 8.3) dự phòng khi chờ chụp bàng quang đã có chỉ định, trào ngược từ độ III, tắc nghẽn kèm tiền sử, hoặc tái phát (trẻ > 2 tuổi)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sốt không rõ ổ nhiễm ở trẻ 3 tuổi, ngày thứ 4, đỡ một phần, nhiều khả năng do virus",
+     "Đã loại nhiễm trùng tiểu (cấy âm), chưa thấy nhiễm khuẩn huyết; sốt xuất huyết ít nghĩ",
+     "Uể oải lượt trước đã hết sau khi ngưng siro dị ứng",
+     "Tiền sử 1 lần nhiễm trùng tiểu chưa siêu âm"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi: sốt đỉnh và số đợt, ăn chơi, tiểu, thuốc đã uống ở bất kỳ đâu. Khám lại toàn bộ các ổ, da, mắt, môi, hạch. Cận lâm sàng: công thức máu lặp lại và đọc cấy nước tiểu là chính.",
+     "Phân biệt 'chậm khỏi bình thường' với thất bại sớm: còn sốt nhưng đỉnh thấp hơn, bé chơi, ăn uống khá hơn, không ổ mới, bạch cầu và CRP giảm. Chưa điều trị đặc hiệu nào nên 'đỡ một phần' là diễn tiến tự nhiên.",
+     "Hỏi lại dấu Kawasaki và cảnh báo sốt xuất huyết dù bé đỡ: ngày 3–7 là giai đoạn nguy hiểm của sốt xuất huyết (QĐ 2760/2023, giai đoạn nguy hiểm).",
+     "Nhiễm trùng tiểu khép lại bằng cấy âm, không bằng cảm giác 'đỡ rồi'.",
+     "Chưa đủ 5 ngày nên chưa tìm Kawasaki sâu; nếu sốt tới ngày 5 thì đánh giá lại từ đầu (NICE NG143 mục 1.2.14)."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về kèm mốc rõ: sáng ngày 5 còn sốt thì quay lại (NICE NG143 mục 1.2.14, 1.7.3).",
+     "Truyền dịch: nhắc lại tiêu chí (tỉnh, uống được, tiểu đủ). Mời mẹ mang lời giải thích về cho bà nội.",
+     "Đợt nhiễm trùng tiểu cũ: siêu âm theo QĐ 3312/2015 hoặc không theo NICE đều được; nếu thành nhiễm trùng tiểu tái phát thì siêu âm trong 6 tuần và xạ hình DMSA sau 4–6 tháng (NICE NG224, Box 1, Bảng 6).",
+     "Thuốc dị ứng: nếu bé có viêm mũi dị ứng thật thì khám riêng khi khỏi, không tự mua."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Gói bột 150 mg",
+      "lieu": "150 mg/lần (≈ 10,8 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt ≥ 38,5 °C hoặc bé khó chịu, cách 4–6 giờ",
+      "so_ngay": "Khi còn sốt; tối đa 4 lần/24 giờ, không quá 60 mg/kg (≈ 830 mg)",
+      "ghi_chu": "QĐ 2760/2023 mục IV.A.1; NICE NG143 mục 1.6.4–1.6.5."
+     }
+    ],
+    "dan_do": [
+     "Bé đang lui sốt; chưa cần kháng sinh, truyền nước hay nhập viện.",
+     "Còn sốt vào sáng ngày thứ 5 thì đưa đến khám lại (NICE NG143 mục 1.7.3).",
+     "Đến ngay nếu: lừ đừ, nôn nhiều, đau bụng nhiều, chảy máu mũi hay chân răng, tay chân lạnh ẩm, tiểu ít (không tiểu trên 6 giờ), ban không mất khi ấn (QĐ 2760/2023 mục IV.A.3b; NICE NG143 mục 1.7.3).",
+     "Cất chai siro dị ứng. Lần sốt sau cho thử nước tiểu sớm, uống đủ nước, không để táo bón (NICE NG224 mục 1.1.7, 1.2.10–1.2.11).",
+     "Nếu muốn, hẹn siêu âm thận – bàng quang khi bé khỏe (QĐ 3312/2015)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chiều tối ngày thứ 4 bé hết sốt và không sốt lại; ngày thứ 6 ăn chơi như thường, không nổi ban. Một tuần sau, chị Hiền đưa bé siêu âm: thận và bàng quang bình thường. Chị đã bỏ chai siro dị ứng, giải thích cho bà nội vì sao không truyền nước, và nhớ mang giấy đợt nhiễm trùng tiểu cũ đến mỗi lần bé khám.",
+ "nhieu": [
+  "Gói xôi trước cổng trường: mẹ cho là thủ phạm, không giải thích được sốt.",
+  "Đau bụng quanh rốn và nôn 1 lần: không định vị được ổ, dễ kéo sang hướng tiêu hóa.",
+  "'Lần trước truyền nước khỏe ngay': lần đó bé còn uống kháng sinh, nên không thể quy cho chai nước.",
+  "Lớp mẫu giáo nhiều bạn nghỉ sốt: gợi virus nhưng không loại bệnh khác."
+ ],
+ "bai_hoc_bien": [
+  "Giấu tiền sử: câu hỏi chung 'bé có bệnh gì không' không ra. Hỏi cụ thể 'đợt sốt trước đi khám ở đâu, được làm gì', và không trách việc ngưng thuốc.",
+  "Thuốc dị ứng tự mua: hỏi tên, hàm lượng, số lần; tính mg/kg. Thuốc gây buồn ngủ làm trẻ trông nặng hơn, hoặc che mất dấu nặng thật.",
+  "Muốn truyền dịch: hỏi vì sao; câu trả lời thường mở ra chuyện cũ, như ở đây là đợt nhiễm trùng tiểu.",
+  "Không điển hình: sốt không rõ ổ mà trẻ uể oải thì theo dõi rồi mới quyết, đừng đổ ngay cho thuốc và cũng đừng nhập viện theo phản xạ.",
+  "Đỡ một phần: định mốc bằng ngày bệnh (5 ngày Kawasaki, 7 ngày chuyển viện), không bằng cảm giác."
+ ],
+ "diem_nho": [
+  "Trẻ 2–5 tuổi: tim > 140 l/p là dấu vàng (NICE NG143 Bảng 1–2); đừng dùng riêng nhiệt độ cao để đánh giá trẻ > 6 tháng (mục 1.2.11).",
+  "Sốt không rõ ổ: luôn có xét nghiệm nước tiểu (NICE NG143 mục 1.5.10–1.5.11; WHO 2013 mục 6.1.1); không kháng sinh uống 'cho chắc' (mục 1.4.9).",
+  "Trẻ ≥ 3 tuổi: bạch cầu và nitrit đều âm thì coi như không nhiễm trùng tiểu; cấy khi có nguy cơ trung bình/cao hoặc tái phát (NICE NG224 Bảng 2, mục 1.1.21).",
+  "Dengue chưa loại thì chỉ paracetamol đơn chất, ≤ 60 mg/kg/24 giờ (QĐ 2760/2023); không ibuprofen, aspirin, analgin. WHO 2013 Annex 2 ghi tới 6 lần/ngày, mức 60 mg/kg thận trọng hơn.",
+  "Uống được thì không truyền; truyền có nguy cơ quá tải dịch (WHO 2013 mục 10.2).",
+  "Chlorpheniramin trẻ 2–12 tuổi: 0,35 mg/kg/24 giờ, gây buồn ngủ (QĐ 3942/2014)."
+ ],
+ "nguon": [
+  "NICE NG143 – Fever in under 5s: assessment and initial management (2021, rà soát 2025) – TL-0262: mục 1.2.6–1.2.26, Bảng 1–3, 1.4–1.7",
+  "NICE NG224 – Urinary tract infection in under 16s (2022) – TL-0259: mục 1.1, 1.2.10–1.2.13, 1.3, Bảng 1–2, Box 1",
+  "Bộ Y tế, QĐ 2760/QĐ-BYT 2023, Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue – TL-0029: mục II.2, III, IV.A, Phụ lục 3",
+  "Bộ Y tế, QĐ 3312/QĐ-BYT 2015, Bệnh thường gặp ở trẻ em – TL-0037: Nhiễm trùng đường tiểu (mục 3, 6, 8.3), Nhiễm trùng huyết (mục 2–3)",
+  "Bộ Y tế, QĐ 3942/QĐ-BYT 2014, Bệnh dị ứng – miễn dịch lâm sàng (kho cũ): Thuốc kháng histamin H1 thế hệ 1, mục 1b, Bảng 2",
+  "Bộ Y tế, QĐ 2341/QĐ-BYT 2024, Xử trí lồng ghép chăm sóc trẻ bệnh (IMCI) (kho cũ): Phụ lục 4, Bảng kiểm 10",
+  "WHO 2013 – Pocket book of hospital care for children, ấn bản 2 – TL-0250: mục 6.1.1, 10.2, 10.3, Annex 2",
+  "Phoenix 2024 – International Consensus Criteria for Pediatric Sepsis (JAMA 2024) – TL-0065: phần Discussion (không dùng để sàng lọc)"
+ ],
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-26)",
+ "ghi_chu_bien_tap": [
+  "Viết 26/12/2026. Đã đọc: TL-0262, TL-0259, TL-0029, TL-0037, TL-0250, TL-0065, QĐ 3942 và QĐ 2341 (kho cũ).",
+  "Chai siro 2 mg/5 ml và cách mẹ cho là chi tiết của ca. Theo dõi 3 giờ tại phòng khám là lựa chọn của người soạn dựa trên NICE mục 1.5.14–1.5.15 (bối cảnh bệnh viện).",
+  "Chỗ thiếu tài liệu: không có nguồn nói riêng thời gian an thần của chlorpheniramin ở trẻ.",
+  "Sổ mâu thuẫn đã tra và áp dụng: hạ sốt theo ngưỡng hay khó chịu, lau ấm, ibuprofen khi chưa loại dengue, trần paracetamol, hình ảnh học và cấy nước tiểu sau NTĐT."
+ ]
+}

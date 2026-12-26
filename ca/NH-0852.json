@@ -1,7 +1,7 @@
 {
  "ma_ca": "NH-0852",
  "phien_ban_kho": "0.3",
- "phien_ban_ca": 1,
+ "phien_ban_ca": 2,
  "benh": "NH_soi",
  "so_cai": {
   "chuyen_khoa": "Nhi ngoại trú",
@@ -21,7 +21,7 @@
   "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
   "rang_buoc_nguon_luc": "Không có X-quang",
   "nghe_nghiep": "Trẻ mẫu giáo",
-  "yeu_to_khoi_phat": "Sau uống rượu bia",
+  "yeu_to_khoi_phat": "Sau bữa đám giỗ ăn món ít khi ăn (tôm, xoài), nhà nghĩ 'nóng gan', dị ứng",
   "thuoc_dang_dung": "Kháng sinh theo toa cũ",
   "ly_do_that_su_den_kham": "Bạn bè có bệnh tương tự",
   "loai_ket_cuc": "Chuyển tuyến kịp thời"
@@ -76,7 +76,7 @@
     "chuyen_tuyen": "Chuyển lên bệnh viện hôm nay là quá mức: phòng khám chỉ phải chuyển khi sởi có biến chứng, suy giảm miễn dịch hoặc bệnh nền nặng (QĐ 1019 mục 3.3), bé không có cái nào. Đường đi và phòng chờ đông là nơi bé lây cho người khác, còn việc cần làm ngay (cách ly, vitamin A, tiêm cho em Thảo) bị chậm lại.",
     "theo_doi": "Giữ bé ngồi theo dõi cả buổi ở phòng khám làm những người chung phòng từ 15 phút, hoặc tiếp xúc mặt đối mặt, thành người phơi nhiễm (QĐ 1019 mục 5.1.3). Bé chưa có dấu hiệu nặng nên theo dõi tại nhà và hẹn khám lại là đủ (mục 3.2.1)."
    },
-   "loi_mo": "Bác sĩ ơi, thằng nhỏ nóng mấy bữa rày, ho, mắt đổ ghèn, sáng nay sau lỗ tai nổi đỏ đỏ. Cả nhà nói tại bữa đám giỗ nó húp nhầm ngụm bia nên nóng gan. Em cho uống thuốc theo toa cũ rồi mà không bớt.",
+   "loi_mo": "Bác sĩ ơi, thằng nhỏ nóng mấy bữa rày, ho, mắt đổ ghèn, sáng nay sau lỗ tai nổi đỏ đỏ. Cả nhà nói tại bữa đám giỗ nó ăn tôm với xoài nên nóng gan, dị ứng. Em cho uống thuốc theo toa cũ rồi mà không bớt.",
    "sinh_hieu": {
     "mach": 136,
     "ha": "Không đo",
@@ -96,18 +96,18 @@
      "y": "Lý do khám, trình tự sốt – viêm long – ban"
     },
     {
-     "id": "bia",
-     "noi_dung": "Tối trước hôm sốt, nhà nội có đám giỗ, bé cầm lộn ly bia của ông húp một ngụm. Bà nội nói vì vậy bé 'nóng gan' phát đỏ.",
+     "id": "dam_gio",
+     "noi_dung": "Tối trước hôm sốt, nhà nội có đám giỗ, bé ăn tôm rang và mấy miếng xoài chín, món ít khi được ăn. Bà nội nói vì vậy bé 'nóng gan', dị ứng phát đỏ.",
      "che_do": "tu_ke",
      "k": 0,
      "y": "Nguyên nhân gia đình gán cho"
     },
     {
-     "id": "bia_luong",
-     "noi_dung": "Chỉ một ngụm nhỏ, cỡ một muỗng, bé nhăn mặt nhả ra bớt. Sau đó không lừ đừ, không nôn, vẫn chạy chơi, ăn và ngủ như thường. Ông đã dẹp ly, không cho thêm.",
+     "id": "an_gio",
+     "noi_dung": "Bé ăn chừng hai con tôm nhỏ với vài miếng xoài. Tối đó và mấy hôm sau không ngứa, không nổi mề đay, không sưng môi, không nôn; vẫn chạy chơi, ăn ngủ như thường cho tới khi sốt.",
      "che_do": "khi_hoi",
      "k": 0,
-     "y": "Lượng bia, dấu say"
+     "y": "Ăn bao nhiêu, ngứa, mề đay, nôn"
     },
     {
      "id": "ban",
@@ -313,8 +313,8 @@
      "n": "Uống cefixim từ ngày sốt thứ 2, ban ngày thứ 4: dễ đổ cho thuốc. Ban dị ứng thường ngứa, tăng ái toan (QĐ 1019 mục 2.5); ở đây ít ngứa, viêm long có trước khi uống thuốc, có Koplik, ban đi từ đầu xuống."
     },
     {
-     "t": "Phản ứng do uống nhầm bia ('nóng gan')",
-     "n": "Một ngụm nhỏ, không có dấu say; không giải thích được viêm long, Koplik và ban theo trình tự (suy luận lâm sàng). Trùng thời gian chỉ là tình cờ: sởi đã ủ từ trước (ủ bệnh 7–21 ngày, QĐ 1019 mục 2.1.1)."
+     "t": "Dị ứng thức ăn ở đám giỗ (tôm, xoài – nhà gọi là 'nóng gan')",
+     "n": "Ăn xong không ngứa, không mề đay, không sưng môi, không nôn; ban dị ứng thường ngứa (QĐ 1019 mục 2.5). Không giải thích được sốt, viêm long, Koplik và ban theo trình tự (suy luận lâm sàng). Trùng thời gian chỉ là tình cờ: sởi đã ủ từ trước (ủ bệnh 7–21 ngày, QĐ 1019 mục 2.1.1)."
     },
     {
      "t": "Phát ban do enterovirus (kể cả tay chân miệng)",
@@ -362,9 +362,9 @@
      "n": "TT 15/2026/TT-BYT Điều 10 khoản 1 (nguồn bổ sung tự tìm): phát hiện người nghi mắc bệnh truyền nhiễm phải thông báo trong 24 giờ. QĐ 1019 mục 5.1.3: truy vết, hỏi tiền sử tiêm của nhóm phơi nhiễm."
     },
     {
-     "t": "Giải thích: đây là sởi, lây mạnh, nhiều khả năng lây từ bé Na, không phải do ngụm bia hay 'nóng gan'; không để trẻ uống rượu bia; nói rõ diễn tiến ban và biến chứng cần canh",
+     "t": "Giải thích: đây là sởi, lây mạnh, nhiều khả năng lây từ bé Na, không phải do tôm, xoài ở đám giỗ hay 'nóng gan'; nói rõ diễn tiến ban và biến chứng cần canh",
      "v": "c",
-     "n": "Lây qua không khí, giọt bắn (QĐ 1019 mục 1); ban lan từ đầu xuống rồi nhạt, bong vảy (mục 2.1.1). Phần về bia là lời khuyên an toàn chung."
+     "n": "Lây qua không khí, giọt bắn (QĐ 1019 mục 1); ban lan từ đầu xuống rồi nhạt, bong vảy (mục 2.1.1)."
     },
     {
      "t": "Hẹn khám lại sau 2 ngày (mỗi 2–3 ngày đến khi hết sốt); đến ngay nếu bỏ ăn uống, nôn mọi thứ, tím tái, thở nhanh, rối loạn tri giác",
@@ -423,7 +423,7 @@
      "Khám: tổng trạng và nước → miệng, mắt (giác mạc), da (căng da, xuất huyết) → hạch → đếm nhịp thở, tìm rút lõm, nghe phổi → tai.",
      "Rubella: ban không trình tự, ít viêm long (QĐ 1019 mục 2.5), hay có hạch cổ (QĐ 3312). Kawasaki: cần sốt ≥ 5 ngày và ≥ 4/5 dấu hiệu, kết mạc không tiết dịch (AHA 2017 Bảng 3). Sốt xuất huyết: không xuất huyết, dây thắt âm tính, tiểu cầu và Hct chưa biến đổi, lại có viêm long.",
      "Ban xuất hiện khi đang uống cefixim chưa phải dị ứng: ban dị ứng kèm ngứa, tăng ái toan (QĐ 1019 mục 2.5). Gắn nhãn dị ứng sai sẽ theo bé nhiều năm (suy luận).",
-     "Ngụm bia chỉ trùng thời gian: hỏi đủ lượng và dấu say, rồi nói thẳng nó không phải nguyên nhân.",
+     "Bữa đám giỗ chỉ trùng thời gian: hỏi ăn món gì, bao nhiêu, có ngứa, mề đay, nôn không, rồi nói thẳng nó không phải nguyên nhân.",
      "Cân nhắc yếu tố nặng: dưới 12 tháng, tiêm chủng không đầy đủ, suy giảm miễn dịch, suy dinh dưỡng, thiếu vitamin A (QĐ 1019 mục 2.3): bé có một yếu tố là tiêm chưa đủ, nên hẹn sát."
     ],
     "phan_tich_xu_tri": [
@@ -818,7 +818,7 @@
  ],
  "ket_cuc": "Sau khi nghe về bảo hiểm trẻ em, chị Thắm đưa bé đi ngay với giấy chuyển. Khoa Nhi nhận vào phòng cách ly, chụp X-quang thấy tổn thương đáy phổi phải, điều trị kháng sinh và theo dõi SpO₂; bé không phải thở oxy, hết sốt sau 3 ngày và ra viện sau 6 ngày. Hai tuần sau bé ăn chơi bình thường, còn ho nhẹ, da thâm vằn. Em Thảo theo dõi 3 tuần không mắc bệnh. Chị Thắm nói: 'Bữa đó em tưởng nó đỡ, tính xin thuốc ho rồi về.'",
  "nhieu": [
-  "Ngụm bia ở đám giỗ và chuyện 'nóng gan': trùng thời gian, không phải nguyên nhân; hỏi lượng, dấu say rồi giải tỏa.",
+  "Tôm, xoài ở đám giỗ và chuyện 'nóng gan': trùng thời gian, không phải nguyên nhân; hỏi ăn bao nhiêu, ngứa, mề đay, nôn rồi giải tỏa.",
   "Cefixim theo toa cũ uống trước khi ra ban: kéo suy nghĩ sang dị ứng thuốc.",
   "Tiền ít, hỏi giá từng xét nghiệm: buộc xếp ưu tiên, không phải lý do bỏ việc cần làm.",
   "Lượt 2: mắt đỡ, ăn được, mẹ xin thuốc ho: dễ cho về trong khi bé đang viêm phổi."
@@ -857,6 +857,7 @@
   "Viết 24/12/2026. Đã đọc: TL-0238 toàn văn; TL-0243 mục V–VII; TL-0029 mục II–III; TL-0037 bài Bệnh sởi, NTĐT; TL-0095 Bảng 3; TL-0250 mục 6.4; TL-0005 Điều 1; sổ mâu thuẫn (NH-0839, NH-0840, NH-0199 mục 3, HH-0737 mục 5).",
   "Mâu thuẫn ghi cả hai: ngưỡng hạ sốt; SpO₂ 94%/90%; mốc liều vitamin A thứ ba; kháng sinh viêm phổi sởi (liều đầu trước chuyển chấm a theo NH-0840).",
   "Ảnh HA-DA-0998 là ảnh SCIN (nhãn Viral Exanthem) minh họa ban ở chân, không phải ảnh ca sởi xác định. Ban ở mặt, cổ lượt 1 mô tả bằng chữ.",
-  "Thiếu trong tài liệu đã tải: khoảng cách tiêm sởi–rubella sau mắc sởi; số lần vệ sinh mắt mũi; chi phí và việc lấy mẫu giám sát."
+  "Thiếu trong tài liệu đã tải: khoảng cách tiêm sởi–rubella sau mắc sởi; số lần vệ sinh mắt mũi; chi phí và việc lấy mẫu giám sát.",
+  "26/12/2026: sửa yếu tố khởi phát cho hợp tuổi (bé 3 tuổi): đổi thành ăn tôm, xoài ở đám giỗ, nhà nghĩ 'nóng gan', dị ứng; sự thật kèm theo, chẩn đoán phân biệt và lời giải thích sửa theo. Chẩn đoán, xử trí, liều, kết cục không đổi."
  ]
 }

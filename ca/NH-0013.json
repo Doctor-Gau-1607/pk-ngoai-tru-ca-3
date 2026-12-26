@@ -1,7 +1,7 @@
 {
  "ma_ca": "NH-0013",
  "phien_ban_kho": "0.3",
- "phien_ban_ca": "1 – bản đầu (2026-12-23)",
+ "phien_ban_ca": "2 – sửa 2026-12-26",
  "benh": "NH_nhiem_khuan_ho_hap_tren_cap",
  "so_cai": {
   "chuyen_khoa": "Nhi ngoại trú",
@@ -20,7 +20,7 @@
   "nhieu_benh_nhan": "Thân nhân trả lời thay",
   "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
   "nghe_nghiep": "Trẻ nhũ nhi",
-  "yeu_to_khoi_phat": "Sau quan hệ tình dục",
+  "yeu_to_khoi_phat": "Sau khi bố đang sổ mũi bế, thơm con (bà nội lại đổ cho mẹ tắm gội sớm, không kiêng gió)",
   "thuoc_dang_dung": "Paracetamol liều cao kéo dài",
   "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân",
   "loai_ket_cuc": "Ổn định, khỏi bệnh"
@@ -34,7 +34,7 @@
   "chieu_cao": 51,
   "xung_ho": "Bé trai 17 ngày tuổi (lượt 1), 19 ngày (lượt 2), chỉ khóc, ngủ, bú. Người kể: bà nội (bà Thục) xưng 'tôi', gọi bé là 'cháu', bác sĩ gọi 'bác'. Mẹ (chị Vi) xưng 'em', bác sĩ gọi 'chị'.",
   "tinh_cach": "Bà nội 58 tuổi, buôn bán nhỏ, nói to, nhanh, quyết hết việc trong nhà, đang rất lo cho chồng. Mẹ 26 tuổi, công nhân may đang nghỉ sinh, con đầu, rụt rè, ngồi mé ghế vì vết khâu đau, có ghi cữ bú trong điện thoại nhưng không dám cắt lời mẹ chồng.",
-  "kieu_nhieu": "Thân nhân trả lời thay: hỏi chung thì bà nội giành trả lời, dựa vào cảm giác ('nóng hầm hập', 'bú ít lắm'), không đếm cữ. Số liệu thật (cữ bú, tã ướt, nhiệt độ đã đo), thuốc mẹ đang uống và câu chuyện 'kiêng cữ' chỉ ra khi bác sĩ hỏi thẳng mẹ (tốt nhất mời bà ra ngoài hoặc nói rõ muốn nghe mẹ). Nỗi sợ lây cho ông nội chỉ lộ khi hỏi bà lo điều gì nhất. Bà đòi 'thuốc mạnh, thuốc chích'; dịu khi được giải thích cách che chở cho ông.",
+  "kieu_nhieu": "Thân nhân trả lời thay: hỏi chung thì bà nội giành trả lời, dựa vào cảm giác ('nóng hầm hập', 'bú ít lắm'), không đếm cữ. Số liệu thật (cữ bú, tã ướt, nhiệt độ đã đo), thuốc mẹ đang uống và chuyện mẹ bị đổ lỗi tắm gội sớm chỉ ra khi bác sĩ hỏi thẳng mẹ (tốt nhất mời bà ra ngoài hoặc nói rõ muốn nghe mẹ). Nỗi sợ lây cho ông nội chỉ lộ khi hỏi bà lo điều gì nhất. Bà đòi 'thuốc mạnh, thuốc chích'; dịu khi được giải thích cách che chở cho ông.",
   "nguoi_nha": "Bà nội (bà Thục, 58 tuổi) bế bé và mẹ (chị Vi, 26 tuổi) cùng đi. Mọi câu trả lời là của người nhà (nguoi_noi = nguoi_nha): mặc định bà nói; khi bác sĩ hỏi thẳng mẹ thì mẹ nói.",
   "ten_nguoi_nha": "Bà nội (bà Thục) và mẹ bé (chị Vi)",
   "ngoai_hinh": {
@@ -173,12 +173,12 @@
      "y": "Khói thuốc"
     },
     {
-     "id": "kieng",
-     "noi_dung": "Mẹ nói nhỏ: mẹ chồng bảo tại vợ chồng em không kiêng cữ chuyện ấy sau sinh nên cháu mới ốm; em ngại quá, cứ nghĩ tại mình.",
+     "id": "tam_goi",
+     "noi_dung": "Mẹ nói nhỏ: mẹ chồng bảo tại em tắm gội sớm, không kiêng gió nên cháu mới lạnh mà ốm; em ngại cãi, cứ nghĩ tại mình.",
      "che_do": "giau",
      "dieu_kien_lo": "Hỏi riêng mẹ, hoặc hỏi chị nghĩ vì sao con ốm, chị có điều gì áy náy.",
      "k": 0,
-     "y": "Gia đình quy bệnh cho chuyện vợ chồng",
+     "y": "Gia đình đổ cho mẹ tắm gội sớm",
      "nhieu": 1
     },
     {
@@ -444,9 +444,9 @@
      "n": "Trần khác nhau: ≤ 4 g/ngày (QĐ 361/2014) và ≤ 3 g/24 giờ cho người mẹ đang cho bú bị áp xe vú (QĐ 315/2015), người tự dùng không quá 3 g/ngày (QĐ 3610/2015 mục 6) – lấy 3 g vì thận trọng, đã uống 17 ngày. Cho bú được ở liều điều trị (WHO 2025 Arbovirus; LactMed). Nhiễm khuẩn hậu sản: sốt, sản dịch hôi, vết khâu sưng (QĐ 315); đau hạ sườn phải, buồn nôn, vàng da là dấu tổn thương gan (QĐ 3610)."
     },
     {
-     "t": "Nói cho cả nhà: cháu ốm là do virus lây qua giọt bắn và tay, không phải do bố mẹ 'không kiêng cữ'",
+     "t": "Nói cho cả nhà: cháu ốm là do virus lây từ người đang sổ mũi qua giọt bắn và tay, không phải do mẹ tắm gội sớm hay không kiêng gió",
      "v": "a",
-     "n": "Virus hô hấp lây qua giọt bắn, tiếp xúc bề mặt (QĐ 1840/2025 cúm mùa) và qua bàn tay (AAP 2014, viêm tiểu phế quản, nói về RSV). Không tài liệu đã tải nào nêu chuyện vợ chồng của bố mẹ gây bệnh cho con; nói khéo để chị Vi không bị đổ lỗi."
+     "n": "Virus hô hấp lây qua giọt bắn, tiếp xúc bề mặt (QĐ 1840/2025 cúm mùa) và qua bàn tay (AAP 2014, viêm tiểu phế quản, nói về RSV). QĐ 315/2015 (Nhiễm khuẩn sơ sinh mục 5) coi kiêng tắm gội, nằm buồng tối, kín gió là tập tục lạc hậu cần bỏ; nói khéo để chị Vi không bị đổ lỗi và để bố biết mình cần che chắn khi bế con."
     },
     {
      "t": "Khuyên bố không hút thuốc trong nhà, rửa tay, thay áo trước khi bế con",
@@ -510,7 +510,7 @@
      }
     ],
     "dan_do": [
-     "Cháu bị cảm do virus lây từ người lớn, không phải do bố mẹ 'không kiêng'. Hôm nay không cần thuốc; không cho uống paracetamol, siro, kháng sinh, không nhỏ thuốc thông mũi (WHO mục 4.4; QĐ 5643).",
+     "Cháu bị cảm do virus lây từ người lớn, không phải do mẹ tắm gội sớm hay không kiêng gió (QĐ 315/2015, Nhiễm khuẩn sơ sinh mục 5). Hôm nay không cần thuốc; không cho uống paracetamol, siro, kháng sinh, không nhỏ thuốc thông mũi (WHO mục 4.4; QĐ 5643).",
      "Trước mỗi cữ bú, mũi bít thì nhỏ nước muối, lau sạch; bú mẹ tiếp, bé mệt thì chia cữ nhỏ (WHO mục 4.4). Mặc vừa đủ, không ủ quá kín mà cũng không để lạnh (NICE NG143 mục 1.6.3, viết cho trẻ sốt).",
      "Ghi sổ mỗi ngày: số cữ bú, số tã ướt, nhiệt độ nách bằng nhiệt kế điện tử (NICE NG143 mục 1.1.2).",
      "Đi viện ngay, kể cả nửa đêm: bú kém hoặc bỏ bú, 12 giờ không tã ướt, ngủ li bì khó đánh thức, co giật, thở từ 60 lần/phút, thở rên, lõm ngực, ngưng thở, tím, nóng từ 38 °C hoặc lạnh dưới 35,5 °C (WHO 2013 mục 3.6; NICE NG143 mục 1.2.12; NG9 mục 1.6.1).",
@@ -891,7 +891,7 @@
  "ket_cuc": "Sau 90 phút theo dõi, bé bú liền mạch, thở 44–46 l/p, SpO₂ 98%, được cho về. Hôm sau tái khám: bú 9 cữ, không sốt, phổi trong. Ngày thứ 7 mũi thông, ngày thứ 10 hết ho; lúc 30 ngày tuổi bé nặng 3,8 kg. Chị Vi khám sản: vết khâu liền tốt, ngưng được paracetamol sau một tuần. Ông nội không bị lây, được hẹn tiêm cúm và phế cầu (diễn tiến mô phỏng).",
  "nhieu": [
   "Bà nội trả lời thay bằng cảm giác ('nóng hầm hập', 'bú còn một nửa'), mâu thuẫn với nhiệt kế và sổ cữ bú của mẹ.",
-  "Chuyện 'bố mẹ không kiêng cữ': niềm tin gia đình, không liên quan cơ chế bệnh; chỉ cần gỡ lỗi cho mẹ.",
+  "Chuyện 'mẹ tắm gội sớm, không kiêng gió': niềm tin gia đình, không liên quan cơ chế bệnh; chỉ cần gỡ lỗi cho mẹ.",
   "Paracetamol liều cao là thuốc của mẹ, không phải của bé: cần xử lý cho mẹ và ngăn cho bé uống, nhưng không phải lý do xét nghiệm bé.",
   "Không có X-quang, CRP: không cần cho quyết định ở cả hai lượt."
  ],
@@ -901,7 +901,7 @@
   "Nặng hơn: đánh giá lại từ đầu, nâng mức theo dõi; chỉ đổi điều trị khi có dấu hiệu đổi.",
   "Thuốc đang dùng: hỏi cả thuốc của mẹ đang cho bú và thuốc người nhà định 'mượn' cho bé.",
   "Lý do thật là sợ lây cho ông: trả lời bằng biện pháp cụ thể và dấu hiệu ông cần đi khám.",
-  "Sau quan hệ tình dục: là niềm tin kiêng cữ của gia đình; hỏi riêng, đáp gọn, không phán xét."
+  "Sau khi bố đang sổ mũi bế, thơm con: hỏi người trong nhà ai đang ốm; lời đổ cho mẹ tắm gội sớm là quan niệm dân gian, hỏi riêng, đáp gọn, không phán xét."
  ],
  "diem_nho": [
   "Sơ sinh: bú kém, co giật, li bì, thở ≥ 60, rên, rút lõm nặng, sốt, hạ nhiệt < 35,5 °C, tím là dấu nguy hiểm (WHO Pocket book 2013 mục 3.6).",
@@ -922,7 +922,7 @@
   "AAP/AAFP 2013 – Acute otitis media (TL-0271): KAS 1A (trẻ 6 tháng–12 tuổi)",
   "Australasian Bronchiolitis Guideline 2025 (kho tltk-10000-ca): khuyến cáo 3a",
   "QĐ 708/QĐ-BYT 2015 – Sử dụng kháng sinh (TL-0015): Viêm màng não mủ (liều paracetamol trẻ em)",
-  "QĐ 315/QĐ-BYT 2015 – Bệnh sản phụ khoa (kho tltk-10000-ca): Áp xe vú; Nhiễm khuẩn hậu sản",
+  "QĐ 315/QĐ-BYT 2015 – Bệnh sản phụ khoa (kho tltk-10000-ca): Áp xe vú; Nhiễm khuẩn hậu sản; Nhiễm khuẩn sơ sinh mục 5",
   "QĐ 361/QĐ-BYT 2014 – Bệnh cơ xương khớp: trần paracetamol 4 g/ngày",
   "QĐ 3610/QĐ-BYT 2015 – Ngộ độc (TL-0035): Ngộ độc paracetamol (lâm sàng, mục 6 phòng tránh)",
   "WHO 2025 – Clinical management of arboviral diseases (TL-0042): paracetamol khi cho con bú",
@@ -933,10 +933,11 @@
   "Nguồn bổ sung tự tìm: LactMed (NIH) – Acetaminophen, https://www.ncbi.nlm.nih.gov/books/NBK501194/"
  ],
  "ghi_chu_bien_tap": [
-  "Bản 1 (23/12/2026). 'Paracetamol liều cao kéo dài' đặt ở mẹ đang cho bú; 'sau quan hệ tình dục' đặt ở lời bà về kiêng cữ (một câu); 'sợ lây cho người thân' đặt ở ông nội BPTNMT; 'thân nhân trả lời thay' đặt ở bà nội.",
+  "Bản 1 (23/12/2026). 'Paracetamol liều cao kéo dài' đặt ở mẹ đang cho bú; yếu tố khởi phát là bố đang sổ mũi bế, thơm con (bà đổ cho mẹ tắm gội sớm); 'sợ lây cho người thân' đặt ở ông nội BPTNMT; 'thân nhân trả lời thay' đặt ở bà nội.",
   "Lượt 2 chọn theo_doi (theo dõi tại phòng khám 1–2 giờ rồi về): nặng hơn về nghẹt mũi, ho đúng quỹ đạo, không có dấu nguy hiểm; không cờ đỏ, khớp kết cục khỏi bệnh.",
   "Không có trong tài liệu đã tải: số giọt, số lần nhỏ nước muối; mốc tái khám và thời gian theo dõi riêng cho sơ sinh bị cảm; khoảng tham chiếu xét nghiệm sơ sinh; liều paracetamol riêng cho sơ sinh; thời gian dùng paracetamol tối đa cho người cho con bú. Âm thanh tim phổi dùng tệp chung.",
   "Khác nhau giữa nguồn, ghi cả hai: ngưỡng sốt sơ sinh > 38 °C (WHO Pocket book) và ≥ 38 °C (NICE, AAP, phiếu IMCI); ngưỡng thở nhanh ≥ 60 (WHO) và > 60 (QĐ 101); trần paracetamol 3 g và 4 g/ngày; đo nhiệt độ nách hay hậu môn.",
-  "Kháng sinh: QĐ 5643 (Viêm mũi họng cấp mục 4.1–4.2) viết cho viêm mũi họng đỏ; bé họng không đỏ nên không áp dụng; chấm w như đã dùng ở NH-0217."
+  "Kháng sinh: QĐ 5643 (Viêm mũi họng cấp mục 4.1–4.2) viết cho viêm mũi họng đỏ; bé họng không đỏ nên không áp dụng; chấm w như đã dùng ở NH-0217.",
+  "26/12/2026: sửa yếu tố khởi phát cho hợp tuổi (sơ sinh): nguồn lây là bố đang sổ mũi bế, thơm con; lời đổ lỗi trong nhà đổi thành mẹ tắm gội sớm, không kiêng gió (QĐ 315/2015, Nhiễm khuẩn sơ sinh mục 5). Chẩn đoán, xử trí, liều, kết cục không đổi."
  ]
 }
