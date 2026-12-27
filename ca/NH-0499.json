@@ -1,0 +1,851 @@
+{
+ "ma_ca": "NH-0499",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_tieu_chay_cap_tre_em",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Tiêu chảy cấp / rối loạn tiêu hóa (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Tả",
+   "Lồng ruột",
+   "Nhiễm khuẩn huyết"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Sau dùng thực phẩm chức năng (siro ăn ngon mẹ mua trên mạng)",
+  "thuoc_dang_dung": "Kháng sinh đã dùng 3 ngày (amoxicillin – acid clavulanic bà nội mua ở tiệm thuốc)",
+  "ly_do_that_su_den_kham": "Gia đình thúc ép đi khám",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Cao Nhật Tường",
+  "tuoi": 3,
+  "gioi": "Nam",
+  "nghe": "Trẻ mẫu giáo (lớp mầm, bán trú)",
+  "can_nang": 14.7,
+  "chieu_cao": 98,
+  "xung_ho": "Bé 3 tuổi 5 tháng, ở nhà gọi là Tít, xưng 'con' hoặc 'Tít', chỉ nói vài chữ khi được hỏi trực tiếp (vd 'Đau cái bụng', 'Không uống cái nớ mô, mặn'). Mẹ kể bệnh chính: bác sĩ gọi 'chị', mẹ xưng 'em'. Bà nội xưng 'tui', gọi bác sĩ là 'bác sĩ'. Cả nhà nói giọng Huế nhẹ (chi, mô, răng, chừ, nớ).",
+  "tinh_cach": "Chị Quế, 29 tuổi, công nhân may, chồng đi làm xa; rất sợ, giọng run, mắt đỏ, tự trách vì chính mình đặt mua siro. Bà Mận, 63 tuổi, bà nội, thương cháu, nói to, tin 'vô chai nước biển là khỏe', hay chen lời. Bé Tít nhát, sợ tiêm vì bà hay dọa 'không uống là bác sĩ chích'.",
+  "kieu_nhieu": "Sợ hãi quá mức: mẹ hỏi dồn 'con em có chết không', cắt lời, đòi xét nghiệm hết và truyền dịch hoặc nhập viện ngay ở lượt đầu; nghe trấn an chung chung ('không sao đâu') thì càng nghi ngờ và hỏi lại. Dịu lại khi bác sĩ nói cụ thể đã khám thấy gì, loại được gì, dấu hiệu nào phải quay lại và cho mẹ nhắc lại. Sang lượt 2, khi nghe nói đi bệnh viện thì hoảng, xin được chữa ở phòng khám.",
+  "nguoi_nha": "Mẹ bé (chị Quế) và bà nội (bà Mận) cùng đi. Hầu hết câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha); bà chen vào khi nói về ăn uống, thuốc mua ở tiệm. Hỏi thẳng bé thì bé trả lời rất ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Quế)",
+  "ngoai_hinh": {
+   "da": "#efc3a0",
+   "toc": "#1c1411",
+   "kieuToc": "tre",
+   "ao": "#7fb069",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e6b48e",
+    "toc": "#231813",
+    "kieuToc": "dai",
+    "ao": "#8c7ab8",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 3 tuổi đi ngoài phân lỏng và ói từ đêm qua, gia đình giục đưa đi khám",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ, kỹ thuật viên xét nghiệm và người làm siêu âm đã về: mẫu máu, phân gửi đi sáng mai mới có kết quả, không có siêu âm. Phải quyết định bằng hỏi bệnh, khám và máy thử tại giường."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Tối thứ Bảy, 19 giờ 30 (ngoài giờ, không có kỹ thuật viên xét nghiệm, không có người làm siêu âm). Chị Quế bế con trai 3 tuổi tới cùng bà nội vì cháu đi ngoài phân lỏng và ói từ khuya hôm qua. Điều dưỡng Linh đo: cân 14,7 kg, nhiệt 37,9 °C, mạch 112 l/p, thở 26 l/p, SpO₂ 98%. Bé tỉnh, ngồi trong lòng mẹ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Bé chưa đủ hai dấu hiệu để xếp có mất nước (WHO 2013 Bảng 12), uống được và còn chơi: giữ lại 4 giờ ép uống theo Phác đồ B là làm quá. Tít sợ, càng ép càng chống chén oresol; mẹ lại tin con đã nặng tới mức phải nằm theo dõi. Việc cần làm là dạy pha, đút thử, dặn dấu hiệu quay lại rồi cho về (Phác đồ A, QĐ 3312 mục 4.1).",
+    "nhap_vien": "Cho một trẻ không mất nước nằm viện để 'vô nước' không có chỉ định: không nôn tái diễn, không li bì, chưa thất bại bù dịch uống, gia đình chăm được (QĐ 3312 mục 5.1). Bé thêm mũi kim, có thể lây chéo ở khoa, cả nhà tốn một đêm; nỗi sợ của chị Quế được xác nhận là đúng và lần sau cứ lỏng phân là xin nằm viện.",
+    "chuyen_tuyen": "Chuyển tuyến lúc này đẩy một đứa trẻ còn uống, còn chơi vào phòng cấp cứu đông, và nhiều khả năng được cho về với oresol, kẽm như đáng ra làm ở đây (WHO 2013 Chart 15). Gia đình tốn tiền, mất buổi tối, chị Quế càng nghĩ con mắc bệnh mà phòng khám không chữa nổi; chai siro và kháng sinh có thể vẫn tiếp tục uống vì chưa ai dặn ngưng."
+   },
+   "loi_mo": "Dạ thưa bác sĩ, cháu đi cầu lỏng với ói từ khuya hôm qua tới chừ. Em sợ quá, bác sĩ coi giùm cháu có bị chi nặng không?",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "Không đo",
+    "nhiet": "37,9",
+    "nhip_tho": 26,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé đi ngoài phân lỏng và ói từ khuya hôm qua. Mẹ sợ bé bị nặng; bà nội và ba bé giục đưa đi khám ngay tối nay.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "5 ngày trước bé sổ mũi trong, ho nhẹ, không sốt, vẫn đi học. Sáng thứ Sáu đi một lần phân sệt, khuya thứ Sáu ói rồi đi phân lỏng toé nước. Hôm nay sốt nhẹ, cao nhất 38,1 °C lúc 2 giờ chiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngày khởi phát, sốt"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Từ sáng tới giờ đi 6 lần, phân lỏng nhiều nước, màu vàng xanh, mùi chua, không có máu, không nhầy máu, không đục trắng như nước vo gạo, mỗi lần chừng nửa bô.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất và số lần phân"
+    },
+    {
+     "id": "non",
+     "noi_dung": "Ói 2 lần: khuya thứ Sáu và sáng nay, ra cháo, sữa; không ra nước xanh vàng, không ói vọt. Từ trưa không ói.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn, nôn ra mật"
+    },
+    {
+     "id": "uong_tieu",
+     "noi_dung": "Uống được, cho ly nước thì uống bình thường, không giật lấy. Trưa ăn nửa chén cháo thịt. Tiểu 3 lần từ sáng, lần cuối lúc 5 giờ chiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống được, khát, tiểu"
+    },
+    {
+     "id": "toan_trang",
+     "noi_dung": "Vẫn coi điện thoại, chơi xe nhưng ít chạy nhảy hơn. Gọi thì trả lời, ngủ trưa dậy bình thường, không co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tri giác, co giật"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Trước khi đi ngoài bé kêu đau quanh rốn, mẹ xoa thì đỡ, đi xong chơi lại. Không khóc thét từng cơn rồi nín, không xanh tái, không co chân nằm ôm bụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiểu đau bụng (lồng ruột)"
+    },
+    {
+     "id": "tpcn",
+     "noi_dung": "Mẹ đặt mua 'siro ăn ngon tăng cân' qua phiên bán hàng trực tiếp trên mạng, cho uống từ thứ Năm, mỗi lần 10 ml, ngày 2 lần dù nhãn ghi 5 ml. Ảnh chụp nhãn: sorbitol, fructo-oligosaccharid, lysin, vitamin nhóm B, kẽm gluconat (2 mg kẽm trong 5 ml). Chiều nay mẹ chưa cho uống.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Kể khi hỏi bé uống thêm thuốc, siro, sữa hay thực phẩm chức năng gì. Đọc thành phần khi bác sĩ hỏi nhãn hoặc xin xem chai.",
+     "k": 1,
+     "y": "Thực phẩm chức năng: thành phần, liều"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Từ thứ Tư, bà nội ra tiệm thuốc mua 'thuốc sổ mũi' cho bé, trong đó có gói kháng sinh amoxicillin – acid clavulanic 250 mg/31,25 mg, ngày 2 gói, đã uống đủ 3 ngày (6 gói), còn 4 gói trong túi. Không ai khám trước khi mua.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Kể khi hỏi thuốc đang dùng hoặc đã dùng. Hỏi 'thuốc gì' thì bà lấy vỏ gói ra.",
+     "k": 1,
+     "y": "Kháng sinh đã dùng: loại, số ngày, ai kê"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Chiều nay uống một gói paracetamol 150 mg. Không uống thuốc cầm đi ngoài, không thuốc nam, không lá.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc hạ sốt, thuốc cầm tiêu"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Nhóm phụ huynh lớp mầm báo có 2 bạn nghỉ vì ói và đi ngoài. Trong nhà không ai bị. Nước uống đun sôi, không ăn hải sản sống hay gỏi, không đi đâu xa, không nghe địa phương có dịch tả.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ (nhà trẻ, tả)"
+    },
+    {
+     "id": "can_truoc",
+     "noi_dung": "Cân ở trường tuần trước: 15,0 kg. Sinh đủ tháng, không bệnh mạn, không dị ứng thuốc, tiêm chủng theo lịch, chưa nằm viện lần nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cân nặng trước bệnh, tiền sử"
+    },
+    {
+     "id": "noi_so",
+     "noi_dung": "Mẹ sợ con bị 'nhiễm trùng máu' và phải vô hồi sức như đứa cháu bà dì hồi năm ngoái; lại nghĩ mình mua trúng siro giả nên con bị ngộ độc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói ra khi bác sĩ hỏi mẹ lo nhất điều gì, hoặc ghi nhận nỗi sợ trước khi giải thích.",
+     "k": 1,
+     "y": "Nỗi sợ cụ thể của mẹ"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Ba bé gọi video hai lần từ Bình Dương, bà nội nói 'để rứa thằng cháu đích tôn teo tóp'; cả hai bắt đưa đi xin vô nước biển. Bản thân mẹ định theo dõi thêm một đêm nhưng sợ bị trách.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói ra khi bác sĩ hỏi ai muốn đưa bé đi khám hoặc gia đình mong bác sĩ làm gì.",
+     "k": 1,
+     "y": "Lý do thật: gia đình thúc ép, mong truyền dịch"
+    },
+    {
+     "id": "nhieu_ba",
+     "noi_dung": "Bà nội chen: chắc mọc răng cấm, hoặc tối kia nằm quạt nên lạnh bụng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Lời giải thích dân gian"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, đang xem điện thoại; thấy người mặc áo trắng tới gần thì khóc, mẹ dỗ là nín. Không vật vã, không li bì. Mắt không trũng, khóc có nước mắt, môi hơi khô. Mời ly nước thì uống từng ngụm bình thường. Véo da bụng trở lại ngay. Tay chân ấm, đổ đầy mao mạch dưới 2 giây.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 14,7 kg (tuần trước ở trường 15,0 kg: sụt 2%), cao 98 cm. Vòng cánh tay 155 mm, không phù: không suy dinh dưỡng cấp.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, nhu động ruột tăng. Ấn quanh rốn bé hơi khó chịu, không đề kháng, không phản ứng dội, không sờ thấy khối hình ống, hố chậu phải không rỗng. Gan lách không to.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Mũi còn ít dịch trong, họng đỏ nhẹ, không giả mạc, không loét. Màng nhĩ hai bên xám bóng, không phồng.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nhận mẹ, không cổ cứng, trương lực cơ bình thường, đi lại được.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không phát ban, không chấm xuất huyết, không có ban lòng bàn tay, bàn chân.",
+     "k": 0
+    },
+    "quan_sat_hau_mon": {
+     "a": "Da quanh hậu môn đỏ nhẹ do phân lỏng, không nứt, không thấy máu.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 26 l/p, không rút lõm lồng ngực, phổi trong, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 26 l/p, không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 112 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "WBC 8,9 G/L, không gợi ý nhiễm khuẩn nặng.",
+     "n": "Không làm xét nghiệm thường quy cho tiêu chảy cấp (QĐ 3312, Tiêu chảy cấp mục 3.2); làm cho mẹ yên tâm chỉ thêm một lần chích và một đêm chờ."
+    },
+    "lyte": {
+     "v": "n",
+     "r": "Na 138, K 4,0, Cl 104 mmol/L.",
+     "n": "Điện giải đồ dành cho trẻ điều trị tại viện có mất nước hoặc lâm sàng không tương xứng (QĐ 3312 mục 3.2)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 6 mg/L.",
+     "n": "Chỉ định khi nghi nhiễm khuẩn kèm theo hoặc mất nước nặng (QĐ 3312 mục 3.2)."
+    },
+    "soi_phan": {
+     "v": "n",
+     "r": "Không hồng cầu, không bạch cầu, không ký sinh trùng.",
+     "n": "Phân nước không máu không cần soi, cấy thường quy (WHO 2013 mục 5.1)."
+    },
+    "cay_phan": {
+     "v": "n",
+     "r": "Chưa có kết quả trong 48–72 giờ.",
+     "n": "Cấy phân khi phân máu, nghi tả, nặng và kéo dài, suy giảm miễn dịch (QĐ 3312 mục 3.2)."
+    },
+    "test_rota": {
+     "v": "n",
+     "r": "Phòng khám không làm được tối nay.",
+     "n": "Biết có rotavirus không cũng không đổi xử trí tối nay (phán đoán lâm sàng)."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Không thấy hình lồng ruột.",
+     "n": "Không có khóc từng cơn, không phân máu, không khối: chưa có chỉ định siêu âm tìm lồng ruột (phán đoán theo WHO 2013 Bảng 11)."
+    },
+    "glu_mm": {
+     "v": "n",
+     "r": "Đường huyết mao mạch 4,9 mmol/L.",
+     "n": "Bé tỉnh, mới ăn cháo, không co giật: chưa cần chích thử."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tiêu chảy cấp phân nước, không mất nước, ngày thứ 2, nhiều khả năng do virus; siro chứa sorbitol và kháng sinh có thể làm nặng thêm",
+     "ok": true,
+     "n": "Đi phân lỏng ≥ 3 lần/24 giờ, dưới 14 ngày (QĐ 3312 mục 1); không đủ 2 dấu hiệu để xếp có mất nước (WHO 2013 Bảng 12). Kèm ói, sốt nhẹ, sổ mũi, bạn cùng lớp bị: hợp căn nguyên virus. Sorbitol và kháng sinh đều là yếu tố gây lỏng phân (QĐ 3312, Tiêu chảy kéo dài mục 2; Tiêu chảy cấp mục 2.1) nhưng không đủ để quy cho một mình chúng."
+    },
+    {
+     "t": "Tiêu chảy do thực phẩm chức năng giả hoặc ngộ độc",
+     "n": "Đây là điều mẹ sợ. Siro có sorbitol và uống gấp đôi liều ghi nhãn có thể làm lỏng phân, nhưng không giải thích được sốt, ói, sổ mũi và hai bạn cùng lớp. Không có bằng chứng ngộ độc; vẫn ngưng siro và giữ lại chai."
+    },
+    {
+     "t": "Tiêu chảy do kháng sinh đơn thuần",
+     "n": "Đã dùng amoxicillin – acid clavulanic 3 ngày, tiêu chảy xuất hiện trong lúc dùng (WHO 2013 Bảng 11); có thể góp phần (tác dụng phụ loại A, WHO AWaRe 2022 Bảng 3.1) nhưng không giải thích được hai bạn cùng lớp cũng bị."
+    },
+    {
+     "t": "Tả",
+     "n": "Không phân toàn nước đục như nước vo gạo lượng rất lớn, không mất nước nhanh, không dịch tại địa phương; tả thường không sốt (QĐ 4178/2007 mục II). Ở trẻ em tả có thể giống tiêu chảy thường, nên dựa thêm dịch tễ và diễn tiến."
+    },
+    {
+     "t": "Lồng ruột",
+     "n": "Không khóc thét từng cơn kèm xanh tái, không phân nhầy máu, không sờ thấy khối (WHO 2013 Bảng 11). Vẫn dặn mẹ các dấu hiệu này."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Sốt nhẹ, tỉnh, chơi được, tay chân ấm, đổ đầy mao mạch dưới 2 giây, không ban: không có biểu hiện toàn thân nhiễm trùng, nhiễm độc (QĐ 3312 mục 5.1; QĐ 4068 ô [1])."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bù dịch tại nhà theo Phác đồ A: oresol áp lực thẩm thấu thấp, 100–200 ml sau mỗi lần đi ngoài, uống từng thìa hoặc ngụm nhỏ, ói thì ngưng 5–10 phút rồi cho chậm hơn",
+     "v": "c",
+     "n": "QĐ 3312 mục 4.1 Phác đồ A (2–10 tuổi); WHO 2013 Chart 15; WHO 2024 khuyến cáo 5 (dung dịch thẩm thấu thấp). Hướng dẫn pha và đút thử tại phòng khám."
+    },
+    {
+     "t": "Kẽm 5 mg/ngày (WHO 2024) hoặc 20 mg/ngày (QĐ 3312), trong 10–14 ngày",
+     "v": "c",
+     "n": "WHO 2024 khuyến cáo 3a, 3c: 5 mg/ngày tới 14 ngày (20 mg gây ói nhiều hơn). QĐ 3312 mục 4.3 và WHO 2013 mục 5.2: ≥ 6 tháng 20 mg/ngày, 10–14 ngày. Cả hai đúng. 2 mg kẽm mỗi 5 ml trong siro không thay được liều điều trị."
+    },
+    {
+     "t": "Cho ăn tiếp bình thường, chia nhiều bữa, giữ sữa đang uống không pha loãng; không cho nước ngọt, nước trái cây đóng hộp",
+     "v": "c",
+     "n": "QĐ 3312 mục 4.4; ESPGHAN/ESPID 2014 (mục dinh dưỡng): tránh đồ uống nhiều đường."
+    },
+    {
+     "t": "Ngưng siro ăn ngon, giữ chai và ảnh nhãn để đối chiếu",
+     "v": "c",
+     "n": "Sorbitol là chất làm lỏng phân (QĐ 3312, Tiêu chảy kéo dài mục 2); siro không có vai trò điều trị tiêu chảy. Nói rõ chưa đủ cơ sở kết luận siro giả hay gây bệnh."
+    },
+    {
+     "t": "Ngưng amoxicillin – acid clavulanic, giải thích cảm lạnh không cần kháng sinh",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4: ho, cảm lạnh không dùng kháng sinh; WHO 2024 khuyến cáo 1a: không dùng kháng sinh cho tiêu chảy phân nước; QĐ 3312 mục 4.2. Khám tai, phổi không có ổ nhiễm khuẩn."
+    },
+    {
+     "t": "Trấn an có cấu trúc: ghi nhận nỗi sợ, nói cụ thể đã khám gì, vì sao chưa nghĩ tới tả, lồng ruột, nhiễm trùng máu, vì sao không cần truyền dịch hay xét nghiệm; cho mẹ và bà nhắc lại",
+     "v": "c",
+     "n": "Trẻ uống được, không mất nước thì bù đường uống (QĐ 3312 mục 4.1). Cách nói là kỹ năng giao tiếp, không cần nguồn."
+    },
+    {
+     "t": "Dặn quay lại ngay khi: uống kém hoặc không uống được, ói tất cả, khát nhiều, đi ngoài tăng, phân nhầy máu, sốt cao hơn, lừ đừ, khóc thét từng cơn",
+     "v": "c",
+     "n": "QĐ 3312 mục 5.1–5.2; WHO 2013 Chart 15; khóc thét từng cơn là dấu hiệu lồng ruột (WHO 2013 Bảng 11)."
+    },
+    {
+     "t": "Hẹn tái khám sau 1–2 ngày (QĐ 4068) hoặc sau 5 ngày nếu chưa đỡ (WHO 2013)",
+     "v": "c",
+     "n": "QĐ 4068 ô [8]; WHO 2013 Bảng 12. Ca này chọn hẹn tối mai: mới ngày thứ 2, còn ói, gia đình rất lo."
+    },
+    {
+     "t": "Paracetamol khi sốt làm bé khó chịu, 10–15 mg/kg/lần",
+     "v": "a",
+     "n": "QĐ 3312 (Co giật do sốt: tối đa 60 mg/kg/24 giờ); NICE NG143 1.6.4–1.6.5: không dùng chỉ để hạ con số."
+    },
+    {
+     "t": "Men vi sinh đúng chủng (S. boulardii 200–250 mg/ngày 5–6 ngày)",
+     "v": "a",
+     "n": "QĐ 3312 mục 4.5 và ESPGHAN 2023 cho phép; WHO 2024 khuyến cáo 4a gợi ý không dùng. Không bắt buộc."
+    },
+    {
+     "t": "Racecadotril hoặc diosmectit (chọn một, không phối hợp)",
+     "v": "a",
+     "n": "QĐ 3312 mục 4.5 (racecadotril 1,5 mg/kg/lần × 3 lần/ngày, không quá 7 ngày); ESPGHAN/ESPID 2014 mục 9.3; QĐ 4068 ô [7B]. WHO 2024 không đề cập."
+    },
+    {
+     "t": "Cho uống thử ít oresol tại phòng khám và xem bé có ói lại trước khi về",
+     "v": "a",
+     "n": "Cách hợp lý để mẹ tận mắt thấy con uống được (phán đoán lâm sàng)."
+    },
+    {
+     "t": "Thuốc chống nôn (ondansetron)",
+     "v": "a",
+     "n": "Không dùng thường quy (QĐ 3312 mục 4.5); ESPGHAN/ESPID 2014 mục 9.3.1 cho rằng có thể có ích ở trẻ nhỏ đang nôn nhưng làm tăng lượng phân. Bé đã hết ói từ trưa."
+    },
+    {
+     "t": "Truyền dịch tĩnh mạch (vô nước biển) theo yêu cầu gia đình",
+     "v": "w",
+     "n": "Không mất nước, uống được: không có chỉ định (QĐ 3312 mục 4.1; ESPGHAN/ESPID 2014 mục 8.4)."
+    },
+    {
+     "t": "Uống tiếp cho đủ kháng sinh hoặc đổi kháng sinh mạnh hơn",
+     "v": "w",
+     "n": "Không có chỉ định: phân nước không máu, không ổ nhiễm khuẩn (WHO 2024 khuyến cáo 1a; QĐ 3312 mục 4.2)."
+    },
+    {
+     "t": "Loperamid hoặc thuốc cầm đi ngoài khác",
+     "v": "w",
+     "n": "QĐ 3312 mục 4.5; IDSA 2017 khuyến cáo 47: không dùng loperamid dưới 18 tuổi."
+    },
+    {
+     "t": "Kiêng ăn, chỉ cho nước cháo, pha loãng sữa",
+     "v": "w",
+     "n": "QĐ 3312 mục 4.4: ăn sớm, không pha loãng sữa."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tiêu chảy cấp phân nước (dưới 14 ngày), ngày thứ 2",
+     "Phân độ: không mất nước",
+     "Căn nguyên nhiều khả năng virus; siro chứa sorbitol và kháng sinh là yếu tố có thể góp phần",
+     "Chưa biến chứng, không suy dinh dưỡng; chưa nghĩ tới tả, lồng ruột, nhiễm khuẩn huyết"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự: tìm dấu hiệu nguy hiểm trước, rồi xếp độ mất nước bằng 4 dấu hiệu (toàn trạng, mắt, khát/uống, nếp véo da), rồi mới bàn nguyên nhân. Bé chỉ có môi hơi khô, sụt 2%: không mất nước (WHO 2013 Bảng 12; sụt dưới 5% theo QĐ 3312 mục 3.1).",
+     "Mẹ tin siro, bà tin mọc răng. Ghi nhận cả hai nhưng kiểm tra bằng dữ kiện: hai bạn cùng lớp bị, sốt nhẹ, ói trước rồi lỏng phân hợp virus. Siro (sorbitol, gấp đôi liều) và kháng sinh đáng ngưng, chưa đủ để gọi là thủ phạm.",
+     "Phân nước không máu, lâm sàng rõ: không cần xét nghiệm (QĐ 3312 mục 3.2), nên việc phòng khám không có kỹ thuật viên tối nay không ảnh hưởng quyết định."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về với Phác đồ A: trẻ 2 tuổi trở lên uống 100–200 ml sau mỗi lần đi ngoài, đưa khoảng 1000 ml/ngày để dùng tại nhà (QĐ 3312 mục 4.1). Đút thìa đầu tiên ngay tại phòng khám.",
+     "Gia đình ép xin truyền dịch: nói thẳng đường truyền không làm phân đặc lại nhanh hơn, chỉ dành cho mất nước nặng hoặc không uống được; thêm một mũi kim cho đứa trẻ đang sợ kim. Đề nghị bà làm 'người đút oresol' để bà có việc làm cho cháu.",
+     "Với người mẹ đang hoảng, câu 'không sao đâu' không có tác dụng. Nói theo ba ý: hôm nay con chưa mất nước vì mắt không trũng, uống được, véo da về ngay; ba bệnh chị sợ chưa có dấu hiệu nào; nếu thấy những điều sau thì quay lại liền."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol áp lực thẩm thấu thấp",
+      "ham_luong": "gói bột; pha đúng lượng nước ghi trên gói",
+      "lieu": "100–200 ml sau mỗi lần đi ngoài phân lỏng; khoảng 1000 ml/ngày để dùng tại nhà",
+      "duong": "Uống từng thìa hoặc ngụm nhỏ",
+      "thoi_diem": "Sau mỗi lần đi ngoài, thêm khi khát",
+      "so_ngay": "Đến khi hết tiêu chảy",
+      "ghi_chu": "QĐ 3312 mục 4.1 Phác đồ A. Ói thì đợi 5–10 phút rồi cho chậm hơn. Không pha đặc, không thêm đường."
+     },
+     {
+      "thuoc": "Kẽm (gluconat hoặc sulfat)",
+      "ham_luong": "quy ra kẽm nguyên tố",
+      "lieu": "5 mg/ngày (WHO 2024) hoặc 20 mg/ngày (QĐ 3312)",
+      "duong": "Uống",
+      "thoi_diem": "Một lần mỗi ngày",
+      "so_ngay": "10–14 ngày",
+      "ghi_chu": "WHO 2024 khuyến cáo 3c; QĐ 3312 mục 4.3. Uống đủ ngày dù đã hết tiêu chảy."
+     },
+     {
+      "thuoc": "Paracetamol (chỉ khi sốt làm bé khó chịu)",
+      "ham_luong": "gói 150 mg",
+      "lieu": "1 gói/lần (khoảng 10 mg/kg), cách ít nhất 4–6 giờ, không quá 60 mg/kg/24 giờ (khoảng 880 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Trong thời gian sốt",
+      "ghi_chu": "Liều 10–15 mg/kg/lần và trần 60 mg/kg/24 giờ theo QĐ 3312."
+     }
+    ],
+    "dan_do": [
+     "Quay lại ngay (không chờ hẹn) nếu: uống kém hoặc không uống được, ói hết mọi thứ, khát dữ, đi ngoài nhiều nước hơn, phân nhầy máu, sốt cao hơn, lừ đừ, khóc thét từng cơn, bụng chướng.",
+     "Ngưng siro ăn ngon và kháng sinh; đừng tự mua thuốc cầm đi ngoài.",
+     "Cho ăn như thường, chia nhỏ; sau khi khỏi thêm mỗi ngày một bữa trong 2 tuần (WHO 2013) hoặc 2–4 tuần (QĐ 3312).",
+     "Rửa tay bằng xà phòng trước khi đút ăn và sau khi thay bô; tạm nghỉ học đến khi hết tiêu chảy.",
+     "Hẹn tối mai (Chủ nhật) khám lại."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tối hôm sau",
+   "tiep_don": "Tối Chủ nhật, 19 giờ (vẫn ngoài giờ). Chị Quế bế bé đến đúng hẹn, bà nội đi theo. Phòng khám đóng cửa lúc 21 giờ, không có giường lưu đêm, tối nay không có người đặt ống thông dạ dày hay truyền dịch cho trẻ. Điều dưỡng Linh đo: cân 13,9 kg, nhiệt 37,3 °C, mạch 134 l/p, huyết áp 92/56 mmHg, thở 30 l/p, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho về với thêm mấy gói oresol: thứ bé cần thì ở nhà không đút vô được, trong khi phân vẫn toé nước. Qua đêm, một trẻ có mất nước dễ thành mất nước nặng, lừ đừ, trụy mạch, rối loạn natri, kali (QĐ 3312 mục 3.1); người nhà khó phân biệt ngủ với li bì. Đây đúng là trường hợp phải theo dõi tại cơ sở y tế (QĐ 3312 mục 5.1).",
+    "theo_doi": "Giữ lại thử oresol thêm ở phòng khám chỉ kéo dài điều đã thất bại cả buổi chiều: mỗi giờ bé mất thêm dịch, tới 21 giờ phòng khám đóng thì vẫn phải đi, muộn hơn và nặng hơn. Đang mất nước mà bù uống không cải thiện là lúc cần ống thông dạ dày hoặc đường truyền (ESPGHAN/ESPID 2014 mục 8.3–8.4).",
+    "cap_cuu": "Xử trí như sốc (bơm dịch nhanh tại chỗ) là sai mức: bé tỉnh, tay chân ấm, đổ đầy mao mạch 2 giây, huyết áp giữ được, mà bolus 20 ml/kg dành cho trẻ sốc (ESPGHAN/ESPID 2014 mục 8.5). Loay hoay lấy đường truyền ở nơi không quen làm cho trẻ chỉ làm chậm chuyến đi và thêm hoảng cho cả nhà."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu hết sốt rồi mà từ trưa tới chừ đi hoài. Em đút cái nước gói hắn không chịu. Con em có răng không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 134,
+    "ha": "92/56",
+    "nhiet": "37,3",
+    "nhip_tho": 30,
+    "spo2": 98,
+    "canh_bao": [
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "do_bot",
+     "noi_dung": "Từ sáng tới giờ không sốt, đêm qua ngủ được, bớt kêu đau bụng, không ói tự nhiên nữa. Đêm qua uống được oresol khá, sáng ăn được mấy thìa cháo.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Phần đã đỡ"
+    },
+    {
+     "id": "phan_nang",
+     "noi_dung": "Nhưng từ 12 giờ trưa đến giờ đi 8 lần, toé nước, màu vàng, lượng nhiều hơn hôm qua, không có máu, không đục như nước vo gạo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số lần phân, tốc độ mất dịch"
+    },
+    {
+     "id": "ors_that_bai",
+     "noi_dung": "Mẹ pha đúng gói, đút từng thìa đúng như dặn, ói thì nghỉ rồi đút lại. Từ trưa bé ngậm chặt miệng, nhổ ra; ép thì oẹ, ói 3 lần. Cả buổi vô được chừng 200 ml.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng oresol thực uống, ói khi uống, cách cho uống"
+    },
+    {
+     "id": "nuoc_khac",
+     "noi_dung": "Bé đòi nước lọc, giật lấy ly uống ừng ực. Bà thương cháu cho thêm gần một chai nước cam ngọt lúc 3 giờ chiều.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Kể khi hỏi bé còn uống gì ngoài oresol, hoặc bé có khát không.",
+     "k": 1,
+     "y": "Khát, đồ uống khác"
+    },
+    {
+     "id": "tieu_2",
+     "noi_dung": "Từ sáng tiểu một lần lúc 11 giờ, ít, vàng đậm. Sau đó toàn phân nước nên mẹ không biết có tiểu thêm không.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiểu ít"
+    },
+    {
+     "id": "tri_giac_2",
+     "noi_dung": "Quấy, cáu, khó dỗ, khóc ít nước mắt. Vẫn gọi là dạ, nhận ra mẹ và bà, không ngủ li bì, không co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tri giác"
+    },
+    {
+     "id": "loai_tru_2",
+     "noi_dung": "Không khóc thét từng cơn xen lúc yên, không phân nhầy máu, không ói nước xanh vàng, bụng không to lên, chân tay không yếu, không nổi ban.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lồng ruột, hạ kali, nhiễm khuẩn huyết"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Đã ngưng siro và kháng sinh từ tối qua. Kẽm uống được sáng nay. Không cho thuốc cầm đi ngoài, không truyền dịch ở đâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, thuốc đã dùng"
+    },
+    {
+     "id": "so_vien",
+     "noi_dung": "Mẹ run: 'Đi viện là cháu nặng lắm rồi phải không? Viện đông, lây thêm thì răng?'. Mẹ xin được truyền ngay ở phòng khám rồi ôm con về.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Nỗi sợ khi phải chuyển viện"
+    },
+    {
+     "id": "di_chuyen",
+     "noi_dung": "Bệnh viện nhi tỉnh cách khoảng 20 phút đi taxi. Bà đi cùng được, ba bé chuyển tiền qua điện thoại; thẻ bảo hiểm y tế của bé còn hạn, mẹ có mang.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Phương tiện, giấy tờ"
+    },
+    {
+     "id": "ba_con",
+     "noi_dung": "Ba bé gọi video: 'bác sĩ nói đi mô thì đi nớ'. Bà vẫn muốn 'vô chai nước ở đây cho gần'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Ý kiến gia đình"
+    },
+    {
+     "id": "nhieu_ca",
+     "noi_dung": "Bà chen: tại tối qua cho ăn cháo cá, tanh bụng nên đi lại.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Đổ cho thức ăn"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh nhưng kích thích, quấy khó dỗ. Đưa ly nước thì chộp lấy uống háo hức; đưa oresol thì quay mặt. Mắt trũng (mẹ xác nhận khác mọi ngày), khóc ít nước mắt, môi lưỡi khô. Véo da bụng trở lại chậm (dưới 2 giây). Tay chân ấm, đổ đầy mao mạch 2 giây.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 13,9 kg: hôm qua 14,7 kg, trước bệnh 15,0 kg (sụt khoảng 7% so với trước bệnh).",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, nhu động ruột tăng rõ, không đề kháng, không sờ thấy khối.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Gọi thì đáp, nhận mẹ, cổ mềm, trương lực cơ bình thường, đứng đi được khi mẹ đỡ.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không phát ban, không chấm xuất huyết.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng bớt đỏ, màng nhĩ hai bên bình thường.",
+     "k": 0
+    },
+    "quan_sat_hau_mon": {
+     "a": "Hăm đỏ quanh hậu môn nhiều hơn hôm qua, không chảy máu.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 30 l/p, không rút lõm, không thở sâu kiểu toan, phổi trong.",
+     "k": 0,
+     "hien": "Nhịp thở 30 l/p, không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều nhanh 134 l/p (đang quấy), không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, 134 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "u",
+     "r": "Đường huyết mao mạch 4,1 mmol/L.",
+     "n": "Trẻ quấy, ăn rất ít cả ngày, sắp đi đường: thử tại giường mất 1 phút và ghi vào giấy chuyển (QĐ 4068 ô [6]: đường huyết khi rối loạn tri giác, co giật; ở đây là phán đoán thận trọng)."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Mẫu gửi đi tới sáng mai mới có.",
+     "n": "Cần ở tuyến trên khi điều trị tại viện có mất nước (QĐ 3312 mục 3.2); không chờ kết quả rồi mới chuyển."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Không có kết quả tối nay.",
+     "n": "Không đổi quyết định chuyển."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Không có kết quả tối nay.",
+     "n": "Không đổi quyết định chuyển."
+    },
+    "cay_phan": {
+     "v": "n",
+     "r": "Không có kết quả trong ngày.",
+     "n": "Phân nước chưa nghi tả, chưa kéo dài (QĐ 3312 mục 3.2)."
+    },
+    "cdiff": {
+     "v": "a",
+     "r": "Phòng khám không làm được.",
+     "n": "IDSA 2017 khuyến cáo 18 (yếu): có thể cân nhắc ở trẻ trên 2 tuổi tiêu chảy sau dùng kháng sinh; để tuyến trên quyết nếu kéo dài hoặc nặng, không trì hoãn chuyển."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Không có người làm siêu âm.",
+     "n": "Không có dấu hiệu lồng ruột; không lý do trì hoãn để tìm nơi siêu âm."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tiêu chảy cấp phân nước có mất nước, thất bại bù dịch bằng đường uống; chưa có sốc hay biến chứng",
+     "ok": true,
+     "n": "Đủ ≥ 2 dấu hiệu: kích thích, mắt trũng, khát uống háo hức, nếp véo da chậm (WHO 2013 Bảng 12; QĐ 3312 mục 3.1). Sụt 5–10% cân. Oresol đút đúng cách mà không vào, ói lặp lại, phân toé nước liên tục."
+    },
+    {
+     "t": "Tiêu chảy cấp đỡ dần, không mất nước, tiếp tục theo dõi tại nhà",
+     "n": "Hết sốt, hết đau không có nghĩa là đỡ bệnh: cân, mắt, nếp véo da và lượng phân nói ngược lại."
+    },
+    {
+     "t": "Tiêu chảy cấp mất nước nặng",
+     "n": "Chưa: không li bì, còn uống háo hức, véo da chậm chứ chưa rất chậm (dưới 2 giây). Có thể thành nặng nếu để qua đêm."
+    },
+    {
+     "t": "Tả",
+     "n": "Phân vàng, không đục như nước vo gạo, không lượng khổng lồ, không dịch địa phương (QĐ 4178/2007 mục II). Tuyến trên cấy phân nếu thải phân tăng nhanh."
+    },
+    {
+     "t": "Lồng ruột",
+     "n": "Không khóc từng cơn, không phân máu, không khối, không ói mật (WHO 2013 Bảng 11)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết",
+     "n": "Đã hết sốt, tay chân ấm, đổ đầy mao mạch 2 giây, tỉnh, không ban; mạch nhanh giải thích được bằng mất dịch và đang quấy. Theo dõi lại sau bù dịch."
+    },
+    {
+     "t": "Hạ kali máu do tiêu chảy",
+     "n": "Bụng không chướng, trương lực bình thường (QĐ 3312 mục 3.1d); vẫn cần điện giải đồ ở tuyến trên."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển ngay tối nay tới khoa Nhi bệnh viện tỉnh để bù dịch qua ống thông dạ dày hoặc truyền tĩnh mạch đẳng trương",
+     "v": "c",
+     "n": "QĐ 3312 mục 5.1: thất bại bù dịch uống, nôn tái diễn thì phải theo dõi tại cơ sở y tế. Đường bù: ống thông dạ dày được ưu tiên (ESPGHAN/ESPID 2014 mục 8.3; IDSA 2017 khuyến cáo 40); truyền khi uống mãi không cải thiện, ói dai dẳng (ESPGHAN mục 8.4) hoặc mất nước kèm uống không đủ (QĐ 4068 mục 1.2). Cả hai đúng, tuyến trên chọn."
+    },
+    {
+     "t": "Trên đường đi tiếp tục đút oresol từng thìa, không thay bằng nước ngọt hay nước lọc đơn thuần",
+     "v": "c",
+     "n": "WHO 2013 Chart 13 và QĐ 2341 (IMCI): cho uống từng ngụm oresol trên đường; ESPGHAN/ESPID 2014: tránh đồ uống nhiều đường."
+    },
+    {
+     "t": "Gọi báo trước và viết giấy chuyển: cân nặng trước bệnh và ở hai lượt khám, số lần phân, lượng oresol đã uống, số lần ói, sinh hiệu, thuốc đã dùng (kẽm; siro và kháng sinh đã ngưng)",
+     "v": "c",
+     "n": "Bàn giao đủ để nơi nhận không phải hỏi lại từ đầu (thực hành chuyển tuyến)."
+    },
+    {
+     "t": "Giải thích cho mẹ và bà vì sao phải đi: uống không vào kịp lượng mất, chưa phải nguy kịch, tới viện làm gì; chốt một người đi cùng và việc mỗi người",
+     "v": "c",
+     "n": "Trấn an bằng sự thật cụ thể; đi lúc còn tỉnh và uống được là đi sớm, đúng lúc."
+    },
+    {
+     "t": "Cho 1 liều ondansetron rồi thử đút oresol thêm ít phút trong lúc chờ xe",
+     "v": "a",
+     "n": "ESPGHAN/ESPID 2014 mục 9.3.1 (làm tăng lượng phân); IDSA 2017 khuyến cáo 48 chỉ nêu cho trẻ trên 4 tuổi; QĐ 3312 mục 4.5 không dùng. Không được làm chậm chuyến đi."
+    },
+    {
+     "t": "Gọi xe cấp cứu thay vì taxi",
+     "v": "a",
+     "n": "Bé còn tỉnh, chưa sốc: xe nhà hoặc taxi kịp; gọi xe cấp cứu nếu có sẵn cũng được (phán đoán lâm sàng)."
+    },
+    {
+     "t": "Tiếp tục kẽm; không dùng lại siro và kháng sinh",
+     "v": "a",
+     "n": "QĐ 3312 mục 4.3; WHO 2013 mục 5.2."
+    },
+    {
+     "t": "Cho về thêm gói oresol, hẹn sáng mai",
+     "v": "w",
+     "n": "Đường uống đã thất bại, đang mất nước, phân liên tục."
+    },
+    {
+     "t": "Giữ lại phòng khám đút oresol theo Phác đồ B 4 giờ",
+     "v": "w",
+     "n": "Phác đồ B là đúng khi trẻ uống được (QĐ 3312 mục 4.1); ở đây đã thử nhiều giờ không vào, phòng khám đóng lúc 21 giờ."
+    },
+    {
+     "t": "Truyền một chai dịch tại phòng khám rồi cho về như bà yêu cầu",
+     "v": "w",
+     "n": "Không có người theo dõi đường truyền trẻ em, không điện giải đồ, không tính được dịch mất tiếp; dextrose đơn thuần làm tăng nguy cơ hạ natri (WHO 2013 mục 5.2.1)."
+    },
+    {
+     "t": "Kê kháng sinh trước khi chuyển",
+     "v": "w",
+     "n": "Phân nước, chưa nghi tả, không phải mất nước nặng (QĐ 3312 mục 4.2)."
+    },
+    {
+     "t": "Thuốc cầm đi ngoài để giảm mất nước trên đường",
+     "v": "w",
+     "n": "Loperamid không dùng cho trẻ (IDSA 2017 khuyến cáo 47; QĐ 3312 mục 4.5)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tiêu chảy cấp phân nước, ngày thứ 3",
+     "Có mất nước (sụt khoảng 7% so với trước bệnh)",
+     "Thất bại bù dịch bằng đường uống (không uống đủ, ói lặp lại, thải phân nhiều)",
+     "Chưa sốc; chưa thấy lồng ruột, nhiễm khuẩn huyết, tả hay biến chứng điện giải trên lâm sàng"
+    ],
+    "phan_tich_chan_doan": [
+     "'Đỡ một phần' đánh lừa: sốt và đau bụng lui trong khi dịch mất tăng. Lượt tái khám phải cân lại và khám lại đủ 4 dấu hiệu mất nước, không chỉ hỏi 'đỡ chưa'.",
+     "Phân biệt hồi phục chậm bình thường (còn đi ngoài nhưng uống đủ, cân giữ, không dấu mất nước) với thất bại sớm (cân tụt, xuất hiện dấu mất nước, oresol không vào).",
+     "Uống nước lọc háo hức không có nghĩa là bù đủ: nước lọc và nước ngọt không thay được muối."
+    ],
+    "phan_tich_xu_tri": [
+     "Quyết định chuyển không cần xét nghiệm: ngoài giờ, mẫu gửi đi sáng mai mới có, chờ là mất thời gian.",
+     "Lượng cần bù nếu đường uống còn làm được: 75 ml × 13,9 kg ≈ 1040 ml trong 4 giờ (QĐ 3312 mục 4.1), tức cỡ 1 thìa 5 ml mỗi 70 giây; từ trưa tới giờ mới vô chừng 200 ml.",
+     "Ở tuyến trên: ống thông dạ dày bơm oresol (ESPGHAN nêu 40–50 ml/kg trong 3–6 giờ) hoặc truyền dung dịch đẳng trương rồi quay lại đường uống. Nếu thành mất nước nặng: Ringer lactat 100 ml/kg (30 ml/kg ≈ 420 ml trong 30 phút, rồi 70 ml/kg ≈ 970 ml trong 2,5 giờ; QĐ 3312 Phác đồ C) hoặc NaCl 0,9% 20 ml/kg/giờ trong 2–4 giờ (ESPGHAN/ESPID 2014 mục 8.5.1).",
+     "Với người mẹ sợ bệnh viện: đổi 'phải nhập viện vì nặng' thành 'đi bây giờ để đừng nặng'. Nói rõ tới nơi sẽ làm gì, giữ con bên mẹ, rửa tay để tránh lây."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol áp lực thẩm thấu thấp (trên đường chuyển)",
+      "ham_luong": "pha đúng lượng nước ghi trên gói",
+      "lieu": "Từng thìa 5 ml mỗi 1–2 phút, bé nhận được bao nhiêu cho bấy nhiêu",
+      "duong": "Uống",
+      "thoi_diem": "Từ lúc quyết định chuyển đến khi tới bệnh viện",
+      "so_ngay": "Trong khi chuyển",
+      "ghi_chu": "WHO 2013 Chart 13; QĐ 2341. Ói thì nghỉ 10 phút rồi cho chậm hơn."
+     }
+    ],
+    "dan_do": [
+     "Đi thẳng tới khoa Nhi, không ghé nhà hay tiệm thuốc; mang giấy chuyển, sổ tiêm, chai siro và vỏ gói kháng sinh.",
+     "Nhắc nhẹ cho lần sau: oresol không vô được thì đến ngay, không chờ tới giờ hẹn.",
+     "Dọc đường: bé lừ đừ, khó đánh thức, co giật, tay chân lạnh thì tới ngay cơ sở y tế gần nhất hoặc gọi 115.",
+     "Ra viện: ăn lại đủ bữa, uống đủ kẽm, thêm một bữa mỗi ngày sau khi hết tiêu chảy; không tự mua kháng sinh, thuốc cầm đi ngoài."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bác sĩ gọi báo khoa Nhi, viết giấy chuyển; bà ôm túi giấy tờ, mẹ vừa đi taxi vừa đút oresol từng thìa, hơn nửa giờ sau khi vào phòng khám thì tới nơi. Bệnh viện đo đường huyết 4,0 mmol/L, Na 136, K 3,3 mmol/L; vì bé vẫn ói và không chịu hợp tác nên truyền dịch đẳng trương mấy giờ đầu, sau đó uống được oresol và được bổ sung kali. Test rotavirus dương tính. Bé ra viện sau một ngày rưỡi, hết tiêu chảy vào ngày bệnh thứ 6, uống đủ kẽm, hai tuần sau cân 15,1 kg. Chẩn đoán xác lập: tiêu chảy cấp do rotavirus, có mất nước, thất bại bù dịch đường uống; không phải tả, lồng ruột hay nhiễm khuẩn huyết, cũng không phải ngộ độc siro. Chị Quế nói: 'Nghe bác sĩ nói đi để đừng nặng, em mới dám đi.' Bà nội nhận phần đút oresol cho lần sau.",
+ "nhieu": [
+  "Mọc răng, nằm quạt, cháo cá: lời giải thích trong nhà.",
+  "Mẹ tin mình mua siro giả nên con bị ngộ độc.",
+  "Hết sốt, bớt đau bụng ở lượt 2 làm tưởng bệnh đang lui.",
+  "Bé uống nước lọc ừng ực, trông như vẫn uống tốt."
+ ],
+ "bai_hoc_bien": [
+  "Mẫu giáo: lớp bán trú có bạn cùng bị là dữ kiện dịch tễ; trẻ sợ người lạ, phải khám mất nước khi bé còn đang yên.",
+  "Điển hình: giá trị nằm ở trình tự dấu hiệu nguy hiểm → độ mất nước → nguyên nhân → phác đồ, làm đủ ở cả hai lượt.",
+  "Đỡ một phần: cân và 4 dấu hiệu mất nước quyết định, không phải nhiệt độ.",
+  "Sợ hãi quá mức: trấn an bằng dữ kiện khám và dấu hiệu quay lại, không bằng xét nghiệm hay truyền dịch chiều lòng.",
+  "Ngoài giờ, không kỹ thuật viên: tiêu chảy cấp quyết định được bằng lâm sàng; kết quả sáng mai không cứu quyết định tối nay.",
+  "Sau dùng thực phẩm chức năng, kháng sinh 3 ngày: ngưng cả hai nhưng không vội gán nguyên nhân.",
+  "Gia đình thúc ép: hỏi ai muốn gì, giao việc cho bà và ba thay vì chiều theo.",
+  "Chuyển tuyến kịp thời: chuyển khi đường uống thất bại, trước khi có sốc; chuẩn bị, bàn giao, cho uống dọc đường."
+ ],
+ "diem_nho": [
+  "Xếp độ mất nước cần ít nhất 2 dấu hiệu; làm lại ở mỗi lần khám.",
+  "Không mất nước: oresol sau mỗi lần đi ngoài, kẽm, ăn tiếp, dặn dấu hiệu quay lại.",
+  "Kẽm 5 mg (WHO 2024) hoặc 20 mg (QĐ 3312) mỗi ngày, 10–14 ngày.",
+  "Thất bại bù dịch uống là chỉ định chuyển, dù chưa có sốc.",
+  "Hỏi siro, thực phẩm chức năng: đọc nhãn, chú ý sorbitol."
+ ],
+ "nguon": [
+  "Bộ Y tế, QĐ 3312/QĐ-BYT 2015 (TL-0037): Tiêu chảy cấp mục 1–5; Tiêu chảy kéo dài mục 2; Co giật do sốt.",
+  "Bộ Y tế, QĐ 4068 – Quy trình chuyên môn điều trị bệnh tiêu chảy cấp ở trẻ em: ô [1], [6], [7B], [8], mục 1.2.",
+  "Bộ Y tế, QĐ 2341/QĐ-BYT 2024 – Xử trí lồng ghép chăm sóc trẻ bệnh (IMCI).",
+  "Bộ Y tế, QĐ 4178/QĐ-BYT 2007 – Hướng dẫn chẩn đoán, điều trị bệnh tả.",
+  "WHO 2013, Pocket book of hospital care for children: mục 4.4, chương 5 (Bảng 11, 12, mục 5.2, Chart 13–15).",
+  "WHO 2024, Guideline on management of pneumonia and diarrhoea in children up to 10 years of age: khuyến cáo 1a, 3a, 3c, 4a, 5.",
+  "ESPGHAN/ESPID 2014, Guidelines for management of acute gastroenteritis in children: mục 8, 9.3 và phần dinh dưỡng.",
+  "ESPGHAN 2023, Probiotics for pediatric gastrointestinal disorders.",
+  "IDSA 2017, Infectious diarrhea guideline: khuyến cáo 18, 40, 41, 47, 48.",
+  "WHO AWaRe antibiotic book 2022: Bảng 3.1.",
+  "NICE NG143 (2021), Fever in under 5s: 1.6.4–1.6.5."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 27/12/2026. Tài liệu đã đọc: TL-0037 (Tiêu chảy cấp, Tiêu chảy kéo dài, Co giật do sốt), QĐ 4068 và QĐ 2341 (kho cũ), TL-0176, TL-0250 (mục 4.4, chương 5), TL-0245, TL-0268 (mục 8, 9.3), TL-0258, TL-0230, TL-0018, TL-0262.",
+  "Không có trong tài liệu đã tải: liều ondansetron (ca không nêu liều); thành phần và độ an toàn của siro bán trên mạng; lượng sorbitol gây tiêu chảy ở trẻ; tiêu chuẩn riêng cho gọi xe cấp cứu; nội dung giấy chuyển tuyến (ghi theo thực hành).",
+  "Sổ mâu thuẫn đã áp dụng: kẽm, probiotic, ondansetron (TH-0630/NH-0435), mốc tái khám (NH-0466), ăn thêm bữa (TH-0665), tốc độ truyền (TH-0578), ống thông dạ dày hay truyền (TH-0715).",
+  "Thiết kế: bà nội mua kháng sinh và mẹ mua siro để mỗi người có một phần, không đổ lỗi một phía. Cân nặng, sinh hiệu, tên người là hư cấu."
+ ]
+}
