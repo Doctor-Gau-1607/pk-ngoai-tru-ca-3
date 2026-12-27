@@ -1,0 +1,810 @@
+{
+ "ma_ca": "NH-0335",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_viem_tai_giua_cap",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Viêm tai giữa cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm xương chũm",
+   "Viêm màng não"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Mang chẩn đoán tự tra trên mạng",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng",
+  "ly_do_that_su_den_kham": "Bạn bè có bệnh tương tự"
+ },
+ "benh_nhan": {
+  "ten": "Mạc Hải Đường",
+  "tuoi": 10,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 5",
+  "can_nang": 34,
+  "chieu_cao": 139,
+  "xung_ho": "Bé xưng 'con', gọi bác sĩ là 'bác sĩ'. Mẹ xưng 'em', gọi bác sĩ là 'bác sĩ', gọi bé là 'Đường' hoặc 'con bé'.",
+  "tinh_cach": "Đường ít nói, thích vẽ, sợ kim nên hỏi gì cũng đáp 'con không sao'. Chị Loan (37 tuổi, công nhân may) nhanh miệng, chu đáo, hay tra điện thoại, đã chụp màn hình sẵn một bài 'viêm xoang ở trẻ em'; xin nghỉ ca khó nên muốn lấy thuốc xong về ngay.",
+  "kieu_nhieu": "Mang chẩn đoán tự tra trên mạng: chị mở đầu bằng 'con em bị viêm xoang, em tra rồi', trả lời nghiêng về mũi xoang và xin đơn giống toa của bạn con. Nếu bác sĩ gạt đi, chị khăng khăng và kể ít hơn; nếu bác sĩ ghi nhận phần đúng (có sổ mũi, nhức đầu) rồi cho chị biết soi tai thấy gì, chị chịu nghe. Lượt sau chị lại mang một lời giải thích mới đọc được.",
+  "nguoi_nha": "Mẹ bé (chị Loan) đi cùng và trả lời phần lớn (nguoi_noi = nguoi_nha). Hỏi thẳng Đường về tai, chỗ đau, giấc ngủ thì bé trả lời ngắn (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Loan)",
+  "ngoai_hinh": {
+   "da": "#e3ae86",
+   "toc": "#1f1713",
+   "kieuToc": "buoc",
+   "ao": "#7a9e6f",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a47c",
+    "toc": "#2a1d16",
+    "kieuToc": "dai",
+    "ao": "#5f7fb5",
+    "aoKieu": "somi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé sốt, nhức đầu, nghẹt mũi sau đợt lạnh; mẹ nói 'con bị viêm xoang', xin thuốc",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái 10 tuổi, 34 kg, mẹ đưa đến vì sốt từ đêm qua, nhức đầu, nghẹt mũi. Sinh hiệu: nhiệt 38,4 °C, mạch 104 l/p, nhịp thở 22 l/p, HA 100/64, SpO₂ 99%. Bé tỉnh, mệt, tự đi vào, trả lời được.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Đường tỉnh, uống được nước, cổ mềm, chưa thấy biến chứng cấp nào: không thuộc nhóm nhiễm khuẩn toàn thân nặng hay biến chứng phải vào viện (NICE NG91 khuyến cáo 1.1.14). WHO xếp viêm tai giữa cấp vào điều trị ngoại trú (WHO 2013 mục 6.7.2). Nằm viện khiến bé nghỉ học, mẹ mất nhiều ca làm và dễ phải lấy máu, đặt kim là thứ bé sợ nhất, trong khi kháng sinh uống tại nhà là đủ.",
+    "chuyen_tuyen": "Chuyển tuyến ngay hôm nay là quá tay: màng nhĩ chưa thủng, sau tai bình thường, không dấu màng não; NICE NG91 (khuyến cáo 1.1.14) chỉ chuyển khi nhiễm khuẩn toàn thân nặng hoặc có biến chứng cấp. Hai mẹ con đi hơn 20 km, chờ đợi giữa trời lạnh khi bé đang sốt, và liều kháng sinh đầu bị chậm lại. Điều bé cần là dùng đúng kháng sinh ngay và được hẹn khám lại có mốc rõ (AAP 2013 KAS 3A, KAS 4C)."
+   },
+   "loi_mo": "Bác sĩ ơi, con em bị viêm xoang, em tra trên mạng rồi: nhức đầu, nghẹt mũi, sốt, đúng hết. Bác sĩ kê cho cháu thuốc xoang với khí dung giống bạn nó được không, em xin nghỉ có nửa buổi.",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "100/64",
+    "nhiet": "38,4",
+    "nhip_tho": 22,
+    "spo2": 99,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đêm qua bé sốt 39,2 °C (mẹ đo ở nách), kêu nhức đầu bên trái, bỏ cơm tối, ngủ trằn trọc. Mấy hôm nay nghẹt mũi, sổ mũi. Mẹ tra mạng thấy giống viêm xoang nên xin thuốc xoang.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, chẩn đoán mẹ mang đến; sốt ≥ 39 °C trong 48 giờ"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Sáu ngày trước có đợt không khí lạnh về; sáng nào bé cũng ngồi sau xe máy đi học. Hôm sau bắt đầu hắt hơi, sổ mũi nước trong, nghẹt mũi, ho húng hắng ít.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau đợt không khí lạnh: viêm mũi họng đi trước"
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Nước mũi trong, hai hôm nay hơi đục, lượng ít, không hôi, không đặc xanh; từ đầu đến giờ chưa lúc nào đỡ rồi nặng lại. Không đau nhức vùng má, trán.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đánh giá giả thuyết viêm xoang"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Hỏi 'con đau tai không' thì bé lắc đầu. Hỏi kỹ hơn: ba ngày nay tai trái 'bị bít', nói nghe tiếng mình vang trong đầu, nuốt thì lách tách; đêm nằm thấy tức, nhoi nhói trong tai trái, khoảng 2–3/10, 'không phải đau, chỉ khó chịu'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi thẳng bé về tai bằng cách khác ('tai có bít, ù, tức, nghe lạ không', 'nghe cô giảng rõ không'), hỏi riêng tai trái, hoặc hỏi lại sau khi soi tai.",
+     "k": 1,
+     "y": "Đầy tai, tự thính, tức tai trên 48 giờ: đau tai nhẹ mà bé không gọi là đau"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Hôm qua ở lớp bé phải xoay tai phải về phía cô; mẹ gọi từ bên trái bé không quay lại. Thứ Sáu tới thi nghe tiếng Anh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nghe kém tai trái"
+    },
+    {
+     "id": "nhuc_dau",
+     "noi_dung": "Nhức âm ỉ vùng thái dương trái, tăng khi sốt, uống thuốc thì đỡ. Không nôn, không sợ ánh sáng, không đau cổ, không lơ mơ, không co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhức đầu: rà dấu hiệu màng não"
+    },
+    {
+     "id": "bien_chung",
+     "noi_dung": "Không sưng, không đau sau tai; không chảy mủ, chảy máu tai; không chóng mặt; miệng không méo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu biến chứng, chưa thủng màng nhĩ"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Hai ngày trước mẹ mua ở quầy thuốc đầu chợ 6 gói giấy không nhãn: mỗi gói một viên trắng, nửa viên vàng và ít bột; người bán nói 'có hạ sốt, thuốc mũi, có cả kháng sinh cho khỏi bội nhiễm'. Bé đã uống 5 gói (ngày 2 gói), gói cuối lúc 6 giờ rưỡi sáng nay; còn 1 gói trong cặp. Không biết tên, liều thuốc nào.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi cụ thể thuốc tự mua, gói thuốc ở quầy, thuốc không nhãn (hỏi chung thì mẹ chỉ nói 'có uống thuốc cảm').",
+     "k": 1,
+     "y": "Thuốc không rõ loại, có thể có kháng sinh và hạ sốt"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa từng viêm tai, chưa đặt ống tai, không bơi, không ngoáy tai. Không dị ứng thuốc, kể cả penicillin. Không bệnh mạn tính. Tiêm chủng theo lịch hồi nhỏ, mẹ còn giữ sổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử tai, dị ứng, bệnh nền"
+    },
+    {
+     "id": "theo_doi_duoc",
+     "noi_dung": "Nhà cách phòng khám 4 km, mẹ có điện thoại, bà ngoại ở cùng trông được bé ban ngày. Ba ngày nữa mẹ đổi ca, đưa bé lại được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng theo dõi và tái khám"
+    },
+    {
+     "id": "ban",
+     "noi_dung": "Mỹ Anh ngồi cùng bàn tuần trước cũng sốt, nhức đầu, sổ mũi sau đợt lạnh, phòng mạch nói viêm xoang, uống thuốc 5 ngày thì khỏi; mẹ bạn gửi ảnh toa cho chị Loan. Nhóm phụ huynh còn đồn một em khối 6 nằm viện 'vì viêm màng não' (chưa ai xác nhận, Đường không chơi cùng). Chị đi khám vì sợ 'xoang để lâu lên não', muốn đúng toa như của Mỹ Anh.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi chị lo điều gì nhất, vì sao nghĩ là viêm xoang, quanh bé có ai bệnh giống vậy.",
+     "k": 1,
+     "y": "Lý do thật: bạn bè có bệnh tương tự; nỗi sợ viêm màng não"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Nghe nhắc lấy máu hay chụp phim, Đường rụt tay, mắt đỏ lên: 'Con không lấy máu đâu'. Chị Loan đồng tình: 'Xoang thì khám là biết, lấy máu tội nó, chụp thì sợ tia'. Giải thích một lần chị hiểu nhưng vẫn không đồng ý; chịu để soi tai, đo bằng máy không kim.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Bác sĩ đề nghị xét nghiệm máu hoặc chụp phim.",
+     "k": 1,
+     "y": "Từ chối xét nghiệm"
+    },
+    {
+     "id": "ve_tranh",
+     "noi_dung": "Đường đang vẽ dở bức tranh dự thi của lớp, cứ hỏi mẹ chiều có được đi học không.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, má ửng đỏ, môi hơi khô, uống được nước, không li bì, không vẻ nhiễm độc.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Tai trái: ống tai sạch, không mủ; ấn nắp tai, kéo vành tai không đau. Màng nhĩ đỏ, đục, phồng mức vừa, mất tam giác sáng, không rõ cán búa, gần như không di động khi bơm hơi; không thủng. Tai phải: màng nhĩ xám bóng, tam giác sáng rõ, di động tốt. Mũi: niêm mạc phù đỏ, ít dịch nhầy đục loãng, không thấy mủ đặc. Họng đỏ nhẹ, amidan độ I, không giả mạc.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Nhìn từ phía sau: hai vành tai cân đối, rãnh sau tai hai bên rõ, da sau tai không đỏ, không sưng; ấn vùng xương chũm hai bên không đau. Vài hạch góc hàm trái nhỏ, mềm, di động. Cổ mềm. Ấn vùng trán, hai má không đau.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trả lời đúng. Cổ mềm, Kernig và Brudzinski âm tính, không sợ ánh sáng. Nhắm mắt kín, nhe răng cân đối, không rung giật nhãn cầu, đi thẳng vững.",
+     "k": 1
+    },
+    "am_thoa": {
+     "a": "Weber lệch sang trái. Rinne tai trái âm tính (nghe qua xương lâu hơn qua khí), tai phải dương tính.",
+     "k": 1
+    },
+    "nghe_thi_tham": {
+     "a": "Tai phải lặp đúng các số thì thầm cách một cánh tay; tai trái chỉ đúng 2/6 số.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p. Không co lõm lồng ngực, rì rào phế nang rõ hai bên, phổi không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 22 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim nhanh đều 104 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, gan lách không to.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "Đường ôm tay, không chịu; chị Loan không đồng ý lấy máu. Không có kết quả.",
+     "n": "Không cần: chẩn đoán bằng soi tai; xét nghiệm máu chỉ khi nghi biến chứng (AWaRe 2022 tr. 41). Mẹ đã từ chối: ghi nhận, không ép."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Không lấy máu (mẹ và bé từ chối).",
+     "n": "Không cần, như công thức máu (AWaRe 2022 tr. 41)."
+    },
+    "xq_xoang": {
+     "v": "n",
+     "r": "Chị Loan không đồng ý chụp: 'khám thôi, khỏi chụp'. Không làm.",
+     "n": "Không cần: chưa đủ tiêu chuẩn lâm sàng nghĩ viêm xoang do vi khuẩn (IDSA ABRS 2012 khuyến cáo 1); phim không trả lời được câu hỏi về tai."
+    },
+    "ct_xoang": {
+     "v": "n",
+     "r": "Phòng khám không chụp CT; mẹ cũng không đồng ý.",
+     "n": "Không cần: không dấu biến chứng; nỗi lo 'lên não' giải quyết bằng khám thần kinh, không bằng CT."
+    },
+    "xq_schuller": {
+     "v": "a",
+     "r": "Mẹ không đồng ý chụp ('sợ tia'). Không làm.",
+     "n": "Không bắt buộc: AWaRe 2022 (tr. 42) không chụp khi chưa nghi biến chứng; QĐ 5643 (Viêm tai giữa cấp mục 4.3.3) thì nên chụp khi đang dùng kháng sinh. Ngừng ở lời từ chối là hợp lý."
+    },
+    "ct_xuong_thai_duong": {
+     "v": "n",
+     "r": "Không làm (phòng khám không chụp CT; mẹ không đồng ý).",
+     "n": "Chỉ cần khi nghi biến chứng (AWaRe 2022 tr. 42); sau tai hôm nay bình thường."
+    },
+    "cho_dich_nao_tuy": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không có chỉ định: cổ mềm, Kernig và Brudzinski âm tính, tỉnh táo (dấu hiệu màng não: QĐ 708 Viêm màng não mủ mục 3.1; WHO 2013 mục 6.3.1)."
+    },
+    "nhi_luong": {
+     "v": "a",
+     "r": "Bé chịu làm vì 'không đau, không kim'. Tai trái: nhĩ đồ dạng B (phẳng), thể tích ống tai bình thường. Tai phải: dạng A.",
+     "n": "Không bắt buộc khi đã soi có bơm hơi: xác nhận có dịch tai giữa bằng soi bơm hơi và/hoặc nhĩ lượng (AAP 2013 KAS 1C)."
+    },
+    "thinh_luc_do": {
+     "v": "a",
+     "r": "Mẹ xin để hết đợt bệnh: 'đang sốt, để nó nghỉ'.",
+     "n": "Không đổi xử trí hôm nay; nghe kém dẫn truyền là triệu chứng thường gặp của đợt này (QĐ 5643 Viêm tai giữa cấp mục 3.1.1). Đo lại nếu vẫn nghe kém khi đã khỏi."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tai giữa cấp tai trái, thể không điển hình (hầu như không kêu đau), mức nặng: sốt 39,2 °C trong 48 giờ, tức tai trái trên 48 giờ; chưa thủng, chưa biến chứng",
+     "ok": 1,
+     "n": "Màng nhĩ phồng vừa (AAP 2013 KAS 1A), kém di động = có dịch tai giữa (KAS 1C); phân mức nặng theo KAS 3A."
+    },
+    {
+     "t": "Viêm xoang cấp do vi khuẩn (chẩn đoán mẹ tra mạng)",
+     "n": "Chưa đủ: bệnh mới 5 ngày (chưa tới 10 ngày); không có sốt ≥ 39 °C kèm chảy mũi mủ hoặc đau mặt 3–4 ngày liền; chưa từng đỡ rồi nặng lại (IDSA ABRS 2012 khuyến cáo 1). Phần đúng của mẹ: bé có viêm mũi họng, là đường vào của viêm tai (QĐ 5643 mục 2)."
+    },
+    {
+     "t": "Viêm màng não",
+     "n": "Loại trên lâm sàng: tỉnh, cổ mềm, Kernig và Brudzinski âm tính, không sợ ánh sáng, không nôn (QĐ 708 Viêm màng não mủ mục 3.1). Vẫn dặn dấu hiệu quay lại."
+    },
+    {
+     "t": "Viêm xương chũm cấp",
+     "n": "Chưa có: không sưng đỏ, không đau sau tai, vành tai không bị đẩy (QĐ 5643 Viêm xương chũm mục 3.1.1)."
+    },
+    {
+     "t": "Viêm tai giữa ứ dịch",
+     "n": "Loại: có sốt, màng nhĩ đỏ phồng; ứ dịch đơn thuần là dịch tai giữa không kèm triệu chứng viêm cấp (AAP 2013, tr. e985)."
+    },
+    {
+     "t": "Viêm ống tai ngoài",
+     "n": "Loại: ống tai sạch, ấn nắp tai và kéo vành tai không đau (QĐ 5643 Viêm xương chũm mục 3.2)."
+    },
+    {
+     "t": "Cúm hoặc viêm mũi họng do virus đơn thuần",
+     "n": "Giải thích được sổ mũi, sốt nhưng không giải thích được màng nhĩ phồng và nghe kém một bên."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kháng sinh ngay hôm nay: amoxicillin–clavulanat (amoxicillin 90 mg/kg/ngày) hoặc amoxicillin liều cao 80–90 mg/kg/ngày; cho liều đầu tại phòng khám",
+     "v": "c",
+     "n": "Thể nặng: kháng sinh ngay (AAP 2013 KAS 3A; AWaRe 2022 tr. 39: sốt ≥ 39 °C; Italian 2025 khuyến cáo 2.1; QĐ 5643 mục 4.1). Cả hai thuốc đều là đầu tay (AAP 2013 Bảng 5). Nghiêng về có clavulanat vì gói không nhãn có thể có amoxicillin (AAP 2013 KAS 4B). Cách chọn khi kháng sinh trước không rõ loại: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thời gian kháng sinh 10 ngày",
+     "v": "c",
+     "n": "Trẻ có triệu chứng nặng: 10 ngày (AAP 2013, tr. e985); Italian 2025 khuyến cáo 4.1: 7 hoặc 10 ngày."
+    },
+    {
+     "t": "Giảm đau, hạ sốt: paracetamol 500 mg/lần (≈ 15 mg/kg), cách ít nhất 6 giờ, hoặc ibuprofen 200 mg; chỉ một thuốc",
+     "v": "c",
+     "n": "Phải đánh giá và điều trị đau (AAP 2013 KAS 2); NICE NG91 1.1.4. Liều: AWaRe 2022 tr. 39; paracetamol không quá 60 mg/kg/ngày (QĐ 708 Viêm màng não mủ mục 4.2)."
+    },
+    {
+     "t": "Ngưng gói thuốc không nhãn, giữ gói còn lại mang theo lần sau; không tự mua thêm",
+     "v": "c",
+     "n": "Không biết thành phần, liều nên không tính được liều hạ sốt cộng dồn hay kháng sinh đã dùng (nhận xét của người biên soạn)."
+    },
+    {
+     "t": "Trả lời giả thuyết 'viêm xoang' mà không gạt đi: nhận phần đúng (viêm mũi họng), cho biết soi tai thấy gì, giải thích vì sao không dùng toa của bạn; trấn an về viêm màng não bằng kết quả khám",
+     "v": "c",
+     "n": "Cha mẹ cần được thông tin, giải thích (Luật KBCB 15/2023 Điều 9 khoản 1); theo dõi hay đổi thuốc đều dựa trên sự hợp tác của chị. Toa của bạn kê cho trẻ khác, bệnh khác."
+    },
+    {
+     "t": "Ghi nhận mẹ từ chối lấy máu, chụp phim: giải thích một lần, không ép, ghi hồ sơ; chẩn đoán bằng soi tai bơm hơi, hẹn khám lại, nêu trước dấu hiệu khi đó phải làm thêm hoặc đi tuyến trên",
+     "v": "c",
+     "n": "Không bị ép buộc khám chữa bệnh (Luật KBCB 15/2023 Điều 10 khoản 4); trẻ chưa thành niên theo quyết định người đại diện (Điều 15 khoản 3a); từ chối thì cam kết bằng văn bản sau tư vấn (Điều 13 khoản 1). Hôm nay chưa xét nghiệm nào đổi cách chữa (AWaRe 2022 tr. 41–42)."
+    },
+    {
+     "t": "Rửa mũi nước muối sinh lý, xì từng bên mũi",
+     "v": "c",
+     "n": "QĐ 5643 Viêm tai giữa cấp mục 4.2 (điều trị mũi họng kèm theo), mục 6 (không xì bịt cả hai bên)."
+    },
+    {
+     "t": "Hẹn khám lại sau 3 ngày; quay lại ngay nếu sưng đau sau tai, vành tai vểnh ra, nhức đầu dữ dội, nôn, cứng cổ, sợ ánh sáng, lơ mơ, co giật, méo miệng, chóng mặt, chảy mủ tai",
+     "v": "c",
+     "n": "Đánh giá lại nếu không đỡ sau 48–72 giờ (AAP 2013 KAS 4C); biến chứng cấp cần vào viện (NICE NG91 1.1.14; QĐ 5643 Viêm tai giữa cấp mục 5.2)."
+    },
+    {
+     "t": "Chỉ giảm đau, chờ 48–72 giờ có hẹn chắc chắn hoặc đơn kháng sinh dự phòng",
+     "v": "a",
+     "n": "NICE NG91 1.1.8, 1.1.10 cho phép khi trẻ không có biểu hiện toàn thân rất nặng. Không là đáp án chính vì AAP 2013 (KAS 3A) và Italian 2025 (khuyến cáo 2.1) khuyên kháng sinh ngay cho thể này."
+    },
+    {
+     "t": "Kháng sinh 7 ngày (hoặc 5 ngày)",
+     "v": "a",
+     "n": "7 ngày: Italian 2025 khuyến cáo 4.1. 5 ngày (AWaRe 2022 tr. 39), 5–7 ngày (NICE NG91 Bảng 1): áp dụng chung, ít hợp với thể nặng."
+    },
+    {
+     "t": "Amoxicillin 1 g × 2 lần/ngày theo dải cân ≥ 20 kg",
+     "v": "a",
+     "n": "AWaRe 2022 tr. 39. Với bé 34 kg là khoảng 59 mg/kg/ngày, thấp hơn mức 80–90 mg/kg/ngày (AAP 2013 Bảng 5)."
+    },
+    {
+     "t": "Corticoid uống hoặc chích rạch màng nhĩ ngay hôm nay",
+     "v": "a",
+     "n": "QĐ 5643 có kháng viêm corticoid (mục 4.3.3) và chích rạch khi toàn thân xấu, màng nhĩ căng phồng (mục 4.3.1). AAP 2013 (Bảng 5, chú thích b) để chọc hút khi thất bại điều trị và cần người thạo; NICE NG91 không thấy lợi ích rõ của corticoid."
+    },
+    {
+     "t": "Không kháng sinh và cũng không hẹn khám lại",
+     "v": "w",
+     "n": "Theo dõi chờ chỉ được khi bảo đảm khám lại và bắt đầu kháng sinh nếu không đỡ trong 48–72 giờ (AAP 2013 KAS 3D; Italian 2025 khuyến cáo 1.5)."
+    },
+    {
+     "t": "Kê theo toa của bạn: thuốc 'xoang', kháng histamin, thuốc co mạch, khí dung",
+     "v": "w",
+     "n": "Thuốc chống sung huyết và kháng histamin không giúp triệu chứng viêm tai giữa cấp (NICE NG91 1.1.6); toa của người khác bỏ sót tai."
+    },
+    {
+     "t": "Ép giữ bé lấy máu, hoặc dọa 'không xét nghiệm thì không kê thuốc'",
+     "v": "w",
+     "n": "Trái quyền không bị ép buộc (Luật KBCB 15/2023 Điều 10 khoản 4); xét nghiệm không cần để chẩn đoán (AWaRe 2022 tr. 41)."
+    },
+    {
+     "t": "Chuyển tuyến tai mũi họng ngay hôm nay",
+     "v": "w",
+     "n": "Chưa có biến chứng cấp hay nhiễm khuẩn toàn thân nặng (NICE NG91 1.1.14); làm chậm liều kháng sinh đầu."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tai giữa cấp tai trái (màng nhĩ phồng, có dịch tai giữa), chưa thủng",
+     "Mức nặng: sốt 39,2 °C trong 48 giờ; tức tai trái trên 48 giờ",
+     "Biểu hiện không điển hình: chủ yếu đầy tai, tự thính, nghe kém, nhức đầu; không tự kêu đau tai",
+     "Trên nền viêm mũi họng sau đợt không khí lạnh",
+     "Chưa biến chứng: không viêm xương chũm, không dấu màng não",
+     "Đã uống 5 gói thuốc không rõ loại; mẹ và bé từ chối xét nghiệm"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm: hỏi mốc khởi phát → hỏi tai dù mẹ chỉ nói mũi → hỏi thuốc đã uống → soi hai tai có bơm hơi → sờ sau tai, khám màng não → mới bàn đến xoang.",
+     "Không điển hình ở đâu: thể điển hình là đau tai dữ dội kèm sốt cao (QĐ 5643 Viêm tai giữa cấp mục 3.1.1), còn Đường chỉ kêu nhức đầu, nghẹt mũi. Đau tai chỉ gặp ở khoảng 50–60% trẻ viêm tai giữa cấp trong các nghiên cứu (AAP 2013, tr. e970). Đầy tai, tự thính, nghe kém là triệu chứng QĐ 5643 (mục 3.1.1) có nêu.",
+     "Vì sao vẫn nghĩ tới: trẻ sốt sau vài ngày viêm mũi họng thì phải soi tai; viêm mũi họng qua vòi Eustache là nguyên nhân chính (QĐ 5643 mục 2).",
+     "Chốt chẩn đoán bằng tai, không bằng lời kể: phồng màng nhĩ vừa đến nhiều là đủ (AAP 2013 KAS 1A); không có dịch tai giữa thì không chẩn đoán (KAS 1C).",
+     "Cái suýt làm bỏ sót: mẹ đưa sẵn chẩn đoán 'viêm xoang', toa của bạn, và bé đáp 'không đau'.",
+     "Vì sao là mức nặng: sốt ≥ 39 °C hoặc đau tai từ 48 giờ, kể cả đau nhẹ kéo dài (AAP 2013 KAS 3A, Bảng 4 chú thích b). Hỏi ra chữ 'tức, nhoi nhói' ba ngày là đổi mức xử trí.",
+     "Loại trừ viêm màng não bằng khám; viêm xương chũm bằng nhìn từ sau, so hai rãnh sau tai, ấn xương chũm."
+    ],
+    "phan_tich_xu_tri": [
+     "Kháng sinh ngay: AAP 2013, AWaRe 2022, Italian 2025, QĐ 5643 cùng hướng cho thể này. NICE NG91 cho phép kê dự phòng nếu toàn trạng không rất nặng: chấp nhận khi hẹn lại chắc chắn.",
+     "Thuốc không rõ loại: không loại được việc bé vừa dùng amoxicillin liều thấp, nên đơn chính chọn amoxicillin–clavulanat (AAP 2013 KAS 4B); amoxicillin liều cao đơn thuần cũng là đầu tay (Bảng 5).",
+     "Hai cách chia: AAP 2013 dùng chế phẩm 14:1 chia 2 lần; Italian 2025 (khuyến cáo 3.3, 5) chia 3 lần, ghép amoxicillin–clavulanat 40 mg/kg/ngày với amoxicillin 50 mg/kg/ngày để clavulanat dưới 10 mg/kg/ngày. Khác nhau do biệt dược sẵn có và năm; cả hai đúng.",
+     "Từ chối xét nghiệm: tôn trọng và không mất gì hôm nay, vì chẩn đoán nằm ở đèn soi tai. Ghi hồ sơ, hẹn mốc, nói trước khi nào sẽ cần làm thêm.",
+     "Theo dõi: khám lại sau 48–72 giờ nếu không đỡ (AAP 2013 KAS 4C); hẹn cố định 3 ngày vì đã sốt cao và kháng sinh trước đó không rõ."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin–clavulanat",
+      "ham_luong": "Chế phẩm tỉ lệ 14:1 (AAP 2013) hoặc 7:1 kèm amoxicillin đơn (Italian 2025). Biệt dược sẵn có ở Việt Nam: không có trong tài liệu đã tải",
+      "lieu": "Cách 1 (14:1): amoxicillin 90 mg/kg/ngày + clavulanat 6,4 mg/kg/ngày chia 2: mỗi lần ≈ 1.530 mg amoxicillin + 109 mg clavulanat. Cách 2 (7:1, chia 3): mỗi lần ≈ 450 mg amoxicillin + 65 mg clavulanat, thêm amoxicillin đơn ≈ 570 mg",
+      "duong": "Uống",
+      "thoi_diem": "Liều đầu tại phòng khám, sau đó cách đều",
+      "so_ngay": "10 ngày (hoặc 7 ngày theo Italian 2025 khuyến cáo 4.1)",
+      "ghi_chu": "AAP 2013 Bảng 5 (tr. e983), tr. e985; Italian 2025 khuyến cáo 3.3 (chia 3 lần); tỉ lệ ghép 40 + 50 mg/kg lấy từ khuyến cáo 5, vốn viết cho ca không đỡ với amoxicillin. Thấp hơn: AWaRe 2022 tr. 39 (≥ 20 kg: 500 mg × 3 hoặc 1 g × 2). Trần liều ngày cho trẻ lớn: không có trong tài liệu đã tải. Có thể thay bằng amoxicillin đơn 80–90 mg/kg/ngày (≈ 2.700–3.060 mg/ngày)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg/lần (≈ 14,7 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau hoặc sốt làm bé khó chịu, cách ít nhất 6 giờ",
+      "so_ngay": "Những ngày còn đau, sốt; tối đa 4 lần/ngày (≈ 59 mg/kg)",
+      "ghi_chu": "AWaRe 2022 tr. 39 (≥ 30 kg: 500 mg–1 g); QĐ 708 Viêm màng não mủ mục 4.2 (≤ 60 mg/kg/ngày, dùng mức thận trọng hơn). Có thể thay bằng ibuprofen 200–400 mg mỗi 6–8 giờ, không dùng cùng lúc. Liều sáng nay trong gói không nhãn: không biết, nên cách 6 giờ kể từ gói cuối."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Chai nhỏ mũi",
+      "lieu": "Nhỏ hoặc rửa mỗi bên mũi rồi xì từng bên",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Khi nghẹt mũi",
+      "so_ngay": "Trong đợt bệnh",
+      "ghi_chu": "QĐ 5643 Viêm tai giữa cấp mục 4.2, mục 6. Số lần mỗi ngày: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Bệnh của con ở tai giữa bên trái, đi theo đợt cảm do lạnh; chưa phải viêm xoang, chưa có dấu hiệu viêm màng não.",
+     "Uống kháng sinh đúng giờ, đủ ngày dù con đã hết sốt. Có thể đi ngoài lỏng (AAP 2013 ghi nhận kháng sinh làm tăng tiêu chảy); nổi ban, khó thở, sưng môi mắt thì đến ngay.",
+     "Ngưng gói thuốc ở quầy, mang gói còn lại đến lần sau. Không dùng toa của bạn.",
+     "Đến ngay nếu: sưng, đỏ, đau sau tai, vành tai vểnh ra; nhức đầu dữ dội, nôn, cứng cổ, sợ sáng, lơ mơ, co giật; méo miệng; chóng mặt; chảy mủ tai (NICE NG91 1.1.14; QĐ 5643 mục 5.2).",
+     "Khám lại sau 3 ngày, sớm hơn nếu con nặng lên (AAP 2013 KAS 4C).",
+     "Nghỉ học khi còn sốt; xin cô cho ngồi gần, hỏi hoãn phần thi nghe."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 ngày",
+   "tiep_don": "Tái khám theo hẹn sau 3 ngày uống kháng sinh. Mẹ nói bé sốt lại từ đêm qua, đau sau tai trái. Sinh hiệu: nhiệt 38,6 °C, mạch 112 l/p, nhịp thở 22 l/p, HA 102/64, SpO₂ 99%. Bé tỉnh, mệt, nghiêng đầu giữ tai trái.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Đổi sang một kháng sinh uống khác rồi cho về thì ổ viêm trong xương chũm không được dẫn lưu, không được dùng kháng sinh tiêm và không ai theo dõi. Viêm xương chũm không điều trị đúng có thể dẫn tới viêm màng não, áp xe não (WHO 2013 mục 6.7.1), liệt dây VII, viêm mê nhĩ (QĐ 5643 Viêm xương chũm mục 5). Mẹ đang tin đây là 'hạch' nên rất dễ chườm nóng ở nhà thêm vài ngày.",
+    "theo_doi": "Giữ bé nằm theo dõi ở phòng khám thêm một, hai ngày là mất thời gian: ở đây không có CT, không có bác sĩ tai mũi họng để dẫn lưu khi cần. Biến chứng cấp như viêm xương chũm là chỉ định chuyển bệnh viện (NICE NG91 khuyến cáo 1.1.14). Đến lúc thấy phập phều sau tai hay cứng cổ mới chuyển thì đã muộn hơn một bước."
+   },
+   "loi_mo": "Bác sĩ ơi, em cho uống đủ thuốc mà đêm qua nó sốt lại. Sau tai nổi cục, em tra thì là hạch do viêm họng, chườm ấm với uống thuốc tiêu viêm là xẹp. Bác sĩ đổi thuốc mạnh hơn cho cháu nhé.",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "102/64",
+    "nhiet": "38,6",
+    "nhip_tho": 22,
+    "spo2": 99,
+    "canh_bao": [
+     "nhiet",
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Hai ngày đầu sốt giảm còn 37,6–38 °C, mẹ tưởng đang đỡ. Đêm qua sốt lại 38,9 °C, đến sáng vẫn nóng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau 72 giờ"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Bà ngoại và mẹ chia nhau cho uống, đủ mọi liều trong 3 ngày, không nôn; đi ngoài hơi lỏng 1–2 lần/ngày, không nổi ban. Gói thuốc ở quầy đã ngưng, mẹ mang gói còn lại đến.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà tuân thủ, tác dụng phụ trước khi kết luận thất bại"
+    },
+    {
+     "id": "sau_tai",
+     "noi_dung": "Từ chiều qua đau phía sau tai trái, nằm nghiêng trái không được, không cho mẹ chải tóc bên đó. Hỏi 'đau tai không' bé vẫn lắc: 'đau ở đằng sau cơ'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau sau tai mới xuất hiện"
+    },
+    {
+     "id": "nghe_2",
+     "noi_dung": "Tai trái nghe còn kém hơn hôm đầu, vẫn bít.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tai không cải thiện"
+    },
+    {
+     "id": "am_tinh",
+     "noi_dung": "Không nôn, nhức đầu âm ỉ không tăng nhiều, không cứng cổ, không sợ sáng, không lơ mơ, không co giật, không chóng mặt, miệng không méo, mắt không lác, không nhìn đôi, không chảy mủ tai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu biến chứng nội sọ, liệt dây thần kinh"
+    },
+    {
+     "id": "mang",
+     "noi_dung": "Chị tra 'cục sau tai ở trẻ' ra 'hạch do viêm họng, chườm ấm'. Tối qua đã chườm khăn nóng; hàng xóm khuyên đắp lá, chị chưa đắp.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Chẩn đoán tự tra lần hai"
+    },
+    {
+     "id": "ban_2",
+     "noi_dung": "Mỹ Anh uống 5 ngày là khỏi nên chị sốt ruột: 'sao con em uống thuốc xịn hơn mà không hết, hay cho truyền chai nước'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "gio_thuoc",
+     "noi_dung": "Liều kháng sinh gần nhất lúc 6 giờ sáng nay; paracetamol 500 mg lúc 5 giờ sáng. Bé ăn cháo lúc 6 giờ. Hiện khoảng 11 giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ghi vào giấy chuyển"
+    },
+    {
+     "id": "tu_choi_2",
+     "noi_dung": "Mẹ và bé vẫn không chịu lấy máu, chụp phim ở phòng khám. Nghe chuyển tỉnh, chị ngập ngừng: 'đi là mất ngày công, ở đây đổi thuốc thử hai hôm được không'. Được giải thích cụ thể vì sao sau tai là chuyện khác, chị đồng ý đi ngay, gọi bố bé về chở.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Bác sĩ đề nghị xét nghiệm hoặc chuyển tuyến.",
+     "k": 1,
+     "y": "Từ chối xét nghiệm; thuyết phục chuyển tuyến"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, nhăn mặt khi xoay đầu, môi hơi khô, còn uống được.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Nhìn từ phía sau: vành tai trái nhô ra trước và thấp hơn tai phải; rãnh sau tai trái mờ, da trên đó hồng, ấm, hơi phù. Ấn xương chũm trái đau chói, bé rụt đầu; chưa phập phều. Sau tai không sờ thấy hạch riêng. Cổ mềm.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Tai trái: ống tai không mủ; ấn nắp tai không đau. Màng nhĩ đỏ sẫm, phồng nhiều hơn lần trước, mất hết mốc giải phẫu, chưa thủng. Tai phải bình thường. Mũi còn ít dịch trong; họng không đỏ thêm.",
+     "k": 1
+    },
+    "am_thoa": {
+     "a": "Weber lệch trái; Rinne tai trái âm tính, tai phải dương tính.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trả lời đúng. Cổ mềm, Kernig và Brudzinski âm tính. Mặt cân đối, vận nhãn đủ hướng, không rung giật nhãn cầu, đi thẳng vững.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không mày đay.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p, không co lõm lồng ngực, phổi không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 22 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim nhanh đều 112 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "a",
+     "r": "Mẹ và bé không đồng ý lấy máu ở đây: 'lên tỉnh rồi tính'.",
+     "n": "Công thức máu thuộc đánh giá viêm xương chũm (QĐ 5643 Viêm xương chũm mục 3.1.2) nhưng không đổi quyết định chuyển; không vì chờ máu mà giữ bé lại."
+    },
+    "crp": {
+     "v": "a",
+     "r": "Không lấy máu (từ chối).",
+     "n": "Không đổi quyết định chuyển."
+    },
+    "ct_xuong_thai_duong": {
+     "v": "a",
+     "r": "Phòng khám không chụp CT tại chỗ; mẹ cũng chưa đồng ý chụp.",
+     "n": "CT xương thái dương giúp chẩn đoán (QĐ 5643 Viêm xương chũm mục 3.1.2; AWaRe 2022 tr. 42), làm ở bệnh viện tỉnh. Ghi đề nghị vào giấy chuyển."
+    },
+    "xq_schuller": {
+     "v": "a",
+     "r": "Mẹ không đồng ý chụp.",
+     "n": "QĐ 5643 (Viêm xương chũm mục 3.1.2) có Schuller; không được trì hoãn chuyển để thuyết phục chụp."
+    },
+    "nhi_luong": {
+     "v": "n",
+     "r": "Bé đau, không cho đặt đầu dò.",
+     "n": "Màng nhĩ phồng đã thấy rõ; nhĩ lượng không thêm gì."
+    },
+    "cho_dich_nao_tuy": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không dấu màng não (QĐ 708 Viêm màng não mủ mục 3.1); có dấu thì chuyển cấp cứu, không chọc dò ở phòng khám."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tai giữa cấp tai trái thất bại điều trị sau 72 giờ, nghi biến chứng viêm xương chũm cấp (giai đoạn sớm, chưa phập phều); chưa có dấu màng não",
+     "ok": 1,
+     "n": "Sốt lại, đau sau tai, rãnh sau tai mờ, vành tai bị đẩy, ấn chũm đau chói trên nền màng nhĩ phồng (QĐ 5643 Viêm xương chũm mục 1, 3.1.1; WHO 2013 mục 6.7.1)."
+    },
+    {
+     "t": "Viêm hạch sau tai (điều mẹ tra được)",
+     "n": "Không sờ thấy hạch; hạch sau tai thường do viêm ống tai ngoài hay da đầu và rãnh sau tai còn nguyên (QĐ 5643 Viêm xương chũm mục 3.2c)."
+    },
+    {
+     "t": "Phản ứng xương chũm đơn thuần trong viêm tai giữa",
+     "n": "Phản ứng xương chũm chỉ ấn đau, xương chũm trông bình thường (QĐ 5643 Viêm tai giữa cấp mục 3.1.1); bé đã có sưng, vành tai bị đẩy."
+    },
+    {
+     "t": "Chưa đủ thời gian để thuốc có tác dụng",
+     "n": "Đã đủ 72 giờ, đúng liều; phải đánh giá lại khi không đỡ sau 48–72 giờ (AAP 2013 KAS 4C)."
+    },
+    {
+     "t": "Viêm màng não",
+     "n": "Hiện chưa có: cổ mềm, tỉnh, Kernig âm tính. Là biến chứng phải canh trên đường chuyển (WHO 2013 mục 6.7.1)."
+    },
+    {
+     "t": "Dị ứng kháng sinh",
+     "n": "Không ban, không mày đay; đi ngoài lỏng nhẹ không giải thích đau sau tai."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển ngay trong ngày lên bệnh viện đa khoa tỉnh có khoa Tai Mũi Họng",
+     "v": "c",
+     "n": "Viêm tai giữa kèm biến chứng cấp (viêm xương chũm) phải chuyển bệnh viện (NICE NG91 khuyến cáo 1.1.14); cần kháng sinh tiêm, CT, sẵn sàng dẫn lưu hoặc mổ (QĐ 5643 Viêm xương chũm mục 4; WHO 2013 mục 6.7.1)."
+    },
+    {
+     "t": "Trước khi đi: ceftriaxone liều đầu tiêm bắp 50 mg/kg (≈ 1,7 g), hoặc 80 mg/kg (≈ 2,7 g), nếu không làm chậm chuyển; ghi liều, giờ",
+     "v": "c",
+     "n": "Ceftriaxone là lựa chọn khi amoxicillin–clavulanat thất bại (AAP 2013 Bảng 5, 50 mg/kg, tr. e984) và cho viêm xương chũm (WHO 2013 mục 6.7.1; bảng liều WHO ghi 80 mg/kg/ngày). Hỏi lại tiền sử dị ứng trước tiêm."
+    },
+    {
+     "t": "Paracetamol 500 mg trước khi đi",
+     "v": "c",
+     "n": "Liều trước lúc 5 giờ sáng, nay đã đủ 6 giờ; AWaRe 2022 tr. 39; tổng ngày không quá 60 mg/kg (QĐ 708 Viêm màng não mủ mục 4.2)."
+    },
+    {
+     "t": "Giải thích thẳng: chỗ đau nằm trên xương sau tai, không phải hạch; đổi thuốc uống hay chườm không đủ; nói rõ bệnh viện sẽ làm gì",
+     "v": "c",
+     "n": "Quyền được giải thích trước khi chọn (Luật KBCB 15/2023 Điều 9 khoản 1, Điều 11 khoản 1). Nói bằng điều chị sờ thấy, so hai tai cho chị xem."
+    },
+    {
+     "t": "Giấy chuyển đầy đủ, gọi báo trước khoa Tai Mũi Họng, gửi kèm gói thuốc còn lại; ghi việc từ chối xét nghiệm và đề nghị làm ở tuyến trên",
+     "v": "c",
+     "n": "Cơ sở chuyển đi phải hoàn chỉnh hồ sơ và giới thiệu người bệnh (Luật KBCB 15/2023 Điều 77 khoản 4)."
+    },
+    {
+     "t": "Dặn trên đường đi: nôn vọt, cứng cổ, lơ mơ, co giật, méo miệng thì vào cơ sở cấp cứu gần nhất",
+     "v": "c",
+     "n": "Dấu biến chứng nội sọ, liệt mặt (QĐ 5643 Viêm xương chũm mục 5; QĐ 708 Viêm màng não mủ mục 3.1)."
+    },
+    {
+     "t": "Lấy máu tại chỗ nếu mẹ đổi ý và không làm chậm chuyển",
+     "v": "a",
+     "n": "QĐ 5643 Viêm xương chũm mục 3.1.2; tuyến trên làm lại được."
+    },
+    {
+     "t": "Đổi kháng sinh uống hoặc tăng liều rồi cho về, hẹn lại",
+     "v": "w",
+     "n": "Đã có dấu biến chứng cấp: chuyển bệnh viện (NICE NG91 khuyến cáo 1.1.14)."
+    },
+    {
+     "t": "Chườm nóng, đắp lá, uống thuốc tiêu viêm cho xẹp",
+     "v": "w",
+     "n": "Không điều trị viêm xương chũm; làm chậm kháng sinh tiêm và dẫn lưu (WHO 2013 mục 6.7.1)."
+    },
+    {
+     "t": "Chờ có xét nghiệm, phim rồi mới quyết định chuyển",
+     "v": "w",
+     "n": "Mẹ đang từ chối; chẩn đoán nghi ngờ dựa trên khám đã đủ để chuyển (NICE NG91 1.1.14)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tai giữa cấp tai trái, không đáp ứng sau 72 giờ kháng sinh đúng liều",
+     "Nghi biến chứng viêm xương chũm cấp giai đoạn sớm",
+     "Chưa có dấu biến chứng nội sọ hay liệt dây thần kinh mặt",
+     "Vẫn từ chối xét nghiệm tại phòng khám; đồng ý chuyển tuyến sau khi được giải thích"
+    ],
+    "phan_tich_chan_doan": [
+     "Không đỡ thì rà theo thứ tự: chẩn đoán đúng không (màng nhĩ vẫn phồng: đúng là tai); thuốc và liều đúng không (đúng); có uống đủ không (đủ, không nôn); còn lại là vi khuẩn không đáp ứng và biến chứng.",
+     "Dấu mới nằm sau tai. Phải nhìn từ phía sau, so hai bên: vành tai bị đẩy, rãnh sau tai mờ, ấn đau chói. Tóc dài che mất nếu chỉ soi tai.",
+     "Lại không điển hình: bé vẫn nói không đau tai, sốt từng giảm hai ngày. Sưng đỏ sau tai, đẩy vành tai là triệu chứng của viêm xương chũm (QĐ 5643 Viêm xương chũm mục 3.1.1); chưa phập phều nghĩa là còn sớm, không phải là không có.",
+     "'Hạch' của mẹ: chị đúng là có chỗ nhô lên, nhưng đó là mô trên xương chũm, không phải hạch di động (QĐ 5643 mục 3.2c).",
+     "Viêm màng não hiện chưa có, nhưng là lý do không chờ thêm (WHO 2013 mục 6.7.1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển là quyết định chính, dựa trên lâm sàng (NICE NG91 1.1.14). Thiếu công thức máu, CT do từ chối không làm yếu quyết định.",
+     "Liều ceftriaxone đầu giúp không mất thời gian trên đường; hai mức 50 mg/kg (AAP 2013) và 80 mg/kg (WHO 2013) khác nhau vì một bên viết riêng cho viêm tai giữa (AAP), một bên là bảng liều thuốc chung của sách WHO. Trần liều một lần cho viêm xương chũm: không có trong tài liệu đã tải.",
+     "Nói với mẹ: ghi nhận chị theo dõi sát và quay lại đúng hẹn; rồi cho chị tự so hai vành tai. Từ chối xét nghiệm vẫn được tôn trọng; từ chối chuyển tuyến thì phải tư vấn kỹ, người đại diện cam kết bằng văn bản (Luật KBCB 15/2023 Điều 13 khoản 1, Điều 15 khoản 3a).",
+     "Không tiếp tục đơn uống cũ như phương án điều trị; bệnh viện quyết kháng sinh tiêm, chích rạch và phẫu thuật."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ceftriaxone (liều đầu trước chuyển)",
+      "ham_luong": "Lọ 1 g",
+      "lieu": "50 mg/kg ≈ 1,7 g (AAP 2013) hoặc 80 mg/kg ≈ 2,7 g (bảng liều WHO 2013)",
+      "duong": "Tiêm bắp (chia 2 vị trí đùi nếu thể tích lớn) hoặc tĩnh mạch",
+      "thoi_diem": "Ngay, trước khi rời phòng khám; không chờ nếu chưa sẵn thuốc",
+      "so_ngay": "1 liều; các liều sau do bệnh viện",
+      "ghi_chu": "AAP 2013 Bảng 5 (tr. e983), tr. e984; WHO 2013 mục 6.7.1 và phụ lục liều thuốc. Ghi giờ tiêm vào giấy chuyển."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg (≈ 14,7 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Trước khi đi",
+      "so_ngay": "1 liều, ghi giờ",
+      "ghi_chu": "AWaRe 2022 tr. 39; QĐ 708 Viêm màng não mủ mục 4.2."
+     }
+    ],
+    "dan_do": [
+     "Chỗ sưng đau sau tai là dấu hiệu viêm đã lan vào xương chũm; phải đến bệnh viện tỉnh ngay hôm nay, không về nhà trước.",
+     "Không chườm nóng, không đắp lá, không uống thêm thuốc nào ngoài thuốc đã ghi trong giấy chuyển.",
+     "Trên đường nếu nôn vọt, cứng cổ, lơ mơ, co giật, méo miệng: ghé cơ sở cấp cứu gần nhất (QĐ 708; QĐ 5643).",
+     "Mang theo giấy chuyển, đơn đang uống, gói thuốc còn lại, sổ tiêm chủng.",
+     "Ở bệnh viện, hỏi lại bác sĩ về phim chụp và xét nghiệm; con sợ kim thì báo trước để được dỗ và giảm đau."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bệnh viện tỉnh tiếp nhận lúc đầu giờ chiều. Bác sĩ Tai Mũi Họng giải thích thêm, mẹ đồng ý cho lấy máu (bôi tê trước) và chụp CT: mờ các thông bào chũm trái, vách xương còn nguyên, không áp xe, không tổn thương nội sọ. Chẩn đoán: viêm tai giữa cấp trái biến chứng viêm xương chũm cấp giai đoạn sớm. Đường được chích rạch màng nhĩ (cấy mủ ra phế cầu, còn nhạy ceftriaxone) và dùng ceftriaxone tĩnh mạch. Sau 36 giờ hết sốt, ngày thứ 4 hết đau sau tai; ra viện ngày thứ 7, uống tiếp kháng sinh theo đơn cho đủ đợt, không phải mổ xương chũm. Một tháng sau màng nhĩ liền, thính lực đồ hai tai bình thường.",
+ "nhieu": [
+  "Chẩn đoán 'viêm xoang' tra mạng và toa của bạn: kéo sự chú ý về mũi, rời khỏi tai.",
+  "Nhức đầu kèm tin đồn viêm màng não: cần khám thần kinh cẩn thận, không cần CT hay chọc dò khi khám bình thường.",
+  "Bé đáp 'con không đau' vì sợ kim.",
+  "Lượt 2: 'hạch sau tai, chườm ấm' và so sánh với bạn đã khỏi."
+ ],
+ "bai_hoc_bien": [
+  "Không điển hình: trẻ lớn có thể không kêu đau tai; hỏi đầy tai, tự thính, nghe kém và soi tai mọi trẻ sốt sau viêm mũi họng.",
+  "Chẩn đoán tự tra: nhận phần đúng, rồi cho gia đình thấy dữ kiện mà bài trên mạng không có (màng nhĩ, rãnh sau tai).",
+  "Từ chối xét nghiệm: hôm chẩn đoán bằng đèn soi tai thì không mất gì; hôm có biến chứng thì không để việc từ chối làm chậm chuyển tuyến.",
+  "Thuốc không rõ loại: hỏi người bán nói gì, uống mấy gói, giữ gói còn lại; coi như có thể đã dùng kháng sinh.",
+  "Sau đợt không khí lạnh: viêm mũi họng đi trước; hỏi mốc ngày để thấy tai bắt đầu bít từ lúc nào.",
+  "Bạn bè bệnh giống: hỏi ra toa được gửi và nỗi sợ phía sau, trả lời đúng nỗi sợ.",
+  "Không đỡ: chẩn đoán, thuốc, tuân thủ, đề kháng, biến chứng; kiểm sau tai trước khi đổi thuốc.",
+  "Học sinh: nghe kém một bên ảnh hưởng ngay việc học; xin ngồi gần, hoãn thi nghe, đo lại thính lực khi khỏi."
+ ],
+ "diem_nho": [
+  "Viêm tai giữa cấp: màng nhĩ phồng vừa–nhiều hoặc chảy mủ mới; không có dịch tai giữa thì không chẩn đoán (AAP 2013 KAS 1A, 1C).",
+  "Thể nặng: đau tai vừa–nhiều, đau từ 48 giờ, hoặc sốt ≥ 39 °C (AAP 2013 KAS 3A).",
+  "Amoxicillin 80–90 mg/kg/ngày; đã dùng amoxicillin trong 30 ngày thì thêm clavulanat (AAP 2013 KAS 4A, 4B, Bảng 5).",
+  "Không đỡ sau 48–72 giờ: đánh giá lại (AAP 2013 KAS 4C).",
+  "Sau tai sưng đỏ đau, vành tai bị đẩy: nghĩ viêm xương chũm, chuyển bệnh viện (NICE NG91 1.1.14; QĐ 5643)."
+ ],
+ "nguon": [
+  "AAP 2013 – AAP/AAFP, The diagnosis and management of acute otitis media (TL-0271): KAS 1A–1C, 2, 3A, 3D, 4A–4C; Bảng 4, Bảng 5; tr. e970, e983–e985",
+  "QĐ 5643/2015 – Bộ Y tế, Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng (TL-0130): Viêm xương chũm cấp tính trẻ em (tr. 195–196); Viêm tai giữa cấp tính trẻ em (tr. 210–214)",
+  "AWaRe 2022 – WHO AWaRe antibiotic book (TL-0018): mục 5 Acute otitis media (tr. 36–45)",
+  "NICE NG91 2018, cập nhật 2022 – Otitis media (acute): antimicrobial prescribing: 1.1.4–1.1.14, Bảng 1",
+  "Italian 2025 – Italian Inter-society Consensus, antibiotic treatment of acute and recurrent otitis media in children: khuyến cáo 1.5, 2.1, 3.3, 4.1, 5",
+  "WHO 2013 – Pocket book of hospital care for children (TL-0250): mục 6.3.1, 6.7.1, 6.7.2; phụ lục liều thuốc",
+  "QĐ 708/2015 – Bộ Y tế, Hướng dẫn sử dụng kháng sinh (TL-0015): Viêm màng não mủ (mục 3.1, 4.2)",
+  "IDSA ABRS 2012 – Acute bacterial rhinosinusitis in children and adults (TL-0159): khuyến cáo 1",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 (TL-0007): Điều 9, 10, 11, 13, 15, 77"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 27/12/2026. Đối chiếu nguồn bằng bản chữ trong kho; không dùng nguồn web.",
+  "Theo sổ mâu thuẫn: kháng sinh ngay ở thể nặng (NH-0355 mục 1), liều và số lần chia (NH-0355 mục 2, NH-0304 mục 1), thời gian (NH-0355 mục 3), chích rạch, corticoid, Schuller (mục 4–5), kháng sinh trước không rõ loại (NH-0352), ghi nhận từ chối xét nghiệm (TH-0395, NH-1395).",
+  "Diễn tiến ở bệnh viện tỉnh (CT, cấy phế cầu, số ngày nằm viện) là hư cấu của người biên soạn để khép ca, không phải số liệu từ tài liệu.",
+  "Thiếu trong tài liệu đã tải: biệt dược tỉ lệ 14:1 ở Việt Nam, trần liều amoxicillin cho trẻ lớn, liều ceftriaxone riêng cho viêm xương chũm, cách chọn kháng sinh khi thuốc trước không rõ loại."
+ ]
+}
