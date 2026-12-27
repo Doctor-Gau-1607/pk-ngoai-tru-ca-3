@@ -1,0 +1,866 @@
+{
+ "ma_ca": "NH-0528",
+ "phien_ban_kho": "0.3",
+ "benh": "NH_viem_tieu_phe_quan",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Viêm tiểu phế quản",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Hen",
+   "Tim bẩm sinh"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Mở lại chẩn đoán",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "nghe_nghiep": "Trẻ sơ sinh bú mẹ",
+  "yeu_to_khoi_phat": "Thay đổi thời tiết (gió mùa đông bắc về, trời rét đột ngột)",
+  "thuoc_dang_dung": "Paracetamol liều cao kéo dài (siro do phòng mạch dặn uống mỗi 4 giờ để phòng sốt)",
+  "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân (bé gái con dì ở phòng trọ sát vách, mới 10 ngày tuổi, sinh non 36 tuần)",
+  "loai_ket_cuc": "Biến chứng do bỏ sót"
+ },
+ "benh_nhan": {
+  "ten": "Hồ Gia Vinh",
+  "tuoi": 0.05,
+  "gioi": "Nam",
+  "nghe": "Trẻ sơ sinh 17 ngày tuổi, bú mẹ hoàn toàn",
+  "can_nang": 3.55,
+  "chieu_cao": 52,
+  "xung_ho": "Bé chỉ khóc, ngủ, bú. Mẹ kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em'. Bà ngoại xưng 'tôi' hoặc 'bà', gọi bé là 'cu Bin', 'cháu'.",
+  "tinh_cach": "Mẹ là chị Trần Thị Trà, 23 tuổi, công nhân may, con so, đang ở cữ, nói nhỏ, nhường lời mẹ mình. Bà ngoại là bà Liên, 56 tuổi, quê Nghệ An (hay nói 'nỏ', 'răng', 'mô'), ra trông cả hai cháu, nhanh miệng, tin kinh nghiệm nuôi con, không xấu ý.",
+  "kieu_nhieu": "THÂN NHÂN TRẢ LỜI THAY: bé không kể được gì; bà ngoại hay trả lời trước mẹ và nói theo ý mình ('cháu ngoan lắm, nỏ có chi'). Muốn biết số cữ bú, tã ướt, liều thuốc thì phải hỏi cụ thể người trực tiếp làm; mẹ chỉ nói điều mình lo khi được hỏi riêng.",
+  "nguoi_nha": "Mẹ bé (chị Trà) và bà ngoại (bà Liên) cùng đưa bé đến. Mọi câu hỏi do người nhà trả lời (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Mẹ bé (chị Trà) và bà ngoại (bà Liên)",
+  "ngoai_hinh": {
+   "da": "#f2c4a4",
+   "toc": "#1d1410",
+   "kieuToc": "tre",
+   "ao": "#f7dfa8",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#e3ab84",
+    "toc": "#2a1d16",
+    "kieuToc": "dai",
+    "ao": "#9fb7d1",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 17 ngày tuổi sụt sịt, nghẹt mũi hai hôm, bắt đầu ho",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám đa khoa chỉ làm được xét nghiệm cơ bản: công thức máu, CRP, sinh hóa nền (đường huyết, AST, ALT, ure, creatinin, điện giải), tổng phân tích nước tiểu. Không X-quang, siêu âm, CT, nội soi; không xét nghiệm virus, không cấy máu, không định lượng paracetamol. Có máy đo SpO₂ đầu dò sơ sinh, oxy, bóng – mặt nạ sơ sinh, máy hút, giường theo dõi. Bệnh viện Sản – Nhi tỉnh cách khoảng 25 phút xe cấp cứu."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai 17 ngày tuổi, 3,55 kg, mẹ và bà ngoại bế đến lúc 9 giờ sáng vì sụt sịt, nghẹt mũi, mới ho vài tiếng. Đợt gió mùa đông bắc đầu tiên vừa về. Sinh hiệu: nhiệt (nách) 36,7 °C, mạch 146 l/p, nhịp thở 48 l/p, SpO₂ 98%. Bé tỉnh, hồng hào.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Cho bé về ngay lúc 9 giờ thì con số 36,7 °C đo sau liều siro 3 giờ bị coi là 'không sốt', trong khi trẻ dưới 1 tháng có sốt phải chọc dò tủy và tiêm kháng sinh (NICE NG143 mục 1.5.4, 1.5.6). Men gan không biết, chưa ai xem bé bú trọn một cữ, cũng chưa có lúc nào nghe người cho thuốc kể đủ từng liều: bé có thể mang về nhà một nhiễm khuẩn bị che sốt và một lá gan đã nhận quá liều mà không ai biết.",
+    "nhap_vien": "Bé tỉnh, hồng hào, bú được phần lớn cữ, thở 48 lần/phút, không rút lõm, SpO₂ 98%: chưa có tiêu chuẩn nào của tiểu phế quản hay dấu hiệu nguy hiểm sơ sinh (NICE NG9 mục 1.3.2; WHO 2013 mục 3.6). Nằm khoa nhi giữa mùa virus, bé 17 ngày có thể mắc thêm bệnh khác; gia đình công nhân tốn tiền, tốn công chăm mà phòng khám theo dõi vài giờ, hẹn sát là đủ."
+   },
+   "loi_mo": "Bác sĩ ơi, cu nhà em được mười bảy ngày, hai hôm nay sụt sịt, nghẹt mũi, sáng nay nghe ho mấy tiếng. Bà bảo trở trời thôi, em thì muốn bác sĩ khám cho chắc.",
+   "sinh_hieu": {
+    "mach": 146,
+    "ha": "Không đo",
+    "nhiet": "36,7",
+    "nhip_tho": 48,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai hôm nay bé hắt hơi, sụt sịt, nghẹt mũi; sáng nay ho vài tiếng. Bà nói: trở trời, trẻ mô chả rứa.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Gió mùa về bốn hôm trước, phòng trọ mái tôn lạnh. Chiều hôm kia (ngày 15 sau sinh) bé bắt đầu sổ mũi trong; hôm qua nghẹt hơn; sáng nay mới ho lục khục vài tiếng, chưa ho thành cơn, không tiếng rít khi hít vào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát, ngày bệnh, kiểu ho"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Mẹ kể: bú mẹ 9–10 cữ/ngày, từ hôm qua mỗi cữ phải nhả ra thở một hai lần vì nghẹt, ước được khoảng tám, chín phần như mọi khi. Tã ướt 7 cái trong 24 giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng bú, tã ướt"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Chưa lần nào ngừng thở, tím, thở rên, rút lõm ngực, co giật; thức dậy đòi bú đúng cữ, khóc to.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngừng thở, dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Hôm qua mẹ kẹp nách hai lần: 36,9 °C trước liều siro đầu và 37,1 °C buổi tối. Chưa lần nào tới 37,5 °C, chưa lần nào lạnh người.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã từng đo sốt chưa"
+    },
+    {
+     "id": "phong_mach",
+     "noi_dung": "Sáng hôm qua bà bế đến phòng mạch gần khu trọ. Ông y sĩ nghe qua ngực, nói cảm do trời lạnh; không đếm nhịp thở, không hỏi bú; kê siro hạ sốt 'uống mỗi 4 giờ cho khỏi sốt', nước muối nhỏ mũi, dặn ủ ấm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã khám đâu, được dặn gì"
+    },
+    {
+     "id": "paracetamol",
+     "noi_dung": "Siro paracetamol 150 mg/5 mL, mỗi lần 2 mL đong bằng xi-lanh (60 mg). Từ hôm qua đã uống 5 lần: 9 giờ, 13 giờ, 17 giờ, 21 giờ và 6 giờ sáng nay. Không dùng thuốc nào khác, không lá, không mật ong.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc: tên, hàm lượng, liều, số lần, giờ uống"
+    },
+    {
+     "id": "nguoi_cham",
+     "noi_dung": "Bà ngoại là người đong thuốc ban đêm và trông bé khi mẹ ngủ; bà cũng tắm, bế cả cháu gái con dì ở phòng sát vách.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ai chăm, ai cho thuốc"
+    },
+    {
+     "id": "lay_lo",
+     "noi_dung": "Em gái ruột của mẹ (dì Thủy) ở phòng sát vách, vừa sinh bé gái 10 ngày tuổi, sinh non 36 tuần. Mẹ sợ nhất con mình lây sang em; dì đã giục 'đi khám xem có lây không rồi hẵng bế sang'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng mẹ, hoặc hỏi mẹ đang lo nhất điều gì, trong nhà có ai dễ bị lây.",
+     "k": 1,
+     "y": "Lý do thật sự: sợ lây cho cháu gái sơ sinh"
+    },
+    {
+     "id": "nguon_lay",
+     "noi_dung": "Con chủ nhà trọ 4 tuổi đang ho, sổ mũi mấy hôm, chiều nào cũng sang nhìn em, có thơm vào tay bé.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc người ho"
+    },
+    {
+     "id": "nha_o",
+     "noi_dung": "Phòng trọ 14 m², bà đóng kín cửa cho ấm; bố bé hút thuốc ngay trong phòng những hôm trời lạnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khói thuốc trong nhà"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh thường đủ 39 tuần, 3,2 kg, khóc ngay, không nằm lồng kính. Ra viện không ai nói tim phổi có gì. Trước đợt này bú không vã mồ hôi, không tím, lên cân đều. Đã tiêm viêm gan B sơ sinh và lao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử sinh, tim bẩm sinh, tăng cân"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Bố mẹ, họ hàng gần không ai hen, không ai dị ứng nặng.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "sua_lanh",
+     "noi_dung": "Bà bảo tại mẹ tắm gội sớm sau sinh nên sữa lạnh, con mới sụt sịt.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "oc_sua",
+     "noi_dung": "Thỉnh thoảng ọc ra chút sữa sau bú, từ lúc chưa ốm; không nôn vọt.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 3,55 kg (sinh 3,2 kg). Nhiệt độ nách 36,7 °C lúc 9 giờ (3 giờ sau liều siro cuối); đo lại lúc 12 giờ (6 giờ sau liều): 36,9 °C. Tỉnh, khóc to, cử động đều, môi hồng, niêm mạc ẩm, tay chân ấm.",
+     "k": 1,
+     "hien": "Cân 3,55 kg. Nhiệt độ nách 36,7 °C (9 giờ). Tỉnh, khóc to, môi hồng."
+    },
+    "hong_tai_mui": {
+     "a": "Hai hốc mũi đầy dịch trong, niêm mạc phù nhẹ; họng đỏ nhẹ, không giả mạc. Sau nhỏ nước muối và lau mũi, tiếng khụt khịt giảm hẳn.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 48 l/p (đếm trọn 1 phút lúc nằm yên). Không rút lõm, không rên, không phập phồng cánh mũi. Rì rào phế nang rõ hai bên, không ran rít, không ran nổ; chỉ có tiếng khụt khịt truyền từ mũi, hết khi làm sạch mũi.",
+     "k": 1,
+     "hien": "Nhịp thở 48 l/p, đếm trọn 1 phút. Không rút lõm lồng ngực, không rên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang nghe rõ, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang nghe rõ, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 146 l/p, T1 T2 rõ, không âm thổi, không ngựa phi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 146 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch bẹn hai bên bắt rõ, đều. SpO₂ tay phải 98%, bàn chân 98%.",
+     "k": 1
+    },
+    "quan_sat_bu_me": {
+     "a": "Ngậm vú tốt, bú 12 phút, nhả ra thở hai lần do nghẹt mũi; sau khi làm sạch mũi thì bú liền mạch hơn. Không sặc, không tím, không vã mồ hôi; SpO₂ khi bú 96–98%.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Gan 1 cm dưới bờ sườn (bình thường), lách không to. Rốn đã rụng, khô sạch.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không vàng da, không ban, không nốt xuất huyết, da không lạnh, không nổi vân.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng. Mắt không đổ ghèn.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trương lực cơ tốt, phản xạ bú và Moro đủ, đối xứng.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "AST 44 U/L · ALT 26 U/L",
+     "n": "Làm vì bé đã uống khoảng 85 mg/kg trong 24 giờ, trên mức 60 mg/kg mà QĐ 3610/2015 coi là quá liều điều trị ở trẻ em; bài này dặn lấy men gan nền và coi AST, ALT dưới 50 IU/L là tiên lượng tốt. Tham chiếu men gan riêng cho sơ sinh: không có trong tài liệu đã tải."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "Đường huyết mao mạch 4,2 mmol/L",
+     "n": "Rẻ, làm tại chỗ, vì bú có giảm nhẹ; WHO 2013 mục 3.10.2 dặn cho bú thường xuyên để phòng hạ đường huyết."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "BC 10,8 G/L (neu 34%, lym 54%) · Hb 168 g/L · TC 332 G/L",
+     "n": "Không đổi quyết định: bé không sốt, không dấu hiệu nguy hiểm; không xét nghiệm máu thường quy ở bệnh đường hô hấp kiểu này (NICE NG9 mục 1.3.6)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "2 mg/L",
+     "n": "Không cần (như công thức máu)."
+    },
+    "ua": {
+     "v": "n",
+     "r": "Nước tiểu bao hứng: bạch cầu âm, nitrit âm.",
+     "n": "Không có sốt, không có gì gợi ý đường tiểu."
+    },
+    "pcr_ho_hap": {
+     "v": "n",
+     "r": "Cơ sở không làm được xét nghiệm virus.",
+     "n": "Không xét nghiệm virus thường quy (AAP 2014 KAS 1c); xử trí hôm nay không đổi."
+    },
+    "paracetamol_mau": {
+     "v": "a",
+     "r": "Cơ sở không định lượng được paracetamol máu.",
+     "thay_the": "liver",
+     "n": "Liều đã uống còn dưới các ngưỡng nguy cơ cho trẻ dưới 6 tuổi của QĐ 3610/2015 (200 mg/kg trong 24 giờ, 150 mg/kg trong 48 giờ, 100 mg/kg trong 72 giờ): theo men gan."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mũi họng cấp (cảm lạnh) do virus ở trẻ sơ sinh 17 ngày, ngày bệnh 3, có thể là tiền triệu của viêm tiểu phế quản; chưa có dấu hiệu nguy hiểm; kèm uống paracetamol quá liều điều trị, men gan chưa tăng",
+     "ok": 1,
+     "n": "Sổ mũi, nghẹt mũi, ho ít, thở 48 l/p, không rút lõm, phổi không ran, SpO₂ 98%."
+    },
+    {
+     "t": "Viêm tiểu phế quản (đã thành hình)",
+     "n": "Chưa đủ: NICE NG9 mục 1.1.3 cần tiền triệu 1–3 ngày rồi ho dai dẳng KÈM thở nhanh hoặc rút lõm KÈM ran hoặc khò khè. Nhưng chưa được gạch: triệu chứng nặng nhất vào ngày 3–5 (mục 1.1.2)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Không sốt, không thở nhanh (dưới 60 l/p ở trẻ < 2 tháng), không rút lõm, phổi không ran (QĐ 101/2014)."
+    },
+    {
+     "t": "Hen",
+     "n": "Sơ sinh, đợt đầu, không khò khè, gia đình không cơ địa dị ứng; NICE NG9 mục 1.1.7: các thể khò khè kiểu hen hiếm gặp dưới 1 tuổi."
+    },
+    {
+     "t": "Tim bẩm sinh",
+     "n": "Không âm thổi, mạch bẹn rõ, SpO₂ tay chân 98%, gan không to, bú không vã mồ hôi, lên cân đều (QĐ 3312/2015, Suy tim ứ huyết mục 3.1). Chưa siêu âm tim nên lần sau vẫn khám lại."
+    },
+    {
+     "t": "Nhiễm khuẩn sơ sinh nặng",
+     "n": "Hiện không có dấu hiệu nào của WHO 2013 mục 3.6; phải đo lại nhiệt khi thuốc hạ sốt hết tác dụng."
+    },
+    {
+     "t": "Ngộ độc paracetamol có tổn thương gan",
+     "n": "ALT 26 U/L, liều dưới ngưỡng nguy cơ (QĐ 3610/2015); ngừng thuốc ngay."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giữ bé theo dõi tại phòng khám đến ít nhất 12 giờ (6 giờ sau liều siro cuối): đo lại nhiệt độ nách bằng nhiệt kế điện tử, đếm nhịp thở trọn 1 phút, đo SpO₂ khi ngủ và khi bú, xem một cữ bú; ổn thì cho về",
+     "v": "c",
+     "n": "Thuốc hạ sốt có thể đang che sốt (phán đoán lâm sàng; mốc 6 giờ không có trong tài liệu đã tải). Đo nách ở trẻ dưới 4 tuần (NICE NG143 mục 1.1.2). Nhũ nhi dưới 6 tuần có thể ngừng thở khi chưa có dấu hiệu khác (NICE NG9 mục 1.1.5). Sốt ≥ 38 °C hay có dấu hiệu nguy hiểm thì đổi sang nhập viện."
+    },
+    {
+     "t": "Ngừng hẳn siro paracetamol; không cho sơ sinh uống hạ sốt để phòng sốt",
+     "v": "c",
+     "n": "Hai cách đều dẫn tới ngừng: không dùng thuốc hạ sốt để kiểm soát sốt ở trẻ nhỏ (WHO 2013 mục 3.10.4) hoặc chỉ khi trẻ sốt khó chịu, không dùng chỉ để hạ số đo (NICE NG143 mục 1.6.4–1.6.5). Khoảng 85 mg/kg/24 giờ đã vượt trần 60 mg/kg (QĐ 708/2015)."
+    },
+    {
+     "t": "Xét nghiệm men gan nền (AST, ALT) trước khi cho về",
+     "v": "c",
+     "n": "QĐ 3610/2015, Ngộ độc paracetamol, phần dùng quá liều điều trị nhiều lần."
+    },
+    {
+     "t": "Nhỏ nước muối sinh lý rồi lau, hút mũi nhẹ trước mỗi cữ bú; bú mẹ cữ nhỏ, nhiều lần; không cho uống thêm nước, mật ong, lá",
+     "v": "c",
+     "n": "QĐ 5643/2015 (Viêm V.A cấp mục 4.2: hút mũi, rỏ mũi); WHO 2013 mục 4.4 (làm sạch mũi trước bú); mục 3.10.2 (bú thường xuyên phòng hạ đường huyết); NICE NG9 mục 1.4.7. Không cho nước, mật ong, lá ở sơ sinh đang bú mẹ là phán đoán."
+    },
+    {
+     "t": "Không kháng sinh, không thuốc ho, long đờm, không thuốc nhỏ mũi co mạch, không khí dung",
+     "v": "c",
+     "n": "Cảm lạnh: WHO 2013 mục 4.4. Kể cả nếu thành tiểu phế quản cũng không kê thường quy (NICE NG9 mục 1.4.3)."
+    },
+    {
+     "t": "Giữ ấm đúng: phòng tránh gió lùa nhưng không bí, đội mũ, da kề da; không ủ quá kín; bố không hút thuốc trong phòng và gần bé",
+     "v": "c",
+     "n": "WHO 2013 mục 3.10.1; NICE NG143 mục 1.6.3 (không ủ quá kín); NICE NG9 mục 1.6.1 và AAP 2014 KAS 12 (khói thuốc)."
+    },
+    {
+     "t": "Dặn cả mẹ và bà ngoại, bằng lời và giấy, dấu hiệu quay lại ngay; nói rõ 'ngủ nhiều, bú ít là nặng lên, không phải đỡ'",
+     "v": "c",
+     "n": "NICE NG9 mục 1.6.1; WHO 2013 mục 3.6. Bà là người cho thuốc và trông đêm nên bà phải nghe trực tiếp."
+    },
+    {
+     "t": "Hẹn tái khám đúng 24 giờ (sớm hơn nếu có dấu hiệu nguy hiểm), ghi số điện thoại, phòng khám gọi nếu không đến",
+     "v": "c",
+     "n": "Ngày 3–5 là lúc nặng nhất (NICE NG9 mục 1.1.2); tính đến khả năng người chăm nhận ra dấu hiệu nặng (mục 1.2.4). Mốc 24 giờ và gọi nhắc là phán đoán."
+    },
+    {
+     "t": "Hỏi riêng mẹ điều lo nhất; hướng dẫn phòng lây cho bé gái nhà dì: tạm không chung phòng, không hôn; rửa tay hoặc sát khuẩn cồn trước và sau khi chạm mỗi bé; bà thay áo khi sang; trẻ đang ho không sang",
+     "v": "c",
+     "n": "Trả lời thật: bệnh virus đường hô hấp có lây, không 'giấy chứng nhận không lây' nào đúng. AAP 2014 KAS 11a–11b; WHO 2013 mục 4.5.1 (tiểu phế quản rất dễ lây); QĐ 3312/2015 (hạn chế tiếp xúc, rửa tay). Chi tiết bà thay áo, tách phòng là phán đoán."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển tuyến ngay vì tuổi sơ sinh và đã uống quá liều hạ sốt",
+     "v": "a",
+     "n": "Thận trọng, không sai: tuổi dưới 3 tháng là yếu tố nguy cơ (NICE NG9 mục 1.2.3–1.2.4); QĐ 3610/2015 cũng ghi người dùng quá liều kéo dài là đối tượng nguy cơ cao, đến viện cần xét nghiệm và dùng N-acetylcystein. Bé mới dùng 1 ngày, dưới ngưỡng cho trẻ dưới 6 tuổi, ALT 26 U/L nên theo dõi ngoại trú được."
+    },
+    {
+     "t": "Cho về ngay, không đo lại nhiệt, không xem bú, không xét nghiệm",
+     "v": "w",
+     "n": "Bỏ sót sốt bị che và tổn thương gan."
+    },
+    {
+     "t": "Tiếp tục siro cách 4 giờ theo đơn cũ, hoặc kê thêm thuốc hạ sốt 'phòng khi sốt'",
+     "v": "w",
+     "n": "Vượt trần 60 mg/kg/ngày (QĐ 708/2015), che dấu hiệu sốt (WHO 2013 mục 3.10.4)."
+    },
+    {
+     "t": "Kê kháng sinh 'phòng bội nhiễm', corticoid",
+     "v": "w",
+     "n": "Không có chỉ định (WHO 2013 mục 4.4; NICE NG9 mục 1.4.3; AAP 2014 KAS 5, 8)."
+    },
+    {
+     "t": "Cho thuốc ho, long đờm, thuốc cảm chứa codein, atropin hoặc cồn",
+     "v": "h",
+     "n": "WHO 2013 mục 4.4: có thể gây hại."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi họng cấp (cảm lạnh) do virus, ngày bệnh 3",
+     "Trẻ sơ sinh 17 ngày: nguy cơ diễn tiến thành viêm tiểu phế quản trong ngày 3–5",
+     "Chưa có dấu hiệu nguy hiểm, không sốt (đo lại sau 6 giờ)",
+     "Paracetamol quá liều điều trị (khoảng 85 mg/kg/24 giờ), men gan chưa tăng",
+     "Yếu tố nguy cơ: tuổi nhỏ, khói thuốc, tiếp xúc trẻ đang ho"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự: hỏi ngày bệnh, bú, tã, ngừng thở, nhiệt độ đã đo; hỏi ĐÃ KHÁM Ở ĐÂU, UỐNG GÌ, MẤY LẦN, AI CHO; đếm nhịp thở trọn 1 phút, SpO₂, xem bú. Bà trả lời thay thì quay sang hỏi mẹ từng con số.",
+     "Vì sao chưa gọi là tiểu phế quản: mới có sổ mũi và ho ít; thở 48 l/p, không rút lõm, phổi không ran (NICE NG9 mục 1.1.3). Vì sao không dừng ở 'trở trời': sơ sinh, ngày bệnh 3, đỉnh còn ở phía trước (mục 1.1.2), bú giảm thường đến sau 3–5 ngày (mục 1.1.4). Chẩn đoán hôm nay là chẩn đoán tạm, có hẹn để xét lại.",
+     "Con số 36,7 °C không đủ trấn an vì đo sau thuốc hạ sốt 3 giờ. Ở sơ sinh, sốt > 38 °C hay hạ thân nhiệt < 35,5 °C đều là dấu hiệu nguy hiểm (WHO 2013 mục 3.6).",
+     "Liều thuốc: 2 mL siro 150 mg/5 mL = 60 mg ≈ 17 mg/kg mỗi lần; 5 lần/24 giờ = 300 mg ≈ 85 mg/kg. Ngưỡng nguy cơ độc gan cho trẻ dưới 6 tuổi chưa tới (QĐ 3610/2015) nhưng đã là quá liều điều trị; uống tiếp mỗi 4 giờ là khoảng 100 mg/kg/ngày."
+    ],
+    "phan_tich_xu_tri": [
+     "Theo dõi tại phòng khám thay vì cho về ngay: cần thời gian cho thuốc hạ sốt hết tác dụng và cho một cữ bú (NICE NG9 mục 1.1.5: trẻ dưới 6 tuần có thể ngừng thở khi chưa có dấu hiệu khác). Kết quả lúc 12 giờ: 36,9 °C, thở 46 l/p, SpO₂ 97–98% cả khi ngủ, bú tốt: cho về, hẹn 24 giờ.",
+     "Sửa đơn của người đi trước mà không chê đồng nghiệp trước gia đình: 'thuốc này ở tuổi cháu không uống phòng sốt'; đề nghị gia đình đưa chai siro cất đi; nên gọi báo lại phòng mạch.",
+     "Với bà ngoại: ghi nhận bà chăm cháu vất vả, giải thích 'cháu ngủ ngoan' ở trẻ mới sinh có khi là mệt lả."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% nhỏ mũi",
+      "ham_luong": "ống 5 mL",
+      "lieu": "1–2 giọt mỗi bên rồi lau, hút nhẹ (số giọt là thực hành thường dùng, không có trong tài liệu đã tải)",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Trước mỗi cữ bú khi nghẹt",
+      "so_ngay": "Đến khi hết nghẹt",
+      "ghi_chu": "QĐ 5643/2015, Viêm V.A cấp mục 4.2. Không thuốc nào khác; ngừng siro paracetamol."
+     }
+    ],
+    "dan_do": [
+     "Quay lại NGAY nếu: ngừng thở, tím môi; thở từ 60 lần/phút, thở rên, rút lõm ngực; bú còn khoảng một nửa đến ba phần tư, bỏ bú, hoặc 12 giờ không ướt tã; li bì, khó đánh thức, chỉ cử động khi lay; nách trên 38 °C hoặc dưới 35,5 °C; co giật (NICE NG9 mục 1.6.1; WHO 2013 mục 3.6).",
+     "Ngủ nhiều hơn mà bú ít đi là bệnh nặng lên, không phải đỡ.",
+     "Không uống hạ sốt, không uống thuốc ho, lá, mật ong. Kẹp nách trước mỗi vài cữ bú và ghi lại.",
+     "Nhỏ mũi, lau mũi trước bú; bú mẹ nhiều lần.",
+     "Tạm không cho hai bé ở chung, không hôn; rửa tay trước khi bế mỗi bé; ai đang ho thì không sang; không hút thuốc trong phòng.",
+     "Tái khám đúng hẹn sáng mai, kể cả khi thấy bé đỡ."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau gần 2 ngày",
+   "tiep_don": "Hôm kia bé được theo dõi đến trưa, lúc đó ổn nên về, hẹn khám lại sáng hôm qua nhưng gia đình không đến. 6 giờ sáng nay mẹ và bà bế bé vào. Bé 19 ngày tuổi, 3,40 kg. Sinh hiệu: nhiệt (nách) 35,3 °C, mạch 172 l/p, nhịp thở 68 l/p không đều, SpO₂ 87% khí trời. Bé nằm lả trên tay mẹ.",
+   "ket_luan": "cap_cuu",
+   "neu_sai": {
+    "ve_hen": "Coi đây vẫn là cảm lạnh và cho về: bé đã ngừng thở ở nhà, SpO₂ 87%, hạ thân nhiệt, bú kém. Cơn ngừng thở kế tiếp có thể xảy ra trên đường hoặc lúc cả nhà ngủ. Ngừng thở là tiêu chuẩn chuyển cấp cứu ngay (NICE NG9 mục 1.2.1), 35,3 °C là hạ thân nhiệt, một dấu hiệu nguy hiểm ở sơ sinh (WHO 2013 mục 3.6), không được cho là 'do trời lạnh'.",
+    "theo_doi": "Giữ lại cho thở oxy, khí dung rồi 'xem vài giờ': SpO₂ lên nhờ oxy tạo cảm giác ổn, nhưng phòng khám không thở được CPAP, không hồi sức kéo dài được cho sơ sinh ngừng thở tái phát, không định lượng được paracetamol, không cấy máu. Mỗi giờ nán lại là một giờ chậm thuốc giải độc gan và hỗ trợ hô hấp.",
+    "chuyen_tuyen": "Viết giấy rồi để gia đình tự chở xe máy đi ngay, không oxy, không đo đường huyết, không ủ ấm: bé có thể ngừng thở giữa đường không ai bóp bóng, đường huyết thấp không được bù có thể gây co giật, tổn thương não; trời rét làm thân nhiệt tụt thêm (WHO 2013 mục 3.6, 3.10.1)."
+   },
+   "loi_mo": "Bác sĩ cứu cháu với! Bốn giờ sáng cháu đang nằm thì nín thở, môi tím lại, em lay mãi mới thở. Bà bảo cả ngày qua cháu ngủ ngoan, tưởng đỡ rồi...",
+   "sinh_hieu": {
+    "mach": 172,
+    "ha": "Không đo",
+    "nhiet": "35,3",
+    "nhip_tho": 68,
+    "spo2": 87,
+    "canh_bao": [
+     "nhiet",
+     "mach",
+     "nhip_tho",
+     "spo2"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ngung_tho",
+     "noi_dung": "Từ 4 giờ sáng hai lần ngừng thở chừng 15–20 giây, môi tím, lay thì thở lại.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Ngừng thở"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Chiều hôm kia ho nhiều hơn; tối qua thở nhanh, khò khè, bụng ngực kéo mạnh. Hôm nay là ngày bệnh thứ 5.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến từ lần khám trước"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Hôm qua chỉ bú 5 cữ, mỗi cữ 3–4 phút rồi ngủ; từ nửa đêm gần như không bú. 12 giờ qua ướt 2 tã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú còn dưới một nửa, tã ướt"
+    },
+    {
+     "id": "li_bi",
+     "noi_dung": "Ngủ suốt, đánh thức khó, khóc yếu. Bà nghĩ ngủ được là đang khỏi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Li bì"
+    },
+    {
+     "id": "nhiet_nha",
+     "noi_dung": "Bà sờ trán thấy 'âm ấm' vì ủ ba lớp chăn; từ tối hôm qua không ai kẹp nhiệt. Lúc 4 giờ mẹ kẹp: 35,6 °C.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã đo nhiệt độ chưa"
+    },
+    {
+     "id": "lo_hen",
+     "noi_dung": "Bà bảo trời rét căm, cháu ngủ ngoan thì đừng lôi đi; mẹ đang ở cữ nên nghe theo. Phòng khám gọi hai lần nhưng máy để im lặng cho con ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vì sao lỡ hẹn"
+    },
+    {
+     "id": "paracetamol",
+     "noi_dung": "Bà vẫn cho siro 'theo đơn ông y sĩ' cả ngày lẫn đêm, mỗi lần rót đầy 2,5 mL (75 mg): từ chiều hôm kia đến 2 giờ sáng nay 10 lần (14, 18, 22 giờ; hôm qua 2, 6, 10, 14, 18, 22 giờ; 2 giờ sáng nay). Mẹ ngủ nên không biết hết; còn một chai dì cho.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói đủ khi bác sĩ hỏi bà, không trách móc, từng liều từng giờ; hỏi chung thì mẹ đáp 'bác sĩ dặn ngừng rồi ạ'.",
+     "k": 1,
+     "y": "Vẫn uống paracetamol: liều, số lần, giờ"
+    },
+    {
+     "id": "kieu_ho",
+     "noi_dung": "Ho ngắn, không thành cơn rũ rượi, không tiếng rít khi hít vào, không nôn sau ho. Không co giật, không nôn vọt, bụng không chướng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiểu ho, co giật, nôn"
+    },
+    {
+     "id": "tiem_me",
+     "noi_dung": "Khi mang thai mẹ không tiêm vắc xin có thành phần ho gà. Con chủ trọ vẫn ho; chưa nghe nói trong khu có ai ho gà.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "chau_gai",
+     "noi_dung": "Bé gái nhà dì từ hôm kia tạm ở riêng, hiện bú tốt, không ho; dì đang lo.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "am_than",
+     "noi_dung": "Bà định đốt chậu than sưởi cho cả phòng nhưng chủ trọ không cho.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 3,40 kg (hôm kia 3,55 kg: sụt 4%). Nhiệt độ nách 35,3 °C. Li bì, chỉ cựa khi kích thích, khóc yếu; môi khô, tím nhẹ quanh môi; đầu chi lạnh, hồi sắc mao mạch 3 giây.",
+     "k": 1,
+     "hien": "Cân 3,40 kg. Nhiệt độ nách 35,3 °C. Chỉ cựa khi lay, khóc yếu, môi tím nhẹ, đầu chi lạnh."
+    },
+    "phoi": {
+     "a": "Thở 68 l/p, không đều; trong lúc khám có một cơn ngừng thở 20 giây, SpO₂ tụt 78%, kích thích thì thở lại. Rút lõm lồng ngực nặng, cánh mũi phập phồng, thở rên. Ran nổ nhỏ hạt lan tỏa hai bên, ran rít thì thở ra; thông khí giảm đều, không khu trú.",
+     "k": 1,
+     "hien": "Thở 68 l/p không đều, có cơn ngừng 20 giây (SpO₂ tụt 78%). Rút lõm nặng, phập phồng cánh mũi, thở rên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt cuối thì hít vào."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít thì thở ra."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Dịch nhầy đặc bít gần kín hai hốc mũi; họng không giả mạc.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 172 l/p, T1 T2 rõ, không âm thổi, không ngựa phi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 172 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch bẹn hai bên bắt rõ. SpO₂ tay phải 87%, chân 87%: không chênh. Thở oxy gọng mũi 1 L/phút vài phút: cả hai lên 95%.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Gan 1,5 cm dưới bờ sườn, mềm, bụng không chướng, không quai ruột nổi.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước hơi trũng, không phồng. Không vàng da, không vàng mắt.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Li bì, trương lực giảm đều hai bên, mút yếu; không co giật, không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không nốt xuất huyết, không mụn mủ; rốn sạch.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "Đường huyết mao mạch 2,0 mmol/L",
+     "n": "Hạ đường huyết: dưới ngưỡng 2,2 mmol/L của WHO 2013 mục 3.6, xử trí ngay."
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 128 U/L · ALT 82 U/L",
+     "n": "Hôm kia 44/26. ALT > 50 IU/L kèm quá liều nhiều lần là nguy cơ cao, cần N-acetylcystein (QĐ 3610/2015). Lấy máu khi đặt đường truyền, không chờ kết quả mới chuyển."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 9,6 G/L (neu 36%, lym 52%) · Hb 172 g/L · TC 298 G/L",
+     "n": "Lấy cùng lúc đặt đường truyền để gửi theo; bình thường không loại trừ được nhiễm khuẩn sơ sinh. Ngưỡng bạch cầu sơ sinh: không có trong tài liệu đã tải."
+    },
+    "crp": {
+     "v": "u",
+     "r": "6 mg/L",
+     "n": "Gần bình thường, không đủ để bỏ kháng sinh ở tuyến này."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 133 mmol/L · K 5,1 mmol/L · Cl 100 mmol/L",
+     "n": "Natri hơi thấp: thận trọng lượng dịch."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 6,4 mmol/L · creatinin 58 µmol/L",
+     "n": "Phù hợp thiếu dịch; theo dõi vì có ngộ độc paracetamol (QĐ 3610/2015)."
+    },
+    "ua": {
+     "v": "n",
+     "r": "Bao hứng: chưa lấy được nước tiểu.",
+     "n": "Không chờ nước tiểu."
+    },
+    "paracetamol_mau": {
+     "v": "u",
+     "r": "Cơ sở không làm được; bệnh viện tỉnh định lượng khi nhận.",
+     "thay_the": "liver",
+     "n": "QĐ 3610/2015: quá liều kéo dài cần paracetamol máu, AST, ALT, bilirubin, prothrombin và N-acetylcystein trong lúc chờ. Đây là lý do chuyển thứ hai."
+    },
+    "pcr_ho_hap": {
+     "v": "n",
+     "r": "Cơ sở không làm được; làm ở bệnh viện.",
+     "n": "Không chờ kết quả virus."
+    },
+    "cay": {
+     "v": "a",
+     "r": "Cơ sở không cấy máu được.",
+     "n": "Cấy máu trước kháng sinh là lý tưởng khi làm được (WHO 2013 mục 3.8); không vì thế mà trì hoãn."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tiểu phế quản nặng ở sơ sinh 19 ngày (ngày bệnh 5), biến chứng ngừng thở, giảm oxy máu, hạ thân nhiệt, hạ đường huyết, thiếu dịch; kèm quá liều paracetamol kéo dài đã tăng men gan; chưa loại trừ nhiễm khuẩn huyết",
+     "ok": 1,
+     "n": "Sổ mũi rồi ho, thở nhanh, rút lõm, ran nổ và ran rít lan tỏa (NICE NG9 mục 1.1.3), ngừng thở (mục 1.1.5)."
+    },
+    {
+     "t": "Viêm phổi do vi khuẩn hoặc nhiễm khuẩn huyết sơ sinh",
+     "n": "Chưa loại được: hạ thân nhiệt, li bì, bỏ bú cũng là dấu hiệu nhiễm khuẩn nặng (WHO 2013 mục 3.6, 3.8). Ran lan tỏa, không khu trú, không sốt cao thì ít nghĩ viêm phổi đơn thuần (NICE NG9 mục 1.1.6), nhưng phải xử trí như có thể có."
+    },
+    {
+     "t": "Cảm lạnh đơn thuần do trở trời (chẩn đoán lượt trước)",
+     "n": "Không còn đứng được: ran hai phổi, rút lõm, SpO₂ 87%, ngừng thở."
+    },
+    {
+     "t": "Hen",
+     "n": "Không đặt ở sơ sinh đợt khò khè đầu tiên có tiền triệu virus và ran nổ (NICE NG9 mục 1.1.7)."
+    },
+    {
+     "t": "Tim bẩm sinh",
+     "n": "Ít nghĩ: không âm thổi, mạch bẹn rõ, SpO₂ tay chân không chênh và lên 95% khi thở oxy; tím không cải thiện với oxy mới gợi ý shunt phải–trái (QĐ 3312/2015, Tiếp cận trẻ khó thở mục 1.3). Nhịp nhanh có thể do bệnh nặng; bệnh viện vẫn cần siêu âm tim."
+    },
+    {
+     "t": "Ho gà",
+     "n": "Trẻ nhỏ có thể chỉ biểu hiện bằng ngừng thở (WHO 2013 mục 4.7.1), mẹ chưa tiêm phòng khi mang thai; không ho cơn, lympho không cao rõ: ít nghĩ, ghi vào giấy chuyển để tuyến trên xét nghiệm."
+    },
+    {
+     "t": "Ngừng thở, li bì chỉ do ngộ độc paracetamol",
+     "n": "Không giải thích được ran, rút lõm, khò khè; ngộ độc là vấn đề đi kèm."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Báo động cấp cứu: vừa hồi sức vừa gọi xe và gọi trước bệnh viện Sản – Nhi tỉnh, chuyển ngay khi tạm ổn",
+     "v": "c",
+     "n": "NICE NG9 mục 1.2.1: ngừng thở, thở rên, rút lõm nặng → chuyển cấp cứu ngay."
+    },
+    {
+     "t": "Thông thoáng đường thở: đầu ngửa nhẹ, hút mũi; có cơn ngừng thở thì kích thích, bóp bóng qua mặt nạ sơ sinh nếu không tự thở lại hoặc thở ngáp",
+     "v": "c",
+     "n": "NICE NG9 mục 1.4.8 (hút đường thở trên khi ngừng thở); WHO 2013 mục 3.6 (bóp bóng khi ngừng thở, thở ngáp, thở < 20 l/p)."
+    },
+    {
+     "t": "Oxy gọng mũi 0,5–1 L/phút, tăng đến 2 L/phút nếu cần, giữ SpO₂ ≥ 92%; theo dõi liên tục",
+     "v": "c",
+     "n": "Đích ≥ 92% cho trẻ dưới 6 tuần (NICE NG9 mục 1.4.4; Australasian 2025) hoặc > 90% (WHO 2013 mục 3.10.3). Lưu lượng theo WHO; QĐ 3312/2015 mục 5.1 ghi thể nặng cho FiO₂ 100% rồi giảm dần: hai cách đều được."
+    },
+    {
+     "t": "Đường huyết 2,0 mmol/L: glucose 10% 2 mL/kg (7 mL) tiêm tĩnh mạch, rồi truyền glucose 10% 5 mL/kg/giờ (17 mL/giờ); không lấy được đường truyền thì bơm sữa mẹ vắt hoặc glucose qua ống thông dạ dày; đo lại",
+     "v": "c",
+     "n": "WHO 2013 mục 3.6, tr. 53. Lượng dịch tiếp theo để bệnh viện tính, tránh quá tải (mục 3.10.2)."
+    },
+    {
+     "t": "Ủ ấm: cởi đồ ẩm, đội mũ, da kề da hoặc đèn sưởi, đo lại nhiệt độ",
+     "v": "c",
+     "n": "WHO 2013 mục 3.10.1 (giữ nách 36,0–37,0 °C)."
+    },
+    {
+     "t": "Tạm ngừng bú miệng; nuôi qua ống thông dạ dày hoặc truyền dịch có glucose",
+     "v": "c",
+     "n": "Li bì thì ngừng cho ăn đường miệng (WHO 2013 mục 3.10.2); NICE NG9 mục 1.4.11–1.4.12; Australasian 2025 (dưới 4 tuần: cân nhắc glucose 10%)."
+    },
+    {
+     "t": "Tiêm liều đầu ampicillin + gentamicin rồi chuyển, hoặc không kháng sinh tại chỗ",
+     "v": "c",
+     "n": "Hai cách: dấu hiệu nguy hiểm ở sơ sinh thì cho ampicillin + gentamicin trước chuyển (WHO 2013 mục 3.6, 3.8; QĐ 2341/2024 mục 2.2.2 và Bảng kiểm 1 mục 19a) hoặc tiểu phế quản không kháng sinh trừ khi nghi mạnh nhiễm khuẩn (NICE NG9 mục 1.4.3; AAP 2014 KAS 8). Bé hạ thân nhiệt, li bì nên nghiêng về tiêm (phán đoán); không được làm chậm xe."
+    },
+    {
+     "t": "Không khí dung thường quy, hoặc khí dung salbutamol/adrenalin nếu không làm chậm chuyển",
+     "v": "c",
+     "n": "Không dùng salbutamol, adrenalin (NICE NG9 mục 1.4.3; AAP 2014 KAS 2–3) hoặc khí dung salbutamol 150 µg/kg hay adrenalin ở thể suy hô hấp (QĐ 3312/2015 mục 5.1)."
+    },
+    {
+     "t": "Ngừng paracetamol; lập bảng từng liều, giờ uống; mang theo cả hai chai; ghi vào giấy chuyển để định lượng paracetamol máu và dùng N-acetylcystein sớm",
+     "v": "c",
+     "n": "QĐ 3610/2015: trẻ dưới 6 tuổi uống ≥ 150 mg/kg trong 48 giờ là nhóm nguy cơ; ALT > 50 IU/L cần N-acetylcystein ngay. Bé nhận 810 mg trong 48 giờ (khoảng 238 mg/kg), lại gần như nhịn bú: nhịn đói cũng được xếp vào nguy cơ cao (cùng bài)."
+    },
+    {
+     "t": "Chuyển bằng xe cấp cứu có oxy, bóng – mặt nạ, nhân viên y tế đi cùng; giữ ấm và đo SpO₂ suốt đường; giấy chuyển ghi đủ diễn tiến, việc đã làm, giờ tiêm",
+     "v": "c",
+     "n": "QĐ 2341/2024 (chuyển gấp, phòng hạ đường huyết, giữ ấm); NICE NG9 mục 1.2.1."
+    },
+    {
+     "t": "Nói ngắn, không đổ lỗi cho bà; dặn dì theo dõi bé gái và đưa đi khám ngay nếu sổ mũi, bú kém, thở khác",
+     "v": "c",
+     "n": "Phán đoán lâm sàng và phòng lây (AAP 2014 KAS 11a); bé gái sinh non nhỏ tuổi là nguy cơ cao (Australasian 2025)."
+    },
+    {
+     "t": "Corticoid tiêm, khí dung nước muối ưu trương hoặc vỗ rung tại phòng khám",
+     "v": "w",
+     "n": "AAP 2014 KAS 4a, 5, 7; NICE NG9 mục 1.4.1, 1.4.3. QĐ 3312/2015 có nêu corticoid 'cân nhắc' và vỗ rung khi không suy thở; bé đang suy hô hấp nên không làm."
+    },
+    {
+     "t": "Cho thêm thuốc hạ sốt hoặc thuốc ho",
+     "v": "h",
+     "n": "Đang ngộ độc gan; thuốc ho có thể gây hại (WHO 2013 mục 4.4)."
+    },
+    {
+     "t": "Để gia đình tự chở đi xe máy, không xử trí gì trước",
+     "v": "h",
+     "n": "Ngừng thở, hạ đường huyết, hạ thân nhiệt trên đường đe dọa tính mạng (WHO 2013 mục 3.6)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tiểu phế quản nặng, ngày bệnh 5",
+     "Cơn ngừng thở và giảm oxy máu (SpO₂ 87%)",
+     "Hạ thân nhiệt, hạ đường huyết, thiếu dịch, bỏ bú",
+     "Quá liều paracetamol kéo dài, men gan tăng",
+     "Chưa loại trừ nhiễm khuẩn huyết / viêm phổi kèm"
+    ],
+    "phan_tich_chan_doan": [
+     "Điều buộc mở lại hồ sơ: ngừng thở, bú còn dưới một nửa, li bì, 35,3 °C, SpO₂ 87% và phổi từ sạch thành ran hai bên. Chỉ một trong số đó đã đủ gạch bỏ 'cảm lạnh đang đỡ'.",
+     "Xây lại từ đầu theo câu hỏi của thất bại: sai bệnh (cảm lạnh đã xuống đường thở dưới, đúng ngày 3–5)? biến chứng (ngừng thở, thiếu dịch, hạ đường huyết)? bệnh khác chen vào (nhiễm khuẩn, tim, ho gà)? không theo được dặn (lỡ hẹn, vẫn uống thuốc)?",
+     "Cái bẫy: 'ngủ ngoan, không quấy, không sốt' nghe như đỡ, thật ra là li bì và hạ thân nhiệt. Trẻ sơ sinh nặng lên rất kín đáo; hỏi số cữ bú và tã ướt thay cho 'cháu thế nào'.",
+     "Truy điểm gãy: (1) phòng mạch không đếm nhịp thở, không hỏi bú, kê hạ sốt phòng ngừa cho sơ sinh; (2) ở nhà: thuốc tiếp tục, không đo nhiệt, hiểu ngủ là khỏi, bỏ hẹn; (3) giữa hai bên: dặn một lần không thắng được niềm tin 'ngủ ngoan là khỏi'. Sửa: người trông đêm đọc lại được dấu hiệu và việc phải làm; lấy số của hai người; lỡ hẹn mà không gọi được thì nhờ trạm y tế đến nhà (phán đoán)."
+    ],
+    "phan_tich_xu_tri": [
+     "Thứ tự: đường thở – thở – đường huyết – thân nhiệt, song song gọi chuyển; xét nghiệm chỉ làm khi không làm chậm xe.",
+     "Paracetamol: 10 lần × 75 mg + liều 6 giờ sáng hôm kia = 810 mg trong 48 giờ ≈ 238 mg/kg, vượt mức 150 mg/kg/48 giờ của QĐ 3610/2015. Hỏi riêng từng người mới ra; 'bác sĩ dặn ngừng rồi' không chứng minh là đã ngừng.",
+     "Với gia đình: 'Bà đã thức trông cháu, giờ việc quan trọng nhất là bà nhớ giúp từng lần cho uống'. Đổ lỗi lúc này làm mất thông tin."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oxy",
+      "ham_luong": "gọng mũi sơ sinh",
+      "lieu": "0,5–1 L/phút, tối đa 2 L/phút",
+      "duong": "Gọng mũi",
+      "thoi_diem": "Ngay",
+      "so_ngay": "Suốt đường chuyển",
+      "ghi_chu": "Đích ≥ 92% (NICE NG9 1.4.4) hoặc > 90% (WHO 2013 mục 3.10.3)."
+     },
+     {
+      "thuoc": "Glucose 10%",
+      "ham_luong": "100 g/L",
+      "lieu": "7 mL (2 mL/kg), rồi 17 mL/giờ (5 mL/kg/giờ)",
+      "duong": "Tĩnh mạch",
+      "thoi_diem": "Ngay",
+      "so_ngay": "Đến khi bàn giao",
+      "ghi_chu": "WHO 2013 mục 3.6, tr. 53; đo lại đường huyết."
+     },
+     {
+      "thuoc": "Ampicillin (theo cách có tiêm)",
+      "ham_luong": "lọ 250 mg hoặc 500 mg",
+      "lieu": "170 mg (50 mg/kg), mỗi 8 giờ ở tuần 2–4",
+      "duong": "Tiêm bắp hoặc tĩnh mạch",
+      "thoi_diem": "Liều đầu trước chuyển",
+      "so_ngay": "Tuyến trên quyết",
+      "ghi_chu": "WHO 2013 mục 3.8 và 3.14; không dùng nếu theo cách không kháng sinh (NICE, AAP)."
+     },
+     {
+      "thuoc": "Gentamicin (đi cùng ampicillin)",
+      "ham_luong": "ống 80 mg/2 mL, pha loãng",
+      "lieu": "25,5 mg (7,5 mg/kg, WHO 2013) hoặc 17 mg (5 mg/kg, WHO AWaRe 2022) hoặc 13,6 mg (4 mg/kg, AAP 2021); 4 mg/kg thận trọng nhất. QĐ 708/2015: 5–7,5 mg/kg/ngày",
+      "duong": "Tiêm bắp hoặc tĩnh mạch",
+      "thoi_diem": "Liều đầu, ngày 1 lần",
+      "so_ngay": "Tuyến trên quyết",
+      "ghi_chu": "Liều theo WHO 2013 mục 3.14, WHO AWaRe 2022, AAP 2021 (bảng liều), QĐ 708/2015 mục 5.3a. Ghi giờ tiêm vào giấy chuyển."
+     }
+    ],
+    "dan_do": [
+     "Cháu đang nặng: thở yếu, đường máu thấp, người lạnh, gan bị ảnh hưởng do thuốc hạ sốt. Phải đi viện tỉnh ngay bằng xe cấp cứu.",
+     "Đưa bác sĩ hai chai siro và nhớ lại từng lần cho uống; không cho cháu uống thêm gì.",
+     "Báo dì theo dõi bé gái: sổ mũi, bú kém, ngủ li bì, thở nhanh hay ngừng thở thì đi khám ngay; chưa bế chung, rửa tay.",
+     "Khi ra viện: tái khám theo hẹn; trong phòng không khói thuốc, không đốt than; trẻ nhỏ ốm thì đếm cữ bú, tã ướt, kẹp nhiệt."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Đến bệnh viện lúc 7 giờ: còn hai cơn ngừng thở, thở CPAP mũi 3 ngày, ăn sữa mẹ qua ống thông. PCR dương tính RSV, cấy máu âm, ngừng kháng sinh sau 48 giờ. ALT đỉnh 110 U/L, được truyền N-acetylcystein, về bình thường vào ngày thứ 7. Siêu âm tim không có tim bẩm sinh. Ra viện ngày thứ 8, bú tốt. Bé gái nhà dì không mắc bệnh. Bà ngoại mang hết thuốc trong phòng ra trạm hỏi lại; phòng khám trao đổi với ông y sĩ về việc không kê hạ sốt phòng ngừa cho sơ sinh.",
+ "nhieu": [
+  "'Trở trời', 'sữa lạnh do mẹ tắm sớm': giải thích của gia đình, không thay được việc đếm nhịp thở và số cữ bú.",
+  "Ọc chút sữa sau bú, con chủ trọ, chậu than định đốt: chi tiết phụ; ọc sữa không giải thích ran hai phổi.",
+  "Công thức máu, CRP bình thường ở lượt 2: không loại trừ được nhiễm khuẩn sơ sinh."
+ ],
+ "bai_hoc_bien": [
+  "Thân nhân trả lời thay: người nói nhiều nhất chưa chắc là người biết; hỏi riêng mẹ, hỏi người cho thuốc và trông đêm, hỏi bằng con số (cữ, tã, mL, giờ).",
+  "Sợ lây cho cháu: động cơ thật quyết định việc gia đình làm sau khi về; trả lời bằng biện pháp cụ thể, không cấp 'giấy không lây'.",
+  "Paracetamol: hỏi hàm lượng chai, dụng cụ đong, giờ từng liều; con số mg/kg/24 giờ mới nói lên nguy cơ.",
+  "Thời tiết đổi: khởi phát hợp lý nên dễ dừng ở 'cảm do trở trời'.",
+  "Chỉ có xét nghiệm cơ bản: quyết định chuyển dựa lâm sàng, SpO₂, đường huyết; không X-quang không làm chậm quyết định."
+ ],
+ "diem_nho": [
+  "Viêm tiểu phế quản: tiền triệu 1–3 ngày, rồi ho dai dẳng + thở nhanh/rút lõm + ran nổ/khò khè; nặng nhất ngày 3–5 (NICE NG9 mục 1.1.2–1.1.3).",
+  "Dưới 6 tuần có thể ngừng thở khi chưa có dấu hiệu khác; ngừng thở (thấy hay kể lại) là chuyển cấp cứu (NICE NG9 mục 1.1.5, 1.2.1).",
+  "Dưới 6 tuần: SpO₂ kéo dài < 92% là nhập viện, thở oxy (NICE NG9 mục 1.3.2, 1.4.4); bú còn 50–75% là cân nhắc chuyển (mục 1.2.2).",
+  "Sơ sinh: bỏ bú, li bì, thở ≥ 60 l/p, rên, < 35,5 °C hay > 38 °C là dấu hiệu nguy hiểm (WHO 2013 mục 3.6).",
+  "Một chẩn đoán đúng ở ngày 3 có thể sai ở ngày 5: hẹn sát là một phần của chẩn đoán.",
+  "Không hạ sốt 'phòng ngừa' cho sơ sinh; thuốc che sốt và gây độc gan."
+ ],
+ "nguon": [
+  "Bộ Y tế, QĐ 3312/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em (TL-0037): Viêm tiểu phế quản cấp; Suy tim ứ huyết; Tiếp cận trẻ khó thở mục 1.3",
+  "Bộ Y tế, QĐ 3610/QĐ-BYT 2015, Hướng dẫn chẩn đoán và xử trí ngộ độc (TL-0035): Ngộ độc paracetamol",
+  "Bộ Y tế, QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh (TL-0015): liều paracetamol (bài Viêm màng não mủ), mục 5.3a",
+  "Bộ Y tế, QĐ 2341/QĐ-BYT 2024, Hướng dẫn xử trí lồng ghép bệnh trẻ em (IMCI): mục 2.2.2, Bảng kiểm 1",
+  "Bộ Y tế, QĐ 101/QĐ-BYT 2014, Xử trí viêm phổi cộng đồng ở trẻ em (TL-0243)",
+  "Bộ Y tế, QĐ 5643/QĐ-BYT 2015, Bệnh tai mũi họng (TL-0130): Viêm V.A cấp mục 4.2",
+  "NICE NG9 2021, Bronchiolitis in children (TL-0260)",
+  "NICE NG143 2021, Fever in under 5s (TL-0262)",
+  "AAP 2014, Bronchiolitis clinical practice guideline (TL-0267; phạm vi 1–23 tháng, không gồm sơ sinh)",
+  "Australasian Bronchiolitis Guideline 2025 (kho tltk-10000-ca)",
+  "WHO Pocket book of hospital care for children 2013 (TL-0250): mục 3.6, 3.8, 3.10, 3.14, 4.4, 4.5.1, 4.7.1",
+  "WHO AWaRe antibiotic book 2022 (TL-0018): liều gentamicin sơ sinh",
+  "AAP 2021, Febrile infants 8–60 ngày (TL-0261): Bảng liều kháng sinh"
+ ],
+ "phien_ban_ca": "1 – viết mới (2026-12-27)",
+ "ghi_chu_bien_tap": [
+  "Viết ngày 27/12/2026. Ca bẫy mở lại chẩn đoán: lượt 1 'cảm lạnh' là đúng ở thời điểm đó; lượt 2 thành tiểu phế quản nặng. Lượt 2 xảy ra dù lượt 1 xử trí đúng, do gia đình bỏ hẹn và tiếp tục thuốc.",
+  "Trẻ sơ sinh: 'nghề nghiệp' ghi là trẻ bú mẹ; yếu tố khởi phát là thời tiết; không có chi tiết không hợp tuổi.",
+  "Phán đoán không nguồn: theo dõi đến 6 giờ sau liều paracetamol; hẹn 24 giờ và gọi nhắc; số giọt nhỏ mũi; tách phòng hai bé.",
+  "Thiếu tài liệu: liều và ngưỡng độc paracetamol riêng cho sơ sinh, liều N-acetylcystein sơ sinh, tham chiếu men gan và công thức máu sơ sinh.",
+  "Âm thanh tim nhanh dùng chung (khoảng 115 l/p), tần số thật ghi bằng chữ."
+ ]
+}
