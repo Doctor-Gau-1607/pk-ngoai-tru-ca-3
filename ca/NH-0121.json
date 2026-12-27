@@ -1,0 +1,559 @@
+{
+ "ma_ca": "NH-0121",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_nhiem_khuan_ho_hap_tren_so_sinh",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Nhiễm khuẩn hô hấp trên cấp (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Viêm tai giữa cấp"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Sau dùng NSAID (bà đút siro ibuprofen còn lại của chị gái cho bé)",
+  "thuoc_dang_dung": "Thuốc bắc không rõ (gói bột đông y không nhãn mua ở chợ, quệt miệng ngày 2 lần)",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát (mẹ muốn bác sĩ khám hết cho con vì sợ các thứ đã uống hại gan thận)"
+ },
+ "benh_nhan": {
+  "ten": "Nhâm Gia Bách",
+  "tuoi": 0.05,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 3.7,
+  "chieu_cao": 52,
+  "xung_ho": "Bé trai 19 ngày tuổi, chỉ khóc, ngủ, bú. Mẹ và bà kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em', gọi con là 'cu Bách'. Bà nội xưng 'bà', gọi cháu là 'thằng Bách'.",
+  "tinh_cach": "Mẹ 25 tuổi, kế toán đang nghỉ sinh, nói nhỏ, hay ghi chép trong điện thoại, ngại cãi mẹ chồng. Bà nội 57 tuổi, bán rau ở chợ, nói to, thương cháu, tin 'thuốc mát' và kinh nghiệm nuôi ba đứa con.",
+  "kieu_nhieu": "Nhà đã tự cho bé dùng thuốc 5 ngày nhưng không coi là thuốc. Hỏi 'uống thuốc gì chưa' thì bà đáp 'có chút thuốc mát thôi'. Hỏi 'có sốt không' thì đáp 'không, đang mát mà'. Sự thật chỉ lộ khi hỏi đích danh: đã cặp nhiệt chưa, số cao nhất, lúc nào; có cho uống thuốc hạ sốt hay siro của chị không, mấy mL, mấy lần, lần cuối khi nào.",
+  "nguoi_nha": "Mẹ bé (chị Yến) bế bé; bà nội (bà Mão) đi cùng. Chị gái bé Na 4 tuổi ở nhà. Mọi câu hỏi do người nhà trả lời (nguoi_noi = nguoi_nha); bé chỉ khóc, bú, ngủ.",
+  "ten_nguoi_nha": "Mẹ bé (chị Yến) và bà nội (bà Mão)",
+  "ngoai_hinh": {
+   "da": "#f0c4a0",
+   "toc": "#1c1411",
+   "kieuToc": "tre",
+   "ao": "#e8efd8",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh_thuong",
+   "nguoiNha": {
+    "da": "#dfa982",
+    "toc": "#1a1210",
+    "kieuToc": "dai",
+    "ao": "#c9787d",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 19 ngày tuổi hắt hơi, nghẹt mũi 5 ngày, bú hay phải nhả ra thở",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai 19 ngày tuổi, cân 3,7 kg, mẹ và bà nội bế đến vì hắt hơi, nghẹt mũi. Điều dưỡng Linh đo: nhiệt độ nách 36,8 °C, mạch 148 l/p, nhịp thở 48 l/p, SpO₂ 98%. Bé tỉnh, khóc to khi mở khăn.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bé Bách về với lọ nước muối; chai siro còn ở nhà và bà sẽ đút tiếp khi thấy cháu ấm, nên lần sốt sau lại bị che. Số 36,8 °C lúc này đo sau thuốc, không dùng được để yên tâm (NICE NG143 mục 1.4.8). Trẻ dưới 28 ngày sốt có virus hô hấp vẫn có thể kèm nhiễm khuẩn xâm lấn; một nghiên cứu ghi nhận cấy máu dương 1,1% và viêm màng não 0,8% ở nhóm này (AAP 2021, mục xét nghiệm virus dương). Đưa lại khi bé đã bỏ bú, li bì thì đã muộn.",
+    "theo_doi": "Giữ bé vài giờ, thấy không sốt rồi cho về là dựa vào khoảng thời gian thuốc còn tác dụng (NICE NG143 mục 1.4.8). Phòng khám không chọc dò tủy, không theo dõi qua đêm cho sơ sinh; AAP 2021 (KAS 6) yêu cầu theo dõi tại bệnh viện có người quen chăm sóc sơ sinh. Cấy máu, chọc dò tủy và kháng sinh bị lùi thêm nhiều giờ, mẹ và bà lại tin là bé đã được loại bệnh nặng.",
+    "nhap_vien": "Phòng khám ngoại trú không có giường, điều dưỡng sơ sinh trực đêm hay chọc dò tủy cho trẻ 19 ngày tuổi. Giữ bé nằm lại đây làm chậm đúng những việc cần làm (AAP 2021 KAS 2, 4, 6). Cần chuyển đến khoa Sơ sinh hoặc Nhi của bệnh viện, có giấy chuyển và báo trước."
+   },
+   "loi_mo": "Bác sĩ coi giùm cái mũi cho cu Bách với. Năm bữa nay nó khụt khịt, hắt hơi, bú một hồi lại phải nhả ra thở.",
+   "sinh_hieu": {
+    "mach": 148,
+    "ha": "Không đo",
+    "nhiet": "36,8 (nách)",
+    "nhip_tho": 48,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Năm ngày nay hắt hơi, nghẹt mũi, chảy chút nước mũi trong, thở khụt khịt, nhất là lúc bú. Thỉnh thoảng ho một hai tiếng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, ngày khởi phát"
+    },
+    {
+     "id": "ba_chen",
+     "noi_dung": "(Bà nội) Cảm gió thôi bác ơi. Nó đang mát rượi đó, bác sờ coi. Cho thêm thuốc nhỏ mũi là được.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Bà trấn an theo số đo hôm nay"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Bú 8–9 cữ một ngày đêm, không bỏ cữ nào; nhỏ mũi xong bú được. Thức thì khóc to, ngọ nguậy. Không co giật, không tím, không ngưng thở, không thở rên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu bệnh nặng ở trẻ 0–2 tháng"
+    },
+    {
+     "id": "lay",
+     "noi_dung": "Chị Na 4 tuổi đi mẫu giáo về sổ mũi, ho, trước em hai hôm. Na hay ôm thơm em. Người lớn trong nhà không ai ốm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguồn lây trong nhà"
+    },
+    {
+     "id": "an_bai_tiet",
+     "noi_dung": "Hai hôm nay hay ọc ra ít sữa hơn trước, không nôn vọt, không ra máu, không xanh. Phân vàng sệt. Một ngày đêm qua thay chừng 6 tã ướt, mọi hôm 7–8 cái.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu hóa, nước tiểu"
+    },
+    {
+     "id": "thuoc_bac",
+     "noi_dung": "Bà mua ở hàng đông y ngoài chợ một gói bột nâu vàng không nhãn, người bán nói 'trừ phong, tiêu đờm'. Năm ngày nay, ngày hai lần bà lấy đầu muỗng, trộn vài giọt sữa mẹ, quệt vào miệng cháu. Bà bảo thuốc mát, không hại gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đông y không rõ thành phần"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Chưa uống kháng sinh nào. Từ lúc ốm chưa đi khám ở đâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kháng sinh trước khi cấy"
+    },
+    {
+     "id": "nhiet_toi_qua",
+     "noi_dung": "Tối qua chừng 9 giờ em mượn nhiệt kế điện tử nhà bên, cặp nách được 38,2. Một tiếng sau, sau khi bà đút siro, đo lại còn 37,0 nên em tưởng hết rồi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'cháu có sốt không' thì bà đáp ngay là không. Chỉ lộ khi hỏi mẹ đã cặp nhiệt chưa, số cao nhất bao nhiêu, đo lúc nào, đo ở đâu.",
+     "k": 1,
+     "y": "Sốt đo được trong 24 giờ, đang bị thuốc che"
+    },
+    {
+     "id": "ibuprofen",
+     "noi_dung": "Chai siro ibuprofen 100 mg/5 mL còn lại của chị Na. Tối hôm kia bà sờ trán thấy ấm nên đút 1,5 mL; đút thêm sáng qua, tối qua và 5 giờ sáng nay, cả thảy bốn lần.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Bà không kể vì là 'thuốc của chị nó'. Chỉ lộ khi hỏi cụ thể thuốc hạ sốt, siro, thuốc còn lại của anh chị, hoặc hỏi ai đã đút gì cho bé khi bé ấm người.",
+     "k": 1,
+     "y": "NSAID tự dùng: thuốc, liều, số lần, giờ cuối"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Từ bữa ở viện về cháu chưa được ai khám lại. Em sợ mấy thứ cháu uống hại gan thận, muốn bác sĩ khám tổng quát cho cháu một lượt. Em không dám nói, sợ bà buồn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi mẹ còn lo gì, muốn khám thêm gì, và để mẹ nói mà bà không chen ngang.",
+     "k": 0,
+     "y": "Lý do thật: muốn kiểm tra tổng quát"
+    },
+    {
+     "id": "sinh",
+     "noi_dung": "Sinh thường đủ 39 tuần ở bệnh viện huyện, 3,2 kg, khóc ngay, hai mẹ con về ngày thứ hai. Lúc đẻ em không sốt, không vỡ ối sớm, không bị mụn nước hay mụn rộp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử chu sinh"
+    },
+    {
+     "id": "tiem",
+     "noi_dung": "Tiêm viêm gan B và lao ở viện lúc mới sinh, từ đó chưa tiêm gì thêm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiêm chủng gần đây"
+    },
+    {
+     "id": "u_am",
+     "noi_dung": "(Bà nội) Trời mưa nên bà quấn ba lớp khăn, đóng kín cửa. Nó có nóng cũng tại quấn kỹ thôi. Nhà không ai hút thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Ủ ấm, môi trường"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 3,7 kg (lúc sinh 3,2 kg). Tỉnh, khóc to, tay chân cử động tự nhiên, môi hồng, không vàng da. Niêm mạc ẩm, thóp phẳng, mao mạch hồi sắc dưới 2 giây, tay chân ấm. Nhiệt độ nách 36,8 °C.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Hai hốc mũi có dịch nhầy trong, niêm mạc nề; nhỏ nước muối, hút xong mũi thông hơn. Họng hơi đỏ, không mủ, không giả mạc, không nấm miệng; lợi và lưỡi còn dính ít bột màu nâu vàng. Ống tai hẹp; phần màng nhĩ thấy được màu xám, không đỏ, không phồng, ống tai không có mủ.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Thở 48 l/p, đếm đủ 1 phút lúc nằm yên, đều; không rút lõm lồng ngực, không thở rên, không phập phồng cánh mũi. Có tiếng lọc xọc truyền từ mũi, hút mũi xong thì hết. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 48 l/p (đếm đủ 1 phút, lúc bé nằm yên). Không rút lõm lồng ngực, không thở rên, không phập phồng cánh mũi.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 148 l/p, T1 T2 rõ, không âm thổi. Mạch bẹn hai bên bắt được, đầu chi hồng.",
+     "k": 0,
+     "hien": "Tim đều, tần số 148 l/p. Mạch bẹn hai bên bắt được.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "da": {
+     "a": "Không ban, không mụn nước, không mụn mủ, không chấm xuất huyết. Không vàng da.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Gan lách không to. Rốn đã rụng, khô, quanh rốn không đỏ, không mùi.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trương lực tốt, cử động đều hai bên, mút mạnh, phản xạ Moro đều. Không li bì, không kích thích bất thường, thóp không phồng.",
+     "k": 1
+    },
+    "quan_sat_bu_me": {
+     "a": "Sau nhỏ nước muối và hút mũi, bé bú 10 phút: ngậm sâu, cằm chạm vú, mút chậm sâu, nghỉ rồi bú tiếp; không sặc, không tím. Ọc một ít sữa sau bú.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Khớp cử động tự nhiên, không sưng, không đau khi gập duỗi.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Đầu không bướu, cổ mềm, không sờ thấy hạch to.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, không ghèn, mí không sưng.",
+     "k": 0
+    },
+    "nuoc_tieu_mau": {
+     "a": "Tã ướt vừa thay: nước tiểu vàng, không đỏ, không bột gạch.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 3,7 kg, dài 52 cm, vòng đầu 36 cm. Cân tăng 500 g so với lúc sinh.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "Hb 156 g/L · BC 9,8 G/L · Neu 34% · Lym 55% · Mono 9% · Eos 2% · TC 342 G/L",
+     "n": "Làm được tại chỗ nếu không trễ chuyến đi (NICE NG143 mục 1.5.3). Bạch cầu đa nhân khoảng 3.300/mm³, dưới mốc bất thường của AAP 2021 (4.000–5.200/mm³) nhưng không được dùng để cho bé về: 8–21 ngày tuổi vẫn phải làm đủ (AAP 2021, Hình 1). Khoảng tham chiếu huyết đồ sơ sinh: không có trong tài liệu đã tải."
+    },
+    "crp": {
+     "v": "u",
+     "r": "9 mg/L",
+     "n": "Dưới mốc 20 mg/L của AAP 2021 (Hình 1). Như công thức máu: kết quả bình thường không đổi quyết định chuyển."
+    },
+    "pct": {
+     "v": "a",
+     "r": "0,14 ng/mL",
+     "n": "Dưới mốc 0,5 ng/mL (AAP 2021, Hình 1). Không chờ kết quả mới chuyển."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "3,9 mmol/L",
+     "n": "Sơ sinh đang bệnh nên được thử đường; hạ đường huyết khi dưới 2,6 mmol/L (QĐ 3312/2015, Hạ đường huyết sơ sinh mục 1, 3.2)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 4,6 mmol/L · Creatinin 52 µmol/L",
+     "n": "Bé vừa uống ibuprofen bốn lần: ghi số vào giấy chuyển để tuyến trên theo dõi (khi dùng thuốc ức chế COX cho sơ sinh phải theo dõi ure, creatinin, nước tiểu: QĐ 3312/2015, Còn ống động mạch ở trẻ đẻ non mục 3.2). Khoảng tham chiếu sơ sinh: không có trong tài liệu đã tải."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 138 · K 5,1 · Cl 105 mmol/L",
+     "n": "Không bắt buộc: bé bú được, niêm mạc ẩm."
+    },
+    "cay": {
+     "v": "a",
+     "r": "Đã lấy máu cấy, chưa có kết quả (trả sau).",
+     "n": "Lấy máu cấy trước liều kháng sinh đầu nếu làm được ngay (WHO 2013 mục 3.8; NICE NG143 mục 1.5.5). Không vì lấy máu khó mà giữ bé lại."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Nước tiểu lấy qua thông tiểu: bạch cầu esterase âm, nitrit âm, protein âm.",
+     "n": "Sơ sinh sốt phải xét nghiệm nước tiểu lấy bằng thông tiểu hoặc chọc trên mu (AAP 2021 KAS 1). Có thể để bệnh viện làm; không dùng túi dán để cấy."
+    },
+    "cho_dich_nao_tuy": {
+     "v": "a",
+     "r": "Không làm tại phòng khám; thực hiện ở khoa Sơ sinh.",
+     "n": "Sơ sinh dưới 1 tháng có sốt cần chọc dò tủy (NICE NG143 mục 1.5.4; AAP 2021 KAS 4)."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Phổi hai bên sáng, không thấy tổn thương nhu mô.",
+     "n": "Không cần: trẻ dưới 3 tháng sốt chỉ chụp khi có dấu hiệu hô hấp (NICE NG143 mục 1.5.3); bé chỉ có dấu hiệu ở mũi, thở 48 l/p, không rút lõm, phổi không ran. Viêm phổi trẻ em chẩn đoán chủ yếu bằng lâm sàng (QĐ 101/2014 mục V)."
+    },
+    "flu": {
+     "v": "n",
+     "r": "Âm tính cúm A/B, SARS-CoV-2.",
+     "n": "Dương hay âm cũng không đổi quyết định: dưới 28 ngày có virus vẫn làm đủ xét nghiệm và điều trị như âm tính (AAP 2021, mục xét nghiệm virus dương)."
+    },
+    "pcr_ho_hap": {
+     "v": "n",
+     "r": "Chưa có tại chỗ trong ngày; bệnh viện cân nhắc.",
+     "n": "Không đổi xử trí tại phòng khám (AAP 2021, mục xét nghiệm virus dương)."
+    },
+    "chi_mau": {
+     "v": "a",
+     "r": "Không làm tại phòng khám; đề nghị bệnh viện cân nhắc.",
+     "n": "Thuốc cam, thuốc sài không rõ nguồn gốc là nguyên nhân ngộ độc chì (QĐ 3610/2015, Ngộ độc chì mục 2). Gói bột này chưa rõ thành phần."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng / V.A cấp) nghĩ do virus ở sơ sinh 19 ngày tuổi",
+     "ok": 1,
+     "n": "Hắt hơi, nghẹt mũi, dịch trong, chị gái sổ mũi trước hai hôm; virus chiếm 60–80% (QĐ 5643/2015, Viêm mũi họng cấp tính mục 2.1.2, tr. 133). Trẻ nhỏ viêm V.A cấp có thể ngạt mũi nhiều, bú khó (mục Viêm V.A 3.1.1.1, tr. 137)."
+    },
+    {
+     "t": "Sốt ở trẻ sơ sinh (38,2 °C tối qua, đang bị ibuprofen che), chưa loại nhiễm khuẩn xâm lấn",
+     "ok": 1,
+     "n": "Dưới 3 tháng, nhiệt độ từ 38 °C là nhóm nguy cơ cao (NICE NG143 mục 1.2.12); lời cha mẹ kể về sốt phải được tin (mục 1.1.6). Số 36,8 °C sau thuốc không loại được bệnh nặng (mục 1.4.8)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết, viêm màng não sơ sinh",
+     "n": "Chưa loại được dù bé trông khỏe: 8–21 ngày có sốt phải cấy máu, xét nghiệm dịch não tủy (AAP 2021 KAS 2, 4). Hiện không có dấu hiệu nguy hiểm."
+    },
+    {
+     "t": "Nhiễm khuẩn tiết niệu",
+     "n": "Chưa loại được: sơ sinh sốt có thể không có triệu chứng tại chỗ; xét nghiệm nước tiểu lấy bằng thông tiểu (AAP 2021 KAS 1)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Ít nghĩ: thở 48 l/p (dưới 2 tháng thở nhanh là từ 60 l/p trở lên), không rút lõm, phổi không ran, SpO₂ 98% (QĐ 101/2014 mục V.1; WHO 2013 mục 3.6). Dặn đếm thở trên đường."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Ít nghĩ: màng nhĩ phần thấy được xám, không đỏ, không phồng; thể điển hình màng nhĩ sung huyết rồi nề phồng (QĐ 5643/2015, Viêm tai giữa cấp trẻ em mục 3.1.1, tr. 210–211). Dù có nghĩ viêm tai, sơ sinh sốt vẫn theo đủ quy trình (AAP 2021, phần đối tượng)."
+    },
+    {
+     "t": "Nóng do quấn quá ấm",
+     "n": "Không nhận để giải thích số 38,2 °C: dưới 3 tháng nhiệt độ từ 38 °C đã là nguy cơ cao (NICE NG143 mục 1.2.12). Vẫn dặn không quấn quá kín (mục 1.6.3)."
+    },
+    {
+     "t": "Sốt sau tiêm chủng",
+     "n": "Không: mũi tiêm từ lúc sinh; sốt sau tiêm chỉ tính trong 48 giờ sau mũi tiêm (AAP 2021, tiêu chí loại trừ 10)."
+    },
+    {
+     "t": "Tác hại của thuốc tự dùng (ibuprofen, gói bột đông y)",
+     "n": "Cần theo dõi: ibuprofen không dùng cho trẻ dưới 3 tháng (AWaRe 2022); ibuprofen có thể gây viêm dạ dày (WHO 2013 mục 10.3); thuốc cổ truyền có thể là nguồn ngộ độc (mục 1.6). Chưa thấy dấu hiệu ngộ độc rõ; ọc sữa cần theo dõi tiếp."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển bé ngay đến khoa Sơ sinh / Nhi của bệnh viện, không chờ đủ kết quả tại phòng khám",
+     "v": "c",
+     "n": "Sơ sinh có sốt cần cấy máu, nước tiểu, dịch não tủy, kháng sinh tiêm và theo dõi nội viện (NICE NG143 mục 1.5.3–1.5.6; AAP 2021 KAS 1–6). IMCI: trẻ 0–2 tháng sốt là dấu hiệu bệnh nặng, chuyển gấp (QĐ 2341/2024 mục 2.2.2)."
+    },
+    {
+     "t": "Gọi báo trước và viết giấy chuyển: 38,2 °C nách lúc 21 giờ qua; ibuprofen 4 lần, lần cuối 5 giờ; gói bột đông y; chị sổ mũi; chưa dùng kháng sinh; sinh hiệu hôm nay",
+     "v": "c",
+     "n": "Liên hệ trước với người phụ trách nơi nhận, ghi đủ thuốc và dấu hiệu khi chuyển (QĐ 3312/2015, Vận chuyển an toàn bệnh nhân trẻ em mục 2, 4.4). Tuyến trên cần biết số đo trước thuốc (NICE NG143 mục 1.4.8)."
+    },
+    {
+     "t": "Cho liều đầu ampicillin + gentamicin tiêm bắp rồi chuyển, HOẶC chuyển ngay không tiêm để bệnh viện cấy máu, chọc dò tủy trước kháng sinh",
+     "v": "c",
+     "n": "Cách một: IMCI cho liều kháng sinh tiêm bắp đầu rồi chuyển gấp (QĐ 2341/2024, Phụ lục 4 Bảng kiểm 1); WHO 2013 mục 3.6, 3.8. Cách hai: cấy máu, chọc dò tủy trước kháng sinh khi làm được (NICE NG143 mục 1.5.5; AAP 2021 KAS 2, 4, 5). Khác nhau do nguồn lực và thời gian đi đường; cả hai đều được."
+    },
+    {
+     "t": "Ngưng ibuprofen; trước khi đến viện không cho thêm thuốc hạ sốt (WHO) hoặc chỉ paracetamol khi bé khó chịu, không để hạ số đo (NICE)",
+     "v": "c",
+     "n": "Không dùng ibuprofen dưới 3 tháng (AWaRe 2022; WHO 2013 mục 10.4). WHO 2013 mục 3.10.4: không dùng thuốc hạ sốt cho trẻ nhỏ. NICE NG143 mục 1.6.4–1.6.5: chỉ khi trẻ khó chịu."
+    },
+    {
+     "t": "Ngưng gói bột đông y, không quệt thêm gì vào miệng; mang gói bột và chai siro theo",
+     "v": "c",
+     "n": "Thuốc cổ truyền có thể gây ngộ độc; cần biết chính xác thứ đã dùng, xem tận bao gói (WHO 2013 mục 1.6). Thuốc cam, thuốc sài không rõ nguồn gốc có thể chứa chì (QĐ 3610/2015, Ngộ độc chì mục 2, 6); gói này chưa biết là gì."
+    },
+    {
+     "t": "Giữ ấm vừa phải, tiếp tục cho bú mẹ trước và trong khi đi",
+     "v": "c",
+     "n": "IMCI dặn giữ ấm trên đường và phòng hạ đường huyết (QĐ 2341/2024, Phụ lục 4 Bảng kiểm 1); không để trẻ hạ thân nhiệt khi vận chuyển (QĐ 3312/2015, Vận chuyển an toàn bệnh nhân trẻ em mục 4.3); không quấn quá kín (NICE NG143 mục 1.6.3)."
+    },
+    {
+     "t": "Nhỏ natri clorid 0,9% và hút mũi nhẹ trước cữ bú",
+     "v": "c",
+     "n": "Rửa mũi natri clorid 0,9%, hút dịch mũi (QĐ 5643/2015, Ngạt mũi mục 4.1; Viêm V.A mục 4.2)."
+    },
+    {
+     "t": "Giải thích cho mẹ và bà: giờ mát là do thuốc; trẻ dưới 1 tháng đã sốt thì phải xét nghiệm ở viện dù trông khỏe; không trách bà",
+     "v": "c",
+     "n": "Không dựa vào thân nhiệt sau hạ sốt để phân biệt nặng nhẹ (NICE NG143 mục 1.4.8); có virus hô hấp vẫn chưa an toàn (AAP 2021, mục xét nghiệm virus dương)."
+    },
+    {
+     "t": "Trả lời mong muốn khám tổng quát: khám toàn thân đủ, ghi vào giấy chuyển là bé chưa được khám lại sau sinh, hẹn quay lại phòng khám sau khi ra viện",
+     "v": "c",
+     "n": "Khám trẻ 0–2 tháng phải xem dấu hiệu bệnh nặng, vàng da, nhiễm khuẩn tại chỗ, bú mẹ, tiêm chủng (QĐ 2341/2024 mục 2.2.3). Mẹ yên tâm sẽ kể đủ và chịu đi."
+    },
+    {
+     "t": "Đo lại nhiệt độ, đếm thở, SpO₂ trong lúc chờ xe",
+     "v": "a",
+     "n": "Theo dõi nhịp thở, thân nhiệt là dấu hiệu nguy hiểm cần thấy sớm (WHO 2013 mục 3.6)."
+    },
+    {
+     "t": "Cho về nhỏ mũi, dặn theo dõi ở nhà, hẹn khám lại",
+     "v": "w",
+     "n": "Bỏ sót sơ sinh đã sốt (NICE NG143 mục 1.2.12, 1.5.6; AAP 2021 KAS 5, 6)."
+    },
+    {
+     "t": "Làm công thức máu, CRP; bình thường thì cho về",
+     "v": "w",
+     "n": "8–21 ngày tuổi phải làm đủ, tiêm kháng sinh và theo dõi tại viện dù chỉ số viêm ra sao (AAP 2021, Hình 1)."
+    },
+    {
+     "t": "Kê kháng sinh uống (amoxicillin…) cho về",
+     "v": "w",
+     "n": "Không kê kháng sinh uống cho trẻ sốt chưa rõ ổ (NICE NG143 mục 1.4.9); làm mờ kết quả cấy, không đủ cho sơ sinh sốt."
+    },
+    {
+     "t": "Cho tiếp ibuprofen hoặc đút hạ sốt đều giờ",
+     "v": "w",
+     "n": "Không dùng ibuprofen dưới 3 tháng (AWaRe 2022); không dùng thuốc hạ sốt chỉ để hạ số đo (NICE NG143 mục 1.6.5)."
+    },
+    {
+     "t": "Cho tiếp gói bột đông y vì là 'thuốc mát'",
+     "v": "w",
+     "n": "Không rõ thành phần, có thể là nguồn ngộ độc (WHO 2013 mục 1.6)."
+    },
+    {
+     "t": "Nhỏ naphazolin, oxymetazolin cho thông mũi",
+     "v": "w",
+     "n": "Naphazolin không dùng cho trẻ sơ sinh (QĐ 5643/2015, Ngạt mũi mục 4.1). Oxymetazolin ở sơ sinh: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cho siro ho, thuốc cảm, long đờm",
+     "v": "w",
+     "n": "Không dùng thuốc ho chứa codein, atropin, cồn hay thuốc long đờm (WHO 2013 mục 4.4, viết cho trẻ từ 2 tháng, càng thận trọng ở sơ sinh)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm khuẩn hô hấp trên cấp (viêm mũi họng / V.A cấp) nghĩ do virus, lây từ chị gái, ngày thứ 5, ở sơ sinh nam 19 ngày tuổi đủ tháng, 3,7 kg",
+     "Sốt đo được 38,2 °C (nách) trong 24 giờ, đang bị ibuprofen che: chưa loại nhiễm khuẩn xâm lấn (huyết, màng não, tiết niệu)",
+     "Không viêm phổi, chưa thấy viêm tai giữa; hiện không có dấu hiệu nguy hiểm",
+     "Đã tự dùng ibuprofen (chống chỉ định theo tuổi) 4 lần và gói bột đông y không rõ thành phần 5 ngày",
+     "Mức độ xử trí: chuyển bệnh viện ngay"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: diễn tiến mũi → dấu hiệu nguy hiểm (bú, tri giác, co giật, thở, tím) → ai trong nhà ốm → đã cặp nhiệt chưa, số cao nhất, lúc nào → đã cho dùng gì (thuốc hạ sốt, siro của chị, thuốc nam, thuốc bắc, kháng sinh) → ọc sữa, tã ướt → chu sinh, tiêm chủng → mẹ còn lo gì.",
+     "Đừng hỏi 'có sốt không' rồi dừng. Hỏi con số và giờ đo: cha mẹ kể sốt thì phải tin (NICE NG143 mục 1.1.6). Dưới 4 tuần đo nách bằng nhiệt kế điện tử (mục 1.1.2); AAP 2021 lấy mốc nhiệt độ hậu môn từ 38,0 °C đo ở nhà trong 24 giờ.",
+     "Thứ tự khám: nhìn toàn thân và đếm thở lúc bé nằm yên → mũi, miệng, tai → phổi, tim → bụng, rốn → da tìm mụn nước, mụn mủ → thóp, trương lực, phản xạ → quan sát một cữ bú. Vết bột nâu vàng trong miệng là manh mối để hỏi về thứ đã quệt cho bé.",
+     "Phần 'cảm' rõ: hắt hơi, nghẹt mũi, dịch trong, chị gái ốm trước, phổi sạch (QĐ 5643/2015, tr. 133).",
+     "Điểm dừng suy nghĩ: ba chi tiết kéo về 'cảm thường' là chị Na sổ mũi, số đo 36,8 °C và lời bà 'nóng vì quấn kỹ'. Hỏi lại: nếu bỏ tác dụng của thuốc thì đây là bé 19 ngày đã sốt. Virus giải thích được mũi nhưng không loại được nhiễm khuẩn xâm lấn (AAP 2021, mục xét nghiệm virus dương).",
+     "Viêm phổi: thở 48 l/p, không rút lõm, không ran. Viêm tai giữa: màng nhĩ không phồng. Trẻ dưới 2 tháng mà có viêm phổi là viêm phổi nặng (QĐ 101/2014 mục V.2), nên vẫn đếm thở lại trước khi đi.",
+     "Cận lâm sàng: phòng khám đủ máy vẫn chỉ làm những gì không làm trễ (công thức máu, CRP, đường mao mạch, ure-creatinin, cấy máu nếu lấy được ngay). X-quang, test virus không đổi quyết định. Kết quả đẹp không cho phép về (AAP 2021, Hình 1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến vì tiền sử sốt ở sơ sinh, không phải vì nghẹt mũi. Lúc khám chưa có dấu hiệu cấp cứu, nên đây là chuyển sớm khi bé còn bú tốt.",
+     "Quy trình sốt 8–21 ngày: nước tiểu, cấy máu, dịch não tủy, kháng sinh tiêm, theo dõi nội viện (AAP 2021 KAS 1–6); NICE NG143 mục 1.5.3–1.5.6 cùng hướng. Ngưng kháng sinh và cho về khi cấy âm 24–36 giờ và trẻ khỏe (KAS 7a).",
+     "Trước chuyển: hai cách đều được. IMCI cho liều kháng sinh đầu rồi đi; WHO cũng cho kháng sinh sớm, cấy trước khi làm được. NICE, AAP cấy và chọc dò tủy trước kháng sinh (bệnh viện làm ngay được). Nếu tiêm, lấy máu cấy trước khi có thể (WHO 2013 mục 3.8).",
+     "Liều nếu tiêm (3,7 kg, tuần tuổi thứ 3): ampicillin 50 mg/kg ≈ 185 mg (WHO 2013 mục 3.14); gentamicin 7,5 mg/kg ≈ 28 mg (WHO) hoặc 4 mg/kg ≈ 15 mg (AAP 2021 Bảng 3, con số thận trọng hơn). Báo tuyến trên bé vừa dùng ibuprofen.",
+     "Ibuprofen: ngưng (AWaRe 2022: không dùng dưới 3 tháng). Gói bột: ngưng và mang theo (WHO 2013 mục 1.6).",
+     "Không kê amoxicillin uống cho về, không chờ xét nghiệm bình thường rồi giữ ở nhà.",
+     "Lý do thật của mẹ là muốn khám tổng quát: khám đủ, nói rõ bệnh viện sẽ xét nghiệm gì, hẹn quay lại phòng khám. Với bà: khen việc theo dõi sát cháu, giao bà mang gói thuốc và chai siro."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ampicillin (liều đầu trước chuyển, nếu chọn tiêm)",
+      "ham_luong": "Lọ bột pha tiêm",
+      "lieu": "50 mg/kg ≈ 185 mg",
+      "duong": "Tiêm bắp",
+      "thoi_diem": "Một liều trước khi đi, sau khi lấy máu cấy nếu lấy được ngay",
+      "so_ngay": "Liều đầu; bệnh viện quyết tiếp (WHO: mỗi 8 giờ ở tuần tuổi 2–4)",
+      "ghi_chu": "WHO 2013 mục 3.14 (tr. 69); AAP 2021 Bảng 3: 150 mg/kg/ngày chia mỗi 8 giờ. NICE NG143 mục 1.5.7 dùng cephalosporin thế hệ 3 cộng ampicillin, không nêu liều."
+     },
+     {
+      "thuoc": "Gentamicin (đi cùng ampicillin)",
+      "ham_luong": "Ống tiêm",
+      "lieu": "7,5 mg/kg ≈ 28 mg (WHO) hoặc 4 mg/kg ≈ 15 mg (AAP, thận trọng hơn)",
+      "duong": "Tiêm bắp",
+      "thoi_diem": "Một liều trước khi đi",
+      "so_ngay": "Liều đầu; bệnh viện quyết tiếp (mỗi 24 giờ)",
+      "ghi_chu": "WHO 2013 mục 3.14 (tr. 71); AAP 2021 Bảng 3. Ghi rõ giờ tiêm, liều vào giấy chuyển."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% nhỏ mũi",
+      "ham_luong": "0,9%",
+      "lieu": "Nhỏ mỗi bên rồi hút, thấm nhẹ (số giọt: không có trong tài liệu đã tải)",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Trước cữ bú, khi nghẹt",
+      "so_ngay": "Đến khi hết nghẹt",
+      "ghi_chu": "QĐ 5643/2015, Ngạt mũi mục 4.1."
+     }
+    ],
+    "dan_do": [
+     "Đi thẳng đến khoa Sơ sinh/Nhi bây giờ, không ghé nhà chờ xem. Mang theo chai siro ibuprofen, gói bột, sổ tiêm và giờ đo 38,2 °C.",
+     "Từ giờ không đút, không quệt gì vào miệng cháu ngoài sữa mẹ; thuốc hạ sốt chỉ do bác sĩ bệnh viện cho.",
+     "Trên đường giữ ấm vừa phải, để hở mặt, cho bú khi cháu đòi. Báo ngay người đi cùng nếu bỏ bú, li bì, co giật, thở từ 60 lần/phút, rút lõm ngực, thở rên, tím, sốt trên 38 °C hoặc lạnh dưới 35,5 °C (WHO 2013 mục 3.6).",
+     "Ở viện cháu sẽ được lấy máu, nước tiểu qua ống thông, chọc dò tủy, tiêm kháng sinh và nằm theo dõi chờ cấy (AAP 2021 KAS 1–6). Đó là quy trình cho mọi bé nhỏ như vậy bị sốt, không có nghĩa cháu đã nặng.",
+     "Về sau: cháu dưới 3 tháng thấy nóng thì cặp nhiệt trước (nách bằng nhiệt kế điện tử theo NICE, hoặc hậu môn theo AAP), từ 38 °C đi khám ngay; không tự cho ibuprofen, thuốc bắc.",
+     "Rửa tay trước và sau khi bế em (WHO 2013 mục 3.4). Chị Na đang sổ mũi thì chưa thơm em, che miệng khi hắt hơi.",
+     "Ra viện ghé lại phòng khám để cân, xem mũi, xem bú và khám tổng quát cho cháu."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Khoa Sơ sinh lấy nước tiểu qua ống thông, cấy máu, chọc dò tủy rồi cho ampicillin và gentamicin. Đêm đầu, khi thuốc hạ sốt đã hết tác dụng, bé sốt lại 38,4 °C và được theo dõi ngay tại khoa. Nước tiểu và dịch não tủy bình thường; PCR hô hấp dương tính rhinovirus; creatinin từ 52 xuống 35 µmol/L sau khi ngưng ibuprofen; chì máu không tăng. Cấy máu, nước tiểu, dịch não tủy âm sau 36 giờ, bé bú tốt: ngưng kháng sinh, ra viện với chẩn đoán nhiễm khuẩn hô hấp trên cấp do virus. Một tuần sau chị Yến bế con quay lại phòng khám; bé hết nghẹt mũi, tăng cân, bà Mão đã bỏ chai siro.",
+ "nhieu": [
+  "Chị Na sổ mũi: đúng là nguồn lây của phần mũi, nhưng dễ làm người khám dừng ở 'cảm lây'.",
+  "Nhiệt độ 36,8 °C và lời bà 'đang mát rượi': số đo sau liều ibuprofen lúc 5 giờ.",
+  "Quấn ba lớp khăn, 'nóng vì ủ': nghe hợp lý nhưng không xóa được số 38,2 °C."
+ ],
+ "bai_hoc_bien": [
+  "Tự uống thuốc 5 ngày: hỏi từng thứ (tên, mL, số lần, giờ cuối). 'Thuốc mát', 'thuốc của chị nó' người nhà không coi là thuốc.",
+  "Sau dùng NSAID: ibuprofen che sốt, không dùng cho trẻ dưới 3 tháng; bé ọc sữa nhiều hơn, cần theo dõi thận.",
+  "Thuốc bắc không rõ: nhìn trong miệng, xin xem gói, ngưng, mang theo đi viện; không đoán thành phần.",
+  "Muốn kiểm tra tổng quát: là lý do thật, giấu vì ngại bà. Hỏi riêng mẹ, khám đủ rồi nói rõ phần nào làm ở đâu.",
+  "Sơ sinh: nhìn khỏe chưa phải là an toàn; một số đo sốt đáng tin đủ để đổi nơi điều trị.",
+  "Nguồn lực đầy đủ: có máy không có nghĩa phải làm hết; X-quang, test virus không đổi quyết định, còn việc cần nhất (theo dõi nội viện sơ sinh) phòng khám không có.",
+  "Chuyển tuyến kịp thời: chuyển khi bé còn bú tốt, kèm giấy có số đo, giờ thuốc, liều kháng sinh nếu đã tiêm.",
+  "So với ca cảm sơ sinh không sốt (cho về, nhỏ mũi, hẹn khám lại): hai ca mở đầu giống nhau, tách nhau ở một lần cặp nhiệt tối hôm trước."
+ ],
+ "diem_nho": [
+  "Dưới 3 tháng, nhiệt độ từ 38 °C là nguy cơ cao (NICE NG143 mục 1.2.12). Đừng lấy số đo sau hạ sốt để yên tâm (mục 1.4.8).",
+  "8–21 ngày sốt, nhìn khỏe: nước tiểu, cấy máu, dịch não tủy, kháng sinh tiêm, theo dõi nội viện (AAP 2021 KAS 1–6). Có triệu chứng virus không loại được.",
+  "IMCI 0–2 tháng: bỏ bú/bú kém, co giật, thở nhanh, rút lõm nặng, sốt hoặc hạ thân nhiệt, chỉ cử động khi kích thích: chuyển gấp (QĐ 2341/2024 mục 2.2.2).",
+  "Ibuprofen không dùng dưới 3 tháng (AWaRe 2022). Naphazolin không dùng cho sơ sinh (QĐ 5643/2015).",
+  "Viêm mũi họng cấp phần lớn do virus (60–80%, QĐ 5643/2015); chăm sóc mũi bằng nước muối, hút trước bú."
+ ],
+ "nguon": [
+  "NICE NG143 – Fever in under 5s: assessment and initial management (2019, cập nhật 2021) – TL-0262 – ĐÃ ĐỌC: mục 1.1.1–1.1.6, 1.2.12, 1.4.8–1.4.9, 1.5.2–1.5.7, 1.6",
+  "AAP 2021 – Evaluation and management of well-appearing febrile infants 8 to 60 days old (Pediatrics 148(2):e2021052228) – TL-0261 – ĐÃ ĐỌC: đối tượng, tiêu chí loại trừ, mục xét nghiệm virus, KAS 1–7, Hình 1, Bảng 3",
+  "QĐ 2341 – Bộ Y tế 2024, Hướng dẫn xử trí lồng ghép bệnh trẻ em (IMCI) – kho cũ tltk-10000-ca – ĐÃ ĐỌC: mục 2.2 (trẻ 0–2 tháng), Phụ lục 4 Bảng kiểm 1, 5",
+  "WHO 2013 – Pocket book of hospital care for children – TL-0250 – ĐÃ ĐỌC: mục 1.6, 3.4, 3.6, 3.8, 3.10.4, 3.14, chương 4 (phạm vi tuổi, mục 4.4), 10.3, 10.4",
+  "AWaRe 2022 – The WHO AWaRe antibiotic book – TL-0018 – ĐÃ ĐỌC: phần điều trị triệu chứng Bronchitis (tr. 31), Pharyngitis (tr. 50)",
+  "QĐ 5643 – Bộ Y tế 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng – TL-0130 – ĐÃ ĐỌC: Ngạt mũi (mục 2.1, 4), Viêm mũi họng cấp tính (tr. 133–136), Viêm V.A cấp (tr. 137–140), Viêm tai giữa cấp trẻ em (tr. 210–212)",
+  "QĐ 101 – Bộ Y tế 2014, Hướng dẫn xử trí viêm phổi cộng đồng ở trẻ em – TL-0243 – ĐÃ ĐỌC: mục V, VI",
+  "QĐ 3312 – Bộ Y tế 2015, Hướng dẫn chẩn đoán và điều trị bệnh thường gặp ở trẻ em – TL-0037 (bản chữ kho cũ) – ĐÃ ĐỌC: Vận chuyển an toàn bệnh nhân trẻ em; Hạ đường huyết sơ sinh (mục 1, 3); Còn ống động mạch ở trẻ đẻ non (mục 3.2)",
+  "QĐ 3610 – Bộ Y tế 2015, Hướng dẫn chẩn đoán và xử trí ngộ độc – TL-0035 – ĐÃ ĐỌC: Ngộ độc chì (mục 2, 3, 6)"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-28. Tài liệu: TL-0262, TL-0261, QĐ 2341/2024, TL-0250, TL-0018, TL-0130, TL-0243, QĐ 3312 (TL-0037), TL-0035.",
+  "Sổ cái ghi 'Không cờ đỏ': lúc khám không có dấu hiệu nguy hiểm nào (bú được, tỉnh, thở 48 l/p, 36,8 °C). Ngưỡng chuyển là tiền sử sốt 38,2 °C ở sơ sinh đo tại nhà, theo NICE NG143, AAP 2021, IMCI.",
+  "Biến hợp tuổi: 'tự uống thuốc 5 ngày', 'sau dùng NSAID', 'thuốc bắc không rõ' đều do người nhà cho bé dùng.",
+  "AAP 2021 lấy mốc nhiệt độ hậu môn; ca đo nách 38,2 °C, dùng NICE NG143 (đo nách dưới 4 tuần) và IMCI làm căn cứ chính, AAP cho quy trình ở tuyến trên.",
+  "Ghi cả hai cách theo sổ mâu thuẫn (NH-0217, NH-1378): đo nách/hậu môn; liều kháng sinh đầu trước chuyển; liều gentamicin; thuốc hạ sốt ở sơ sinh.",
+  "Thiếu trong tài liệu đã tải: khoảng tham chiếu huyết đồ, creatinin ở sơ sinh; độc tính ibuprofen do tự dùng ở trẻ đủ tháng; thành phần gói bột; số giọt nước muối; thời gian tối đa đến bệnh viện.",
+  "Cân nhắc nhưng không đưa vào: nhiễm HSV sơ sinh (hỏi mụn nước ở mẹ và bé, khám da)."
+ ]
+}
