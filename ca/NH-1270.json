@@ -1,0 +1,595 @@
+{
+ "ma_ca": "NH-1270",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – bản đầu (27/12/2026)",
+ "benh": "NH_cham_tang_can_so_sinh",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Chậm tăng cân / suy dinh dưỡng nhẹ",
+  "chan_doan_phai_loai_tru": [
+   "Bệnh lý nền",
+   "Lao"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "nghe_nghiep": "Trẻ nhũ nhi (sơ sinh; mẹ là công nhân may đang nghỉ thai sản, bố là công nhân làm ca đêm)",
+  "yeu_to_khoi_phat": "Phơi nắng lâu (bà nội tắm nắng cho bé 30–40 phút mỗi sáng)",
+  "thuoc_dang_dung": "Thuốc tránh thai đang dùng (mẹ uống viên phối hợp từ ngày thứ 12 sau sinh, đang cho con bú)",
+  "ly_do_that_su_den_kham": "Muốn được nghỉ khỏi công việc (bố muốn có giấy nghỉ vài đêm để phụ chăm con)",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Lâm Nhật Khôi",
+  "tuoi": 0.05,
+  "gioi": "Nam",
+  "nghe": "Trẻ sơ sinh",
+  "can_nang": 3.24,
+  "chieu_cao": 51.5,
+  "xung_ho": "Bé 20 ngày tuổi, ở nhà gọi là 'cu Nấm'. Mẹ kể bệnh là chính, bố hay chen vào. Bác sĩ gọi bố mẹ là 'anh', 'chị'; bố mẹ xưng 'em'.",
+  "tinh_cach": "Mẹ 25 tuổi (chị Cẩm Nhung), công nhân may đang nghỉ thai sản, con đầu lòng. Hiền, ngại cãi mẹ chồng, thiếu ngủ, hay tự trách. Bố 28 tuổi (anh Hậu), công nhân làm ca đêm ở nhà máy, nóng ruột, nói nhanh, muốn giải quyết gọn bằng thuốc; thương vợ nhưng ít nói ra chuyện của mình.",
+  "kieu_nhieu": "Đòi kháng sinh: bố mở đầu bằng việc xin kháng sinh và nhắc lại nhiều lần. Nếu bác sĩ gạt phắt ('không có chỉ định đâu'), bố gắt, nói sẽ ra nhà thuốc mua, mẹ im lặng. Nếu bác sĩ hỏi anh sợ điều gì, khám kỹ rồi nói rõ dấu hiệu nào mới cần kháng sinh, bố chịu nghe và kể thêm chuyện công việc.",
+  "nguoi_nha": "Bố (anh Hậu) và mẹ (chị Cẩm Nhung) cùng bế bé đến. Câu hỏi về bữa bú, tã và thuốc do mẹ trả lời; bố chen vào về kháng sinh và giấc ngủ của con. Bà nội ở nhà.",
+  "ten_nguoi_nha": "Mẹ bé (chị Cẩm Nhung), bố bé (anh Hậu)",
+  "ngoai_hinh": {
+   "da": "#f1c9a5",
+   "toc": "#1a1210",
+   "kieuToc": "tre",
+   "ao": "#f4e3b2",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#e6b48c",
+    "toc": "#231712",
+    "kieuToc": "buoc",
+    "ao": "#c9d8ee",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "met"
+   }
+  }
+ },
+ "ly_do_kham": "Bé ngủ nhiều, ít đòi bú; bố xin kê kháng sinh",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai 20 ngày tuổi, bố mẹ bế đến khám. Cân tại bàn tiếp đón 3,24 kg. Bố nói con ngủ suốt, xin bác sĩ kê kháng sinh. Bé đang ngủ, quấn khăn.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé Khôi không có dấu hiệu nguy hiểm, bệnh cấp nặng, phù hay sụt cân gần đây nên chưa thuộc diện phải nhập viện (WHO 2023 A2a). Khó khăn bú mẹ đã đánh giá và chỉnh được thì quản lý ngoại trú (A2c). Nằm viện làm mẹ mất ngủ thêm, gia đình tốn kém, và anh Hậu càng tin con bị nhiễm trùng cần thuốc.",
+    "chuyen_tuyen": "Chuyển bé lên bệnh viện nhi để 'loại nhiễm trùng' không làm bé bú thêm được giọt nào, trong khi bé đủ điều kiện theo dõi ngoại trú (WHO 2023 A2c). Trong lúc chờ đợi, bú theo giờ, nước lọc, bình, phơi nắng và viên thuốc của mẹ vẫn tiếp diễn, sữa mẹ có thể giảm thêm.",
+    "theo_doi": "Giữ bé ở phòng khám vài giờ không trả lời thêm câu hỏi nào: tăng cân được đánh giá theo ngày và tuần (WHO 2023), không theo giờ. Một cữ bú là đủ để chỉnh tư thế; việc cần là làm đúng ở nhà rồi cân lại sau 2 ngày (QĐ 2341/2024). Cả nhà mất nửa ngày, mẹ càng mệt."
+   },
+   "loi_mo": "Bác sĩ coi giùm, con em 20 ngày mà ngủ miết, ít đòi bú. Chắc nhiễm trùng gì trong người, bác kê cho cháu ít kháng sinh đi.",
+   "sinh_hieu": {
+    "mach": 140,
+    "ha": "Không đo",
+    "nhiet": "36,8",
+    "nhip_tho": 44,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bố kể: mấy hôm nay con ngủ miết, ít đòi bú. Mẹ nói thêm: bế thấy con nhẹ tênh, không thấy lớn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "doi_ks",
+     "noi_dung": "Bố: 'Đứa cháu nhà bên uống kháng sinh mấy bữa là tỉnh, bú khỏe liền. Bác cứ kê cho chắc ăn.'",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Áp lực kê kháng sinh"
+    },
+    {
+     "id": "hat_hoi",
+     "noi_dung": "Mẹ: bé hay hắt hơi, vặn mình đỏ mặt, thỉnh thoảng nấc cụt.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Chi tiết gây nhiễu"
+    },
+    {
+     "id": "sinh_su",
+     "noi_dung": "Sinh thường 39 tuần, nặng 3,20 kg, dài 49,5 cm, vòng đầu 34 cm, khóc ngay. Lúc sinh mẹ không sốt, ối không vỡ sớm. Đã tiêm vitamin K, viêm gan B liều sơ sinh và BCG. Lấy máu gót chân sàng lọc, phiếu trả kết quả bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử chu sinh, sàng lọc sơ sinh"
+    },
+    {
+     "id": "so_can",
+     "noi_dung": "Giấy ra viện ngày thứ 3: 2,98 kg. Ngày thứ 14 cân ở trạm y tế: 3,17 kg. Hôm nay ngày thứ 20: 3,24 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Các mốc cân để tính sụt và tăng"
+    },
+    {
+     "id": "bu_me",
+     "noi_dung": "Tuần đầu bú 8–10 cữ cả ngày lẫn đêm. Khoảng một tuần nay còn 5–6 cữ/24 giờ, mỗi cữ 5–10 phút rồi ngủ gục trên vú. Mẹ cho bú theo giờ, 3–4 tiếng một lần, đêm chỉ 1 cữ. Bà nội dặn 'con đang ngủ thì đừng đánh thức'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số cữ, thời gian bú, cữ đêm"
+    },
+    {
+     "id": "uong_them",
+     "noi_dung": "Tắm nắng xong bà cho uống vài muỗng nước lọc 'cho đỡ khát'. Từ khoảng ngày 14, thêm 1–2 cữ sữa công thức bằng bình, mỗi cữ 40–50 ml.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nước lọc, bú bình"
+    },
+    {
+     "id": "tam_nang",
+     "noi_dung": "Từ ngày thứ 5 bà nội bế ra sân tắm nắng 'cho hết vàng da', rồi làm luôn 'cho cứng xương'. Mỗi sáng từ khoảng 8 giờ 30, phơi 30–40 phút, bé chỉ mặc tã, phơi lưng rồi phơi bụng. Mấy hôm nay nắng gắt, da lưng bé hồng đỏ vài giờ mới hết, không phồng rộp. Phơi xong bé ra mồ hôi, ngủ một mạch 4–5 tiếng, qua luôn cữ bú.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phơi nắng kéo dài"
+    },
+    {
+     "id": "ta_phan",
+     "noi_dung": "Mỗi ngày 4–5 tã ướt, nước tiểu vàng sậm. Đi tiêu phân vàng sệt 2 lần/ngày (tuần đầu 4–5 lần). Phân không bạc màu, không lẫn máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tã ướt, phân: lượng ăn vào"
+    },
+    {
+     "id": "vang_da",
+     "noi_dung": "Vàng da nhẹ ở mặt và ngực từ ngày thứ 3, không vàng tới lòng bàn tay, bàn chân; khoảng ngày 10 thì hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến vàng da"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Khi thức hoặc được đánh thức, bé tỉnh, khóc to, ngậm vú bú được, tay chân cử động đều. Không co giật, không thở nhanh hay rên, không sốt, không lạnh người (mẹ đo nách 36,6–37,0 °C). Không nôn vọt, chỉ ọc ít sữa sau bú bình; không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm của sơ sinh"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Bú không vã mồ hôi, không tím, không thở mệt; không sặc sữa lên mũi; không táo bón. Nhà không ai có bệnh di truyền hay tim bẩm sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tìm bệnh lý nền"
+    },
+    {
+     "id": "lao",
+     "noi_dung": "Nhà có bố, mẹ, bà nội và bé. Không ai đang chữa lao, không biết bé có gặp người mắc lao. Mẹ chưa từng mắc lao, không ho, không sốt. Bà nội ho, sổ mũi 3–4 ngày nay, không sốt về chiều, không sụt cân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguồn lây lao"
+    },
+    {
+     "id": "thuoc_me",
+     "noi_dung": "Từ ngày thứ 12 sau sinh, mẹ uống viên tránh thai hằng ngày mua ở nhà thuốc (ethinylestradiol 30 mcg + levonorgestrel 150 mcg), vì chưa muốn sinh gần; người bán không hỏi có cho con bú không. Uống vài hôm thì ngực mềm, sữa ít hẳn. Không uống thuốc nam, thuốc bắc hay thuốc nào khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc mẹ đang uống khi cho con bú"
+    },
+    {
+     "id": "thuoc_be",
+     "noi_dung": "Bé chưa uống kháng sinh hay thuốc gì, cũng chưa uống vitamin D.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thuốc của bé"
+    },
+    {
+     "id": "me_suc_khoe",
+     "noi_dung": "Mẹ ăn được, ngủ chập chờn 3–4 tiếng/ngày, hay khóc vì nghĩ mình ít sữa, không biết nuôi con. Không nghĩ tới chuyện làm hại mình hay con. Không đau hay sưng một bên chân, không khó thở, không đau ngực. Trước giờ khỏe, không tăng huyết áp, không hút thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sức khỏe, tâm lý mẹ và dấu huyết khối"
+    },
+    {
+     "id": "xin_nghi",
+     "noi_dung": "Anh làm ca đêm ở nhà máy, đã nghỉ hết 5 ngày được nghỉ khi vợ sinh, giờ đi làm lại. Thấy vợ thức suốt, anh muốn xin giấy nghỉ vài đêm ở nhà phụ chăm con mà ngại nói; anh tưởng con phải có bệnh, có đơn kháng sinh thì xin giấy mới dễ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng anh đang lo nhất điều gì, anh cần gì ở buổi khám này, hoặc hỏi về công việc và ai phụ mẹ chăm con.",
+     "k": 1,
+     "y": "Lý do thật sự đến khám"
+    },
+    {
+     "id": "gia_canh",
+     "noi_dung": "Nhà cách phòng khám 2 km, đưa bé đi cân lại được. Bà nội ở cùng, rất thương cháu, quen nuôi theo cách 'hồi xưa'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Khả năng theo dõi tại nhà"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cởi tã thì bé tỉnh, khóc to, quay đầu tìm vú. Môi và niêm mạc miệng ẩm, mắt không trũng, véo da bụng trở lại nhanh, tay chân ấm và hồng. Không vàng da (kể cả lòng bàn tay, bàn chân), không phù. Không có dấu hiệu bệnh nặng của trẻ dưới 2 tháng (QĐ 2341/2024 mục 2.2.2; WHO 2013 mục 3.6), chưa thấy dấu mất nước.",
+     "k": 1,
+     "hien": "Bé đang ngủ; cởi tã thì tỉnh, khóc to, quay đầu tìm vú, tay chân cử động đều. Môi ẩm."
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng, không trũng, không phồng. Không bướu huyết thanh, không khối vùng cổ.",
+     "k": 1,
+     "hien": "Thóp trước phẳng. Cổ không sờ thấy khối."
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 3,24 kg, dài 51,5 cm, vòng đầu 35,5 cm. Cân thấp nhất 2,98 kg ngày 3 (sụt 6,9% so với 3,20 kg). Ngày 3 → 14: tăng 190 g trong 11 ngày (khoảng 17 g/ngày), ngày 14 vẫn chưa bằng cân sinh. Ngày 14 → 20: tăng 70 g trong 6 ngày (khoảng 12 g/ngày, 82 g/tuần, 3,6 g/kg/ngày). Cân nặng theo chiều dài (WHO 2013 Bảng A5.2.1, nam 51,5 cm: −2 SD 3,1; −1 SD 3,3; trung vị 3,6 kg): nằm giữa −2 và −1 SD.",
+     "k": 1,
+     "hien": "Cân 3,24 kg; dài 51,5 cm; vòng đầu 35,5 cm."
+    },
+    "quan_sat_bu_me": {
+     "a": "Lúc đầu cả 4 dấu hiệu ngậm bắt vú tốt đều chưa đạt (quầng vú lộ phía trên nhiều hơn, miệng mở rộng, môi dưới hướng ra ngoài, cằm chạm vú: QĐ 2341/2024 Bảng kiểm 5), mút nhanh nông rồi ngủ gục. Sau khi chỉnh (ôm sát, bụng áp bụng, đầu thân thẳng, đỡ cả người, chờ miệng mở rộng), bé ngậm sâu, mút chậm sâu có tiếng nuốt, bú khoảng 15 phút. Bé bú được; vấn đề là tư thế, ngậm bắt vú và số cữ.",
+     "k": 1,
+     "hien": "Mẹ ngồi cúi về phía con, bé nằm ngửa trên đùi, đầu ngoái sang vú. Bé chỉ ngậm đầu vú, môi dưới cuộn vào, cằm hở; mút nhanh và nông, vài phút sau ngủ gục."
+    },
+    "rang_ham_mat": {
+     "a": "Miệng không nấm, vòm miệng kín, lưỡi đưa ra được, mút ngón tay khỏe.",
+     "k": 1,
+     "hien": "Miệng sạch, không mảng trắng; vòm miệng kín; mút ngón tay mạnh."
+    },
+    "tim": {
+     "a": "Tim đều 140 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 140 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp tim nhanh đều, T1 T2 rõ."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch bẹn hai bên rõ, ngang với mạch cánh tay; chi ấm, đầu ngón hồng lại nhanh. Không gợi ý hẹp eo động mạch chủ.",
+     "k": 1,
+     "hien": "Bắt được mạch bẹn hai bên. Ấn đầu ngón rồi thả, hồng lại nhanh."
+    },
+    "phoi": {
+     "a": "Nhịp thở 44 l/p (dưới mốc thở nhanh 60 l/p của WHO 2013 mục 3.6), không rút lõm, không rên; rì rào phế nang đều, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 44 l/p. Không rút lõm lồng ngực, không rên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Tiếng thở hai đáy phổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, gan lách không to, không khối. Rốn đã rụng, khô, không đỏ, không mủ.",
+     "k": 1,
+     "hien": "Bụng mềm. Rốn đã rụng, khô."
+    },
+    "than_kinh": {
+     "a": "Trương lực cơ tốt, phản xạ Moro đều hai bên, phản xạ tìm và mút tốt.",
+     "k": 1,
+     "hien": "Đổi tư thế thì giật mình đều hai tay; tay chân co duỗi tốt."
+    },
+    "da": {
+     "a": "Da lưng hiện không đỏ, không phồng rộp, không bong. Không mụn mủ, không phát ban, không còn vàng da.",
+     "k": 0,
+     "hien": "Da hồng, không ban, không mụn mủ, không phồng rộp."
+    },
+    "bui_tinh_hoan": {
+     "a": "Hai tinh hoàn trong bìu, bìu không sạm bất thường.",
+     "k": 0,
+     "hien": "Hai tinh hoàn trong bìu."
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "u",
+     "r": "4,0 mmol/L (đo trước cữ bú)",
+     "n": "Không bắt buộc vì bé tỉnh, khóc to, bú được; đo nhanh giúp yên tâm vì bé bỏ cữ, ngủ dài. Ngưỡng hạ đường huyết sơ sinh: < 2,6 mmol/L (QĐ 3312/2015, Hạ đường huyết sơ sinh) hoặc < 2,2 mmol/L (WHO 2013 mục 3.6, ngưỡng truyền glucose khi trẻ lơ mơ, hôn mê, co giật)."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Bạch cầu (−), nitrit (−), hồng cầu (−)",
+     "n": "QĐ 3312/2015 liệt kê chậm tăng cân trong biểu hiện nhiễm khuẩn đường tiểu ở trẻ bú mẹ. Bé không sốt và đã thấy nguyên nhân ở cữ bú nên chưa bắt buộc; làm nếu chỉnh bú đúng mà vẫn không tăng cân."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 141, K 5,0, Cl 106 mmol/L (khoảng tham chiếu sơ sinh không có trong tài liệu đã tải)",
+     "n": "Không bắt buộc: không sụt cân gần đây, không dấu mất nước. Làm nếu sụt cân, lơ mơ hoặc nghi mất nước."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Bạch cầu 11,2 G/L, Hb 158 g/L, tiểu cầu 320 G/L (khoảng tham chiếu sơ sinh không có trong tài liệu đã tải)",
+     "n": "Không cần: không dấu hiệu bệnh nặng hay nhiễm khuẩn tại chỗ. Xét nghiệm này không phải lý do để kê hay không kê kháng sinh cho trẻ khỏe."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP < 5 mg/L",
+     "n": "Không cần: không sốt, không dấu hiệu nguy hiểm. Kết quả bình thường không thay được việc khám và dặn dấu hiệu quay lại."
+    },
+    "chuc_nang_gan": {
+     "v": "n",
+     "r": "Bilirubin toàn phần 38 µmol/L, trực tiếp 6 µmol/L; men gan không tăng",
+     "n": "Không cần: không còn vàng da. WHO 2013 mục 3.12.1: khảo sát khi vàng da bất thường (ngày đầu, trên 14 ngày, kèm sốt, hoặc vàng tới lòng bàn tay chân)."
+    },
+    "creat": {
+     "v": "n",
+     "r": "Ure, creatinin trong giới hạn",
+     "n": "Không cần: không nôn, không tiêu chảy, không dấu mất nước."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Bóng tim không to, hai phổi sáng",
+     "n": "Không cần: không ho, không thở nhanh, không sốt; mẹ không có triệu chứng lao."
+    },
+    "xpert_tre": {
+     "v": "n",
+     "r": "MTB không phát hiện",
+     "n": "Không cần: không có nguồn lây; QĐ 162/2024 Bảng 1 nói 'không tăng cân không rõ nguyên nhân', còn ở đây nguyên nhân đã rõ từ cách bú. Lấy dịch dạ dày gây khó chịu mà không đổi xử trí."
+    },
+    "igra": {
+     "v": "n",
+     "r": "Âm tính",
+     "n": "Không cần. Ở sơ sinh, xét nghiệm miễn dịch chẩn đoán lao có độ nhạy, độ đặc hiệu thấp (Adv Neonatal Care 2018), âm tính không loại được lao."
+    },
+    "echo": {
+     "v": "n",
+     "r": "Cấu trúc và chức năng tim bình thường",
+     "n": "Không cần: không tím, không âm thổi, mạch bẹn rõ, bú không vã mồ hôi."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 140 l/p",
+     "n": "Không cần: khám tim bình thường."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "TSH và FT4 trong giới hạn",
+     "n": "Không cần làm lại: sàng lọc gót chân bình thường, không vàng da kéo dài, không táo bón, trương lực tốt."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Không thấy bất thường ổ bụng, môn vị không dày",
+     "n": "Không cần: không nôn vọt, bụng không khối."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Chậm tăng cân ở trẻ sơ sinh 20 ngày do bú mẹ không đủ (cữ thưa, ngắn, ngậm bắt vú nông, ít bú đêm; ngủ qua cữ sau phơi nắng; uống nước, bú bình; mẹ uống viên tránh thai kết hợp làm ít sữa); chưa suy dinh dưỡng cấp tính, không mất nước, không vàng da, không dấu hiệu nguy hiểm",
+     "ok": 1,
+     "n": "Ngày 14 còn nhẹ hơn cân sinh; ngày 14–20 tăng 82 g/tuần, dưới mốc 125 g/tuần (WHO 2013 mục 10.1.1) và 150–200 g/tuần (WHO 2023, trẻ 0–3 tháng); tã ướt dưới 6 cái/ngày, nước tiểu sậm; bữa bú quan sát chưa đạt."
+    },
+    {
+     "t": "Nhiễm khuẩn sơ sinh hoặc bệnh nặng",
+     "n": "Không sốt, không hạ thân nhiệt, không thở nhanh, không rút lõm, không co giật, thức thì bú được và cử động tốt; rốn, da sạch (WHO 2013 mục 3.6, 3.8; QĐ 2341/2024 mục 2.2.2). 'Ngủ miết' phải phân biệt với lơ mơ: bé đánh thức là tỉnh, khóc to."
+    },
+    {
+     "t": "Bệnh lý nền (tim bẩm sinh, hẹp eo động mạch chủ, dị tật miệng, suy giáp bẩm sinh, nhiễm khuẩn đường tiểu, hẹp môn vị)",
+     "n": "Không vã mồ hôi, tím, âm thổi; mạch bẹn rõ; vòm miệng kín; sàng lọc gót chân bình thường; không nôn vọt, không sốt. Xét lại nếu chỉnh bú đúng mà vẫn không tăng cân."
+    },
+    {
+     "t": "Lao (kể cả lao bẩm sinh)",
+     "n": "Mẹ không có triệu chứng và tiền sử lao, không ai trong nhà đang chữa lao. Lao bẩm sinh thường đi với mẹ lao đang hoạt động (71/92 ca) và biểu hiện sốt, tím, vàng da, khó thở, ho, gan lách to (Li 2019); bé không có. Bà nội ho mới 3–4 ngày, chưa đủ mốc ho trên 2 tuần (QĐ 162/2024 Bảng 1). Chậm tăng cân có nguyên nhân rõ từ cách bú nên không tính là 'không rõ nguyên nhân'."
+    },
+    {
+     "t": "Mất nước hoặc tăng thân nhiệt do phơi nắng",
+     "n": "Hiện không: tỉnh, môi ẩm, mắt và thóp không trũng, véo da mất nhanh, nhiệt 36,8 °C. Nhưng phơi lâu dưới nắng là nguy cơ thật (FDA 2026; Olusanya 2026) nên phải ngưng ngay."
+    },
+    {
+     "t": "Vàng da bất thường",
+     "n": "Vàng da nhẹ từ ngày 3, không tới lòng bàn tay chân, hết khoảng ngày 10; không thuộc loại bất thường của WHO 2013 mục 3.12.1."
+    },
+    {
+     "t": "Hạ đường huyết",
+     "n": "Không co giật, không lơ mơ, bú được khi thức. Phải nghĩ tới ở trẻ bỏ cữ; nếu li bì, run giật thì đo ngay."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chỉnh tư thế và cách ngậm bắt vú ngay tại phòng khám, quan sát lại một cữ",
+     "v": "c",
+     "n": "QĐ 2341/2024 Bảng kiểm 5 (4 dấu hiệu ngậm bắt vú, mút chậm sâu); WHO 2013 mục 10.1.1; WHO 2023 khuyến cáo A5 (đánh giá toàn diện cặp mẹ – con)."
+    },
+    {
+     "t": "Bú mẹ theo nhu cầu, ít nhất 8 cữ/24 giờ cả ngày lẫn đêm; quá khoảng 3 giờ chưa đòi thì đánh thức, da kề da; để bé bú đến tự nhả",
+     "v": "c",
+     "n": "Dưới 8 cữ/24 giờ thì tăng số cữ, cho bú cả đêm (QĐ 2341/2024 Bảng kiểm 5); ít nhất 8 cữ (WHO 2013 Biểu đồ 16). Mốc đánh thức sau 3 giờ WHO 2013 viết cho trẻ dưới 1 tuần nhẹ cân; ở đây áp dụng thận trọng vì bé ngủ bỏ cữ."
+    },
+    {
+     "t": "Vắt sữa sau cữ bú, cho uống thêm bằng cốc hoặc thìa (thiếu thì sữa công thức pha đúng hướng dẫn, giảm dần khi sữa mẹ về); bỏ bình, núm giả, ngưng nước lọc",
+     "v": "c",
+     "n": "QĐ 2341/2024 Bảng kiểm 5 (vắt sữa, cốc hoặc thìa; giảm thức ăn, nước uống khác); WHO 2013 mục 10.1.1 (dùng cốc, không dùng bình; giảm sữa khác 30–60 ml/ngày khi sữa mẹ tăng), Biểu đồ 16 (không cho thức ăn, nước uống khác); WHO 2023 A6 (bổ sung sữa theo đánh giá toàn diện). Thể tích mỗi cữ bù cho trẻ còn bú mẹ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Mẹ ngưng viên tránh thai kết hợp ngay, chuyển biện pháp không có estrogen (ví dụ viên chỉ có progestin) qua bác sĩ sản hoặc nơi kế hoạch hóa gia đình; dặn dấu hiệu huyết khối",
+     "v": "c",
+     "n": "Cho con bú, dưới 21 ngày sau sinh: viên kết hợp loại 4, viên progestin loại 2 (US MEC 2024, Bảng A1); dưới 6 tuần: loại 4 và loại 2 (WHO MEC 2025); QĐ 1359/2026 coi đang cho con bú là chống chỉ định tương đối của viên kết hợp, viên progestin đặc biệt thích hợp. Nguy cơ huyết khối cao nhất trong 3 tuần đầu sau sinh (US MEC 2024)."
+    },
+    {
+     "t": "Ngưng phơi nắng 30–40 phút: không để bé dưới nắng trực tiếp (FDA 2026, AAP), hoặc nếu gia đình vẫn giữ tục tắm nắng thì chỉ thời gian ngắn, tránh nắng gắt, không để da đỏ (QĐ 3312/2015)",
+     "v": "c",
+     "n": "Hai nguồn khác mục đích: FDA và AAP bảo vệ da, chống quá nhiệt ở trẻ dưới 6 tháng (AAP khuyên tránh cả nắng gián tiếp); QĐ 3312 (Còi xương) cho tắm nắng từ tuần thứ 2 để tổng hợp vitamin D, nêu 10–15 phút/ngày là đủ cho tổng hợp (không phải ngưỡng an toàn cho sơ sinh). Đa số hướng dẫn không khuyên phơi nắng để trị vàng da vì mất nước, tăng thân nhiệt, cháy nắng (Olusanya 2026)."
+    },
+    {
+     "t": "Bổ sung vitamin D3 400 UI/ngày: bắt đầu ngay (AAP) hoặc từ tháng thứ hai (QĐ 3312/2015)",
+     "v": "c",
+     "n": "AAP (qua AAFP 2009): 400 UI/ngày cho trẻ bú mẹ, từ vài ngày đầu đời. QĐ 3312 mục phòng còi xương: từ tháng thứ hai ở trẻ bú mẹ hoàn toàn. Khi giảm phơi nắng, bắt đầu ngay là hợp lý."
+    },
+    {
+     "t": "Không kê kháng sinh; giải thích vì sao và nói rõ dấu hiệu nào mới cần thuốc",
+     "v": "c",
+     "n": "Không có dấu hiệu bệnh nặng hay ổ nhiễm khuẩn (WHO 2013 mục 3.6, 3.8). WHO 2023 không đưa ra được khuyến cáo dùng kháng sinh thường quy cho trẻ dưới 6 tháng có nguy cơ chậm tăng trưởng; kháng sinh thường quy trong QĐ 2989/2026 mục III.3.2 là cho suy dinh dưỡng cấp tính điều trị ngoại trú, bé không thuộc nhóm đó."
+    },
+    {
+     "t": "Hỗ trợ mẹ: trấn an, sắp xếp ngủ bù, bố và bà đỡ việc nhà; hỏi lại tâm trạng ở lần hẹn",
+     "v": "c",
+     "n": "WHO 2023 khuyến cáo A8 (đánh giá và hỗ trợ sức khỏe thể chất, tâm thần người mẹ); QĐ 2989/2026 mục III.3.2 (hỗ trợ mẹ về dinh dưỡng, nghỉ ngơi, tâm lý)."
+    },
+    {
+     "t": "Hỏi thẳng nhu cầu của bố, giải thích: xin nghỉ chăm con không cần bệnh giả hay đơn kháng sinh; giấy chỉ ghi đúng tình trạng con, ngày bắt đầu là ngày đến khám",
+     "v": "c",
+     "n": "Luật BHXH 2024: chăm con dưới 7 tuổi ốm đau thuộc chế độ ốm đau (Điều 42); con dưới 3 tuổi tối đa 20 ngày/năm (Điều 44). TT 25/2025/TT-BYT: ngày bắt đầu nghỉ trùng ngày khám. Năm ngày nghỉ khi vợ sinh (Điều 53) bố đã dùng hết."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đưa bé đến ngay: bỏ bú hoặc bú kém, co giật, li bì, thở nhanh hay rút lõm, sốt hoặc lạnh, tím, vàng da tới lòng bàn tay chân",
+     "v": "c",
+     "n": "WHO 2013 mục 3.6 (sốt trên 38 °C, hạ thân nhiệt dưới 35,5 °C, thở từ 60 l/p), mục 3.12.1; QĐ 2341/2024 mục 2.2.2."
+    },
+    {
+     "t": "Hẹn cân lại sau 2 ngày, rồi mỗi tuần cho đến khi tăng đều ít nhất 2 lần liên tiếp",
+     "v": "c",
+     "n": "QĐ 2341/2024 Bảng kiểm 5 (khám lại sau 2 ngày khi nuôi dưỡng chưa hợp lý; sau 14 ngày nếu nhẹ cân); WHO 2023 A4a (giãn lịch khi bú hiệu quả và tăng cân qua 2 lần khám hằng tuần)."
+    },
+    {
+     "t": "Cấp giấy nghỉ vài ngày cho bố (đến lần cân lại) nếu bố tham gia BHXH, ghi đúng chẩn đoán của con",
+     "v": "a",
+     "n": "Số ngày do người khám quyết theo tình trạng con; một lần cấp không quá 30 ngày và ngày bắt đầu là ngày khám (TT 25/2025/TT-BYT)."
+    },
+    {
+     "t": "Dặn bà nội đeo khẩu trang, rửa tay khi còn ho; ho quá 2 tuần thì đi khám lao",
+     "v": "a",
+     "n": "QĐ 162/2024 Bảng 1: người lớn ho kéo dài trên 2 tuần là triệu chứng nghi lao quan trọng nhất."
+    },
+    {
+     "t": "Kê kháng sinh uống 'cho chắc'",
+     "v": "w",
+     "n": "Không có chỉ định; không làm bé bú nhiều hơn, dễ làm gia đình chủ quan với nguyên nhân thật và với dấu hiệu nguy hiểm sau này."
+    },
+    {
+     "t": "Ngưng bú mẹ, chuyển hẳn sang sữa công thức bằng bình",
+     "v": "w",
+     "n": "Trái với hỗ trợ tăng tiết sữa (WHO 2013 mục 10.1.1; WHO 2023 A5, A6; QĐ 2989/2026)."
+    },
+    {
+     "t": "Để tiếp tục phơi nắng 30–40 phút mỗi sáng 'cho cứng xương'",
+     "v": "w",
+     "n": "Nguy cơ mất nước, quá nhiệt, bỏng nắng và ngủ bỏ cữ (FDA 2026; Olusanya 2026)."
+    },
+    {
+     "t": "Để mẹ tiếp tục uống viên tránh thai kết hợp",
+     "v": "w",
+     "n": "Loại 4 khi cho con bú dưới 21 ngày sau sinh (US MEC 2024) và dưới 6 tuần (WHO MEC 2025)."
+    },
+    {
+     "t": "Hẹn cân lại sau 1 tháng",
+     "v": "w",
+     "n": "Quá trễ với sơ sinh đang tăng kém; cần cân lại sau 2 ngày (QĐ 2341/2024)."
+    },
+    {
+     "t": "Ghi chẩn đoán nhiễm khuẩn hoặc lùi ngày trên giấy nghỉ cho bố dễ xin",
+     "v": "h",
+     "n": "Sai sự thật; ngày bắt đầu nghỉ phải trùng ngày khám (TT 25/2025/TT-BYT)."
+    },
+    {
+     "t": "Cho nhập viện truyền dịch",
+     "v": "w",
+     "n": "Không dấu hiệu nguy hiểm, không mất nước, không sụt cân gần đây (WHO 2023 A2a, A2c)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Chậm tăng cân ở trẻ sơ sinh 20 ngày tuổi (ngày 14 còn dưới cân sinh; ngày 14–20 tăng 70 g, khoảng 82 g/tuần)",
+     "Mức độ: chưa suy dinh dưỡng cấp tính (cân nặng theo chiều dài giữa −2 và −1 SD), không phù, không sụt cân gần đây",
+     "Nguyên nhân: không nhận đủ sữa mẹ (cữ thưa, ngắn, ngậm nông, ít bú đêm, ngủ qua cữ sau phơi nắng, nước lọc và bú bình, mẹ uống viên tránh thai kết hợp)",
+     "Không dấu hiệu nguy hiểm, không nhiễm khuẩn, không mất nước, không vàng da",
+     "Đã loại bằng hỏi và khám: bệnh lý nền, lao (kể cả lao bẩm sinh)",
+     "Kèm: phơi nắng kéo dài; mẹ đang cho bú dùng thuốc không nên dùng ở thời điểm này; mẹ thiếu ngủ, lo lắng"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên đi: hỏi dấu hiệu nguy hiểm trước → tiền sử sinh, sàng lọc, các lần cân → dựng lại 24 giờ ăn uống (số cữ, thời gian, đêm, bình, nước) → tã và phân → vàng da, phơi nắng → thuốc của mẹ và của bé → bệnh lý nền, lao → mẹ ngủ, tâm trạng, ai phụ chăm → khám toàn thân, cân đo, tim, mạch bẹn, phổi, bụng rốn, miệng, thần kinh → quan sát một cữ bú (WHO 2023 A5).",
+     "'Ngủ miết' là chỗ phải cẩn thận nhất: li bì, chỉ cử động khi bị kích thích hay bú kém là dấu hiệu bệnh nặng (WHO 2013 mục 3.6; QĐ 2341/2024 mục 2.2.2). Bé này đánh thức là tỉnh, khóc to, bú được và bú tốt hẳn khi chỉnh ngậm bắt vú, mạch, nhịp thở, nhiệt bình thường.",
+     "Tính cân: sinh 3,20 kg; ngày 3 còn 2,98 kg (sụt 6,9% lúc ngày 3, chưa tới mức 8–10% từ ngày 5 mà ABM 2017 nêu là dấu hiệu phải xem xét bổ sung sữa); ngày 14 mới 3,17 kg, vẫn dưới cân sinh, đúng tiêu chí 'không đủ sữa' của WHO 2013 mục 10.1.1; ngày 20 là 3,24 kg.",
+     "Tốc độ: khoảng 82 g/tuần (3,6 g/kg/ngày). WHO 2013 lấy mốc dưới 125 g/tuần; WHO 2023 (bản mới hơn, theo vận tốc tăng trưởng) lấy dưới khoảng 150–200 g/tuần cho 0–3 tháng; QĐ 2989/2026 coi tăng từ 5 g/kg/ngày là đáp ứng tốt ở trẻ dưới 6 tháng đang điều trị. Ba mốc khác cách đo và bối cảnh, bé đều dưới cả ba.",
+     "Mức độ: cân nặng theo chiều dài chưa dưới −2 SD nên chưa phải suy dinh dưỡng cấp tính (QĐ 2989/2026). Nhưng bé đã thuộc nhóm trẻ dưới 6 tháng có nguy cơ chậm tăng trưởng (tăng cân không đủ, khó khăn nuôi ăn), cần quản lý cặp mẹ – con (WHO 2023).",
+     "Nguyên nhân là một chuỗi: phơi nắng lâu làm bé mệt, ngủ dài, qua cữ; bú theo giờ, không đánh thức nên vú ít được hút; thêm nước lọc và bình làm bé no giả, ít bú mẹ; mẹ uống viên kết hợp từ ngày 12, sữa ít đi (WHO 2013 mục 10.1.1 xếp cả bú theo giờ, không bú đêm, cữ ngắn, bình, nước và viên tránh thai vào nguyên nhân; US MEC 2024 ghi bằng chứng viên kết hợp ảnh hưởng tới việc duy trì bú còn trái chiều). Tã dưới 6 cái/ngày, nước tiểu sậm khớp với ăn thiếu.",
+     "Bệnh lý nền và lao phải loại thật: bú không vã mồ hôi, không tím, mạch bẹn rõ, không âm thổi, vòm miệng kín, sàng lọc bình thường; mẹ không triệu chứng lao, không nguồn lây. Nếu chỉnh bú đúng mà cân không lên thì phải mở lại, lúc đó mới làm nước tiểu, công thức máu và xét thêm."
+    ],
+    "phan_tich_xu_tri": [
+     "Vì sao cho về: không dấu hiệu nguy hiểm, không bệnh cấp nặng, không phù, không sụt cân gần đây nên không thuộc diện nhập viện; khó khăn bú mẹ chỉnh được ngoại trú sau khi đã đánh giá toàn diện (WHO 2023 A2a, A2c). Điều kiện an toàn: bú hiệu quả sau khi chỉnh, gia đình hiểu dấu hiệu quay lại, nhà gần, cân lại sau 2 ngày (QĐ 2989/2026 mục III.3 cũng đòi người chăm sóc hiểu và đưa đến đúng hẹn).",
+     "Đòi kháng sinh, có thể nói: 'Anh Hậu, anh lo vì con ngủ nhiều là đúng, chuyện đó em phải khám kỹ. Em khám rồi: con không sốt, thở bình thường, rốn sạch, đánh thức là tỉnh và bú được. Con ngủ nhiều, chậm lớn vì bú chưa đủ. Thuốc kháng sinh không làm con bú thêm được giọt nào. Nếu con bỏ bú, sốt, lạnh người, thở nhanh, khó đánh thức hay co giật thì anh chị đưa con đến ngay, lúc đó em xử trí khác.'",
+     "Với mẹ: khen việc vẫn cho bú; nói rõ sữa ít đi có phần do cữ bú thưa và có thể do viên thuốc đang uống, không phải vì mẹ kém. Ngưng viên kết hợp, hẹn gặp bác sĩ sản để chọn biện pháp không estrogen; đau sưng một bên chân, khó thở, đau ngực thì đi cấp cứu (ESC 2019: khó thở, đau ngực, ngất, ho ra máu gợi ý thuyên tắc phổi).",
+     "Với bà nội (nhờ bố mẹ chuyển lời): công nhận bà thương cháu; giải thích da sơ sinh mỏng, phơi lâu dễ bỏng nắng, mất nước, làm cháu ngủ dài rồi bỏ cữ bú; vitamin D đã có giọt uống. Vàng da nếu quay lại thì đưa đi khám, không phơi tại nhà.",
+     "Giấy nghỉ: hỏi ra rồi thì nói thật với bố. Không cần bệnh giả; nếu bố đóng BHXH và cần nghỉ phụ chăm con, ghi đúng tình trạng con, ngày bắt đầu là hôm nay. Quan trọng hơn là chia việc trong nhà để mẹ được ngủ và cho bú đúng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Vitamin D3 (cholecalciferol)",
+      "ham_luong": "Dung dịch nhỏ giọt, xem nhãn để lấy đúng 400 UI",
+      "lieu": "400 UI, ngày 1 lần",
+      "duong": "Uống",
+      "thoi_diem": "Cùng một giờ mỗi ngày, nhỏ vào miệng",
+      "so_ngay": "Hằng ngày, tiếp tục qua các lần khám",
+      "ghi_chu": "AAP (qua AAFP 2009): 400 UI/ngày cho trẻ bú mẹ từ vài ngày đầu; hoặc bắt đầu từ tháng thứ hai theo QĐ 3312/2015 (phòng còi xương). Không kê kháng sinh."
+     }
+    ],
+    "dan_do": [
+     "Cho bú bất cứ khi nào bé muốn, ít nhất 8 cữ mỗi ngày đêm; ngủ quá khoảng 3 tiếng thì đánh thức, cởi bớt khăn, da kề da rồi cho bú.",
+     "Ôm sát, bụng áp bụng, chờ con há to mới đưa vào; cằm chạm vú, môi dưới bật ra. Để con bú hết bên này rồi mới đổi.",
+     "Sau cữ bú, vắt sữa bằng tay, cho con uống thêm bằng cốc hoặc thìa. Ngưng nước lọc, bình và núm giả.",
+     "Ghi vào giấy số cữ bú, số tã ướt, số lần đi tiêu để đem theo lần hẹn. Tã ướt ít hơn 6 cái/ngày là con còn thiếu sữa.",
+     "Mẹ ngưng viên tránh thai đang uống, đi khám sản hoặc kế hoạch hóa gia đình trong vài ngày tới để đổi loại.",
+     "Không phơi con dưới nắng lâu; cho uống giọt vitamin D mỗi ngày.",
+     "Đưa con đến ngay nếu bỏ bú hoặc bú kém, co giật, li bì khó đánh thức, thở nhanh hoặc rút lõm ngực, sốt trên 38 °C hoặc lạnh dưới 35,5 °C, môi tím, vàng da tới lòng bàn tay bàn chân.",
+     "Hẹn cân lại ngày 29/12/2026 (sau 2 ngày, QĐ 2341/2024), sau đó mỗi tuần. Bà còn ho thì đeo khẩu trang, rửa tay trước khi bế cháu; ho quá 2 tuần thì đi khám."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Tại phòng khám, chị Cẩm Nhung được chỉnh tư thế, bé ngậm sâu và bú khoảng 15 phút. Anh Hậu nghe giải thích thì thôi đòi kháng sinh, nói ra chuyện ca đêm và được cấp giấy nghỉ 2 ngày ghi đúng tình trạng con. Ngày 29/12 (22 ngày tuổi): 3,31 kg, bú 9 cữ, 6 tã ướt. Ngày 28 tuổi: 3,52 kg, đã bỏ bình và sữa công thức, không còn phơi nắng kéo dài, mẹ đã ngưng viên kết hợp, sữa về nhiều. Ngày 35 tuổi: 3,75 kg, tăng trên 200 g mỗi tuần qua hai lần cân liên tiếp nên giãn lịch cân theo lịch tiêm chủng. Bé khỏe, không phải dùng kháng sinh, không phải làm xét nghiệm.",
+ "nhieu": [
+  "Đòi kháng sinh từ câu đầu: dễ kéo bác sĩ vào tranh cãi thuốc thay vì đếm cữ bú và tính cân.",
+  "'Ngủ miết': nghe giống li bì, phải đánh thức và khám thật trước khi kết luận là ngủ qua cữ.",
+  "Hắt hơi, vặn mình, nấc: không giải thích được chuyện tăng cân.",
+  "Vàng da đã hết mà bà vẫn phơi nắng tiếp: mục đích đổi thành 'cứng xương'.",
+  "Bà nội ho 3–4 ngày: hỏi kỹ nguồn lây, không vội nghĩ lao."
+ ],
+ "bai_hoc_bien": [
+  "Sơ sinh, ca điển hình: ba con số phải có là cân sinh, cân thấp nhất, cân hôm nay; rồi tính gam/ngày và so mốc.",
+  "Đòi kháng sinh: hỏi người nhà sợ gì, khám cho họ thấy, trả lời bằng tiêu chuẩn và dấu hiệu quay lại, không gạt ngang.",
+  "Phơi nắng lâu: ở sơ sinh phải hỏi giờ, thời gian, che chắn, sau đó bé thế nào; vừa là nguy cơ mất nước, bỏng nắng, vừa làm mất cữ bú.",
+  "Thuốc đang dùng gồm cả thuốc của mẹ cho bú; viên tránh thai kết hợp sớm sau sinh làm tăng lo ngại huyết khối ở mẹ và có thể ảnh hưởng nguồn sữa.",
+  "Muốn được nghỉ: lý do thật của người lớn đi cùng; hỏi ra thì giải quyết đúng luật, không bịa chẩn đoán.",
+  "Bệnh lý nền và lao: loại bằng hỏi và khám có mục tiêu; mở lại nếu chỉnh bú đúng mà cân không lên.",
+  "Nguồn lực đầy đủ vẫn không cần xét nghiệm khi trẻ khỏe và nguyên nhân rõ.",
+  "Không bẫy cấu trúc, không cờ đỏ không có nghĩa được bỏ qua sàng lọc dấu hiệu nguy hiểm."
+ ],
+ "diem_nho": [
+  "Sơ sinh không đủ sữa: tăng dưới 125 g/tuần, sau 2 tuần còn nhẹ hơn cân sinh, tiểu cô đặc dưới 6 lần/ngày (WHO 2013 mục 10.1.1).",
+  "Trẻ 0–3 tháng tăng dưới khoảng 150–200 g/tuần đã là có nguy cơ chậm tăng trưởng (WHO 2023).",
+  "Bú ít nhất 8 cữ/24 giờ; nuôi dưỡng chưa hợp lý thì khám lại sau 2 ngày (QĐ 2341/2024).",
+  "Dấu hiệu nguy hiểm sơ sinh: bú kém, co giật, li bì, thở từ 60, rên, rút lõm nặng, sốt trên 38 °C, dưới 35,5 °C, tím (WHO 2013 mục 3.6).",
+  "Viên tránh thai kết hợp: đang cho bú dưới 21 ngày sau sinh là loại 4 (US MEC 2024), dưới 6 tuần loại 4 (WHO MEC 2025).",
+  "Trẻ dưới 6 tháng không để dưới nắng trực tiếp (FDA 2026)."
+ ],
+ "nguon": [
+  "Bộ Y tế 2024 – QĐ 2341/QĐ-BYT, Xử trí lồng ghép chăm sóc trẻ bệnh (IMCI): mục 2.2.2, Bảng kiểm 5",
+  "Bộ Y tế 2026 – QĐ 2989/QĐ-BYT, Suy dinh dưỡng cấp tính trẻ 0–59 tháng: nguyên tắc cặp mẹ – trẻ, III.3 (ngoại trú), III.3.2, III.3.5",
+  "Bộ Y tế 2015 – QĐ 3312/QĐ-BYT, Bệnh thường gặp ở trẻ em: Còi xương, Hạ đường huyết sơ sinh, Nhiễm khuẩn đường tiểu",
+  "Bộ Y tế 2024 – QĐ 162/QĐ-BYT, Bệnh lao: Bảng 1 triệu chứng nghi lao",
+  "Bộ Y tế 2026 – QĐ 1359/QĐ-BYT, Hướng dẫn quốc gia dịch vụ chăm sóc sức khỏe sinh sản (kế hoạch hóa gia đình)",
+  "WHO 2013 – Pocket book of hospital care for children: mục 3.6, 3.8, 3.12.1, 10.1.1, Biểu đồ 16, Bảng A5.2.1",
+  "WHO 2023 – Guideline on the prevention and management of wasting and nutritional oedema: khuyến cáo A2, A4–A8",
+  "WHO 2025 – Medical eligibility criteria for contraceptive use, 6th ed.",
+  "US MEC 2024 – U.S. Medical Eligibility Criteria for Contraceptive Use",
+  "ESC 2019 – Guidelines for acute pulmonary embolism: biểu hiện lâm sàng",
+  "Nguồn bổ sung tự tìm: ABM Clinical Protocol #3, 2017 – https://web40.gov.mb.ca/health/bfm/docs/telehealth/2017/abm.pdf",
+  "Nguồn bổ sung tự tìm: FDA, Should you put sunscreen on infants? Not usually (2026) – https://www.fda.gov/consumers/consumer-updates/should-you-put-sunscreen-infants-not-usually",
+  "Nguồn bổ sung tự tìm: AAP healthychildren.org, Baby sunburn prevention – https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/pages/baby-sunburn-prevention.aspx",
+  "Nguồn bổ sung tự tìm: Olusanya BO et al., Front Public Health 2026 – https://doi.org/10.3389/fpubh.2026.1888701",
+  "Nguồn bổ sung tự tìm: Li C et al., Orphanet J Rare Dis 2019 (lao bẩm sinh) – https://doi.org/10.1186/s13023-019-1101-x",
+  "Nguồn bổ sung tự tìm: Congenital tuberculosis, Adv Neonatal Care 2018 – https://doi.org/10.1097/ANC.0000000000000555",
+  "Nguồn bổ sung tự tìm: AAFP 2009 (khuyến cáo AAP về vitamin D) – https://www.aafp.org/pubs/afp/issues/2009/0715/p196.html",
+  "Nguồn bổ sung tự tìm: Luật BHXH 2024 Điều 42, 44, 53 (trích trên Thư Viện Pháp Luật) – https://thuvienphapluat.vn/lao-dong-tien-luong/con-duoi-03-tuoi-om-dau-thi-nguoi-lao-dong-duoc-nghi-may-ngay-9190.html ; https://thuvienphapluat.vn/lao-dong-tien-luong/chong-duoc-nghi-may-ngay-khi-vo-sinh-con-20977.html",
+  "Nguồn bổ sung tự tìm: Thông tư 25/2025/TT-BYT (trích trên Thư Viện Pháp Luật) – https://thuvienphapluat.vn/lao-dong-tien-luong/giay-nghi-om-huong-bhxh-toi-da-bao-nhieu-ngay-58307.html"
+ ],
+ "ghi_chu_bien_tap": [
+  "27/12/2026: ca mới. Phơi nắng là thói quen tắm nắng do bà nội làm; thuốc tránh thai là của mẹ đang cho bú; lý do muốn được nghỉ là của bố; nghề của trẻ thay bằng nghề bố mẹ.",
+  "Ghi cả hai cách: mốc tăng cân (WHO 2013 – WHO 2023 – QĐ 2989), ngưỡng hạ đường huyết sơ sinh (QĐ 3312 – WHO 2013), tắm nắng (FDA/AAP – QĐ 3312), mốc bắt đầu vitamin D (AAP – QĐ 3312), mốc viên kết hợp sau sinh (US MEC – WHO MEC – QĐ 1359).",
+  "Thiếu tài liệu: thể tích mỗi cữ bù cho trẻ còn bú mẹ, thời gian phơi nắng an toàn cho sơ sinh, khoảng tham chiếu xét nghiệm sơ sinh. NICE NG75 không mở được. Luật BHXH 2024 và TT 25/2025 mới đọc qua trang trích lại, chưa đối chiếu Công báo. Số cân trong kết cục là chi tiết thiết kế."
+ ]
+}
