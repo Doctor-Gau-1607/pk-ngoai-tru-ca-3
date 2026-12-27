@@ -1,7 +1,7 @@
 {
  "ma_ca": "NH-1151",
  "phien_ban_kho": "0.3",
- "phien_ban_ca": 1,
+ "phien_ban_ca": 2,
  "benh": "NH_nhiem_trung_tieu_tre_em_so_sinh_mo_lai_chan_doan",
  "so_cai": {
   "chuyen_khoa": "Nhi ngoại trú",
@@ -21,7 +21,7 @@
   "co_co_do": "Không",
   "so_luot_kham": 2,
   "nghe_nghiep": "Trẻ sơ sinh (bú mẹ hoàn toàn, ở nhà với mẹ và bà nội)",
-  "yeu_to_khoi_phat": "Sau quan hệ tình dục (mẹ quan hệ vợ chồng trở lại khoảng một tuần trước, sau đó ra khí hư, rát vùng kín; chỉ là nhiễu, không giải thích được bệnh của bé)",
+  "yeu_to_khoi_phat": "Sau khi mẹ ra khí hư, ngứa rát vùng kín khoảng một tuần (mẹ sợ lây sang bé; chỉ là nhiễu, không giải thích được bệnh của bé)",
   "thuoc_dang_dung": "Paracetamol liều cao kéo dài (bà nội cho bé uống gói 80 mg, 5 lần/ngày suốt 4 ngày vì 'nóng người, quấy khóc')",
   "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân (mẹ sợ bệnh phụ khoa của mình lây sang bé, rồi bé lây cho chị gái 3 tuổi ngủ chung giường; mẹ muốn biết bé có 'bệnh lây' không)"
  },
@@ -154,7 +154,7 @@
     },
     {
      "id": "me_lo",
-     "noi_dung": "Khoảng một tuần trước, vợ chồng mẹ quan hệ trở lại lần đầu sau sinh. Sau đó mẹ ra khí hư, ngứa rát vùng kín. Mẹ sợ 'bệnh của mẹ' lây sang bé qua sữa và tiếp xúc, rồi bé lây cho chị gái 3 tuổi ngủ chung giường. Mẹ xấu hổ, chưa kể với ai. Đó là lý do mẹ thúc bà đưa bé đi khám.",
+     "noi_dung": "Khoảng một tuần nay mẹ ra khí hư, ngứa rát vùng kín. Mẹ sợ 'bệnh của mẹ' lây sang bé qua sữa và tiếp xúc, rồi bé lây cho chị gái 3 tuổi ngủ chung giường. Mẹ xấu hổ, chưa kể với ai. Đó là lý do mẹ thúc bà đưa bé đi khám.",
      "che_do": "giau",
      "dieu_kien_lo": "Mẹ không nói trước bà nội. Chỉ nói khi bác sĩ mời mẹ nói riêng và hỏi nhẹ nhàng về sức khỏe của mẹ và nỗi lo của mẹ, không phán xét.",
      "k": 0,
@@ -536,7 +536,7 @@
     },
     {
      "id": "me_lo",
-     "noi_dung": "Mẹ đã đi khám sản phụ khoa, được điều trị khí hư và dặn kiêng quan hệ vài tuần. Mẹ vẫn hỏi chị gái 3 tuổi có cần tránh bé không; bà nội cho rằng bé bị 'lây bệnh' từ mẹ.",
+     "noi_dung": "Mẹ đã đi khám sản phụ khoa, được điều trị khí hư và hẹn tái khám. Mẹ vẫn hỏi chị gái 3 tuổi có cần tránh bé không; bà nội cho rằng bé bị 'lây bệnh' từ mẹ.",
      "che_do": "khi_hoi",
      "k": 0,
      "nhieu": 1,
@@ -777,7 +777,7 @@
  "nhieu": [
   "Bà nội trả lời thay và phủ nhận sốt, che lời mẹ: dạy mời người nhà nói riêng, hỏi thẳng người trực tiếp chăm.",
   "Paracetamol liều cao kéo dài: che sốt, làm nhiệt độ 37,4 đo sau thuốc không đáng tin (NICE NG143 mục 1.4.8).",
-  "Yếu tố khởi phát (mẹ quan hệ trở lại, ra khí hư) và lý do thật (sợ lây bệnh cho người thân): là nhiễu, không giải thích bệnh của bé; nhưng là nỗi lo cần nghe và hướng mẹ khám chuyên khoa.",
+  "Yếu tố khởi phát (mẹ ra khí hư một tuần trước khi bé quấy) và lý do thật (sợ lây bệnh cho người thân): là nhiễu, không giải thích bệnh của bé; nhưng là nỗi lo cần nghe và hướng mẹ khám chuyên khoa.",
   "Chỉ có xét nghiệm cơ bản: không cấy máu, nước tiểu, chọc dò tủy, không X-quang, siêu âm; chính giới hạn này là lý do chuyển tuyến ngay ở lượt 1."
  ],
  "bai_hoc_bien": [
@@ -812,6 +812,7 @@
  "ghi_chu_bien_tap": [
   "2026-11-28: bản 2 theo duyệt của trưởng nhóm: lượt 1 chuyển tuyến ngay (nguồn NICE NG143 1.1.6, 1.4.8; NG224 1.2.2; AAP 2021 KAS 1–6), 'giữ theo dõi 4–6 giờ' chấm w; lượt 2 tái khám sau ra viện, cho về.",
   "Đối chiếu bản chữ: NICE NG143 mục 1.1.2, 1.1.6, 1.2.12, 1.2.16, 1.4.8–1.4.9, 1.5.2–1.5.7, 1.6.2–1.6.6; NICE NG224 mục 1.1.3, 1.1.11–1.1.14, 1.2.2–1.2.3, 1.3.7, Bảng 4; WHO 2013 mục 3.6, 3.8, 3.10.4, 6.8; QĐ 3312 NTĐT mục 1–9; QĐ 3610 mục 3, 4.3.2.",
-  "Sổ mâu thuẫn áp dụng: NH-0217 mục 1, NH-1378 mục 2–3, HH-0520/NH-1150, NH-1146 mục 2. Chi tiết giấy ra viện (E. coli, kháng sinh tĩnh mạch 5 ngày, cefixim) là kịch bản; tên và liều thuốc uống do bệnh viện quyết."
+  "Sổ mâu thuẫn áp dụng: NH-0217 mục 1, NH-1378 mục 2–3, HH-0520/NH-1150, NH-1146 mục 2. Chi tiết giấy ra viện (E. coli, kháng sinh tĩnh mạch 5 ngày, cefixim) là kịch bản; tên và liều thuốc uống do bệnh viện quyết.",
+  "27/12/2026: sửa yếu tố khởi phát cho hợp lứa tuổi (CLAUDE.md mục 1c). Không đổi chẩn đoán, xử trí, liều, kết cục."
  ]
 }
