@@ -1,0 +1,683 @@
+{
+ "ma_ca": "NH-1163",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "NH_nhiem_trung_tieu_tre_em_so_sinh_tai_kham_tu_tra_mang",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Nhiễm trùng tiểu (trẻ em)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm cầu thận",
+   "Trào ngược bàng quang-niệu quản"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Mang chẩn đoán tự tra trên mạng",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Trẻ nhũ nhi (bé sơ sinh bú mẹ, mẹ đang nghỉ thai sản ở nhà)",
+  "yeu_to_khoi_phat": "Sau dùng NSAID (mẹ uống ibuprofen 4 ngày vì tắc tia sữa, sau đó mới để ý bé ọc sữa, tiểu đục; chỉ trùng thời điểm, không phải nguyên nhân)",
+  "thuoc_dang_dung": "Thuốc bắc không rõ thành phần (bà nội cho bé uống nước sắc 'mát gan, hết vàng da')",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn (cân và xem lại vàng da, hẹn từ lúc bé 8 ngày tuổi)"
+ },
+ "benh_nhan": {
+  "ten": "Hoàng Nhật Nam",
+  "tuoi": 0.06,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 3.27,
+  "chieu_cao": 51,
+  "xung_ho": "Bé trai sơ sinh 22 ngày tuổi, không tự khai. Mẹ bé (chị Quỳnh, 29 tuổi, con đầu lòng) bế bé và kể: gọi bác sĩ là 'bác sĩ', xưng 'em', gọi bé là 'cháu' hoặc 'con'. Bà nội ở nhà phụ chăm, không đi cùng.",
+  "tinh_cach": "Chị Quỳnh làm kế toán, đang nghỉ thai sản, cẩn thận, ghi giờ bú và số tã vào điện thoại. Mấy đêm nay tra mạng nhiều, đã tự đặt tên bệnh cho con và tự trách vì uống thuốc giảm đau. Ngại làm phật lòng mẹ chồng. Được nghe giải thích bằng bằng chứng cụ thể thì hợp tác; bị gạt đi ('đừng tin trên mạng') thì im lặng và không kể thêm.",
+  "kieu_nhieu": "Mang chẩn đoán tự tra trên mạng: chị nói ngay 'con em bị viêm cầu thận do thuốc giảm đau qua sữa mẹ' và đưa điện thoại cho bác sĩ xem. Chị đúng một phần (đường tiểu của bé đang có chuyện), sai tên bệnh và nguyên nhân. Chuyện nước thuốc bắc của bà nội chị không tự kể; chỉ nói khi được hỏi cụ thể ngoài sữa bé có uống gì thêm, hỏi nhẹ, không chê người nhà.",
+  "nguoi_nha": "Mẹ bé, chị Quỳnh, 29 tuổi, bế bé đi khám. Mọi câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Mẹ bé (chị Quỳnh)",
+  "ngoai_hinh": {
+   "da": "#efc48f",
+   "toc": "#1d1512",
+   "kieuToc": "tre",
+   "ao": "#cfe3f0",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#e8b590",
+    "toc": "#2b1e17",
+    "kieuToc": "dai",
+    "ao": "#d9a7b0",
+    "aoKieu": "thun",
+    "kinh": true,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 22 ngày tuổi tái khám theo hẹn để cân và xem vàng da; mẹ đọc trên mạng và lo con bị viêm cầu thận",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · tái khám theo hẹn",
+   "tiep_don": "Bé trai 22 ngày tuổi, mẹ bế đến đúng giấy hẹn để cân và xem lại vàng da. Mẹ nói đã đọc trên mạng và nghĩ con bị viêm cầu thận. Điều dưỡng Linh đo: nhiệt độ nách (nhiệt kế điện tử) 37,4 °C, mạch 150 l/p, nhịp thở 46 l/p, SpO₂ 98%. Bé thức, khóc được khi cởi áo, mặt còn hơi vàng.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Bé Nam được cho về với lời giải thích 'vàng da sữa mẹ, ọc sữa sinh lý' thì không ai thử nước tiểu của một bé sơ sinh đang vàng da trên 14 ngày và tăng cân chậm (vàng da kéo dài là bất thường, có thể do nhiễm khuẩn nặng: WHO Pocket book 2013 mục 3.12.1). Nếu gốc là nhiễm khuẩn đường tiểu mà không được điều trị, bé có thể bị áp xe quanh thận, nhiễm khuẩn huyết, tổn thương thận (QĐ 3312/2015, Nhiễm trùng đường tiểu mục 9). Chị Quỳnh vẫn tin con bị viêm cầu thận do sữa mình nên dễ bỏ bú mẹ và chỉ quay lại khi bé đã bỏ bú, li bì.",
+    "theo_doi": "Giữ bé ở phòng khám vài giờ, hoặc cho thuốc kháng sinh uống rồi theo dõi ngoại trú, đều làm chậm điều đang cần: trẻ dưới 3 tháng nghi nhiễm trùng tiểu phải được chuyển bác sĩ nhi ngay và dùng kháng sinh tiêm (NICE NG224 mục 1.2.2–1.2.3), trẻ dưới 1 tuổi nhiễm trùng tiểu trên phải nhập viện (QĐ 3312/2015 mục 8.1). Một bé 3 kg có thể xấu đi ngoài giờ theo dõi, còn mẹ về nhà mang theo một đơn thuốc làm người nhà tưởng bệnh nhẹ."
+   },
+   "loi_mo": "Bác sĩ ơi, em đưa con đến đúng giấy hẹn để cân với coi vàng da. Mà em nói luôn, em tra mạng mấy đêm nay thấy giống con bị viêm cầu thận do em uống thuốc giảm đau quá, bác sĩ coi giùm em.",
+   "sinh_hieu": {
+    "mach": 150,
+    "ha": "Không đo",
+    "nhiet": "37,4 (nách)",
+    "nhip_tho": 46,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến và chẩn đoán tự tra",
+     "noi_dung": "Đến theo giấy hẹn để cân và xem vàng da. Mẹ đọc trên mạng rằng mẹ uống thuốc giảm đau kháng viêm khi cho bú làm hại thận con, 'nước tiểu đục là viêm cầu thận', nên tin là tại mình."
+    },
+    {
+     "id": "nuoc_tieu",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nước tiểu đục, nặng mùi; tia tiểu khỏe",
+     "noi_dung": "Ba hôm nay tã khai nồng hơn hẳn, có lần hứng thấy nước tiểu đục, không đỏ, không nâu. Vẫn ướt 7–8 tã một ngày. Lúc tiểu bé hay gồng, quấy một chút. Thay tã mẹ từng bị 'bắn' trúng, tia mạnh, không nhỏ giọt."
+    },
+    {
+     "id": "bu_oc",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ọc sữa tăng, vẫn bú được",
+     "noi_dung": "Bú mẹ 8–10 cữ, đói vẫn đòi, mút được như mọi hôm. Ba hôm nay ọc sữa 2–3 lần một ngày sau bú (trước đây thỉnh thoảng), không vọt, không màu xanh. Đi tiêu vàng sệt 3–4 lần, không máu. Từ hôm qua mẹ sợ sữa mình 'có thuốc' nên thay 3 cữ bằng sữa công thức, bé bú bình hết."
+    },
+    {
+     "id": "can_nang_cu",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng cân chậm",
+     "noi_dung": "Sổ khám: sinh 3,2 kg; lúc 8 ngày tuổi cân 3,15 kg. Mẹ thấy 'sao con không nặng lên mấy', nghĩ do mình ít sữa."
+    },
+    {
+     "id": "vang_da",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vàng da kéo dài quá 14 ngày",
+     "noi_dung": "Vàng da từ ngày thứ 3, không phải chiếu đèn, khoảng ngày 8 bác sĩ nói vàng da sinh lý và hẹn lại. Có nhạt bớt nhưng tới giờ mặt, ngực vẫn vàng. Phân vàng, không bạc màu; nước tiểu không sậm như trà."
+    },
+    {
+     "id": "sot",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa sốt từ 38 °C",
+     "noi_dung": "Tối qua sờ bé hơi hâm hấp, mẹ đo nách 37,6 °C, cởi bớt khăn thì còn 37,3. Chưa lần nào tới 38, không lạnh tay chân. Chưa cho uống thuốc hạ sốt nào."
+    },
+    {
+     "id": "nguy_hiem",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu nguy hiểm toàn thân",
+     "noi_dung": "Không co giật, không tím, không thở nhanh, không rên, không li bì: đánh thức là dậy, khóc to, cử động tay chân đều. Không bỏ bú."
+    },
+    {
+     "id": "tien_can_san",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền căn sản khoa, siêu âm thai, sàng lọc sơ sinh",
+     "noi_dung": "Sinh thường đủ 39 tuần, 3,2 kg, khóc ngay. Mẹ không sốt lúc sinh, ối vỡ lúc chuyển dạ. Siêu âm thai các lần đều ghi hai thận bình thường. Lấy máu gót chân sàng lọc: báo bình thường. Đã tiêm BCG và viêm gan B."
+    },
+    {
+     "id": "gia_dinh",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền căn gia đình thận – tiết niệu",
+     "noi_dung": "Hai bên nội ngoại không ai bị bệnh thận, trào ngược bàng quang – niệu quản hay phải mổ đường tiểu. Trong nhà không ai viêm họng, chốc lở."
+    },
+    {
+     "id": "phu_tieu_it",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không phù, không tiểu ít, không tiểu đỏ",
+     "noi_dung": "Mẹ so ảnh chụp mấy tuần nay: mí mắt, chân bé không sưng; số tã ướt không giảm; chưa lần nào tã có màu đỏ hay nâu."
+    },
+    {
+     "id": "thuoc_me",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mẹ dùng NSAID (ibuprofen) khi cho bú",
+     "noi_dung": "Lúc bé 16 ngày tuổi mẹ bị tắc tia sữa, đau tức một bên vú, mua ibuprofen 400 mg ở nhà thuốc, uống ngày 3 lần trong 4 ngày, ngưng từ hôm kia vì đọc tin. Vú đã mềm, mẹ không sốt."
+    },
+    {
+     "id": "thuoc_bac",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Bé uống thuốc bắc không rõ thành phần",
+     "dieu_kien_lo": "Mẹ không tự kể. Chỉ nói khi bác sĩ hỏi cụ thể ngoài sữa bé có uống thêm gì không (thuốc nam, thuốc bắc, nước lá, mật ong, men…), hoặc hỏi người nhà có cho bé dùng gì để hết vàng da, hỏi nhẹ, không trách.",
+     "noi_dung": "Từ lúc bé 2 tuần, bà nội mua gói thuốc bắc 'mát gan, hết vàng da' ở ông lang ngoài chợ, sắc lấy nước, ngày 2 lần đút bé một muỗng cà phê. Gói không nhãn, không biết có gì. Mẹ không đồng ý nhưng sợ cãi mẹ chồng."
+    },
+    {
+     "id": "mun_sua",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "noi_dung": "Mẹ hỏi thêm: má con nổi mấy mụn li ti, có phải 'độc thận phát ra ngoài' không?"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "k": 1,
+     "a": "Tỉnh, mở mắt, khóc to khi cởi áo, dỗ nín được. Môi hồng, niêm mạc ẩm, hồi sắc dưới 2 giây, tay chân ấm, không phù. Vàng da mặt, ngực, bụng trên (vùng 2 theo Kramer), lòng bàn tay chân không vàng. Đo lại nách sau 10 phút để thoáng: 37,4 °C.",
+     "hien": "Tỉnh, khóc to, môi hồng, niêm mạc ẩm, hồi sắc dưới 2 giây, không phù. Vàng da mặt, ngực, bụng trên; lòng bàn tay chân không vàng. Nách 37,4 °C."
+    },
+    "nhan_tram_tre": {
+     "k": 1,
+     "a": "Cân 3,27 kg (sinh 3,2 kg; ngày 8: 3,15 kg): tăng 120 g trong 14 ngày, khoảng 9 g/ngày, thấp hơn mức trung bình 15 g/ngày (QĐ 3312/2015, Thời kỳ sơ sinh mục 2.2.1). Dài 51 cm, vòng đầu 35,5 cm.",
+     "hien": "Cân 3,27 kg (sinh 3,2 kg; ngày 8: 3,15 kg). Dài 51 cm, vòng đầu 35,5 cm."
+    },
+    "mat": {
+     "k": 0,
+     "a": "Củng mạc hơi vàng. Kết mạc không đỏ, không ghèn."
+    },
+    "dau_mat_co": {
+     "k": 0,
+     "a": "Thóp trước phẳng, mềm. Cổ mềm, không hạch. Không phù mi.",
+     "hien": "Thóp phẳng, mềm. Không phù mi."
+    },
+    "hong_tai_mui": {
+     "k": 0,
+     "a": "Mũi thông, họng không đỏ, màng nhĩ hai bên không phồng."
+    },
+    "tim": {
+     "k": 0,
+     "a": "Tim đều 150 l/p, T1 T2 rõ, không âm thổi. Mạch bẹn hai bên rõ.",
+     "hien": "Tim đều, tần số 150 l/p. Mạch bẹn hai bên bắt rõ.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim đều, nhanh, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "k": 0,
+     "a": "Nhịp thở 46 l/p (dưới 60), không rút lõm, không rên. Rì rào phế nang rõ hai bên, không ran.",
+     "hien": "Nhịp thở 46 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "k": 1,
+     "a": "Bụng mềm, không chướng, không sờ thấy khối. Gan dưới bờ sườn 1,5 cm, mềm; lách không sờ thấy. Rốn đã rụng, khô, không đỏ.",
+     "hien": "Bụng mềm, không chướng, không khối. Gan dưới bờ sườn 1,5 cm, lách không sờ thấy. Rốn khô."
+    },
+    "tiet_nieu": {
+     "k": 1,
+     "a": "Không có cầu bàng quang, không sờ thấy thận to. Ấn hố thắt lưng không làm bé quấy thêm rõ.",
+     "hien": "Không cầu bàng quang, không sờ thấy thận to."
+    },
+    "duong_vat_nieu_dao": {
+     "k": 1,
+     "a": "Bao quy đầu chưa lộn được (bình thường ở sơ sinh, không cố nong), không sưng đỏ, không mủ; lỗ tiểu nhìn thấy đúng vị trí đầu dương vật. Trong lúc khám bé tiểu một lần: tia thành dòng, không rặn nhỏ giọt.",
+     "hien": "Bao quy đầu chưa lộn được, không sưng đỏ, không mủ. Bé tiểu thành tia, không nhỏ giọt."
+    },
+    "bui_tinh_hoan": {
+     "k": 0,
+     "a": "Hai tinh hoàn trong bìu, không sưng đau. Không thoát vị bẹn."
+    },
+    "da": {
+     "k": 0,
+     "a": "Vài mụn sữa li ti ở hai má. Da vùng tã hơi hồng, không loét, không mụn mủ, không chấm xuất huyết."
+    },
+    "than_kinh": {
+     "k": 1,
+     "a": "Phản xạ bú, nắm, Moro đầy đủ, đối xứng; trương lực bình thường; không co giật.",
+     "hien": "Phản xạ bú, nắm, Moro đầy đủ; trương lực bình thường."
+    },
+    "quan_sat_bu_me": {
+     "k": 0,
+     "a": "Ngậm bắt vú đúng, mút 8–10 nhịp có tiếng nuốt, bú chừng 12 phút. Sau bú ọc ra một ít sữa, không vọt."
+    },
+    "nuoc_tieu_mau": {
+     "k": 1,
+     "a": "Mẫu vừa hứng sạch: vàng, đục nhẹ, mùi khai nặng; không đỏ, không nâu.",
+     "hien": "Nước tiểu vàng, đục nhẹ, mùi nặng. Không đỏ."
+    },
+    "chi_duoi": {
+     "k": 0,
+     "a": "Hai chân không phù, ấn không lõm."
+    },
+    "ha_hai_tay": {
+     "k": 0,
+     "a": "Băng quấn sơ sinh: huyết áp 74/46 mmHg. Ngưỡng tăng huyết áp ở trẻ sơ sinh: không có trong tài liệu đã tải; không tụt (HA tâm thu ≥ 60 mmHg ở trẻ dưới 1 tháng, QĐ 3312/2015 mục 4.2.1 bài sốc giảm thể tích).",
+     "hien": "Băng quấn sơ sinh: HA 74/46 mmHg."
+    }
+   },
+   "cls": {
+    "que_nt": {
+     "v": "u",
+     "r": "Mẫu hứng sạch: bạch cầu ++, nitrit dương tính, protein vết, hồng cầu âm tính, bilirubin âm tính, tỷ trọng 1.008.",
+     "bang": {
+      "u_sg": 1.008,
+      "u_ph": 6.5,
+      "u_leu": "++",
+      "u_nit": "Dương tính",
+      "u_pro": "Vết",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     },
+     "n": "Nên làm ngay tại giường để quyết định trong vài phút; vẫn phải gửi soi và cấy vì dưới 3 tháng (NICE NG224 mục 1.1.3, 1.1.21)."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Mẫu hứng sạch: bạch cầu ++, soi cặn bạch cầu 40/mm³, nitrit dương tính, protein vết, hồng cầu âm tính, không trụ hồng cầu, không trụ hạt.",
+     "bang": {
+      "u_sg": 1.008,
+      "u_ph": 6.5,
+      "u_leu": "++",
+      "u_nit": "Dương tính",
+      "u_pro": "Vết",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     },
+     "n": "Xét nghiệm then chốt: bạch cầu niệu > 10/mm³ ở trẻ nam rất có giá trị; phối hợp esterase bạch cầu và nitrit nhạy 78,7%, đặc hiệu 98,3% (QĐ 3312/2015, Nhiễm trùng đường tiểu mục 6). Không hồng cầu, không trụ hồng cầu: không gợi ý bệnh cầu thận."
+    },
+    "cay_nuoc_tieu": {
+     "v": "e",
+     "r": "Đã lấy mẫu thông tiểu vô khuẩn, gửi soi và cấy trước liều kháng sinh đầu. Soi nhuộm Gram: trực khuẩn Gram âm. Kết quả cấy và kháng sinh đồ có sau 48 giờ.",
+     "n": "Bắt buộc, lấy TRƯỚC kháng sinh (NICE NG224 mục 1.1.11, 1.1.21). Cách lấy: hứng sạch giữa dòng khi được (NICE mục 1.1.13; QĐ 3312 mục 6, > 10^5 khuẩn lạc/mL), hoặc thông tiểu (> 10^4) / chọc trên xương mu (> 10^3) khi không lấy sạch được (NICE mục 1.1.16; QĐ 3312 mục 6). Không dùng bông, gạc, băng vệ sinh (NICE mục 1.1.15)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "BC 16,2 G/L (neu 55% = 8,91 G/L, lym 34%) · Hb 156 g/L · TC 420 G/L",
+     "bang": {
+      "wbc": 16.2,
+      "neu_pct": 55.0,
+      "neu": 8.91,
+      "lym_pct": 34.0,
+      "lym": 5.51,
+      "mono_pct": 9.0,
+      "mono": 1.46,
+      "eos_pct": 2.0,
+      "eos": 0.32,
+      "baso_pct": 0.0,
+      "baso": 0.0,
+      "rbc": 4.5,
+      "hgb": 156,
+      "hct": 0.46,
+      "mcv": 102.0,
+      "mch": 34.7,
+      "mchc": 339,
+      "rdw": 15.8,
+      "plt": 420
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in sẵn là của người lớn; tham chiếu sơ sinh: không có trong tài liệu đã tải.",
+     "n": "BC > 15.000/mm³ là một chỉ điểm của nhiễm trùng tiểu trên (QĐ 3312/2015 mục 7). Công thức máu bình thường cũng không cho phép điều trị ngoại trú ở tuổi này."
+    },
+    "crp": {
+     "v": "e",
+     "r": "CRP 46 mg/L",
+     "bang": {
+      "crp": 46
+     },
+     "n": "CRP > 40 mg/L: phù hợp nhiễm trùng tiểu trên dù bé không sốt cao (QĐ 3312/2015 mục 7: nhiễm trùng tiểu cao có thể không sốt ở trẻ nhỏ). Không dùng CRP đơn độc để phân biệt trên – dưới (NICE NG224 mục 1.1.27)."
+    },
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Bilirubin toàn phần 152 µmol/L · trực tiếp 14 µmol/L (khoảng 9%) · albumin 36 g/L",
+     "n": "Vàng da quá 14 ngày ở trẻ đủ tháng là bất thường, phải đo bilirubin và tìm nguyên nhân (WHO 2013 mục 3.12.1). Ứ mật khi bilirubin toàn phần trên 54 µmol/L và trực tiếp trên 20% (QĐ 3312/2015, Vàng da ứ mật mục 1): bé không ứ mật. 152 µmol/L dưới ngưỡng chiếu đèn của trẻ đủ tháng từ ngày 3, kể cả khi có nhiễm khuẩn (250 µmol/L) (WHO 2013 mục 3.12.1)."
+    },
+    "cay": {
+     "v": "u",
+     "r": "Đã lấy máu cấy trước kháng sinh; kết quả sau 48 giờ.",
+     "n": "Nên cấy máu trước kháng sinh cho sơ sinh nghi nhiễm khuẩn (WHO 2013 mục 3.8); lấy tại khoa cũng được, không trì hoãn thuốc."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch 4,4 mmol/L",
+     "n": "Chấp nhận trước khi chuyển khoa; bé đang bú tốt."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 2,6 mmol/L · Creatinin 34 µmol/L",
+     "bang": {
+      "ure": 2.6,
+      "creat": 34
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu sơ sinh: không có trong tài liệu đã tải; bác sĩ nhi đối chiếu theo tuổi.",
+     "n": "Nên làm: creatinin tăng xếp vào nhiễm trùng tiểu không điển hình (NICE NG224 Hộp 1) và giúp xem chức năng thận trước khi dùng aminoglycosid."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 137 · K 5,1 · Cl 105 mmol/L",
+     "n": "Chấp nhận (bé ọc sữa, sắp dùng kháng sinh tiêm)."
+    },
+    "pct": {
+     "v": "a",
+     "r": "Procalcitonin 0,9 ng/mL",
+     "n": "Không bắt buộc: có liên quan tổn thương nhu mô thận nhưng không làm thường quy vì giá (QĐ 3312/2015 mục 6); không đổi quyết định nhập viện."
+    },
+    "abdus": {
+     "v": "u",
+     "r": "Siêu âm (làm tại khoa nhi): hai thận kích thước bình thường, không giãn đài bể thận, niệu quản không giãn, bàng quang thành không dày. Gan, đường mật bình thường.",
+     "n": "Tìm dị tật, tắc nghẽn: mọi trẻ nhiễm trùng tiểu (QĐ 3312/2015 mục 6), hoặc trong 6 tuần nếu dưới 6 tháng và đáp ứng trong 48 giờ, ngay trong đợt cấp nếu không điển hình (NICE NG224 mục 1.3.1–1.3.2, Bảng 4). Không để việc chờ siêu âm làm chậm kháng sinh."
+    },
+    "sa_tlt": {
+     "v": "a",
+     "r": "Bàng quang thành không dày, không cặn đặc, hai thận không ứ nước.",
+     "n": "Chấp nhận như một phần siêu âm hệ tiết niệu."
+    },
+    "cho_dich_nao_tuy": {
+     "v": "a",
+     "r": "Không làm ở phòng khám; khoa sơ sinh đánh giá và quyết định.",
+     "n": "NICE NG143 mục 1.5.4 chỉ định chọc dò cho trẻ dưới 1 tháng CÓ SỐT; bé chưa sốt từ 38 °C, trông khỏe: để bác sĩ sơ sinh quyết."
+    },
+    "cxr": {
+     "v": "n",
+     "n": "Không có dấu hiệu hô hấp (NICE NG143 mục 1.5.3 chỉ chụp khi có)."
+    },
+    "bo_the": {
+     "v": "n",
+     "n": "Không phù, không đái máu, không trụ hồng cầu: chưa có lý do tìm viêm cầu thận (QĐ 2388/2024, Viêm cầu thận sau nhiễm trùng mục 4.1)."
+    },
+    "aslo": {
+     "v": "n",
+     "n": "Không có nhiễm trùng họng, da trước đó, không hội chứng viêm thận: ASLO không giúp gì."
+    },
+    "upcr": {
+     "v": "n",
+     "n": "Protein niệu chỉ vết; định lượng lại khi có phù, đái máu hoặc protein niệu rõ."
+    },
+    "xq_bung": {
+     "v": "n",
+     "n": "Không có dấu hiệu tắc ruột hay nghi sỏi: không phơi tia bé sơ sinh."
+    },
+    "ct_nieu": {
+     "v": "n",
+     "n": "Không chỉ định: tia X và thuốc cản quang; hình ảnh ban đầu là siêu âm (QĐ 3312/2015 mục 6; NICE NG224 mục 1.3)."
+    },
+    "g6pd": {
+     "v": "n",
+     "n": "Vàng da gián tiếp mức thấp, không thiếu máu; sàng lọc sơ sinh đã báo bình thường."
+    },
+    "coombs": {
+     "v": "n",
+     "n": "Không thiếu máu, vàng da không xuất hiện ngày đầu."
+    },
+    "chi_mau": {
+     "v": "a",
+     "r": "Cơ sở gửi mẫu; kết quả trả sau, chì máu 4 µg/dL.",
+     "n": "Cân nhắc vì bé uống thuốc không rõ thành phần: thuốc cam, thuốc sài không rõ nguồn gốc là nguồn chì (QĐ 3610/2015, Ngộ độc chì mục 2). Bình thường < 10 µg/dL (mục 1). Không trì hoãn nhập viện."
+    },
+    "vcug": {
+     "v": "n",
+     "n": "Chưa làm hôm nay: chỉ khi siêu âm bất thường, nhiễm trùng không điển hình hoặc tái phát (NICE NG224 mục 1.3.7, Bảng 4; QĐ 3312/2015 mục 6)."
+    },
+    "dmsa": {
+     "v": "n",
+     "n": "Không làm thường quy ở lần đầu đáp ứng tốt (NICE NG224 Bảng 4)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nhiễm trùng đường tiểu ở bé trai sơ sinh 22 ngày (xếp là nhiễm trùng tiểu trên), chưa có dấu hiệu nguy hiểm toàn thân",
+     "ok": 1,
+     "n": "Ọc sữa tăng, tăng cân chậm, vàng da quá 14 ngày, nước tiểu đục nặng mùi (QĐ 3312/2015 mục 5; WHO 2013 mục 6.8); que thử bạch cầu và nitrit dương, BC 16,2 G/L, CRP 46 mg/L (QĐ 3312 mục 6–7). Khẳng định bằng cấy nước tiểu."
+    },
+    {
+     "t": "Viêm cầu thận cấp (tên bệnh mẹ tự tra)",
+     "n": "Không phù, không tiểu ít, không đái máu, không trụ hồng cầu, protein vết (huyết áp 74/46 và creatinin 34 µmol/L không gợi ý; tham chiếu sơ sinh không có trong tài liệu đã tải); viêm cầu thận sau nhiễm trùng xuất hiện sau nhiễm trùng họng 1–2 tuần hoặc da 3–6 tuần với phù, đái máu, tăng huyết áp (QĐ 2388/2024, mục 3.1, 4.1)."
+    },
+    {
+     "t": "Trào ngược bàng quang – niệu quản",
+     "n": "Không loại trừ được bằng lâm sàng ở lần khám này, nhưng là yếu tố nền cần tìm chứ không thay chẩn đoán nhiễm trùng. Chưa có gợi ý: siêu âm thai bình thường, gia đình không có (yếu tố nguy cơ cần ghi: NICE NG224 mục 1.1.24). Siêu âm; chỉ chụp bàng quang lúc tiểu khi siêu âm bất thường, không điển hình hoặc tái phát (NICE Bảng 4; QĐ 3312 mục 6)."
+    },
+    {
+     "t": "Tắc nghẽn đường tiểu dưới (van niệu đạo sau)",
+     "n": "Phải nghĩ ở bé trai sơ sinh nhiễm trùng tiểu (WHO 2013 mục 6.8). Ít khả năng: tia tiểu khỏe, không cầu bàng quang, không thận to; siêu âm xác nhận."
+    },
+    {
+     "t": "Vàng da sữa mẹ / vàng da sinh lý kéo dài đơn thuần",
+     "n": "Chỉ nghĩ sau khi loại nguyên nhân bệnh lý: vàng da trên 14 ngày có thể do nhiễm khuẩn nặng, bệnh gan, suy giáp (WHO 2013 mục 3.12.1); ở đây đã có nước tiểu nhiễm trùng và tăng cân chậm."
+    },
+    {
+     "t": "Vàng da ứ mật (viêm gan, teo đường mật)",
+     "n": "Phân không bạc màu, bilirubin trực tiếp 9% (< 20%) (QĐ 3312/2015, Vàng da ứ mật mục 1)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết sơ sinh",
+     "n": "Hiện không bỏ bú, không li bì, không thở nhanh, không hạ thân nhiệt, không sốt > 38 °C (WHO 2013 mục 3.6); vẫn phải cấy máu và theo dõi trong viện vì sơ sinh diễn tiến kín đáo."
+    },
+    {
+     "t": "Tổn thương thận do ibuprofen qua sữa mẹ",
+     "n": "Không phù hợp: ibuprofen vào sữa rất ít (LactMed), và không giải thích được bạch cầu, nitrit dương trong nước tiểu. Ibuprofen chỉ trùng thời điểm."
+    },
+    {
+     "t": "Trào ngược dạ dày thực quản / ọc sữa sinh lý",
+     "n": "Không giải thích được tăng cân chậm kèm nước tiểu nhiễm trùng; không dừng ở đây."
+    }
+   ],
+   "xu_tri": [
+    {
+     "v": "c",
+     "t": "Đo lại thân nhiệt đúng cách: nhiệt kế điện tử ở nách, hoặc đo hậu môn",
+     "n": "NICE NG143 mục 1.1.2 (dưới 4 tuần đo nách) hoặc theo AAP 2021 (định nghĩa sốt bằng nhiệt độ hậu môn ≥ 38,0 °C). Không sốt cũng không loại nhiễm trùng tiểu ở sơ sinh (QĐ 3312/2015 mục 5 và 7)."
+    },
+    {
+     "v": "c",
+     "t": "Lấy nước tiểu sạch, làm que thử/soi và gửi cấy trước kháng sinh (hứng sạch giữa dòng; hoặc thông tiểu, chọc trên xương mu khi không lấy sạch được)",
+     "n": "NICE NG224 mục 1.1.3, 1.1.11–1.1.16; QĐ 3312/2015 mục 6. Lấy mẫu không được thì không trì hoãn điều trị bé nguy cơ cao (NICE mục 1.1.12)."
+    },
+    {
+     "v": "c",
+     "t": "Nhập viện khoa sơ sinh/nhi ngay trong ngày (nơi mình không có thì chuyển bệnh viện nhi) để kháng sinh tiêm, dù bé trông còn khỏe",
+     "n": "Dưới 3 tháng nghi nhiễm trùng tiểu: chuyển bác sĩ nhi ngay, kháng sinh tiêm (NICE NG224 mục 1.2.2–1.2.3); dưới 1 tuổi nhiễm trùng tiểu trên: nhập viện, kháng sinh tĩnh mạch > 3 ngày (QĐ 3312/2015 mục 8.1); nhũ nhi không điều trị ngoại trú (WHO 2013 mục 6.8)."
+    },
+    {
+     "v": "c",
+     "t": "Đo bilirubin toàn phần và trực tiếp vì vàng da đã quá 14 ngày",
+     "n": "WHO 2013 mục 3.12.1; ngưỡng ứ mật: QĐ 3312/2015, Vàng da ứ mật mục 1."
+    },
+    {
+     "v": "c",
+     "t": "Ghi nhận điều mẹ quan sát đúng, giải thích bằng kết quả vì sao đây không phải viêm cầu thận và không phải do sữa mẹ",
+     "n": "Mẹ đã nhận ra nước tiểu đục (đáng kể: NICE NG224 Bảng 1). Cho mẹ biết cần điều trị, uống đủ thuốc, dấu hiệu nhận biết, lý do khảo sát và tiên lượng (NICE NG224 mục 1.6.1–1.6.3)."
+    },
+    {
+     "v": "c",
+     "t": "Tiếp tục bú mẹ, không thay bằng sữa công thức vì những viên ibuprofen đã uống; nếu mẹ còn cần giảm đau thì dùng paracetamol",
+     "n": "Khuyến khích bú đều khi nhiễm trùng tiểu (WHO 2013 mục 6.8). Paracetamol dùng được khi cho bú ở liều điều trị (WHO 2025, hướng dẫn bệnh do arbovirus). Về ibuprofen: LactMed coi là thuốc ưu tiên khi cho bú, còn QĐ 361/2014 mục 3.2 xếp 'phụ nữ đang cho con bú' vào chống chỉ định của thuốc kháng viêm không steroid; chọn paracetamol là hướng thận trọng theo cả hai."
+    },
+    {
+     "v": "c",
+     "t": "Ngưng nước thuốc bắc, xin mang gói thuốc còn lại vào viện; dặn bà nội từ nay bé chỉ bú sữa",
+     "n": "Thức ăn của trẻ sơ sinh là sữa mẹ hoặc sữa thay thế (QĐ 3312/2015, Thời kỳ sơ sinh mục 2.2.1); không tự điều trị bằng thuốc không rõ nguồn gốc (QĐ 3610/2015, Ngộ độc cấp strychnin, phần phòng bệnh); thuốc cam, thuốc sài không rõ nguồn gốc có thể chứa chì (QĐ 3610, Ngộ độc chì mục 2)."
+    },
+    {
+     "v": "c",
+     "t": "Siêu âm thận – bàng quang tại bệnh viện (trong đợt nằm viện, hoặc trong 6 tuần nếu đáp ứng tốt); không chụp bàng quang lúc tiểu hay DMSA thường quy",
+     "n": "QĐ 3312/2015 mục 6 (siêu âm mọi trẻ; chụp bàng quang khi siêu âm, xạ hình bất thường, tái phát, hoặc gia đình có trào ngược) hoặc NICE NG224 mục 1.3.2, Bảng 4 (dưới 6 tháng đáp ứng trong 48 giờ: siêu âm trong 6 tuần, không DMSA, không MCUG)."
+    },
+    {
+     "v": "c",
+     "t": "Giấy nhập viện và bàn giao đủ: diễn tiến, cân nặng ba mốc, thân nhiệt, kết quả nước tiểu, giờ lấy mẫu cấy, thuốc bắc và thuốc mẹ đã dùng",
+     "n": "Bác sĩ nhi cần biết mẫu cấy lấy trước hay sau kháng sinh và các yếu tố nguy cơ (NICE NG224 mục 1.1.11, 1.1.24)."
+    },
+    {
+     "v": "a",
+     "t": "Phải chờ giường lâu: tiêm liều kháng sinh đầu tại phòng khám sau khi đã lấy nước tiểu cấy",
+     "n": "Không trì hoãn điều trị bé nguy cơ cao (NICE NG224 mục 1.1.12). Không dùng ceftriaxon cho bé đang tăng bilirubin (WHO AWaRe 2022, mục ceftriaxon/cefotaxime)."
+    },
+    {
+     "v": "w",
+     "t": "Kê kháng sinh uống (amoxicillin-clavulanat, cefixim…) cho về, hẹn tái khám",
+     "n": "Sơ sinh nghi nhiễm trùng tiểu cần kháng sinh tiêm và nhập viện (NICE NG224 mục 1.2.2–1.2.3; QĐ 3312/2015 mục 8.1)."
+    },
+    {
+     "v": "w",
+     "t": "Coi là vàng da sữa mẹ và ọc sữa sinh lý, cân lại sau 2 tuần",
+     "n": "Vàng da trên 14 ngày là bất thường (WHO 2013 mục 3.12.1); bé còn tăng cân chậm, nước tiểu đục."
+    },
+    {
+     "v": "w",
+     "t": "Khuyên mẹ ngưng hẳn sữa mẹ vì đã uống ibuprofen",
+     "n": "Ibuprofen vào sữa rất ít (LactMed); khi nhiễm trùng tiểu cần bú đều (WHO 2013 mục 6.8)."
+    },
+    {
+     "v": "w",
+     "t": "Chỉ định chụp bàng quang lúc tiểu hoặc DMSA ngay hôm nay để tìm trào ngược",
+     "n": "Xâm lấn, phơi tia, chưa có chỉ định ở lần đầu khi chưa biết siêu âm và đáp ứng (NICE NG224 mục 1.3.7, Bảng 4; QĐ 3312/2015 mục 6: thời gian chụp bàng quang tốt nhất 2–6 tuần sau nhiễm trùng)."
+    },
+    {
+     "v": "w",
+     "t": "Cho bé uống ibuprofen hoặc thuốc hạ sốt vì 'hâm hấp', quấy khi tiểu",
+     "n": "Không dùng thuốc hạ sốt chỉ để hạ con số (NICE NG143 mục 1.6.4–1.6.5); nhiễm trùng tiểu thì tránh thuốc kháng viêm không steroid (WHO 2013 mục 6.8)."
+    },
+    {
+     "v": "h",
+     "t": "Cho tiếp tục uống thuốc bắc để 'mát gan, hết vàng da'",
+     "n": "Thuốc không rõ thành phần cho trẻ sơ sinh: nguy cơ nhiễm độc, che triệu chứng, trì hoãn điều trị (QĐ 3610/2015; QĐ 3312/2015 mục 2.2.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm trùng đường tiểu (xếp là nhiễm trùng tiểu trên: CRP 46 mg/L, BC 16,2 G/L) ở bé trai sơ sinh 22 ngày, chờ cấy nước tiểu",
+     "Chưa có dấu hiệu nguy hiểm toàn thân; vẫn là nhóm phải nhập viện vì tuổi",
+     "Vàng da tăng bilirubin gián tiếp kéo dài quá 14 ngày; tăng cân chậm (khoảng 9 g/ngày)",
+     "Đang dùng thuốc bắc không rõ thành phần",
+     "Chưa thấy viêm cầu thận; trào ngược bàng quang – niệu quản còn phải đánh giá bằng hình ảnh",
+     "Mẹ mang chẩn đoán tự tra, tự trách vì ibuprofen"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên đi: nghe trọn điều mẹ tra được → hỏi nước tiểu, bú, ọc, cân, vàng da, sốt, dấu nguy hiểm → hỏi thuốc của mẹ VÀ của con (kể cả thuốc bắc, nước lá) → cân, đo nhiệt, khám toàn thân, bụng, bìu – dương vật, nhìn tia tiểu → thử nước tiểu → bilirubin, máu → quyết định.",
+     "Bệnh cảnh điển hình của nhiễm trùng tiểu sơ sinh không ồn ào: sốt hoặc hạ nhiệt, vàng da, nôn, bú kém (QĐ 3312/2015, Nhiễm trùng đường tiểu mục 5); nôn, chậm tăng cân, vàng da ở sơ sinh đều là lý do phải thử nước tiểu (WHO 2013 mục 6.8). Nước tiểu đục, nặng mùi làm tăng khả năng (NICE NG224 Bảng 1).",
+     "Không sốt từ 38 °C không loại trừ: nhiễm trùng tiểu cao có thể không sốt ở trẻ nhỏ (QĐ 3312 mục 7). Nếu chỉ nhìn nhiệt kế, ca này bị cho về.",
+     "Que thử bạch cầu và nitrit dương, soi 40 bạch cầu/mm³ (> 10 ở trẻ nam) đủ để coi là nhiễm trùng tiểu và điều trị ngay sau khi lấy mẫu cấy (QĐ 3312 mục 6; NICE NG224 mục 1.1.22, Bảng 3). Cấy khẳng định.",
+     "Phân loại: NICE coi là nhiễm trùng tiểu trên khi có vi khuẩn niệu kèm sốt từ 38 °C hoặc đau hông lưng (mục 1.1.25) nên theo NICE bé có thể chưa đủ; QĐ 3312 mục 7 dựa thêm CRP > 40 mg/L, BC > 15.000 và cho phép không sốt ở trẻ nhỏ. Khác nhau này không đổi xử trí: dưới 3 tháng NICE đều chuyển nhi, kháng sinh tiêm.",
+     "Viêm cầu thận: tên mẹ tìm được nhưng không khớp: không phù, không tiểu ít, không đái máu, không trụ hồng cầu, protein vết, không có nhiễm trùng họng hay da trước đó (QĐ 2388/2024, mục 3.1–4.1). Bạch cầu và nitrit là nhiễm trùng.",
+     "Trào ngược bàng quang – niệu quản và tắc nghẽn (van niệu đạo sau ở bé trai, WHO 2013 mục 6.8) là câu hỏi 'vì sao bị', trả lời bằng tia tiểu, khám bụng, siêu âm; chưa đủ cơ sở loại hẳn hôm nay.",
+     "Vàng da kéo dài: bilirubin trực tiếp 9% nên không ứ mật; mức toàn phần chưa cần chiếu đèn. Không gán cho sữa mẹ khi đang có ổ nhiễm khuẩn.",
+     "Điểm dừng trước khi chốt: tôi có đang để lý do 'tái khám vàng da' hoặc câu chuyện ibuprofen dẫn đường không? Dữ kiện nào chưa được giải thích: nước tiểu, cân nặng."
+    ],
+    "phan_tich_xu_tri": [
+     "Nhập viện ngay: tuổi 22 ngày quyết định, không phải độ nặng lúc này (NICE NG224 mục 1.2.2–1.2.3; QĐ 3312 mục 8.1; WHO 2013 mục 6.8). Cơ sở đủ phương tiện vẫn nên làm nước tiểu, máu, bilirubin ngay nhưng không để chờ kết quả cấy, siêu âm mà chậm thuốc.",
+     "Kháng sinh do khoa nhi chọn, có các cách: cefalosporin thế hệ 3 phối hợp aminoglycosid (QĐ 3312 mục 8.1); ampicillin phối hợp gentamicin (WHO 2013 mục 3.8 cho sơ sinh, mục 6.8 gentamicin cho bé dưới 2 tháng); cefotaxim có hoặc không kèm aminoglycosid cho nhiễm trùng tiểu trên nặng (WHO AWaRe 2022, chương nhiễm trùng tiểu trên); cefalosporin thế hệ 3 phối hợp ampicillin khi trẻ dưới 3 tháng có sốt (NICE NG143 mục 1.5.7). Không nguồn nào nói cách kia gây hại. Riêng ceftriaxon tránh ở bé đang tăng bilirubin (WHO AWaRe 2022), dùng cefotaxim.",
+     "Thời gian: đủ 14 ngày, tiêm đến khi ổn rồi uống theo kháng sinh đồ (QĐ 3312 mục 8.1), hoặc tối thiểu 7–10 ngày (WHO 2013 mục 6.8; WHO AWaRe 2022 nêu 7 ngày cho nhiễm trùng tiểu trên).",
+     "Đỡ lâm sàng thường thấy sau 48–72 giờ; còn triệu chứng thì xem lại kết quả cấy, độ nhạy, tìm biến chứng (WHO AWaRe 2022, nhiễm trùng tiểu trên). Không đáp ứng trong 48 giờ, creatinin tăng, vi khuẩn không phải E. coli, dòng tiểu yếu hay có khối bụng: là nhiễm trùng không điển hình, siêu âm ngay trong đợt cấp và khảo sát thêm (NICE NG224 Hộp 1, Bảng 4).",
+     "Sau đợt đầu: không dự phòng kháng sinh thường quy (NICE NG224 mục 1.2.13); QĐ 3312 mục 8.3 dự phòng cho trẻ có chỉ định chụp bàng quang đến khi chụp, hoặc trào ngược từ độ III, tắc nghẽn.",
+     "Thử lại nước tiểu: QĐ 3312 mục 8.1 coi theo dõi tế bào niệu là bắt buộc để đánh giá điều trị; NICE NG224 mục 1.5.9 không thử lại thường quy khi trẻ hết triệu chứng.",
+     "Với chẩn đoán tự tra: khen quan sát đúng, sửa tên bệnh bằng kết quả, gỡ phần tự trách (ibuprofen chỉ trùng thời điểm) và mở cửa cho chuyện thuốc bắc mà không chê bà nội.",
+     "Không làm: X-quang, CT, ASLO, bổ thể, DMSA hay chụp bàng quang hôm nay: không đổi quyết định mà thêm kim, tia, chi phí."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Cefotaxim (khoa sơ sinh/nhi)",
+      "ham_luong": "Lọ 500 mg hoặc 1 g pha tiêm",
+      "lieu": "50 mg/kg/lần (≈ 165 mg) mỗi 8 giờ = 150 mg/kg/ngày",
+      "duong": "Tiêm tĩnh mạch",
+      "thoi_diem": "Sau khi đã lấy mẫu nước tiểu và máu cấy",
+      "so_ngay": "Đến khi ổn (> 3 ngày), rồi uống theo kháng sinh đồ cho đủ 14 ngày (QĐ 3312); hoặc tối thiểu 7–10 ngày (WHO 2013)",
+      "ghi_chu": "QĐ 3312/2015 mục 8.1: cefotaxim 100–150 mg/kg/ngày chia mỗi 8 giờ. WHO AWaRe 2022 (nhiễm trùng tiểu trên) cũng ghi 50 mg/kg mỗi 8 giờ; bảng liều sơ sinh WHO 2013 mục 3.14 ghi mỗi 6 giờ ở tuần 2–4 (khoảng cách dày hơn)."
+     },
+     {
+      "thuoc": "Amikacin (phối hợp với cefotaxim)",
+      "ham_luong": "Ống 100 mg hoặc 500 mg",
+      "lieu": "15 mg/kg/ngày (≈ 50 mg), 1 lần/ngày",
+      "duong": "Tiêm bắp hoặc tĩnh mạch",
+      "thoi_diem": "Cùng đợt tiêm đầu",
+      "so_ngay": "Thường 3 ngày khi đường tiểu không dị tật",
+      "ghi_chu": "QĐ 3312/2015 mục 8.1; aminoglycosid độc thận, không dùng lâu; theo dõi creatinin."
+     },
+     {
+      "thuoc": "Phương án thay thế: ampicillin + gentamicin",
+      "ham_luong": "Ampicillin lọ 500 mg/1 g; gentamicin ống 40 mg/80 mg",
+      "lieu": "Ampicillin 50 mg/kg (≈ 165 mg) mỗi 8 giờ + gentamicin 7,5 mg/kg (≈ 25 mg) mỗi 24 giờ",
+      "duong": "Tiêm tĩnh mạch",
+      "thoi_diem": "Thay cho hai thuốc trên, không dùng chồng",
+      "so_ngay": "Như trên, đổi theo kháng sinh đồ",
+      "ghi_chu": "WHO 2013 mục 3.8 và 3.14 (tuần 2–4 tuổi); mục 6.8: bé dưới 2 tháng gentamicin 7,5 mg/kg/ngày. WHO AWaRe 2022 (nhiễm trùng tiểu trên) ghi gentamicin sơ sinh 5 mg/kg mỗi 24 giờ (≈ 16 mg), con số thận trọng hơn. Không kê đơn mang về nhà."
+     }
+    ],
+    "dan_do": [
+     "Bé bị nhiễm trùng đường tiểu, chưa thấy dấu hiệu của viêm cầu thận. Chị để ý nước tiểu đục là rất đúng và giúp phát hiện sớm.",
+     "Bé còn nhỏ nên phải nằm viện tiêm kháng sinh, dù đang trông khỏe; không tự xin về khi bé mới đỡ, dùng đủ đợt thuốc (NICE NG224 mục 1.6.1).",
+     "Tiếp tục cho bú mẹ. Ibuprofen chị đã uống không gây bệnh này; còn đau thì dùng paracetamol và đi khám vú nếu sưng đỏ, sốt.",
+     "Ngưng nước thuốc bắc, mang gói còn lại cho bác sĩ. Bác sĩ sẵn sàng nói chuyện với bà nội để chị không phải khó xử.",
+     "Báo ngay điều dưỡng hoặc đưa đi cấp cứu nếu bé bỏ bú, bú kém hẳn, li bì khó đánh thức, sốt từ 38 °C hoặc người lạnh, thở nhanh hay rên, tím, co giật (WHO 2013 mục 3.6).",
+     "Sau khi về: nhiễm trùng tiểu có thể tái lại, hễ bé sốt, quấy, ọc nhiều, nước tiểu đục hay hôi thì đi khám và nhắc thử nước tiểu (NICE NG224 mục 1.6.2–1.6.3).",
+     "Nếu chưa siêu âm trong viện thì đi đúng hẹn, giữ giấy kết quả; thay tã ngay khi bé đi ngoài (QĐ 3312/2015 mục 10)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé nhập khoa sơ sinh ngay buổi sáng. Cấy nước tiểu thông tiểu mọc E. coli > 10^5 khuẩn lạc/mL, nhạy cefotaxim; cấy máu âm tính. Sau 48 giờ bé đỡ ọc, CRP giảm còn 18 mg/L, không sốt. Nhưng hồi phục chậm hơn gia đình và bác sĩ mong: đến ngày 7 nước tiểu vẫn còn bạch cầu +, cân gần như đứng yên tuần đầu, vàng da còn rõ. Bác sĩ đánh giá lại (lâm sàng ổn, cấy lại âm tính, không cần đổi thuốc), siêu âm hai thận và bàng quang bình thường. Bé tiêm 7 ngày, chuyển uống và ra viện ngày thứ 9 (muộn hơn một tuần chị Quỳnh tưởng), dùng đủ 14 ngày. Nước tiểu sạch ở lần thử cuối đợt, vàng da hết lúc khoảng 6 tuần, cân đuổi kịp lúc 2 tháng. Trong 6 tháng không tái phát nên không chụp bàng quang. Bà nội ngưng thuốc bắc sau khi nghe bác sĩ giải thích. (Diễn tiến tại bệnh viện là hư cấu hợp lý, không trích nguồn.)",
+ "nhieu": [
+  "Chẩn đoán tự tra 'viêm cầu thận do thuốc qua sữa': phải trả lời bằng bằng chứng, không được để nó dẫn đường hoặc bị gạt đi.",
+  "Ibuprofen của mẹ: trùng thời điểm với triệu chứng của bé, không phải nguyên nhân.",
+  "Giấy hẹn 'xem vàng da': lý do đến khám dễ đóng khung cả buổi vào chuyện vàng da sinh lý.",
+  "Mụn sữa ở má: lành tính, không liên quan thận."
+ ],
+ "bai_hoc_bien": [
+  "Tái khám theo hẹn là cơ hội bắt bệnh: đừng chỉ trả lời đúng câu hỏi ghi trên giấy hẹn (vàng da) mà hỏi lại toàn bộ bú, ọc, tã, cân.",
+  "Người nhà mang chẩn đoán từ mạng: nhặt lấy quan sát thật (nước tiểu đục), kiểm tra giả thuyết cùng họ, rồi sửa tên bệnh và nguyên nhân bằng kết quả cụ thể; họ đúng một phần.",
+  "Khởi phát 'sau dùng NSAID' ở sơ sinh thường là thuốc của mẹ: xét trình tự thời gian, lượng thuốc vào sữa và cơ chế trước khi quy kết; đừng để mẹ bỏ bú vì lý do chưa đúng.",
+  "Thuốc bắc không rõ thành phần: phải hỏi riêng 'ngoài sữa bé uống gì', người trả lời thường không tự kể khi người cho uống là bà.",
+  "Trẻ nhũ nhi sơ sinh không khai được: số tã, mùi nước tiểu, ọc sữa và cân nặng theo mốc là 'lời kể' của bé.",
+  "Đủ phương tiện không có nghĩa làm hết: nước tiểu, máu, bilirubin, siêu âm có câu hỏi rõ; DMSA, chụp bàng quang, ASLO, bổ thể thì không.",
+  "Khỏi chậm hơn dự kiến: đỡ lâm sàng trong 48 giờ nhưng nước tiểu, cân, vàng da chậm hơn thì đánh giá lại (tuân thủ, độ nhạy, siêu âm); không đáp ứng trong 48 giờ mới gọi là không điển hình (NICE NG224 Hộp 1)."
+ ],
+ "diem_nho": [
+  "Sơ sinh vàng da, nôn, chậm tăng cân: thử nước tiểu, dù không sốt (WHO 2013 mục 6.8; QĐ 3312/2015 mục 5, 7).",
+  "Lấy nước tiểu cấy trước kháng sinh; dưới 3 tháng nghi nhiễm trùng tiểu chuyển nhi ngay, kháng sinh tiêm (NICE NG224 mục 1.1.11, 1.2.2–1.2.3).",
+  "Vàng da quá 14 ngày ở trẻ đủ tháng: đo bilirubin toàn phần, trực tiếp; trực tiếp > 20% (khi toàn phần > 54 µmol/L) là ứ mật (WHO 2013 3.12.1; QĐ 3312).",
+  "Bé dưới 6 tháng, đáp ứng trong 48 giờ: siêu âm trong 6 tuần, không DMSA/MCUG (NICE Bảng 4); QĐ 3312: siêu âm mọi trẻ.",
+  "Luôn hỏi: thuốc của con, thuốc của mẹ, thuốc nam/bắc của người chăm."
+ ],
+ "nguon": [
+  "QĐ 3312/QĐ-BYT 2015 – Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em – TL-0037 – ĐÃ ĐỌC: Nhiễm trùng đường tiểu (mục 1–10, tr. 417–423); Thời kỳ sơ sinh (mục 2.2); Vàng da tăng bilirubin gián tiếp (mục 1–5); Vàng da ứ mật (mục 1, tr. 393); Sốc giảm thể tích (mục 4.2.1)",
+  "NICE NG224 2022 – Urinary tract infection in under 16s – TL-0259 – ĐÃ ĐỌC: mục 1.1.1–1.6.3, Bảng 1–6, Hộp 1",
+  "NICE NG143 2021 (cập nhật 2025) – Fever in under 5s – TL-0262 – ĐÃ ĐỌC: mục 1.1.1–1.1.3, 1.2.10–1.2.16, 1.5.2–1.5.7, 1.6.4–1.6.5",
+  "WHO 2013 – Pocket book of hospital care for children, ấn bản 2 – TL-0250 – ĐÃ ĐỌC: mục 3.6, 3.8, 3.12.1, 3.14, 6.8",
+  "QĐ 2388/QĐ-BYT 2024 – Bệnh thận mạn và một số bệnh lý thận – TL-0280 – ĐÃ ĐỌC: Viêm cầu thận sau nhiễm trùng (mục 3.1, 3.2, 4.1, 4.2)",
+  "WHO AWaRe 2022 – The WHO AWaRe antibiotic book – TL-0018 – ĐÃ ĐỌC: lưu ý ceftriaxone ở trẻ tăng bilirubin; Sepsis in neonates; Upper urinary tract infection (thuốc, liều, 7 ngày, đỡ sau 48–72 giờ)",
+  "QĐ 3610/QĐ-BYT 2015 – Hướng dẫn chẩn đoán và xử trí ngộ độc – TL-0035 – ĐÃ ĐỌC: Ngộ độc chì (mục 1, 2, 3.2, 6); phần phòng bệnh ngộ độc strychnin",
+  "QĐ 361/QĐ-BYT 2014 – Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp – TL-0286 – ĐÃ ĐỌC: phụ lục thuốc kháng viêm không steroid, mục 3.2",
+  "WHO 2025 – Guidelines for clinical management of arboviral diseases – TL-0042 – ĐÃ ĐỌC: đoạn paracetamol khi cho con bú",
+  "AAP 2021 – Well-appearing febrile infants 8 to 60 days – TL-0261 – trích theo sổ mâu thuẫn (đo nhiệt độ hậu môn); hướng dẫn chỉ cho trẻ có sốt",
+  "Nguồn bổ sung tự tìm: LactMed (NCBI Bookshelf), Ibuprofen, https://www.ncbi.nlm.nih.gov/books/NBK500986/ – chỉ đọc qua trích đoạn của công cụ tải trang",
+  "Không có trong tài liệu đã tải: NICE NG195 (nhiễm khuẩn sơ sinh); khoảng tham chiếu công thức máu, creatinin, huyết áp sơ sinh; thành phần và độc tính của thuốc bắc cụ thể"
+ ],
+ "ghi_chu_bien_tap": [
+  "27/12/2026 – bản 1. Đọc: TL-0037 (NTĐT, sơ sinh, vàng da), TL-0259 toàn phần khuyến cáo, TL-0262, TL-0250 (3.6–3.14, 6.8), TL-0280 (VCT sau nhiễm trùng), TL-0018, TL-0035, TL-0286, TL-0042; LactMed qua web.",
+  "Biến không hợp tuổi: 'Sau dùng NSAID' chuyển thành MẸ uống ibuprofen khi đang cho bú (bé sơ sinh không tự dùng NSAID); không có chuyện quan hệ tình dục, rượu bia.",
+  "'Không cờ đỏ': bé không bỏ bú, không li bì, không sốt từ 38 °C; nhập viện là do tuổi, không do dấu hiệu nặng.",
+  "ket_luan nhap_vien; chuyển bệnh viện nhi khi cơ sở không có khoa sơ sinh được tính tương đương trong xu_tri.",
+  "Hai cách được ghi song song: đo nhiệt (NICE/AAP), lấy nước tiểu, kháng sinh và thời gian, siêu âm, thử lại nước tiểu (theo sổ mâu thuẫn NH-1150, NH-0457, NH-1146); ibuprofen khi cho bú (LactMed/QĐ 361, mục HH-0022, HH-0461).",
+  "Diễn tiến nội trú và các số liệu trong ket_cuc là hư cấu hợp lý."
+ ]
+}
