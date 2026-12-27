@@ -1,0 +1,498 @@
+{
+ "ma_ca": "DL-0141",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "DL_viem_da_tiep_xuc",
+ "so_cai": {
+  "chuyen_khoa": "Da liễu",
+  "chan_doan_dich": "Viêm da tiếp xúc",
+  "chan_doan_phai_loai_tru": [
+   "Chàm",
+   "Nấm da",
+   "Zona"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Thay đổi thời tiết",
+  "thuoc_dang_dung": "Thuốc nhỏ mắt corticoid",
+  "ly_do_that_su_den_kham": "Bạn bè có bệnh tương tự"
+ },
+ "benh_nhan": {
+  "ten": "Thái Nhật Trường",
+  "tuoi": 11,
+  "gioi": "Nam",
+  "nghe": "Học sinh lớp 6; tối thứ Hai đến thứ Sáu học thêm ở nhà cô giáo gần nhà",
+  "can_nang": 36,
+  "chieu_cao": 144,
+  "xung_ho": "Bé 11 tuổi, xưng 'con', gọi 'bác sĩ'. Mẹ kể chính: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em'.",
+  "tinh_cach": "Mẹ 36 tuổi, bán tạp hóa tại nhà, nói thẳng, vội về mở quán, rất sợ con bị 'nhiễm trùng' và lây. Bé lanh, hơi nhát, hay dụi mắt, trả lời thật khi được hỏi thẳng.",
+  "kieu_nhieu": "Đòi kháng sinh: mẹ mở đầu bằng xin thuốc kháng sinh, nhắc lại 2–3 lần, dẫn chuyện mẹ bạn mua amoxicillin cho bạn uống. Nếu bác sĩ chỉ nói 'không cần' thì mẹ bảo 'vậy em ra tiệm mua'. Mẹ chỉ nguôi khi được giải thích da đỏ rát này do đâu, có thuốc làm dịu cụ thể, được hẹn xem lại và nghe rõ khi nào mới cần kháng sinh.",
+  "nguoi_nha": "Mẹ bé, chị Diễm, 36 tuổi, đi cùng. Mẹ trả lời phần lớn câu hỏi (nguoi_noi = nguoi_nha). Cảm giác ở da, chuyện con côn trùng và mắt ngứa thì bé tự trả lời khi được hỏi thẳng (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Diễm)",
+  "ngoai_hinh": {
+   "da": "#e9b98f",
+   "toc": "#171210",
+   "kieuToc": "tre",
+   "ao": "#4f86c6",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "dau",
+   "nguoiNha": {
+    "da": "#e3ad84",
+    "toc": "#1f1612",
+    "kieuToc": "bui",
+    "ao": "#8a5f9e",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Một chỗ da đỏ, rát bên hông mới nổi sáng nay (mẹ đưa đi khám, xin thuốc kháng sinh)",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm được xét nghiệm cơ bản (công thức máu, sinh hóa nền, tổng phân tích nước tiểu); không có X-quang, siêu âm, CT, nội soi, không soi nấm, test áp hay xét nghiệm chuyên sâu; không có nhãn áp kế."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé Thái Nhật Trường, 11 tuổi, học sinh lớp 6, mẹ đưa đến sáng thứ Bảy vì một chỗ da đỏ, rát mới thấy sáng nay. Sinh hiệu: mạch 86 l/p, HA 102/64 mmHg, nhiệt độ 36,8 °C, nhịp thở 20 l/p, SpO₂ 99%. Cân nặng 36 kg, chiều cao 144 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển bé đi bệnh viện Da liễu vì nghĩ zona hay bệnh lây thì mẹ phải đóng quán cả ngày, bé ngồi chờ lâu trong khi vệt đỏ rát nhỏ, không sốt này chăm sóc tại chỗ được ngay (QĐ 75/2015, mục 5). Việc rửa, bôi thuốc bị trễ và nỗi sợ 'bệnh nặng, bệnh lây' càng tăng, dễ khiến mẹ ra tiệm mua kháng sinh trên đường về.",
+    "nhap_vien": "Nhập viện một bé tỉnh, không sốt, ăn chơi bình thường vì một vùng da đỏ khoảng 6 cm là quá tay: điều trị chủ yếu tại chỗ, toàn thân thường không cần (QĐ 75/2015, mục 5). Bé mất học, gia đình tốn tiền, có nguy cơ bị cho kháng sinh tiêm không cần thiết và mẹ tin đây là nhiễm trùng nguy hiểm."
+   },
+   "loi_mo": "Bác sĩ ơi, sáng dậy thằng nhỏ kêu rát bên hông, em vạch áo thấy đỏ một vệt. Bác sĩ kê cho cháu thuốc kháng sinh uống luôn nha, để lâu nó mưng mủ, lở ra rồi khổ.",
+   "sinh_hieu": {
+    "mach": 86,
+    "ha": "102/64",
+    "nhiet": "36,8",
+    "nhip_tho": 20,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sáng nay thức dậy con kêu rát bên hông phải, vạch áo thấy một vùng đỏ. Mẹ đưa đi ngay, xin thuốc kháng sinh cho khỏi 'mưng mủ'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời điểm phát hiện"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Tối qua khoảng 9 giờ đi học về, con thấy chỗ đó hơi ngứa rát, chưa để ý. Sáng nay đỏ rõ, rát nhiều hơn ngứa. Chưa có bóng nước, chưa chảy nước. Chỉ có một chỗ. Không sốt, ăn sáng bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giờ khởi phát, cảm giác rát, diễn tiến, sốt"
+    },
+    {
+     "id": "tien_trieu",
+     "noi_dung": "Mấy ngày trước con không đau, không tê, không rát gì ở vùng hông đó, không nhức đầu, không mệt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau rát, dị cảm báo trước (zona)"
+    },
+    {
+     "id": "con_trung",
+     "noi_dung": "Tối qua ngồi học, con thấy có con gì bò trong áo ở hông, con thọc tay chà một cái. Nó nát ra, mình dài nhỏ, có khúc màu cam, khúc màu đen. Chà xong con ngồi học tiếp, hơn một tiếng sau mới về tắm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Côn trùng bò, bị chà xát tại chỗ",
+     "dieu_kien_lo": "Hỏi bé có con gì bò, đốt, có phủi hay đập gì ở chỗ đó tối qua không."
+    },
+    {
+     "id": "lop_hoc",
+     "noi_dung": "Lớp học thêm ở tầng trệt nhà cô, bật đèn tuýp trắng, nóng nên mở cửa; sau nhà là ruộng. Mấy hôm nay trời chuyển mùa, mưa suốt, côn trùng bay vào đèn nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nơi tiếp xúc: đèn huỳnh quang, mùa mưa",
+     "dieu_kien_lo": "Hỏi tối qua ở đâu, chỗ học/ngủ có đèn gì, gần ruộng vườn không, dạo này thời tiết ra sao."
+    },
+    {
+     "id": "ban_be",
+     "noi_dung": "Trong lớp học thêm có hai bạn cũng bị: bạn Khang ngồi cạnh nổi vệt đỏ ở cổ từ thứ Năm, nay có mủ li ti, mẹ bạn tự mua amoxicillin cho uống; bạn Đạt bị ở cánh tay. Mẹ sợ bệnh lây (ghẻ, nấm hay giời leo), sợ em gái ở nhà lây theo, và muốn biết con có phải nghỉ học không.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bạn bè bị tương tự, nỗi lo lây bệnh (lý do thật)",
+     "dieu_kien_lo": "Hỏi ở lớp, ở xóm có ai bị giống vậy không; hoặc hỏi chị lo nhất điều gì."
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Ở nhà có ba, mẹ, bà ngoại và em gái 5 tuổi: không ai nổi mẩn, không ai ngứa về đêm. Con không ngứa kẽ tay, không ngứa tăng ban đêm. Mới xin một con mèo con hơn tuần nay, mèo không rụng lông thành đám.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người nhà có ngứa không, thú nuôi (ghẻ, nấm)"
+    },
+    {
+     "id": "dap_la",
+     "noi_dung": "Sáng nay bà ngoại bảo là 'giời leo', giã đậu xanh đắp lên chừng nửa tiếng, con thấy rát thêm nên mẹ rửa đi. Chưa bôi thuốc gì.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đã bôi, đắp gì lên da"
+    },
+    {
+     "id": "mat",
+     "noi_dung": "Cứ tới lúc chuyển mùa là hai mắt con ngứa, cộm, chảy nước, con dụi hoài. Năm ngoái cũng vậy. Không đau nhức, con thấy nhìn bảng vẫn rõ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng mắt theo mùa"
+    },
+    {
+     "id": "thuoc_mat",
+     "noi_dung": "Năm ngoái đi khám mắt một lần được nhỏ thuốc; mẹ giữ toa, gần ba tháng nay tự ra tiệm mua lại lọ dexamethason nhỏ mắt, nhỏ cho con ngày 3–4 lần, hết lọ mua lọ khác. Chưa khám lại, chưa ai đo nhãn áp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: corticoid nhỏ mắt tự mua",
+     "dieu_kien_lo": "Hỏi cụ thể có đang nhỏ mắt, xịt mũi thuốc gì không, hoặc hỏi về mắt ngứa. Hỏi chung 'có uống thuốc gì không' thì mẹ đáp 'không uống gì'."
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Hồi nhỏ không bị chàm, không hen, không viêm mũi dị ứng rõ; chưa từng dị ứng thuốc; tiêm chủng đủ. Lần đầu bị kiểu này.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử cơ địa, dị ứng thuốc, từng bị chưa"
+    },
+    {
+     "id": "dui_mat",
+     "noi_dung": "Tối qua chà con đó xong con không đưa tay lên mắt liền; về có tắm. Sáng nay mắt không sưng, không đau thêm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Có dụi mắt sau khi chà côn trùng không"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, chơi được, tổng trạng tốt, da niêm hồng. Cân nặng 36 kg, cao 144 cm. Không sốt, không vẻ nhiễm trùng.",
+     "k": 1
+    },
+    "da": {
+     "a": "Mạn hông phải, ngay trên cạp quần: một mảng đỏ hồng hình dải nằm chếch, khoảng 6 × 3 cm, hơi gồ, bờ không đều nhưng rõ, bề mặt lấm tấm sẩn rất nhỏ; phía trên vài cm có một chấm đỏ rời. Chưa thấy mụn nước, mụn mủ, bọng nước; không vảy, không bờ vòng lành giữa, không trợt, không mày vàng. Ấm nhẹ, chạm rát. Kẽ ngón tay, cổ tay, nách, rốn, bẹn, nếp khuỷu, khoeo, mặt, cổ, da đầu: không tổn thương, không đường hầm ghẻ. Diện tích rất nhỏ so với cơ thể.",
+     "k": 1,
+     "hien": "Mạn hông phải, ngay trên cạp quần: một vùng đỏ dài khoảng 6 cm, rộng khoảng 3 cm, chạm vào bé kêu rát (xem ảnh). Phía trên có một chấm đỏ nhỏ. Các vùng da còn lại, kể cả kẽ tay, nách, nếp khuỷu, khoeo: không thấy gì.",
+     "media": [
+      {
+       "vi_tri": "Mạn hông phải",
+       "id": "HA-DA-1405",
+       "chu": "Mảng đỏ hồng hình dải, hơi gồ, bờ không đều, lấm tấm sẩn nhỏ ngay trên cạp quần."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ, hạch nách. Mi mắt không sưng. Cổ không có tổn thương da.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Thị lực bảng: mắt phải 10/10, mắt trái 10/10. Kết mạc hai mắt cương tụ nhẹ; lật mi trên thấy vài nhú nhỏ, ít tiết tố dai. Soi đèn thường thấy giác mạc trong, đồng tử đều, phản xạ ánh sáng tốt. Bé dụi mắt khi ngồi chờ.",
+     "k": 1
+    },
+    "nhan_ap": {
+     "a": "Ước lượng bằng ngón tay qua mi: hai nhãn cầu độ căng tương đương, không cứng bất thường. Cách ước lượng này thô, không loại được tăng nhãn áp; phòng khám không có nhãn áp kế.",
+     "k": 0
+    },
+    "giac_mac_fluorescein": {
+     "a": "Giác mạc hai mắt không bắt màu fluorescein.",
+     "k": 0
+    },
+    "day_mat": {
+     "a": "Soi đáy mắt không giãn đồng tử khó ở bé: thấy được đĩa thị ranh giới rõ, không đánh giá được lõm đĩa và thể thủy tinh.",
+     "k": 0
+    },
+    "da_dau_mong": {
+     "a": "Da đầu không vảy, không mảng rụng tóc. Móng tay chân bình thường; móng tay cắt ngắn.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "BC 7,9 G/L · Neutrophil 52% · Lympho 38% · Eosinophil 4% · Mono 5,5% · Baso 0,5% · Hb 132 g/L · TC 296 G/L",
+     "bang": {
+      "wbc": 7.9,
+      "neu_pct": 52,
+      "lym_pct": 38,
+      "mono_pct": 5.5,
+      "eos_pct": 4,
+      "baso_pct": 0.5,
+      "hgb": 132,
+      "plt": 296
+     },
+     "n": "Không cần: chẩn đoán bằng lâm sàng và yếu tố tiếp xúc; cận lâm sàng của bệnh không có gì đặc biệt, bạch cầu chỉ có thể tăng khi tổn thương lan rộng, phỏng mủ, hạch to (QĐ 75/2015, mục 3a). Kết quả bình thường cũng không đổi xử trí."
+    },
+    "ua": {
+     "n": "Không cần: không có triệu chứng tiết niệu, không định dùng thuốc cần theo dõi thận."
+    },
+    "soi_nam": {
+     "v": "n",
+     "r": "Cơ sở chỉ làm xét nghiệm cơ bản, không soi tươi tìm nấm.",
+     "n": "Không cần lúc này: tổn thương xuất hiện qua một đêm, không vảy, không bờ lan lành giữa, không giống nấm da (QĐ 4416, Bệnh da do nấm sợi mục 2.1). Nếu sau này thành mảng vòng có vảy thì chuyển nơi soi được."
+    },
+    "tzanck": {
+     "v": "n",
+     "r": "Cơ sở không làm được.",
+     "n": "Không cần: chưa có mụn nước; zona chủ yếu chẩn đoán lâm sàng (QĐ 4416, Bệnh zona mục 2.3)."
+    },
+    "test_ap": {
+     "v": "n",
+     "r": "Cơ sở không làm test áp.",
+     "n": "Không cần: viêm da kích ứng do côn trùng, chẩn đoán bằng lâm sàng và yếu tố tiếp xúc (QĐ 4416, Viêm da tiếp xúc mục 2.2.3). Test áp dành cho tổn thương mạn, tái diễn không rõ nguyên nhân (DDG 2022, mục 1.3.2)."
+    },
+    "cay_dich_da": {
+     "v": "n",
+     "r": "Cơ sở không nuôi cấy; tổn thương cũng chưa có mủ.",
+     "n": "Không cần: không có dấu hiệu bội nhiễm."
+    },
+    "ige_tong": {
+     "n": "Không giúp gì cho chẩn đoán; không thuộc nhóm xét nghiệm cơ bản của cơ sở."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm da tiếp xúc kích ứng do côn trùng (nghi kiến ba khoang – Paederus), mạn hông phải, giai đoạn sớm, không bội nhiễm",
+     "ok": 1,
+     "n": "Con côn trùng mình dài có khúc cam – đen bị chà ngay tại chỗ, vài giờ sau đỏ rát; mảng đỏ hình dải; trời mưa chuyển mùa, lớp học đèn tuýp mở cửa, nhiều bạn cùng bị. Hợp với: đám da đỏ dài như vết cào xước, hơi phù nề, sau vài giờ đến một ngày mới có mụn nước; mùa mưa, côn trùng thích đèn huỳnh quang (QĐ 75/2015, Viêm da tiếp xúc do côn trùng mục 1–3). Mô tả 123 ca ở Nam Ấn: mảng đỏ hình dải, vẻ như bỏng, đa số là sinh viên ở ký túc gần ruộng lúa (Gnanaraj, JAAD 2007 – nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Viêm kết mạc dị ứng theo mùa (nghi viêm kết giác mạc mùa xuân), đang tự nhỏ dexamethason gần 3 tháng – cần đo nhãn áp, soi thể thủy tinh",
+     "ok": 1,
+     "n": "Bé trai, ngứa – cộm – chảy nước mắt theo đợt giao mùa, có nhú kết mạc mi trên: gợi ý viêm kết giác mạc mùa xuân (QĐ 40/2015, Viêm kết giác mạc mùa xuân mục 1, 3). Corticoid nhỏ mắt dùng kéo dài gây tăng nhãn áp, đục thể thủy tinh (cùng bài, mục 5)."
+    },
+    {
+     "t": "Zona",
+     "n": "Chưa hợp: không đau rát, dị cảm báo trước 1–5 ngày; không có mụn nước tập trung thành chùm dọc đường dây thần kinh; khởi phát ngay sau chà côn trùng; bạn bè cùng bị một lúc (QĐ 4416, Bệnh zona mục 2.1). Zona là chẩn đoán dễ nhầm nhất với viêm da do kiến khoang (QĐ 75/2015), trẻ em bị zona thường đau ít: dặn xem lại nếu mọc chùm mụn nước."
+    },
+    {
+     "t": "Chàm (viêm da cơ địa, chàm đồng tiền)",
+     "n": "Không hợp: không có tiền sử chàm tái diễn từ nhỏ, không ở nếp gấp, mới một đợt cấp một chỗ (QĐ 4416, Viêm da cơ địa mục 2.1, 2.3). Viêm kết mạc dị ứng gợi cơ địa nhưng không đủ để gọi mảng ở hông là chàm."
+    },
+    {
+     "t": "Nấm da (hắc lào)",
+     "n": "Không hợp: xuất hiện qua một đêm, không vảy, không bờ cung lan ra và lành giữa (QĐ 4416, Bệnh da do nấm sợi mục 2.1). Mèo con mới xin là yếu tố nguy cơ (mục 1.2) nhưng hình thái không khớp."
+    },
+    {
+     "t": "Ghẻ (vì nhiều bạn cùng bị)",
+     "n": "Không hợp: ghẻ có mụn nước rải rác ở kẽ ngón, cổ tay, rốn, đường hầm, thường nhiều người trong nhà cùng bị, lần đầu nhiễm ủ bệnh trung bình vài tuần (QĐ 4416, Bệnh ghẻ mục 2.1). Đây là một mảng rát, nhà không ai bị; bạn cùng lớp bị do cùng nơi có côn trùng."
+    },
+    {
+     "t": "Viêm da tiếp xúc dị ứng do cạp chun, cao su của quần",
+     "n": "Ít nghĩ: phản ứng dị ứng cần giai đoạn mẫn cảm và thường ngứa nhiều (QĐ 4416, Viêm da tiếp xúc mục 1.3, 2.1.1); mảng này rát, hình dải không theo đường chun, không đối xứng, có côn trùng bị chà ngay chỗ đó."
+    },
+    {
+     "t": "Nhiễm trùng da (chốc, viêm mô bào) cần kháng sinh",
+     "n": "Không: không sốt, không mủ, không mày vàng, không sưng lan, không hạch. Bội nhiễm mới thấy đau nhức, khó chịu, bọng mủ, dấu toàn thân (QĐ 75/2015, Viêm da tiếp xúc do côn trùng mục 3a, 5b)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Rửa vùng da bằng nước muối sinh lý 0,9% ngày 3–4 lần, không kỳ cọ, không gãi, không đắp đậu xanh hay lá",
+     "v": "c",
+     "n": "Rửa NaCl 0,9% 3–4 lần/ngày để trung hòa độc tố; tránh kỳ cọ làm tổn thương lan rộng (QĐ 75/2015, Viêm da tiếp xúc do côn trùng mục 5a). Lợi ích hay hại của đắp đậu xanh: không có trong tài liệu đã tải; bé rát thêm nên dừng."
+    },
+    {
+     "t": "Bôi một trong hai cách: hồ nước / hồ Tetra-Pred / mỡ kháng sinh–corticoid (QĐ 75/2015), HOẶC kem corticoid đơn thuần mức nhẹ đến trung bình (desonid, hoặc betamethason valerat 0,1%) (QĐ 4416/2023)",
+     "v": "c",
+     "n": "Hai nguồn đều đúng. QĐ 75/2015 (mục 5a, bài riêng cho côn trùng): khi đỏ, đau rát dùng hồ (hồ nước, hồ Tetra-Pred) hoặc mỡ kháng sinh phối hợp corticoid, 2–3 lần/ngày. QĐ 4416/2023 (bài Viêm da tiếp xúc chung, mục 3.2.2): corticoid bôi 1–2 lần/ngày; kháng sinh tại chỗ chỉ khi bội nhiễm (mục 3.2.1). Khác nhau vì năm ban hành và vì bài 2023 không tách viêm da do côn trùng; DDG 2022 (mục 3.3.1.7) cũng ưu tiên sát khuẩn hơn kháng sinh bôi do nguy cơ mẫn cảm và kháng thuốc. Mức mạnh yếu: Sẩn ngứa mục 3.2.1 nêu loại nhẹ (hydrocortison, desonid) cho trẻ em, loại trung bình (betamethason, triamcinolon) cho tay chân, thân mình; bé 11 tuổi, vùng thân: cả hai đều được."
+    },
+    {
+     "t": "Uống loratadin 10 mg ngày 1 viên để giảm ngứa",
+     "v": "c",
+     "n": "Kháng histamin giảm ngứa, giảm kích ứng da (QĐ 75/2015, Viêm da tiếp xúc do côn trùng mục 5b). Liều trẻ 6–12 tuổi từ 30 kg: loratadin 10 mg 1 viên/ngày (QĐ 40/2015, Viêm kết mạc dị ứng cấp tính mục 4b); bé 36 kg, thuốc này cũng đỡ ngứa mắt."
+    },
+    {
+     "t": "Không kê kháng sinh uống; giải thích cho mẹ vì sao và khi nào mới cần",
+     "v": "c",
+     "n": "Toàn thân thường không cần điều trị; kháng sinh uống khi tổn thương lan rộng, bọng mủ rộng và có dấu hiệu nhiễm trùng toàn thân (QĐ 75/2015, Viêm da tiếp xúc do côn trùng mục 5b). Nói với mẹ: “Chị sợ con mưng mủ là phải. Chỗ đỏ này do chất độc của con kiến làm bỏng da, không phải vi trùng, nên kháng sinh không làm nó dịu nhanh hơn. Vài hôm tới có thể mọc mụn nước hay mủ li ti, đó vẫn là phỏng do độc. Nếu lan rộng, sưng đau nhức, mủ nhiều hoặc sốt thì em kê kháng sinh ngay. Em hẹn xem lại để khỏi bỏ sót.”"
+    },
+    {
+     "t": "Trả lời nỗi lo lây: không phải ghẻ, nấm hay zona; các bạn bị vì cùng ở nơi có côn trùng; con đi học bình thường; rủ bạn đang bị đi khám",
+     "v": "c",
+     "n": "Là phản ứng của da với chất kích ứng từ côn trùng; ở tập thể có thể nhiều người bị cùng lúc (QĐ 75/2015, Viêm da tiếp xúc do côn trùng mục 1, 4). Nhắc mẹ bạn Khang: tự mua kháng sinh khi chưa khám là không nên; bạn cần được xem tại chỗ."
+    },
+    {
+     "t": "Phòng tái phát: thấy côn trùng thì thổi hoặc hứng ra giấy, không đập chà; lỡ chà thì rửa ngay; báo cô giáo thay đèn tuýp bằng đèn vàng, lắp lưới, đóng cửa; ngủ màn, giũ khăn áo",
+     "v": "c",
+     "n": "QĐ 75/2015, Viêm da tiếp xúc do côn trùng mục 6 (phòng bệnh). Bệnh có thể tái phát vài lần (mục 4) nên phòng ngay tại lớp học."
+    },
+    {
+     "t": "Ngưng tự mua, tự nhỏ dexamethason (ngưng hẳn, hoặc giảm dần theo bác sĩ Mắt); thay bằng thuốc nhỏ kháng histamin/ổn định dưỡng bào và nước mắt nhân tạo; không dụi mắt",
+     "v": "c",
+     "n": "Viêm kết giác mạc mùa xuân ngoài cơn kịch phát: kháng histamin/ổn định dưỡng bào (olopatadin 0,2% ngày 1 lần…) và nước mắt nhân tạo; corticoid chỉ một đợt 7–10 ngày trong cơn kịch phát, phải theo dõi nhãn áp (QĐ 40/2015 mục 4b). Ngưng corticoid thường đưa nhãn áp về bình thường (AAO Cataract PPP 2021, nói ở bối cảnh sau mổ)."
+    },
+    {
+     "t": "Giới thiệu khám chuyên khoa Mắt trong khoảng một tuần: đo nhãn áp, giãn đồng tử soi thể thủy tinh và đĩa thị, quyết định thuốc mắt",
+     "v": "c",
+     "n": "Dùng corticoid ở viêm kết mạc mạn/tái diễn phải đo nhãn áp và giãn đồng tử định kỳ tìm glôcôm, đục thể thủy tinh (AAO Conjunctivitis PPP 2018, Follow-up). Trẻ dùng corticoid nhỏ kéo dài tự mua có thể tổn thương thị thần kinh không hồi phục (Lam, Malays Fam Physician 2018 – nguồn bổ sung tự tìm). Mốc một tuần là quyết định của ca, tài liệu đã tải không nêu."
+    },
+    {
+     "t": "Hẹn tái khám da sau 3–4 ngày; dặn đến ngay nếu lan rộng, bọng mủ, sốt, mắt sưng đỏ chảy nước, đau mắt hay nhìn mờ",
+     "v": "c",
+     "n": "Mụn nước thường hiện sau vài giờ đến một ngày, tổn thương khô dần sau khoảng 4–6 ngày (QĐ 75/2015, Viêm da tiếp xúc do côn trùng mục 3a, 4); mốc 3–4 ngày để xem bội nhiễm, loại zona (chọn của ca)."
+    },
+    {
+     "t": "Làm công thức máu, CRP để 'xem có nhiễm trùng không' theo ý mẹ",
+     "v": "w",
+     "n": "Không đổi xử trí; chẩn đoán dựa lâm sàng (QĐ 4416, Viêm da tiếp xúc mục 2.2.3), tổn thương khu trú chưa có dấu nhiễm trùng."
+    },
+    {
+     "t": "Kê kháng sinh uống (amoxicillin, cephalexin…) cho mẹ yên tâm",
+     "v": "w",
+     "n": "Không có chỉ định (QĐ 75/2015, Viêm da tiếp xúc do côn trùng mục 5b): thêm tác dụng phụ, kháng thuốc, và mẹ sẽ tưởng đây là nhiễm trùng, lần sau lại tự mua."
+    },
+    {
+     "t": "Kê acyclovir uống/bôi vì 'giời leo'",
+     "v": "w",
+     "n": "Không có hình ảnh zona (QĐ 4416, Bệnh zona mục 2.1); tên dân gian 'giời leo' hay dùng lẫn cho cả hai."
+    },
+    {
+     "t": "Kê kem chống nấm hoặc thuốc ghẻ cho bé và cả nhà vì nhiều bạn cùng bị",
+     "v": "w",
+     "n": "Không có dấu hiệu ghẻ, nấm (QĐ 4416, Bệnh ghẻ mục 2.1; Bệnh da do nấm sợi mục 2.1)."
+    },
+    {
+     "t": "Prednisolon uống, hoặc bôi clobetasol cho nhanh khỏi",
+     "v": "w",
+     "n": "Corticoid toàn thân dành cho tổn thương trên 20% diện tích cơ thể hoặc ở mặt, bàn tay, bàn chân, sinh dục (QĐ 4416, Viêm da tiếp xúc mục 3.2.1); clobetasol là loại mạnh cho vùng da dày (Sẩn ngứa mục 3.2.1). Bé không thuộc nhóm nào."
+    },
+    {
+     "t": "Để mẹ tiếp tục mua và nhỏ dexamethason như cũ vì 'mắt đang đỡ'",
+     "v": "h",
+     "n": "Corticoid nhỏ mắt kéo dài không theo dõi: tăng nhãn áp, đục thể thủy tinh, tổn thương thị thần kinh (QĐ 40/2015 mục 5; AAO 2018; Lam 2018)."
+    },
+    {
+     "t": "Chuyển tuyến hoặc nhập viện để điều trị 'nhiễm trùng da lây'",
+     "v": "w",
+     "n": "Tổn thương nhỏ, nhẹ, điều trị tại chỗ là chủ yếu (QĐ 75/2015, Viêm da tiếp xúc do côn trùng mục 5)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm da tiếp xúc kích ứng do côn trùng (nghi Paederus – kiến ba khoang)",
+     "Vị trí – giai đoạn – mức độ: mạn hông phải, khoảng 6 × 3 cm, giai đoạn đỏ rát sớm, chưa mụn nước; khu trú, nhẹ",
+     "Biến chứng: chưa bội nhiễm, chưa tổn thương mắt do độc tố",
+     "Bệnh kèm: viêm kết mạc dị ứng theo mùa, nghi viêm kết giác mạc mùa xuân",
+     "Vấn đề thuốc: tự nhỏ dexamethason gần 3 tháng, chưa đo nhãn áp",
+     "Đã loại trừ trên lâm sàng: zona, chàm, nấm da, ghẻ, nhiễm trùng da"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi giờ khởi phát, rát hay ngứa, đau báo trước → côn trùng, nơi ở tối qua, thời tiết → ai cũng bị, nhà có ai ngứa → thuốc đang dùng kể cả nhỏ mắt → khám toàn bộ da (kẽ tay, nếp gấp) rồi mắt → không cần xét nghiệm.",
+     "Ba chìa khóa: mảng đỏ hình dải rát, khởi phát vài giờ sau khi chà một con côn trùng; mùa mưa chuyển mùa, đèn huỳnh quang; nhiều người cùng nơi bị cùng lúc (QĐ 75/2015, mục 1–4).",
+     "'Bạn bè cũng bị' dễ kéo về bệnh lây. Muốn lây thì phải hợp đường lây và hình thái: ghẻ ủ bệnh hàng tuần, ngứa đêm, kẽ tay (QĐ 4416, Bệnh ghẻ mục 2.1); nấm lan chậm, viền vảy (Bệnh da do nấm sợi mục 2.1). Ở đây là cùng phơi nhiễm.",
+     "Zona cũng một bên, có thể nằm ngang hông, nên phải hỏi tiền triệu và nhìn kiểu mụn nước (QĐ 4416, Bệnh zona mục 2.1); QĐ 75/2015 nêu đây là bệnh dễ nhầm nhất.",
+     "Thuốc nhỏ mắt không được mẹ coi là 'thuốc'. Hỏi riêng từng đường dùng mới ra. Mắt 10/10 và nhãn áp ước lượng ngón tay bình thường không loại được tăng nhãn áp.",
+     "Xét nghiệm cơ bản đủ dùng: chẩn đoán là lâm sàng; soi nấm, Tzanck, test áp không có và cũng chưa cần."
+    ],
+    "phan_tich_xu_tri": [
+     "Nguyên tắc: bỏ căn nguyên, điều trị theo giai đoạn, giữ hàng rào da (QĐ 4416, Viêm da tiếp xúc mục 3.1). Với côn trùng, điều trị tại chỗ là chính (QĐ 75/2015, mục 5).",
+     "Thuốc bôi có hai cách: QĐ 75/2015 (hồ hoặc mỡ kháng sinh–corticoid, 2–3 lần/ngày) và QĐ 4416/2023 (corticoid bôi 1–2 lần/ngày, kháng sinh chỉ khi bội nhiễm). Ca ghi cả hai; đơn mẫu dùng kem betamethason valerat 0,1% và ghi các chế phẩm thay thế.",
+     "Khi có mụn nước, mủ: chấm dung dịch milian, castellani hoặc thuốc tím pha loãng 1–2 lần/ngày (QĐ 75/2015, mục 5a).",
+     "Từ chối kháng sinh bằng ba bước: nhận nỗi sợ ('sợ con mưng mủ'), giải thích cơ chế bằng lời thường (chất độc gây phỏng da), đưa kế hoạch và ngưỡng rõ (lan, sưng đau, mủ rộng, sốt). Mẹ cần thấy con vẫn được chữa.",
+     "Corticoid nhỏ mắt là phần nặng hơn cả cái da: ngưng tự dùng, chuyển khám Mắt đo nhãn áp, soi thể thủy tinh (AAO Conjunctivitis PPP 2018). Người trẻ tuổi hơn dễ tăng nhãn áp do corticoid (AAO Cataract PPP 2021, bối cảnh sau mổ); tác dụng phụ của corticoid nhỏ mắt gặp ở trẻ em nhiều hơn người lớn (Csorba 2019 – nguồn bổ sung tự tìm).",
+     "Tái phát ở bệnh này thường do lại chạm côn trùng, không phải do thuốc kém: phòng ở lớp học quan trọng như đơn thuốc. Nếu tổn thương kéo dài, tái diễn mà không có phơi nhiễm thì nghĩ chẩn đoán khác và chuyển làm test áp (DDG 2022, mục 1.3.2)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% (rửa ngoài da)",
+      "ham_luong": "Chai 500 mL",
+      "lieu": "Rửa, thấm khô nhẹ",
+      "duong": "Ngoài da",
+      "thoi_diem": "3–4 lần/ngày, trước khi bôi thuốc",
+      "so_ngay": "Đến khi đóng vảy, khô (tổn thương đóng vảy sau khoảng 4–6 ngày – QĐ 75/2015 mục 4)",
+      "ghi_chu": "QĐ 75/2015, Viêm da tiếp xúc do côn trùng mục 5a. Không kỳ cọ."
+     },
+     {
+      "thuoc": "Betamethason valerat kem 0,1% (hoặc desonid; hoặc hồ nước / hồ Tetra-Pred / mỡ kháng sinh–corticoid)",
+      "ham_luong": "Tuýp nhỏ (10–15 g)",
+      "lieu": "Lớp mỏng đúng chỗ đỏ",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "1–2 lần/ngày (chế phẩm theo QĐ 75: 2–3 lần/ngày)",
+      "so_ngay": "5–7 ngày, xem lại ở lần tái khám (ca chọn theo mốc đóng vảy 4–6 ngày, QĐ 75/2015 mục 4)",
+      "ghi_chu": "QĐ 4416/2023, Viêm da tiếp xúc mục 3.2.2 (nêu 2–4 tuần cho vùng ngoài mặt và nếp gấp, tổn thương này không cần dùng hết); mức thuốc theo Sẩn ngứa mục 3.2.1; AAD-NPF 2021 xếp kem 0,1% nhóm 5. Cách kia: QĐ 75/2015 mục 5a. Không bôi gần mắt."
+     },
+     {
+      "thuoc": "Loratadin",
+      "ham_luong": "Viên 10 mg",
+      "lieu": "1 viên",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày",
+      "so_ngay": "5–7 ngày (ca chọn theo mốc đóng vảy 4–6 ngày, QĐ 75/2015 mục 4)",
+      "ghi_chu": "QĐ 40/2015, Viêm kết mạc dị ứng cấp tính mục 4b (6–12 tuổi ≥ 30 kg); QĐ 75/2015 mục 5b."
+     },
+     {
+      "thuoc": "Olopatadin nhỏ mắt (thay dexamethason) + nước mắt nhân tạo",
+      "ham_luong": "Olopatadin 0,2%",
+      "lieu": "Olopatadin: mỗi mắt 1 lần; nước mắt nhân tạo theo nhãn",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "Olopatadin 1 lần/ngày; nước mắt nhân tạo 4 lần/ngày",
+      "so_ngay": "Đến khi khám Mắt, bác sĩ Mắt quyết tiếp",
+      "ghi_chu": "QĐ 40/2015, Viêm kết giác mạc mùa xuân mục 4b. Ngưng tự nhỏ corticoid."
+     }
+    ],
+    "dan_do": [
+     "Rửa nước muối ngày 3–4 lần (QĐ 75/2015, mục 5a), bôi đúng chỗ, không gãi, không đắp đậu xanh, lá, không bôi thêm thuốc ở tiệm.",
+     "Nếu nổi mụn nước, mủ nhỏ: không nặn, chấm thuốc màu (milian hoặc thuốc tím pha loãng) 1–2 lần/ngày (QĐ 75/2015, mục 5a).",
+     "Đến ngay nếu: vùng đỏ lan rộng nhanh, sưng đau nhức, mủ lan, sốt, mệt, nổi hạch (QĐ 75/2015, mục 3a, 5b); mọc chùm mụn nước thành dải kèm đau rát (nghĩ zona).",
+     "Rửa tay sau khi chạm vết thương hoặc côn trùng, không dụi mắt; mắt sưng đỏ, chảy nước, đau hoặc nhìn mờ thì đi khám Mắt ngay (QĐ 75/2015, mục 3a: độc tố vào mắt gây sưng, trợt đỏ).",
+     "Không mua lại dexamethason nhỏ mắt theo toa cũ; đi khám Mắt trong vòng một tuần, mang theo lọ thuốc đã nhỏ.",
+     "Ở lớp và ở nhà: đèn vàng, lưới hoặc đóng cửa khi bật đèn, ngủ màn, giũ khăn áo trước khi dùng; thấy kiến thì thổi ra, không đập (QĐ 75/2015, mục 6).",
+     "Sau khi lành còn vết sẫm màu, nhạt dần (QĐ 75/2015, mục 4).",
+     "Tái khám vào thứ Ba hoặc thứ Tư tuần sau. Con đi học bình thường; báo cô giáo chuyện đèn và côn trùng."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chiều tối hôm đó đến hôm sau, vùng đỏ nổi vài mụn nước và mủ li ti, mẹ gọi hỏi, chấm thuốc tím loãng như dặn, không mua kháng sinh. Tái khám ngày thứ tư: đang khô, không sốt, không hạch; đến ngày thứ tám bong vảy, còn vệt sẫm nhạt. Khám Mắt trong tuần: nhãn áp mắt phải hơi cao, chưa thấy đục thể thủy tinh; ngưng dexamethason, dùng olopatadin, đo lại sau hai tuần thì về bình thường. Gần ba tuần sau, lại một đợt mưa, lớp học chưa đổi đèn: Trường nổi vệt đỏ mới ở bên cổ, vì quệt một con bay đậu vào cổ. Lần này mẹ rửa nước muối ngay, và đưa đi khám ngay chiều hôm đó; khỏi sau khoảng năm ngày, không cần kháng sinh. Đây là tái phát do phơi nhiễm lại, không phải điều trị thất bại: cô giáo sau đó thay đèn vàng và căng lưới cửa. Đợt ngứa mắt mùa sau mẹ đưa con đi khám thay vì mua lại toa cũ.",
+ "nhieu": [
+  "Mẹ xin kháng sinh ngay câu đầu và dẫn chuyện bạn uống amoxicillin: kéo bác sĩ vào khung 'nhiễm trùng'.",
+  "Hai bạn cùng lớp bị: gợi ghẻ, nấm lây, nhưng thật ra cùng ngồi dưới một bóng đèn có côn trùng.",
+  "Bà ngoại gọi 'giời leo' và đắp đậu xanh: dễ nhảy sang zona, và lớp đắp làm rát thêm.",
+  "Mèo con mới xin và mắt ngứa theo mùa: gợi nấm da hoặc chàm cơ địa."
+ ],
+ "bai_hoc_bien": [
+  "Đòi kháng sinh: nhận nỗi sợ, giải thích bằng lời thường vì sao phỏng do độc tố không phải nhiễm trùng, và nói rõ ngưỡng sẽ dùng kháng sinh.",
+  "Bạn bè cùng bị chưa chắc là lây: hỏi nơi cùng ở, thời gian, đèn, thời tiết; cùng phơi nhiễm cũng tạo thành chùm ca.",
+  "Thuốc nhỏ mắt, xịt mũi, bôi thường bị quên khi hỏi 'có uống thuốc gì không': hỏi từng đường dùng. Corticoid nhỏ mắt ở trẻ phải có người đo nhãn áp.",
+  "Thời tiết chuyển mùa kích cả hai việc: côn trùng vào nhà và đợt ngứa mắt dị ứng.",
+  "Chỉ có xét nghiệm cơ bản không cản trở: chẩn đoán dựa bệnh sử, hình thái, nơi tiếp xúc; giới hạn thật là không đo được nhãn áp, nên phải chuyển khám Mắt.",
+  "Tái phát: hỏi có phơi nhiễm lại không trước khi đổi thuốc hay đổi chẩn đoán."
+ ],
+ "diem_nho": [
+  "Viêm da do Paederus: chất paederin phóng ra khi côn trùng bị chà nát; đỏ dài như vết cào, vài giờ đến một ngày sau mới nổi mụn nước, bọng nước; rát, ngứa; hay ở vùng hở nhưng nơi nào cũng gặp (QĐ 75/2015, mục 2, 3a).",
+  "Dễ nhầm nhất với zona; zona có tiền triệu đau rát, mụn nước lõm giữa thành chùm dọc dây thần kinh (QĐ 4416, Bệnh zona mục 2.1).",
+  "Rửa NaCl 0,9%, không kỳ cọ; hồ/mỡ kháng sinh–corticoid (QĐ 75/2015) hoặc corticoid bôi (QĐ 4416/2023); toàn thân thường không cần (QĐ 75/2015, mục 5).",
+  "Kháng sinh uống chỉ khi lan rộng, bọng mủ rộng kèm dấu nhiễm trùng toàn thân (QĐ 75/2015, mục 5b).",
+  "Corticoid ở viêm kết mạc mạn, tái diễn: đo nhãn áp và giãn đồng tử ban đầu và định kỳ (AAO Conjunctivitis PPP 2018)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 75/QĐ-BYT 2015, bệnh da liễu (TL-0241, kho cũ) – Viêm da tiếp xúc do côn trùng mục 1–6.",
+  "Bộ Y tế – QĐ 4416/QĐ-BYT 2023, bệnh da liễu (TL-0397) – Viêm da tiếp xúc mục 1.3, 2.1.1, 2.2.3, 3.1, 3.2.1, 3.2.2; Zona mục 2.1, 2.3; Bệnh ghẻ mục 2.1; Bệnh da do nấm sợi mục 1.2, 2.1; Viêm da cơ địa mục 2.1, 2.3; Sẩn ngứa mục 3.2.1.",
+  "Bộ Y tế – QĐ 40/QĐ-BYT 2015, bệnh về mắt (TL-0242) – Viêm kết mạc dị ứng cấp tính mục 4b; Viêm kết giác mạc mùa xuân mục 1–5.",
+  "AAO – Conjunctivitis PPP 2018 (TL-0266) – Follow-up viêm kết mạc dị ứng.",
+  "AAO – Cataract in the Adult Eye PPP 2021 (TL-0558) – tăng nhãn áp do corticoid (bối cảnh sau mổ).",
+  "DDG – German S1 guideline: Contact dermatitis 2022 (TL-0422) – mục 1.3.2, 3.3.1.7.",
+  "AAD-NPF 2021 (TL-0425) – bảng phân nhóm hiệu lực corticoid bôi.",
+  "Nguồn bổ sung tự tìm: Gnanaraj P et al., J Am Acad Dermatol 2007;57:297 (tóm tắt) https://doi.org/10.1016/j.jaad.2006.10.982",
+  "Nguồn bổ sung tự tìm: Lam CS et al., Malays Fam Physician 2018;13:32 (tóm tắt) https://pmc.ncbi.nlm.nih.gov/articles/PMC6382086/",
+  "Nguồn bổ sung tự tìm: Csorba A et al., Orv Hetil 2019;160:329 (tóm tắt tiếng Anh) https://doi.org/10.1556/650.2019.31265",
+  "Ảnh: SCIN (Google Research & Stanford), SCIN Data Use License."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (27/12/2026, viết: Sonnet). Biến: 'thay đổi thời tiết' = mưa chuyển mùa (kiến khoang vào đèn, đợt ngứa mắt); 'thuốc nhỏ mắt corticoid' = dexamethason tự mua theo toa cũ gần 3 tháng; 'bạn bè có bệnh tương tự' = hai bạn lớp học thêm; 'đòi kháng sinh' = mẹ; 'tái phát' = phơi nhiễm lại sau gần 3 tuần.",
+  "Chẩn đoán đích 'Viêm da tiếp xúc' viết theo thể kích ứng do côn trùng (Paederus): bài riêng chỉ có ở QĐ 75/2015; QĐ 4416/2023 không có bài côn trùng.",
+  "Ảnh HA-DA-1405 (SCIN) chụp vùng hông, không lộ mặt; thể sớm chưa có mụn nước, chữ trong ca viết khớp ảnh. SCIN không có nhãn Paederus: ảnh chọn theo hình thái (nhãn SCIN: viêm da tiếp xúc kích ứng 0,67, dị ứng 0,33; bệnh kéo dài một ngày). Hồ sơ SCIN ghi nhóm tuổi người gửi 30–39; ảnh nhìn hợp với trẻ em, không lộ tuổi.",
+  "Thiếu tài liệu: mốc khám Mắt, lịch giảm corticoid nhỏ mắt ở trẻ, lịch tái khám viêm da do côn trùng, tác dụng của đắp đậu xanh."
+ ]
+}
