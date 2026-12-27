@@ -1,7 +1,7 @@
 {
  "ma_ca": "NH-0830",
  "phien_ban_kho": "0.3",
- "phien_ban_ca": "1 – viết theo tài liệu đã tải và nguồn bổ sung tự tìm (2026-12-23)",
+ "phien_ban_ca": "2 – sửa yếu tố khởi phát (27/12/2026)",
  "benh": "NH_sot_phat_ban_virus_so_sinh",
  "so_cai": {
   "chuyen_khoa": "Nhi ngoại trú",
@@ -22,9 +22,9 @@
   "co_co_do": "Không",
   "so_luot_kham": 1,
   "nghe_nghiep": "Trẻ nhũ nhi (sơ sinh 16 ngày tuổi)",
-  "yeu_to_khoi_phat": "Sau quan hệ tình dục (của bố mẹ: vợ chồng gần gũi lại lần đầu sau sinh vào tối trước hôm bé ấm người; mẹ tưởng vì thế con sốt – không phải nguyên nhân)",
+  "yeu_to_khoi_phat": "Sau khi bố sốt nhẹ, đau họng, đi ngoài lỏng (khoảng một tuần trước) vẫn bế bé",
   "thuoc_dang_dung": "Paracetamol liều cao kéo dài (bố mẹ cho bé uống siro 120 mg/5 mL, 3 mL mỗi 4 giờ, cả đêm, suốt gần 3 ngày)",
-  "ly_do_that_su_den_kham": "Lo lắng về khả năng sinh sản (của mẹ: sợ lỡ có thai lại ngay sau lần gần gũi không dùng biện pháp)"
+  "ly_do_that_su_den_kham": "Lo lắng về khả năng sinh sản (của mẹ: đang cho bú, chưa có kinh lại, sợ mang thai lại sớm mà chưa biết chọn biện pháp nào)"
  },
  "benh_nhan": {
   "ten": "Tăng Minh Đạt",
@@ -173,7 +173,7 @@
     },
     {
      "id": "khoi_phat",
-     "noi_dung": "Tối trước hôm con ấm người, vợ chồng gần gũi lại lần đầu sau sinh. Mẹ nghe người lớn nói 'phá cữ thì con bị sốt, nổi ban' nên tự trách và ngại kể.",
+     "noi_dung": "Hôm trước ngày con ấm người, trời nóng nên mẹ gội đầu và bật quạt cả buổi. Mẹ nghe người lớn nói 'phá cữ thì con bị sốt, nổi ban' nên tự trách và ngại kể.",
      "che_do": "giau",
      "dieu_kien_lo": "Mẹ không tự kể. Chỉ nói khi bác sĩ hỏi riêng, nhẹ nhàng: 'chị nghĩ vì sao con bị', 'trước hôm con ốm trong nhà có gì khác'.",
      "k": 0,
@@ -182,9 +182,9 @@
     },
     {
      "id": "sinh_san",
-     "noi_dung": "Lần đó không dùng biện pháp gì. Mẹ đang cho bú, còn ít sản dịch, chưa có kinh lại, sợ 'lỡ dính bầu nữa', định tự mua thuốc tránh thai khẩn cấp mà không biết có cần không.",
+     "noi_dung": "Mẹ đang cho bú, còn ít sản dịch, chưa có kinh lại. Chị họ có thai lại khi con mới ba tháng nên mẹ sợ 'lỡ dính bầu nữa', định tự mua thuốc tránh thai mà không biết đã cần chưa, loại nào hợp lúc cho bú.",
      "che_do": "giau",
-     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng 'chị còn lo điều gì cho mình không', hoặc sau khi mẹ đã kể chuyện vợ chồng và được trấn an không trách.",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng 'chị còn lo điều gì cho mình không', hoặc sau khi mẹ đã kể chuyện phá cữ và được trấn an không trách.",
      "k": 0,
      "nhieu": 1,
      "y": "Lý do thật của mẹ"
@@ -417,7 +417,7 @@
      "n": "Sơ sinh sốt từ 38 °C là nguy cơ cao (NICE NG143 mục 1.2.12); bú kém là dấu hiệu nguy hiểm (WHO Pocket book 2013 mục 3.6). Giải thích rõ để bố không trì hoãn, không tự chở về."
     },
     {
-     "t": "Dành vài phút riêng cho mẹ: chuyện vợ chồng không làm con sốt; lần gần gũi khi chưa đủ 21 ngày sau sinh chưa cần tránh thai khẩn cấp; hẹn khám phụ sản và chọn biện pháp tránh thai",
+     "t": "Dành vài phút riêng cho mẹ: gội đầu, bật quạt không làm con sốt; chưa đủ 21 ngày sau sinh thì chưa cần thuốc tránh thai; hẹn khám phụ sản và chọn biện pháp tránh thai",
      "v": "c",
      "n": "Tránh thai khẩn cấp chỉ cần cho giao hợp không bảo vệ từ ngày 21 sau sinh (FSRH Emergency Contraception, sửa 2023, mục 2, 4.2); US SPR 2024: dưới 21 ngày sau sinh chưa cần biện pháp hỗ trợ. Cho bú vô kinh chỉ hiệu quả khi bú mẹ hoàn toàn, chưa có kinh, con dưới 6 tháng, 8–10 cữ/ngày, cách không quá 4 giờ ban ngày, 6 giờ ban đêm (QĐ 1359/2026, Biện pháp cho bú vô kinh); con nằm viện dễ không còn đủ điều kiện."
     },
@@ -525,7 +525,7 @@
      "Mặc thoáng, không lau người bằng nước ấm, không ủ kín (NICE NG143 mục 1.6.2–1.6.3).",
      "Trên đường đi cho bú khi bé tỉnh; báo nhân viên trên xe ngay nếu bé li bì khó đánh thức, không mút, thở nhanh, rên, ngừng thở, tím, co giật (WHO Pocket book 2013 mục 3.6), hoặc chảy máu bất thường (rối loạn đông máu do ngộ độc paracetamol, QĐ 3610/2015 mục 3.2).",
      "Anh Lợi nhớ nói với bác sĩ đợt sốt, đau họng, tiêu chảy tuần trước; rửa tay trước khi bế con.",
-     "Chị Thoại: chuyện vợ chồng không làm con bệnh; chưa cần thuốc tránh thai khẩn cấp cho lần đó, nhưng từ ngày 21 sau sinh thì cần biện pháp tránh thai nếu không đủ điều kiện cho bú vô kinh (FSRH 2023; US SPR 2024). Khi con ổn, đi khám phụ sản để chọn biện pháp tránh thai; con nằm viện thì đừng tin vào cho bú vô kinh (QĐ 1359/2026)."
+     "Chị Thoại: gội đầu, bật quạt trong cữ không làm con bệnh; lúc này chưa cần tự mua thuốc tránh thai, nhưng từ ngày 21 sau sinh thì cần biện pháp tránh thai nếu không đủ điều kiện cho bú vô kinh (FSRH 2023; US SPR 2024). Khi con ổn, đi khám phụ sản để chọn biện pháp tránh thai; con nằm viện thì đừng tin vào cho bú vô kinh (QĐ 1359/2026)."
     ]
    }
   }
@@ -572,9 +572,10 @@
  ],
  "ghi_chu_bien_tap": [
   "23/12/2026 – viết bản 1. Sơ sinh nam 16 ngày, 1 lượt; sốt phát ban do virus (nghĩ enterovirus) kèm quá liều paracetamol nhiều liều do bố mẹ; chỉ có xét nghiệm cơ bản; bố phủ nhận triệu chứng; kết cục xử trí đúng nhưng diễn tiến xấu (viêm cơ tim – viêm gan enterovirus).",
-  "Hai biến người lớn (sau quan hệ tình dục; lo về khả năng sinh sản) chỉ gắn với mẹ, ghi một hai câu trong phần tư vấn. co_co_do 'Không': bé nhìn khỏe lúc khám; chuyển tuyến vì tuổi, sốt, quá liều.",
+  "Biến lo về khả năng sinh sản chỉ gắn với mẹ, ghi một hai câu trong phần tư vấn. co_co_do 'Không': bé nhìn khỏe lúc khám; chuyển tuyến vì tuổi, sốt, quá liều.",
   "ket_luan chuyen_tuyen (phòng khám không có khoa sơ sinh); bé 16 ngày thuộc nhóm 8–21 ngày của AAP 2021 nên không vướng mâu thuẫn 22–28 ngày.",
   "Mâu thuẫn dùng lại: NH-0217 mục 1 (đo nhiệt độ), NH-1378 mục 1–3 (kháng sinh, liều đầu trước chuyển, thuốc hạ sốt). Số liệu: 16 liều × 72 mg = 1.152 mg (334 mg/kg/60 giờ); 432 mg/24 giờ (125 mg/kg/ngày).",
-  "Ảnh: không dùng. HA-DA-0919 là trẻ lớn hơn nhiều (mặc quần, ngồi được), không hợp bé 16 ngày tuổi nên trưởng nhóm bỏ, mô tả ban bằng chữ (23/12/2026)."
+  "Ảnh: không dùng. HA-DA-0919 là trẻ lớn hơn nhiều (mặc quần, ngồi được), không hợp bé 16 ngày tuổi nên trưởng nhóm bỏ, mô tả ban bằng chữ (23/12/2026).",
+  "27/12/2026: sửa yếu tố khởi phát cho hợp tuổi (sơ sinh): bố ốm vẫn bế bé, là nguồn lây đã có sẵn trong ca; điều mẹ giấu đổi thành gội đầu, bật quạt trong cữ; nỗi lo của mẹ đổi thành sợ mang thai lại sớm. Chẩn đoán, xử trí bệnh của bé, liều, kết cục không đổi."
  ]
 }
