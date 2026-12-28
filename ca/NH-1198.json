@@ -1,0 +1,946 @@
+{
+ "ma_ca": "NH-1198",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "NH_choc",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Chốc (impetigo)",
+  "chan_doan_phai_loai_tru": [
+   "Thủy đậu",
+   "Herpes"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Hai chẩn đoán cùng lúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Thay đổi thời tiết",
+  "thuoc_dang_dung": "Thuốc nhỏ mắt corticoid",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát"
+ },
+ "benh_nhan": {
+  "ten": "Lưu Đức Nguyên",
+  "tuoi": 0.04,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi (sơ sinh 13 ngày tuổi; mẹ là công nhân may, đang nghỉ thai sản)",
+  "can_nang": 3.45,
+  "chieu_cao": 51,
+  "xung_ho": "Bé trai sơ sinh, chỉ bú, ngủ, khóc. Mẹ bé (chị Thảo, 27 tuổi) ẵm bé và trả lời: gọi bác sĩ là 'bác sĩ', xưng 'em', gọi bé là 'con em' hoặc 'bé'.",
+  "tinh_cach": "Chị Thảo: con đầu lòng, thiếu ngủ, đã đưa con đi ba nơi nên mất kiên nhẫn và nghi ngờ; hay hỏi dồn 'lần này là bệnh gì, sao không khỏi'. Được giải thích vì sao làm từng việc thì hợp tác.",
+  "kieu_nhieu": "Từng khám ba nơi không khỏi: mẹ mang theo ba lời giải thích cũ (rôm sảy, chàm sữa, thủy đậu) và coi vàng da là chuyện đã có người trả lời. Thuốc nhỏ mắt chỉ khai khi hỏi cụ thể.",
+  "nguoi_nha": "Mẹ bé (chị Thảo) ẵm bé; mọi câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Mẹ bé (chị Thảo)",
+  "ngoai_hinh": {
+   "da": "#e8bd78",
+   "toc": "#1c1410",
+   "kieuToc": "tre",
+   "ao": "#dfe8d6",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#e6b891",
+    "toc": "#2a1d17",
+    "kieuToc": "dai",
+    "ao": "#c9d6ea",
+    "aoKieu": "blouse",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "met"
+   }
+  }
+ },
+ "ly_do_kham": "Bé nổi mụn nước mấy ngày, đã khám ba nơi chưa khỏi",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm xét nghiệm cơ bản tại chỗ (công thức máu, đường máu, sinh hóa nền gồm bilirubin toàn phần, nước tiểu, CRP). Bilirubin trực tiếp, men mật phải gửi mẫu; không cấy, không PCR, không X-quang, siêu âm."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai 13 ngày tuổi, 3,45 kg, mẹ ẵm đến vì bé nổi mụn nước ở người, đã đi ba nơi chưa khỏi. Bé đang được quấn mấy lớp. Sinh hiệu: nách 36,8 °C, mạch 138 l/p, nhịp thở 44 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Mẹ con phải nằm viện trong khi bé tỉnh, bú tốt, không sốt, tổn thương khu trú: nhiễm khuẩn tại chỗ được uống kháng sinh, chăm sóc ở nhà và khám lại sau 2 ngày (IMCI, QĐ 2341/2024, Bảng kiểm 3). Chị Thảo vừa đi ba nơi, nằm viện mà chỉ được bôi, uống thuốc thì càng tốn kém và mất lòng tin. Nhập viện cũng không tự làm rõ vàng da nếu phiếu vào viện chỉ ghi bệnh da.",
+    "chuyen_tuyen": "Gia đình phải đưa trẻ mới 13 ngày đi xa trong trời nóng ẩm chỉ vì vài bọng nước khu trú, trong khi NICE chỉ khuyên cân nhắc chuyển hoặc hỏi chuyên khoa với chốc bọng nước ở trẻ nhỏ (NICE NG153 2020, mục 1.1.16). Nếu phiếu chuyển chỉ ghi “chốc”, nơi nhận dễ cho thuốc da rồi cho về, việc theo dõi vàng da không có ai nhận."
+   },
+   "loi_mo": "Bác sĩ ơi, con em mới sinh được gần hai tuần mà nổi mụn nước. Em đi ba chỗ rồi, mỗi chỗ nói một kiểu, mà mụn vẫn ra. Bác sĩ coi giùm em rốt cuộc là bệnh gì.",
+   "sinh_hieu": {
+    "mach": 138,
+    "ha": "Không đo",
+    "nhiet": "36,8 (nách)",
+    "nhip_tho": 44,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sáu ngày nay bé nổi mụn nước ở nách, rồi cổ, bụng. Đã khám ba nơi, chỗ cũ vỡ thì chỗ mới lại ra.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "ba_noi",
+     "noi_dung": "Ngày tuổi thứ 7: trạm y tế nói rôm sảy do trở trời, dặn giữ mát. Ngày thứ 9: phòng khám tư nói chàm sữa, cho một tuýp kem không nhớ tên (bôi hai ngày rồi thôi) và một lọ thuốc nhỏ mắt. Ngày thứ 11: nhà thuốc nói thủy đậu, dặn kiêng tắm, kiêng gió, bán lọ xanh methylen. Chưa nơi nào cho uống kháng sinh, chưa làm xét nghiệm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhiễu: từng khám ba nơi không khỏi"
+    },
+    {
+     "id": "dien_tien_da",
+     "noi_dung": "Đầu tiên là một mụn nước ở nách phải, to dần, nước vàng đục, da mỏng và nhăn, vỡ ra để lại chỗ đỏ ướt có viền vảy mỏng. Sau đó thêm ở nếp cổ và bụng. Không có ở miệng, mặt, lòng bàn tay chân, vùng quấn tã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm chốc bọng nước"
+    },
+    {
+     "id": "thoi_tiet",
+     "noi_dung": "Mụn bắt đầu đúng đợt trời đang mưa lạnh chuyển nắng nóng ẩm. Bà sợ bé lạnh nên quấn ba lớp; từ hôm nhà thuốc dặn thì không tắm, bé đổ mồ hôi nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: thay đổi thời tiết"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Bé không sốt, bú mẹ 8–10 cữ một ngày, bú mạnh, ngủ và thức như mọi hôm, không co giật, không thở mệt, tiểu 7–8 tã, không nôn nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "sinh",
+     "noi_dung": "Sinh thường lúc 39 tuần, nặng 3,2 kg, khóc ngay. Ối vỡ khoảng 5 giờ trước sinh, mẹ không sốt. Bé đã tiêm vitamin K, viêm gan B, lao. Lấy máu gót chân ngày thứ 3 được báo bình thường (suy giáp, thiếu men G6PD). Mẹ nhóm máu O, bé O.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử sinh và sàng lọc"
+    },
+    {
+     "id": "nguon_lay",
+     "noi_dung": "Bố bé có một cái nhọt nhỏ ở cổ tay, vỡ mủ tuần trước, vẫn bế con. Mẹ từng bị thủy đậu hồi nhỏ; trong nhà và hàng xóm không ai đang bị thủy đậu hay zona; người bế bé không ai bị rộp môi; mẹ không nổi mụn rộp vùng kín lúc mang thai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguồn lây; loại trừ thủy đậu, herpes"
+    },
+    {
+     "id": "mat",
+     "noi_dung": "Mắt trái có ghèn vàng từ ngày thứ 5, không sưng, không đỏ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Lý do được cho thuốc nhỏ mắt"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Dạ còn lọ nhỏ mắt phòng khám tư cho, em nhỏ mắt trái ngày 4 lần, được 4 ngày rồi (mẹ đưa lọ: tobramycin–dexamethason). Kem kia ngưng rồi, xanh methylen em vẫn chấm mỗi ngày.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Thuốc đang dùng: nhỏ mắt có corticoid",
+     "dieu_kien_lo": "Khi bác sĩ hỏi cụ thể đang nhỏ, bôi, uống gì cho bé, kể cả thuốc nhỏ mắt, hoặc hỏi mắt bé đã nhỏ thuốc gì"
+    },
+    {
+     "id": "vang_da",
+     "noi_dung": "Da bé vàng từ ngày thứ 3. Ba chỗ kia đều nói vàng da sữa mẹ, phơi nắng là hết. Gần hai tuần rồi mà em thấy chưa bớt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vấn đề thứ hai bị gạt đi"
+    },
+    {
+     "id": "phan_tieu",
+     "noi_dung": "Phân vàng hoa cà, ngày 3–4 lần. Nước tiểu thì em không để ý màu, chỉ thấy tã ướt đều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Theo dõi vàng da: màu phân, nước tiểu"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Thật ra em muốn bác sĩ khám tổng thể cho con, coi trong người nó có bệnh gì không mà cứ nổi mụn. Đi ba chỗ, chỗ nào cũng chỉ ngó cái mụn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do thật: muốn kiểm tra tổng quát"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bé thức dậy khóc to, dỗ nín được, trương lực tốt. Da mặt và thân tới trên rốn vàng, củng mạc vàng; lòng bàn tay, bàn chân không vàng. Môi hồng, thóp phẳng, tay chân ấm. Nách 36,8 °C. Không có dấu hiệu nguy hiểm ở trẻ sơ sinh (WHO Pocket Book 2013, mục 3.6).",
+     "k": 1,
+     "hien": "Khóc to, dỗ nín được, môi hồng, tay chân ấm, thóp phẳng. Da mặt và thân trên rốn ngả vàng, củng mạc vàng; lòng bàn tay, bàn chân không vàng."
+    },
+    "da": {
+     "a": "Nách phải: 2 bọng nước nông, nhăn, 5–8 mm, dịch vàng đục. Nếp cổ: 1 vùng trợt đỏ ướt 8 mm, viền vảy mỏng (bọng nước đã vỡ). Bụng trên: 2 mụn mủ 2–3 mm. Vài vệt xanh methylen. Da giữa các tổn thương bình thường; vùng quấn tã sạch; miệng, mặt, lòng bàn tay chân không tổn thương. Nikolsky âm tính, không sưng nóng, không đỏ lan. Không có chùm mụn nước nhỏ trên nền đỏ, không có mụn nước lõm giữa rải rác.",
+     "k": 1,
+     "hien": "Nách phải: 2 bọng nước nông, nhăn, 5–8 mm, dịch vàng đục. Nếp cổ: 1 chỗ trợt đỏ ướt 8 mm, rìa có vảy mỏng. Bụng trên: 2 mụn mủ 2–3 mm. Còn vệt thuốc xanh. Các vùng da khác không có tổn thương."
+    },
+    "mat": {
+     "a": "Kết mạc hai mắt không đỏ, mi không sưng, giác mạc trong; khóe trong mắt trái còn ít ghèn khô.",
+     "k": 0,
+     "hien": "Hai mắt không đỏ, không sưng; khóe mắt trái còn ít ghèn khô."
+    },
+    "le_dao": {
+     "a": "Ấn vùng túi lệ trái không trào nhầy mủ.",
+     "k": 0,
+     "hien": "Ấn túi lệ trái: không trào dịch."
+    },
+    "giac_mac_fluorescein": {
+     "a": "Giác mạc hai mắt không bắt màu fluorescein.",
+     "k": 0,
+     "hien": "Giác mạc hai mắt không bắt màu."
+    },
+    "rang_ham_mat": {
+     "a": "Niêm mạc miệng hồng, không mụn nước, không loét, không mảng trắng.",
+     "k": 0,
+     "hien": "Miệng không mụn nước, không loét."
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Gan dưới bờ sườn phải 1,5 cm, mềm; lách không sờ thấy. Rốn đã rụng, khô, không đỏ, không mủ.",
+     "k": 1,
+     "hien": "Bụng mềm; gan dưới bờ sườn 1,5 cm, mềm; lách không sờ thấy; rốn khô, không đỏ, không mủ."
+    },
+    "tim": {
+     "a": "T1, T2 rõ, đều, 138 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tần số 138 l/p, đều.",
+     "media": [
+      {
+       "vi_tri": "Ngực trái",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim đập nhanh, đều (nhịp tim trẻ sơ sinh)."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai bên, không ran. Thở 44 l/p, không rút lõm lồng ngực, không thở rên.",
+     "k": 0,
+     "hien": "Nhịp thở 44 l/p, không rút lõm ngực.",
+     "media": [
+      {
+       "vi_tri": "Phổi hai bên",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Tiếng thở hai bên."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trương lực tốt, phản xạ mút và Moro đều hai bên.",
+     "k": 0,
+     "hien": "Trương lực tốt, phản xạ mút, Moro đều."
+    },
+    "quan_sat_bu_me": {
+     "a": "Ngậm bắt vú tốt, mút – nuốt nhịp nhàng khoảng 15 phút, không mệt, không tím.",
+     "k": 0,
+     "hien": "Bú 15 phút, mút nuốt tốt, không mệt."
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 3,45 kg (lúc sinh 3,2 kg), dài 51 cm, vòng đầu 35 cm.",
+     "k": 0,
+     "hien": "Cân 3,45 kg; dài 51 cm; vòng đầu 35 cm."
+    },
+    "nuoc_tieu_mau": {
+     "a": "Tã vừa thay: nước tiểu vàng hơi sậm, khó đánh giá chắc trên tã.",
+     "k": 0,
+     "hien": "Nước tiểu trên tã màu vàng, hơi sậm."
+    }
+   },
+   "cls": {
+    "chuc_nang_gan": {
+     "v": "u",
+     "r": "Bilirubin toàn phần (đo tại chỗ): 176 µmol/L. Bilirubin trực tiếp, ALP, GGT, albumin, INR: đã lấy mẫu gửi bệnh viện huyện, 2 ngày nữa có.",
+     "ab": 1,
+     "n": "Hữu ích: ngày 13 chưa quá mốc 14 ngày của vàng da bất thường (WHO Pocket Book 2013, mục 3.12.1) nhưng sắp chạm; gửi ngay bilirubin trực tiếp thì lần tái khám đã có kết quả. Vàng da kéo dài cần đo bilirubin trực tiếp (khảo sát ESPGHAN 2024, J Pediatr Gastroenterol Nutr, doi 10.1002/jpn3.12186 – nguồn bổ sung tự tìm)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Kết quả trong bảng.",
+     "ab": 0,
+     "n": "Chấp nhận: bạch cầu, CRP có thể tăng trong chốc nhưng chẩn đoán chủ yếu lâm sàng (QĐ 4416/2023, Bệnh chốc mục 2.2, 2.3). Công thức máu bình thường không loại trừ nhiễm khuẩn ở sơ sinh, vẫn phải theo dõi dấu hiệu nguy hiểm.",
+     "bang": {
+      "wbc": 11.8,
+      "neu_pct": 38,
+      "neu": 4.48,
+      "lym_pct": 50,
+      "lym": 5.9,
+      "mono_pct": 9,
+      "mono": 1.06,
+      "eos_pct": 2.5,
+      "eos": 0.3,
+      "baso_pct": 0.5,
+      "baso": 0.06,
+      "rbc": 4.8,
+      "hgb": 162,
+      "hct": 0.48,
+      "mcv": 100.0,
+      "mch": 33.8,
+      "mchc": 338,
+      "rdw": 16.0,
+      "plt": 340
+     },
+     "ghi_chu_mau": "Cột tham chiếu in sẵn trên phiếu không dành riêng cho sơ sinh, đọc thận trọng."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 3 mg/L.",
+     "ab": 0,
+     "n": "Chấp nhận: CRP có thể tăng (QĐ 4416/2023, Bệnh chốc mục 2.2), nhưng ca chốc nhẹ đa số không cần xét nghiệm (WHO AWaRe 2022, chương 16); không quyết định kháng sinh."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 62 U/L · ALT 41 U/L.",
+     "ab": 0,
+     "n": "Chấp nhận: chưa đổi xử trí hôm nay; câu hỏi chính của vàng da là bilirubin trực tiếp. Tham chiếu AST, ALT cho đúng 13 ngày tuổi: không có trong tài liệu đã tải."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Đã dán túi thu nhưng bé chưa tiểu vào túi trong buổi khám; hẹn lấy lần sau.",
+     "ab": 0,
+     "n": "Chấp nhận, không bắt buộc hôm nay: bé không sốt, không có triệu chứng tiết niệu."
+    },
+    "cay_dich_da": {
+     "v": "a",
+     "r": "Phòng khám không cấy vi khuẩn; đã phết dịch đáy bọng nước gửi bệnh viện huyện, kết quả sau nhiều ngày.",
+     "ab": 1,
+     "n": "Chấp nhận: cấy dành cho ca khó (QĐ 4416/2023, Bệnh chốc mục 2.2); chưa dùng kháng sinh uống nên chưa bắt buộc (NICE NG153 2020, mục 1.1.12)."
+    },
+    "glu": {
+     "v": "n",
+     "r": "Glucose máu mao mạch 4,2 mmol/L.",
+     "ab": 0,
+     "n": "Không cần: bé bú tốt, tỉnh."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "Chưa làm lại; sàng lọc máu gót chân ngày thứ 3 đã báo bình thường.",
+     "ab": 0,
+     "n": "Không cần làm lại hôm nay: chưa có lý do nghi suy giáp."
+    },
+    "tzanck": {
+     "v": "n",
+     "r": "Phòng khám không làm tế bào Tzanck.",
+     "ab": 0,
+     "n": "Không cần: không có chùm mụn nước gợi ý herpes; chẩn đoán chốc dựa lâm sàng."
+    },
+    "pcr_hsv": {
+     "v": "n",
+     "r": "Phòng khám không làm PCR.",
+     "ab": 0,
+     "n": "Không cần khi tổn thương không gợi ý herpes; nếu nghi herpes sơ sinh thì phải chuyển ngay chứ không chờ xét nghiệm ở đây."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Chốc bọng nước khu trú ở trẻ sơ sinh, kèm vàng da ngày tuổi 13 chưa rõ nguyên nhân, phải đo bilirubin trực tiếp và theo dõi",
+     "ok": 1,
+     "n": "Đủ cả hai vấn đề: bọng nước nông, vỡ để lại viền vảy (QĐ 4416/2023, Bệnh chốc mục 2.1); vàng da từ ngày 3 chưa được đánh giá, ba nơi trước bỏ qua."
+    },
+    {
+     "t": "Chốc bọng nước đơn thuần, không ghi nhận vấn đề nào khác (coi vàng da là bình thường)",
+     "n": "Đúng phần da nhưng đóng ca sớm: vàng da mặt, thân, củng mạc ở ngày 13 không do chốc khu trú và sắp quá mốc 14 ngày (WHO Pocket Book 2013, mục 3.12.1)."
+    },
+    {
+     "t": "Thủy đậu",
+     "n": "Không có ban nhiều lứa tuổi ở mặt, thân, mụn nước lõm giữa (QĐ 4416/2023, Bệnh chốc mục 2.4; QĐ 5642/2015, Thủy đậu); không nguồn lây, mẹ đã từng mắc."
+    },
+    {
+     "t": "Nhiễm herpes simplex ở trẻ sơ sinh",
+     "n": "Không có chùm mụn nước trên nền đỏ, không tổn thương niêm mạc, bé không sốt, bú tốt, người bế không rộp môi. Vẫn phải nghĩ tới ở mọi tổn thương da trong 2 tuần đầu (European guideline genital herpes 2024)."
+    },
+    {
+     "t": "Hội chứng bong vảy da do tụ cầu",
+     "n": "Không đỏ da lan tỏa, không đau khi chạm, Nikolsky âm tính; là chẩn đoán cần loại trừ của chốc (QĐ 4416/2023, Bệnh chốc mục 2.4)."
+    },
+    {
+     "t": "Rôm sảy",
+     "n": "Nóng ẩm, quấn kỹ có thể gây rôm nhưng không tạo bọng nước 5–8 mm chứa dịch đục và vùng trợt viền vảy."
+    },
+    {
+     "t": "Chàm sữa",
+     "n": "Không có mảng đỏ sẩn ngứa ở má; tổn thương là bọng nước, trợt ở nếp và thân."
+    },
+    {
+     "t": "Vàng da do sữa mẹ (kèm hoặc không kèm bệnh da)",
+     "n": "Chưa được phép kết luận khi chưa có bilirubin trực tiếp; bệnh gan và teo đường mật cũng gây vàng da kéo dài (WHO Pocket Book 2013, mục 3.12.1)."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết sơ sinh",
+     "n": "Không có dấu hiệu nguy hiểm: bú tốt, tỉnh, không sốt, không thở nhanh (WHO Pocket Book 2013, mục 3.6, 3.8)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Uống cefalexin theo cân: 25 mg/kg × 3 lần/ngày cho 8–28 ngày tuổi (công thức thuốc sơ sinh Royal Hospital for Women SESLHD, mục cefalexin – nguồn bổ sung tự tìm), hoặc 125 mg × 2 lần/ngày (WHO AWaRe 2022, dải 3–<6 kg), hoặc 25 mg/kg/ngày chia 4 (QĐ 4416/2023); 5–7 ngày; chỉ uống (NICE) hoặc uống kèm bôi mupirocin (QĐ 4416)",
+     "v": "c",
+     "n": "Chốc bọng nước được chỉ định kháng sinh uống (NICE NG153 2020, mục 1.1.5, nhóm “all people with bullous impetigo”). QĐ 4416 phối hợp tại chỗ và toàn thân (mục 3.1); NICE mục 1.1.6 không khuyên phối hợp. Ba liều khác nhau: xem đơn thuốc."
+    },
+    {
+     "t": "Chăm sóc da: đắp gạc nước muối sinh lý chỗ đóng vảy, tắm hằng ngày, mặc thoáng, không quấn nhiều lớp, rửa tay trước và sau khi chăm bé, khăn riêng, không chọc vỡ bọng nước",
+     "v": "c",
+     "n": "Nước muối 9‰ cho chỗ nhiều vảy (QĐ 4416/2023, Bệnh chốc mục 3.2.1); dạy người chăm cách hạn chế lây sang vùng da khác và người khác (NICE NG153 2020, mục 1.1.1). Kiêng tắm làm bẩn và ẩm thêm, là yếu tố thuận lợi (QĐ 4416/2023, Bệnh chốc mục 1.2)."
+    },
+    {
+     "t": "Ngưng thuốc nhỏ mắt tobramycin–dexamethason, không bôi lại kem không rõ tên, ngưng xanh methylen; lau mắt bằng nước muối sinh lý, khám lại mắt nếu đỏ, sưng, chảy mủ",
+     "v": "c",
+     "n": "Mắt hiện không viêm, không có chỉ định corticoid. Corticoid tại mắt phải thận trọng và có biến chứng tăng nhãn áp, đục thủy tinh thể (QĐ 40/2015, bệnh kết mạc); thuốc ức chế miễn dịch là yếu tố thuận lợi của chốc (QĐ 4416/2023, Bệnh chốc mục 1.2)."
+    },
+    {
+     "t": "Ghi vàng da thành vấn đề riêng, gửi bilirubin toàn phần và trực tiếp; dặn mẹ xem màu phân (trắng, bạc, vàng rất nhạt), nước tiểu sậm, vàng lan xuống cẳng tay, cẳng chân, lòng bàn tay chân; chụp ảnh tã có phân",
+     "v": "c",
+     "n": "Vàng da kéo dài quá 14 ngày ở trẻ đủ tháng là bất thường; bệnh gan, teo đường mật cho phân bạc, tiểu sậm (WHO Pocket Book 2013, mục 3.12.1). Vàng lan tới chi phải quay lại ngay (IMCI, QĐ 2341/2024, Bảng kiểm 2). Đo bilirubin trực tiếp khi vàng da kéo dài (khảo sát ESPGHAN 2024, J Pediatr Gastroenterol Nutr, doi 10.1002/jpn3.12186 – nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Hẹn khám lại: ngày mai xem vàng da, ngày tuổi 15 đọc bilirubin và đánh giá da",
+     "v": "c",
+     "n": "Vàng da khám lại sau 1 ngày (IMCI, QĐ 2341/2024, Bảng kiểm 2); nhiễm khuẩn tại chỗ khám lại sau 2 ngày (IMCI, QĐ 2341/2024, Bảng kiểm 3); trên 14 ngày còn vàng da thì chuyển."
+    },
+    {
+     "t": "Dặn đưa đi bệnh viện ngay khi bú kém, li bì, co giật, thở nhanh từ 60 lần/phút, rút lõm ngực, thở rên, sốt trên 38 °C hoặc dưới 35,5 °C, tím, bọng nước lan nhanh, da đỏ lan hoặc tuột",
+     "v": "c",
+     "n": "Dấu hiệu nguy hiểm ở trẻ nhỏ (WHO Pocket Book 2013, mục 3.6). Chốc có thể tiến triển thành viêm mô bào, nhiễm khuẩn huyết (QĐ 4416/2023, Bệnh chốc mục 2.1)."
+    },
+    {
+     "t": "Gửi khám hoặc hỏi ý kiến bác sĩ Nhi về chốc bọng nước ở trẻ sơ sinh",
+     "v": "a",
+     "n": "NICE NG153 2020, mục 1.1.16: cân nhắc chuyển hoặc hỏi chuyên khoa, nhất là trẻ từ 1 tuổi trở xuống."
+    },
+    {
+     "t": "Nhập viện theo dõi và cho kháng sinh uống",
+     "v": "a",
+     "n": "Thận trọng được vì tuổi quá nhỏ, nhưng không bắt buộc khi toàn trạng tốt (IMCI, QĐ 2341/2024, Bảng kiểm 3; NICE NG153 2020, mục 1.1.16)."
+    },
+    {
+     "t": "Chỉ bôi mupirocin rồi cho về, không uống kháng sinh",
+     "v": "a",
+     "n": "QĐ 4416 dành kháng sinh toàn thân cho tổn thương nhiều, lan tỏa (mục 3.2.2), còn NICE khuyên uống cho mọi chốc bọng nước (mục 1.1.5) vì thuốc bôi khó tới trong bọng nước. Nếu chọn bôi phải khám lại sớm."
+    },
+    {
+     "t": "Cho là vàng da sữa mẹ, dặn phơi nắng, hẹn lại sau một đến hai tuần",
+     "v": "w",
+     "n": "Bỏ lỡ mốc 14 ngày (WHO Pocket Book 2013, mục 3.12.1); teo đường mật cần mổ càng sớm càng tốt (QĐ 3312/2015, Teo đường mật bẩm sinh)."
+    },
+    {
+     "t": "Cho aciclovir để phòng thủy đậu hoặc herpes",
+     "v": "w",
+     "n": "Không có tổn thương gợi ý hai bệnh này (QĐ 4416/2023, chẩn đoán phân biệt; QĐ 5642/2015, Thủy đậu). Cho thêm thuốc không đúng bệnh dễ làm yên tâm giả."
+    },
+    {
+     "t": "Tiếp tục nhỏ mắt tobramycin–dexamethason và bôi thêm kem corticoid cho “chàm sữa”",
+     "v": "h",
+     "n": "Corticoid trên nền nhiễm khuẩn da ở sơ sinh: thuốc ức chế miễn dịch thuận lợi cho chốc (QĐ 4416/2023, Bệnh chốc mục 1.2); corticoid nhỏ mắt có thể gây tăng nhãn áp, đục thủy tinh thể (QĐ 40/2015)."
+    },
+    {
+     "t": "Nhập viện tiêm ampicillin và gentamicin tĩnh mạch ngay",
+     "v": "w",
+     "n": "Phác đồ này cho trẻ có dấu hiệu nhiễm khuẩn nặng hoặc nghi nhiễm khuẩn huyết (WHO Pocket Book 2013, mục 3.8); bé không có."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Chốc bọng nước khu trú (nách phải, nếp cổ, bụng trên), chưa biến chứng, toàn trạng tốt.",
+     "Vàng da từ ngày tuổi 3, còn ở ngày 13, chưa biết là gián tiếp hay trực tiếp.",
+     "Đang nhỏ mắt có corticoid không còn chỉ định."
+    ],
+    "phan_tich_chan_doan": [
+     "Da: bọng nước nông, nhăn, dịch vàng đục ở nách và cổ, vỡ để lại vùng trợt viền vảy là chốc bọng nước; hay gặp ở mặt, chi, thân, nách, quanh hậu môn trẻ sơ sinh (QĐ 4416/2023, Bệnh chốc mục 2.1). Chẩn đoán dựa lâm sàng (mục 2.3).",
+     "Nguồn và yếu tố thuận lợi: bố vừa có nhọt vỡ mủ; trời nóng ẩm, quấn ba lớp, kiêng tắm (QĐ 4416/2023, Bệnh chốc mục 1.2, 1.3).",
+     "Thủy đậu: không có ban rải rác nhiều lứa tuổi ở mặt, thân; không nguồn lây (QĐ 5642/2015, Thủy đậu). Herpes: không chùm mụn nước quanh hốc tự nhiên (QĐ 5642/2015), không người chăm bị rộp. SSSS: Nikolsky âm, không đỏ da lan.",
+     "Dữ kiện KHÔNG được giải thích bởi chốc: vàng da mặt, thân và củng mạc từ ngày 3. Chốc khu trú ở trẻ không sốt không cắt nghĩa được. Ba nơi trước đều dừng ở da và trấn an; ngày 13 phải có kế hoạch cho vàng da (WHO Pocket Book 2013, mục 3.12.1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Kháng sinh uống vì là chốc bọng nước (NICE NG153 2020, mục 1.1.5). Chọn cefalexin: nhắm tụ cầu, liên cầu (QĐ 4416/2023, Bệnh chốc mục 1.3, 3.2.2; WHO AWaRe 2022, chương 16). Bảng liều IDSA 2014 không dùng cho sơ sinh.",
+     "Liều: công thức thuốc sơ sinh Royal Hospital for Women SESLHD, mục cefalexin – nguồn bổ sung tự tìm chia theo ngày tuổi (0–7 ngày mỗi 12 giờ; 8–28 ngày mỗi 8 giờ, 25 mg/kg) – dùng được cho bé 13 ngày. WHO AWaRe 2022 ghi theo cân 125 mg × 2 lần/ngày, không tách tuổi sơ sinh. QĐ 4416/2023 ghi 25 mg/kg/ngày chia 4 cho trẻ em nói chung, tổng liều chỉ bằng khoảng một phần ba, không riêng cho sơ sinh. Cả ba đều được tính đúng; phải ghi rõ theo nguồn nào.",
+     "Thời gian: 5 ngày, có thể tới 7 tùy số lượng, độ nặng (NICE NG153 2020, phần lý giải; WHO AWaRe 2022, chương 16 5 ngày).",
+     "Cho về được vì không dấu hiệu nguy hiểm, tổn thương ít; hẹn sớm vì hai lý do: da sơ sinh và vàng da (IMCI, QĐ 2341/2024, Bảng kiểm 2; IMCI, QĐ 2341/2024, Bảng kiểm 3)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Cefalexin",
+      "ham_luong": "Hỗn dịch 125 mg/5 mL",
+      "lieu": "3,5 mL (87,5 mg, khoảng 25 mg/kg)/lần × 3 lần/ngày. Cách khác: 5 mL (125 mg) × 2 lần/ngày (AWaRe 2022) hoặc khoảng 22 mg × 4 lần/ngày (QĐ 4416/2023)",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi 8 giờ, đong bằng ống tiêm",
+      "so_ngay": "7 ngày (5–7 ngày)",
+      "ghi_chu": "công thức thuốc sơ sinh Royal Hospital for Women SESLHD, mục cefalexin – nguồn bổ sung tự tìm; hỏi dị ứng penicillin, cephalosporin của gia đình trước khi cho; NICE NG153 2020 về thời gian."
+     },
+     {
+      "thuoc": "Mupirocin 2% (nếu chọn phối hợp theo QĐ 4416)",
+      "ham_luong": "Mỡ 2%",
+      "lieu": "Lớp mỏng lên tổn thương × 2 lần/ngày",
+      "duong": "Bôi",
+      "thoi_diem": "Sáng, tối",
+      "so_ngay": "7 ngày",
+      "ghi_chu": "QĐ 4416/2023, Bệnh chốc mục 3.2.1. NICE mục 1.1.6 không khuyên phối hợp bôi với uống. Tuổi tối thiểu dùng mupirocin: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Dung dịch",
+      "lieu": "Thấm gạc đắp chỗ đóng vảy; lau mắt riêng bằng gạc khác",
+      "duong": "Dùng ngoài",
+      "thoi_diem": "Sáng, tối",
+      "so_ngay": "Tới khi hết vảy",
+      "ghi_chu": "QĐ 4416/2023, Bệnh chốc mục 3.2.1."
+     }
+    ],
+    "dan_do": [
+     "Tắm mỗi ngày bằng nước ấm, lau khô nếp cổ, nách; mặc một lớp thoáng theo thời tiết.",
+     "Cắt móng tay người chăm, rửa tay trước và sau khi chạm vào bé; khăn, áo giặt riêng; bố bé che vết nhọt và đi khám nếu còn mủ.",
+     "Ngưng lọ nhỏ mắt và các thứ bôi cũ; mang tất cả đến lần sau.",
+     "Vẫn cho bú mẹ theo nhu cầu. Mỗi lần thay tã nhìn màu phân, chụp lại nếu nhạt.",
+     "Đi viện ngay nếu bú kém, li bì, sốt hay lạnh, thở mệt, co giật, da đỏ lan hoặc tuột, vàng lan xuống tay chân (WHO Pocket Book 2013, mục 3.6; IMCI Bảng kiểm 2).",
+     "Hẹn: ngày mai xem vàng da; ngày tuổi 15 đọc kết quả máu và xem da."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Tái khám theo hẹn, bé 15 ngày tuổi, 3,50 kg. Hôm qua ghé xem nhanh: bú tốt, không sốt. Mẫu máu gửi bệnh viện huyện đã trả. Sinh hiệu: nách 36,8 °C, mạch 140 l/p, nhịp thở 44 l/p, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Đổi thuốc da rồi cho về, hẹn một tuần: mật tiếp tục ứ trong khi teo đường mật cần phẫu thuật càng sớm càng tốt (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 5). Ở châu Âu, trẻ được mổ Kasai trung bình lúc 61 ngày tuổi vẫn bị coi là chuyển muộn, 6% xơ gan quá nặng không mổ được (khảo sát ESPGHAN 2024, J Pediatr Gastroenterol Nutr, doi 10.1002/jpn3.12186 – nguồn bổ sung tự tìm). Chị Thảo đã mệt sau nhiều lần đi khám, nghe “không sao” dễ không quay lại.",
+    "nhap_vien": "Giữ bé nằm tại cơ sở không có siêu âm gan mật để tiêm kháng sinh: da có thể khô, nhưng câu hỏi đường mật bị hoãn từng ngày. Chẩn đoán cần siêu âm có chuẩn bị và có khi sinh thiết gan (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 3.2), phải làm ở nơi đủ phương tiện.",
+    "theo_doi": "Lưu theo dõi vài giờ rồi quyết định không thêm được thông tin: phân, bilirubin trực tiếp và khám đã đủ để chuyển. Trẻ trên 14 ngày còn vàng da thì chuyển đi bệnh viện (IMCI, QĐ 2341/2024, Bảng kiểm 2).",
+    "cap_cuu": "Gọi cấp cứu khẩn cho bé đang tỉnh, bú tốt, sinh hiệu ổn làm gia đình hoảng và có thể bị đưa vào nơi gần nhất thay vì đúng chuyên khoa. Việc cần là chuyển trong ngày, có phiếu, đúng nơi làm được gan mật nhi (IMCI, QĐ 2341/2024, Bảng kiểm 2)."
+   },
+   "loi_mo": "Bác sĩ ơi, em cho con uống thuốc đúng giờ mà nó lại nổi thêm. Có phải thuốc không hợp không? Em ôm con đi khám riết mà chưa yên.",
+   "sinh_hieu": {
+    "mach": 140,
+    "ha": "Không đo",
+    "nhiet": "36,8 (nách)",
+    "nhip_tho": 44,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "uong_thuoc",
+     "noi_dung": "Em đong bằng ống tiêm, 3,5 mL ngày ba lần, không bỏ cữ, bé không ói. Lọ nhỏ mắt và kem em ngưng hẳn, tắm mỗi ngày, mặc thoáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã tuân thủ: không đỡ không phải do uống sai"
+    },
+    {
+     "id": "da_moi",
+     "noi_dung": "Mấy chỗ cũ khô lại, nhưng hôm qua nổi thêm một bọng ở nếp cổ, một bọng ở nách trái.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến: không đỡ"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Từ hôm qua phân nhạt hẳn, gần như màu đất sét. Em có chụp hình trong điện thoại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân bạc màu"
+    },
+    {
+     "id": "nuoc_tieu",
+     "noi_dung": "Nước tiểu vàng sậm, thấm vào tã còn thấy vàng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nước tiểu sậm"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Vẫn bú tốt, không sốt, không li bì. Không chảy máu chỗ nào, không phân đen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu hiệu nguy hiểm, không xuất huyết"
+    },
+    {
+     "id": "vang_da_moi",
+     "noi_dung": "Em thấy vàng xuống tới đùi với tay rồi, mắt cũng vàng hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vàng da tăng"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Bà nội nói lên bệnh viện tỉnh tốn lắm, con nít vàng da là thường, đợi đầy tháng rồi tính. Em thì sợ lại bị đẩy đi lòng vòng nữa.",
+     "che_do": "giau",
+     "k": 0,
+     "y": "Rào cản chuyển tuyến",
+     "dieu_kien_lo": "Khi bác sĩ nói cần đi tuyến trên, hoặc hỏi gia đình có khó khăn, lo lắng gì"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, khóc to. Vàng đậm hơn lượt trước: mặt, thân, đùi và cẳng tay; lòng bàn tay chân chưa vàng rõ; củng mạc vàng. Không chấm xuất huyết. Nách 36,8 °C.",
+     "k": 1,
+     "hien": "Tỉnh, khóc to. Da vàng đậm hơn lần trước, tới đùi và cẳng tay; củng mạc vàng. Không chấm xuất huyết."
+    },
+    "da": {
+     "a": "Ba tổn thương cũ (nách phải, cổ) đã khô, vảy mỏng. Mới: 1 bọng nước 6 mm ở nếp cổ, 1 bọng 5 mm ở nách trái, dịch vàng đục. Mụn mủ ở bụng đã xẹp. Không đỏ lan, Nikolsky âm tính, niêm mạc lành, vùng quấn tã sạch.",
+     "k": 1,
+     "hien": "Chỗ cũ đã khô. Mới: 1 bọng nước 6 mm ở nếp cổ, 1 bọng 5 mm ở nách trái, dịch vàng đục. Mụn mủ ở bụng đã xẹp. Không đỏ lan."
+    },
+    "mat": {
+     "a": "Hai mắt không đỏ, không ghèn; củng mạc vàng.",
+     "k": 0,
+     "hien": "Không đỏ, không ghèn; củng mạc vàng."
+    },
+    "rang_ham_mat": {
+     "a": "Niêm mạc miệng lành.",
+     "k": 0,
+     "hien": "Miệng không tổn thương."
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Gan 2,5–3 cm dưới bờ sườn, mật độ hơi chắc; lách không sờ thấy. Rốn khô.",
+     "k": 1,
+     "hien": "Gan dưới bờ sườn 2,5–3 cm, hơi chắc; lách không sờ thấy; bụng mềm; rốn khô."
+    },
+    "tim": {
+     "a": "T1, T2 rõ, đều, 140 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tần số 140 l/p, đều.",
+     "media": [
+      {
+       "vi_tri": "Ngực trái",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim đập nhanh, đều (nhịp tim trẻ sơ sinh)."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai bên, không ran. Thở 44 l/p, không rút lõm lồng ngực, không thở rên.",
+     "k": 0,
+     "hien": "Nhịp thở 44 l/p, không rút lõm ngực.",
+     "media": [
+      {
+       "vi_tri": "Phổi hai bên",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Tiếng thở hai bên."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trương lực tốt, mút tốt.",
+     "k": 0,
+     "hien": "Trương lực tốt, mút tốt."
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 3,50 kg (lượt trước 3,45 kg).",
+     "k": 0,
+     "hien": "Cân 3,50 kg."
+    },
+    "nuoc_tieu_mau": {
+     "a": "Nước tiểu vàng sậm, thấm vàng tã.",
+     "k": 1,
+     "hien": "Nước tiểu vàng sậm, nhuộm vàng tã."
+    }
+   },
+   "cls": {
+    "chuc_nang_gan": {
+     "v": "e",
+     "r": "Mẫu ngày tuổi 13 (bệnh viện huyện trả hôm nay): bilirubin toàn phần 176 µmol/L, trực tiếp 48 µmol/L; ALP 520 U/L; GGT 410 U/L; albumin 36 g/L; INR 1,1. Đo lại hôm nay tại chỗ: bilirubin toàn phần 184 µmol/L.",
+     "ab": 1,
+     "n": "Cần: bilirubin trực tiếp tăng (bình thường dưới 8,6 µmol/L), ALP (trai 1–30 ngày 75–316 U/L), GGT (0–1 tháng 13–147 U/L) cao, albumin còn bình thường (sơ sinh 35–49 g/L) — tham chiếu theo QĐ 3312/2015, bảng giá trị hóa sinh tr. 790–791. Vàng da ứ mật (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 3.2)."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Kết quả trong bảng.",
+     "ab": 1,
+     "n": "Hữu ích: nước tiểu có bilirubin, khớp với ứ mật (WHO Pocket Book 2013, mục 3.12.1: phân bạc, tiểu sậm).",
+     "bang": {
+      "u_sg": 1.008,
+      "u_ph": 6.0,
+      "u_leu": "âm",
+      "u_nit": "âm",
+      "u_pro": "âm",
+      "u_glu": "âm",
+      "u_ket": "âm",
+      "u_bil": "2+",
+      "u_ubg": "rất thấp",
+      "u_ery": "âm"
+     }
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Bilirubin (++), urobilinogen rất thấp, bạch cầu, nitrit âm.",
+     "ab": 1,
+     "n": "Chấp nhận: thay cho tổng phân tích nước tiểu tại chỗ."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 112 U/L · ALT 84 U/L.",
+     "ab": 1,
+     "n": "Hữu ích cho phiếu chuyển: transaminase tăng trong teo đường mật (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 3.2)."
+    },
+    "inr": {
+     "v": "a",
+     "r": "INR 1,1 (mẫu ngày tuổi 13).",
+     "ab": 0,
+     "n": "Chấp nhận: teo đường mật đến muộn có thể kéo dài thời gian prothrombin (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 3.2); hiện chưa."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Kết quả trong bảng.",
+     "ab": 0,
+     "n": "Chấp nhận: xem lại vì da không đỡ; không gợi ý nhiễm khuẩn nặng, nhưng không thay cho theo dõi lâm sàng (WHO Pocket Book 2013, mục 3.6).",
+     "bang": {
+      "wbc": 12.4,
+      "neu_pct": 40,
+      "neu": 4.96,
+      "lym_pct": 48,
+      "lym": 5.95,
+      "mono_pct": 9,
+      "mono": 1.12,
+      "eos_pct": 2.5,
+      "eos": 0.31,
+      "baso_pct": 0.5,
+      "baso": 0.06,
+      "rbc": 4.7,
+      "hgb": 158,
+      "hct": 0.47,
+      "mcv": 100.0,
+      "mch": 33.6,
+      "mchc": 336,
+      "rdw": 16.2,
+      "plt": 365
+     },
+     "ghi_chu_mau": "Cột tham chiếu in sẵn trên phiếu không dành riêng cho sơ sinh, đọc thận trọng."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 4 mg/L.",
+     "ab": 0,
+     "n": "Chấp nhận: không thay đổi quyết định chuyển."
+    },
+    "cay_dich_da": {
+     "v": "u",
+     "r": "Phòng khám không cấy được; nên lấy dịch bọng nước mới ở tuyến trên trước khi đổi thuốc.",
+     "ab": 1,
+     "n": "Hữu ích: không đỡ sau kháng sinh uống thì cân nhắc gửi phết da (NICE NG153 2020, mục 1.1.12); không được vì chờ cấy mà hoãn chuyển."
+    },
+    "abdus": {
+     "v": "u",
+     "r": "Phòng khám không có siêu âm; làm ở bệnh viện nhận, bé cần nhịn bú ít nhất 3 giờ trước siêu âm.",
+     "ab": 1,
+     "n": "Hữu ích và là bước tiếp theo ở tuyến trên: siêu âm gan mật có chuẩn bị, xem túi mật và dấu hiệu dải xơ tam giác (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 3.2)."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "Sàng lọc máu gót chân ngày thứ 3 bình thường; làm lại cần gửi mẫu, chưa có hôm nay.",
+     "ab": 0,
+     "n": "Chấp nhận để tuyến trên làm: suy giáp nằm trong nguyên nhân vàng da bất thường (WHO Pocket Book 2013, mục 3.12.1)."
+    },
+    "nhom_mau": {
+     "v": "n",
+     "r": "Mẹ O, con O.",
+     "ab": 0,
+     "n": "Không cần: tăng bilirubin trực tiếp không phải tan máu do bất đồng nhóm máu."
+    },
+    "coombs": {
+     "v": "n",
+     "r": "Phòng khám không làm Coombs.",
+     "ab": 0,
+     "n": "Không cần khi vấn đề là ứ mật."
+    },
+    "g6pd": {
+     "v": "n",
+     "r": "Sàng lọc sơ sinh đã bình thường.",
+     "ab": 0,
+     "n": "Không cần."
+    },
+    "pcr_hsv": {
+     "v": "n",
+     "r": "Phòng khám không làm PCR.",
+     "ab": 0,
+     "n": "Không cần: tổn thương không gợi ý herpes."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Vàng da ứ mật sơ sinh nghi teo đường mật bẩm sinh, kèm chốc bọng nước chưa đáp ứng sau 48 giờ cefalexin",
+     "ok": 1,
+     "n": "Phân bạc, tiểu sậm, bilirubin trực tiếp tăng, gan to (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 3.1, 3.2; WHO Pocket Book 2013, mục 3.12.1); da còn mọc bọng mới dù uống đúng."
+    },
+    {
+     "t": "Teo đường mật bẩm sinh (nghi ngờ), chưa nêu phần da",
+     "n": "Nhận ra được vấn đề gấp nhất nhưng còn thiếu một nửa: chốc bọng nước vẫn mọc tổn thương mới sau 48 giờ kháng sinh, phải ghi vào chẩn đoán và phiếu chuyển."
+    },
+    {
+     "t": "Chốc bọng nước không đáp ứng kháng sinh, chỉ cần đổi thuốc; vàng da chờ tự hết",
+     "n": "Bỏ sót ứ mật: đây là chẩn đoán gấp hơn."
+    },
+    {
+     "t": "Vàng da do sữa mẹ",
+     "n": "Bilirubin trực tiếp tăng và phân bạc màu không có trong vàng da lành tính."
+    },
+    {
+     "t": "Vàng da do nhiễm khuẩn huyết sơ sinh",
+     "n": "Bé không sốt, bú tốt, CRP thấp; không giải thích được phân bạc kèm gan chắc. Vẫn theo dõi dấu hiệu nguy hiểm (WHO Pocket Book 2013, mục 3.6, 3.8)."
+    },
+    {
+     "t": "Viêm gan sơ sinh hoặc ứ mật do nguyên nhân khác (nhiễm trùng bào thai, chuyển hóa)",
+     "n": "Là chẩn đoán phân biệt thật, chỉ tách được ở tuyến trên (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 4.2)."
+    },
+    {
+     "t": "Suy giáp bẩm sinh",
+     "n": "Sàng lọc gót chân bình thường; không giải thích tăng bilirubin trực tiếp."
+    },
+    {
+     "t": "Thủy đậu",
+     "n": "Chỉ hai bọng mới ở nếp gấp, không ban nhiều lứa tuổi, không sốt."
+    },
+    {
+     "t": "Nhiễm herpes simplex ở trẻ sơ sinh",
+     "n": "Không chùm mụn nước, niêm mạc lành, toàn trạng tốt."
+    },
+    {
+     "t": "Hội chứng bong vảy da do tụ cầu",
+     "n": "Không đỏ da lan, Nikolsky âm tính."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển ngay trong ngày đến bệnh viện Nhi có khoa gan mật và sơ sinh để siêu âm gan mật, đánh giá teo đường mật",
+     "v": "c",
+     "n": "Trẻ trên 14 ngày còn vàng da thì chuyển (IMCI, QĐ 2341/2024, Bảng kiểm 2); vàng da kèm phân bạc, tiểu sậm là bệnh gan hoặc teo đường mật (WHO Pocket Book 2013, mục 3.12.1); teo đường mật cần mổ càng sớm càng tốt (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 5)."
+    },
+    {
+     "t": "Viết phiếu chuyển đủ: bilirubin toàn phần và trực tiếp kèm ngày lấy, men gan mật, INR, ảnh phân, cỡ gan, diễn tiến bọng nước, thuốc đã dùng gồm cefalexin và thuốc nhỏ mắt có corticoid",
+     "v": "c",
+     "n": "Nơi nhận không phải làm lại từ đầu, và không lặp lại việc chỉ nhìn da."
+    },
+    {
+     "t": "Giữ cefalexin cho tới khi bác sĩ Nhi đánh giá; ghi rõ chốc chưa đỡ sau 48 giờ, đề nghị cấy và đổi theo kháng sinh đồ",
+     "v": "c",
+     "n": "Không cải thiện sau 2–3 ngày thì đổi kháng sinh hoặc chuyển (WHO Pocket Book 2013, mục 3.8); đánh giá lại và nghĩ tới vi khuẩn kháng thuốc (NICE NG153 2020, mục 1.1.9, 1.1.12); chốc kháng thuốc điều trị theo kháng sinh đồ (QĐ 4416/2023, Bệnh chốc mục 3.2.2)."
+    },
+    {
+     "t": "Giải thích thẳng với mẹ và bà: phân bạc màu cho thấy mật có thể không xuống được ruột; chưa khẳng định bệnh, nhưng chờ đầy tháng có thể mất cơ hội mổ",
+     "v": "c",
+     "n": "Teo đường mật cần mổ sớm (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 5). Nói rõ đi đâu, để làm gì thì mẹ mới không thấy bị đẩy đi lần nữa."
+    },
+    {
+     "t": "Trên đường đi giữ ấm vừa phải, tiếp tục bú mẹ, theo dõi dấu hiệu nguy hiểm; không tự cho nhịn bú ở nhà",
+     "v": "c",
+     "n": "Giữ ấm khi chuyển (IMCI, QĐ 2341/2024, Bảng kiểm 3); dấu hiệu nguy hiểm (WHO Pocket Book 2013, mục 3.6). Nhịn bú trước siêu âm do bệnh viện nhận chỉ định (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 3.2)."
+    },
+    {
+     "t": "Gọi điện báo trước nơi nhận, hỏi giờ tiếp nhận và giúp gia đình tính đường đi, bảo hiểm",
+     "v": "a",
+     "n": "Giảm nguy cơ gia đình trì hoãn."
+    },
+    {
+     "t": "Đổi kháng sinh tại phòng khám rồi hẹn lại sau 2–3 ngày",
+     "v": "w",
+     "n": "Chỉ xử lý da, làm chậm đánh giá ứ mật (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 5; IMCI, QĐ 2341/2024, Bảng kiểm 2)."
+    },
+    {
+     "t": "Trấn an vàng da sữa mẹ, dặn phơi nắng, hẹn một tuần sau",
+     "v": "h",
+     "n": "Trễ chẩn đoán teo đường mật làm mất cơ hội dẫn lưu mật (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 3.1, 5; khảo sát ESPGHAN 2024, J Pediatr Gastroenterol Nutr, doi 10.1002/jpn3.12186 – nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Đổi sang co-trimoxazol để phủ tụ cầu kháng methicilin rồi cho về",
+     "v": "h",
+     "n": "Co-trimoxazol có thể gây viêm gan, vàng da, ứ mật và thiếu máu tán huyết (QĐ 708/2015, Hướng dẫn sử dụng kháng sinh, nhóm co-trimoxazol, tr. 33); ở bé đang ứ mật càng không nên."
+    },
+    {
+     "t": "Tiêm bắp ceftriaxone trước khi chuyển",
+     "v": "h",
+     "n": "Không dùng ceftriaxone cho trẻ sơ sinh tăng bilirubin (WHO AWaRe 2022, chú thích phần nhiễm khuẩn huyết); bé không có dấu hiệu nhiễm khuẩn nặng cần liều tiêm trước chuyển."
+    },
+    {
+     "t": "Cho thuốc lợi mật hoặc “mát gan” rồi theo dõi tại phòng khám",
+     "v": "w",
+     "n": "Phẫu thuật Kasai là cách dẫn lưu mật; ursodeoxycholic chỉ nêu trong điều trị sau mổ (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 5, 6.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Vàng da ứ mật ở trẻ sơ sinh 15 ngày tuổi, nghi teo đường mật bẩm sinh.",
+     "Chốc bọng nước chưa đáp ứng sau 48 giờ cefalexin uống đúng, chưa biến chứng, nghĩ tới tụ cầu kháng thuốc.",
+     "Thuốc nhỏ mắt corticoid đã ngưng, mắt không viêm."
+    ],
+    "phan_tich_chan_doan": [
+     "Dữ kiện KHÔNG được giải thích bởi chẩn đoán 1 (chốc): vàng da từ ngày 3 còn ở ngày 15 và lan xuống đùi, cẳng tay; bilirubin trực tiếp 48 µmol/L; phân màu đất sét; tiểu sậm có bilirubin; gan to dần, hơi chắc; ALP, GGT cao. Cả cụm này là ứ mật (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 3).",
+     "Vàng da sữa mẹ, phơi nắng bị loại vì tăng bilirubin trực tiếp và phân bạc. Phân vàng ở lượt trước không loại được teo đường mật: phải nhìn lại mỗi lần khám.",
+     "Teo đường mật chưa chẩn đoán xác định được ở đây: cần siêu âm có chuẩn bị, có khi xạ hình, cộng hưởng từ, sinh thiết gan (QĐ 3312/2015, Teo đường mật bẩm sinh, mục 3.2, 4.1).",
+     "Chốc không đỡ: đã kiểm lại uống đúng liều, đúng ống; xem lại chẩn đoán (thủy đậu, herpes, SSSS không phù hợp) rồi mới nghĩ kháng thuốc (NICE NG153 2020, mục 1.1.8, 1.1.9)."
+    ],
+    "phan_tich_xu_tri": [
+     "Ưu tiên đường mật: chuyển trong ngày, không chờ da khỏi (IMCI, QĐ 2341/2024, Bảng kiểm 2; QĐ 3312/2015, Teo đường mật bẩm sinh, mục 5).",
+     "Một lần chuyển giải quyết cả hai việc: tuyến trên cấy dịch bọng, chọn kháng sinh theo kháng sinh đồ. Không tự đổi thuốc mò ở phòng khám.",
+     "Tránh co-trimoxazol (QĐ 708/2015) và ceftriaxone (WHO AWaRe 2022) ở trẻ sơ sinh đang tăng bilirubin.",
+     "Bé chưa cần cấp cứu, nhưng phải chuyển gấp vì đường mật không chờ được."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Cefalexin (giữ tới khi bác sĩ Nhi đánh giá)",
+      "ham_luong": "Hỗn dịch 125 mg/5 mL",
+      "lieu": "3,5 mL (87,5 mg = 25 mg/kg)/lần × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi 8 giờ",
+      "so_ngay": "Tới khi tuyến trên đổi hoặc ngưng",
+      "ghi_chu": "công thức thuốc sơ sinh Royal Hospital for Women SESLHD, mục cefalexin – nguồn bổ sung tự tìm. Liều theo AWaRe 2022 (125 mg × 2) hoặc QĐ 4416/2023 như lượt trước vẫn được ghi nhận."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Dung dịch",
+      "lieu": "Đắp chỗ đóng vảy",
+      "duong": "Dùng ngoài",
+      "thoi_diem": "Sáng, tối",
+      "so_ngay": "Tới khi hết vảy",
+      "ghi_chu": "QĐ 4416/2023, Bệnh chốc mục 3.2.1."
+     }
+    ],
+    "dan_do": [
+     "Đi ngay hôm nay, mang theo phiếu chuyển, kết quả máu, ảnh phân, tã có phân nếu được, lọ thuốc đang và đã dùng.",
+     "Trên đường vẫn cho bú, ủ ấm vừa phải; bú kém, li bì, sốt, thở mệt, co giật, chảy máu bất thường thì ghé bệnh viện gần nhất (WHO Pocket Book 2013, mục 3.6).",
+     "Đến nơi, nói ngay ba chữ “phân bạc màu”.",
+     "Phòng khám sẽ gọi hỏi thăm trong ngày."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bệnh viện Nhi nhận bé ngay trong ngày. Siêu âm sau nhịn bú: túi mật nhỏ, co kém, có dải xơ tam giác khoảng 4 mm; sinh thiết gan và chụp đường mật xác nhận teo đường mật. Bé được mổ Kasai lúc khoảng 30 ngày tuổi, sau mổ phân vàng trở lại và được hẹn theo dõi gan lâu dài. Cấy mủ ra tụ cầu vàng kháng methicilin, đổi kháng sinh theo kháng sinh đồ, da khô trong khoảng 5 ngày.",
+ "nhieu": [
+  "Ba chẩn đoán cũ (rôm sảy, chàm sữa, thủy đậu) và các lời dặn kèm theo như kiêng tắm, kiêng gió.",
+  "Vệt xanh methylen che một phần tổn thương.",
+  "Ghèn mắt và lọ thuốc nhỏ mắt có corticoid.",
+  "Trời đổi nóng ẩm, bà quấn bé nhiều lớp.",
+  "“Vàng da sữa mẹ, phơi nắng là hết” được nhiều người lặp lại."
+ ],
+ "bai_hoc_bien": [
+  "Đã khám nhiều nơi không khỏi: đừng chọn lại trong các chẩn đoán cũ, hãy khám lại từ đầu, cả trẻ chứ không chỉ chỗ mẹ chỉ.",
+  "Hai chẩn đoán cùng lúc: chốc thấy bằng mắt, vàng da ứ mật phải chủ động đi tìm.",
+  "Không đỡ khi tái khám: kiểm tuân thủ, xem lại chẩn đoán, rồi mới đổi thuốc; đồng thời xem lại mọi vấn đề đang treo.",
+  "Chỉ có xét nghiệm cơ bản: gửi mẫu bilirubin trực tiếp sớm và nhìn phân mỗi lần khám."
+ ],
+ "diem_nho": [
+  "Chốc bọng nước: kháng sinh uống cho mọi ca (NICE NG153 2020, mục 1.1.5).",
+  "Liều cefalexin sơ sinh chia theo ngày tuổi; bảng liều trẻ lớn không bê sang.",
+  "Vàng da quá 14 ngày ở trẻ đủ tháng là bất thường (WHO Pocket Book 2013, mục 3.12.1); đo bilirubin trực tiếp.",
+  "Phân bạc + tiểu sậm + gan to ở trẻ nhỏ: chuyển ngay, nghĩ teo đường mật (QĐ 3312/2015, Teo đường mật bẩm sinh)."
+ ],
+ "nguon": [
+  "QĐ 4416 – Bộ Y tế 2023, Hướng dẫn chẩn đoán và điều trị các bệnh da liễu – TL-0397 – ĐÃ ĐỌC: Bệnh chốc mục 1.2–3.2.2; đối chiếu hội chứng bong vảy da, herpes simplex, thủy đậu.",
+  "NICE NG153 – Impetigo: antimicrobial prescribing, 2020 – TL-0428 – ĐÃ ĐỌC: mục 1.1.1, 1.1.5–1.1.9, 1.1.12, 1.1.15, 1.1.16, Bảng 2, phần lý giải.",
+  "WHO AWaRe antibiotic book 2022 – TL-0018 – ĐÃ ĐỌC: chương 16 (chốc), chú thích ceftriaxone ở trẻ sơ sinh tăng bilirubin.",
+  "WHO Pocket book of hospital care for children 2013 – TL-0250 – ĐÃ ĐỌC: mục 3.6, 3.8, 3.12.1, 3.12.2.",
+  "Bộ Y tế, QĐ 2341/2024, Hướng dẫn xử trí lồng ghép bệnh trẻ em (IMCI) – ĐÃ ĐỌC: Bảng kiểm 2 (vàng da), Bảng kiểm 3 (nhiễm khuẩn tại chỗ).",
+  "QĐ 3312 – Bộ Y tế 2015, Hướng dẫn chẩn đoán và điều trị bệnh thường gặp ở trẻ em – TL-0037 – ĐÃ ĐỌC: Teo đường mật bẩm sinh tr. 399–401; bảng giá trị hóa sinh tr. 790–791.",
+  "QĐ 40 – Bộ Y tế 2015, Hướng dẫn các bệnh về mắt – ĐÃ ĐỌC: thận trọng và biến chứng của corticoid tại mắt.",
+  "QĐ 708 – Bộ Y tế 2015, Hướng dẫn sử dụng kháng sinh – TL-0015 – ĐÃ ĐỌC: nhóm co-trimoxazol.",
+  "QĐ 5642 – Bộ Y tế 2015, Hướng dẫn một số bệnh truyền nhiễm – TL-0038 – ĐÃ ĐỌC: Thủy đậu.",
+  "2024 European guidelines for the management of genital herpes – TL-0412 – ĐÃ ĐỌC: phần trẻ sơ sinh.",
+  "IDSA 2014, skin and soft tissue infections – TL-0270 – ĐÃ ĐỌC: bảng chốc và chú thích liều không dùng cho sơ sinh.",
+  "Royal Hospital for Women (SESLHD), Neonatal Medicines Formulary: cefalexin – nguồn bổ sung tự tìm: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/neomed20cefalexinfullv2.pdf",
+  "ESPGHAN 2024 – Awareness, referral and age at Kasai surgery for biliary atresia in Europe, J Pediatr Gastroenterol Nutr – nguồn bổ sung tự tìm, đọc tóm tắt theo PubMed: https://doi.org/10.1002/jpn3.12186"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 28/12/2026. Chẩn đoán đích: chốc; chẩn đoán thứ hai (bẫy): vàng da ứ mật nghi teo đường mật.",
+  "Liều cefalexin uống theo ngày tuổi sơ sinh không có trong tài liệu đã tải, lấy từ công thức thuốc sơ sinh nước ngoài (nguồn bổ sung). Tuổi tối thiểu dùng mupirocin, tham chiếu AST/ALT ở 13–15 ngày tuổi: không có trong tài liệu đã tải.",
+  "Da dùng mô tả chữ: chưa có ảnh trẻ sơ sinh phù hợp, không lộ mặt, giấy phép rõ."
+ ]
+}
