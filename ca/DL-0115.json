@@ -1,0 +1,830 @@
+{
+ "ma_ca": "DL-0115",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "DL_viem_da_tiep_xuc",
+ "so_cai": {
+  "chuyen_khoa": "Da liễu",
+  "chan_doan_dich": "Viêm da tiếp xúc",
+  "chan_doan_phai_loai_tru": [
+   "Chàm",
+   "Nấm da",
+   "Zona"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Bác sĩ",
+  "yeu_to_khoi_phat": "Sau ăn thức ăn đường phố",
+  "thuoc_dang_dung": "Corticoid tự mua",
+  "ly_do_that_su_den_kham": "Sợ nhồi máu cơ tim"
+ },
+ "benh_nhan": {
+  "ten": "Vũ Đức Hiếu",
+  "tuoi": 29,
+  "gioi": "Nam",
+  "nghe": "Bác sĩ nội trú Ngoại chấn thương chỉnh hình, trực đêm 2–3 buổi/tuần",
+  "can_nang": 70,
+  "chieu_cao": 171,
+  "xung_ho": "Bác sĩ Hiếu xưng 'em', gọi người khám là 'anh chị' (đồng nghiệp); người khám gọi là 'Hiếu' hoặc 'em'.",
+  "tinh_cach": "Nhanh, tự tin, quen tự kê thuốc cho mình, nói bằng thuật ngữ; ngại nhận là mình sợ. Ca mổ sáng mai là chuyện anh nhắc nhiều nhất.",
+  "kieu_nhieu": "Đòi kháng sinh: mở lời đã xin, bị từ chối thì lý lẽ kiểu đồng nghiệp ('mụn nước thế này mai là mủ', 'em làm ngoại em biết nhiễm trùng', 'anh chị cứ cho cephalexin 5 ngày cho chắc', 'không kê thì em tự mua'). Dịu lại khi được giải thích bằng dấu hiệu cụ thể trên chính da mình và được dặn rõ khi nào quay lại.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c9986e",
+   "toc": "#1b1512",
+   "kieuToc": "ngan",
+   "ao": "#3b6ea5",
+   "aoKieu": "polo",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Nổi mảng đỏ rát, ngứa ở ngực trái, tự bôi thuốc không đỡ",
+ "khoa_cls": {
+  "nhom": [
+   "xn"
+  ],
+  "loi_bao": "Ngoài giờ, không có kỹ thuật viên: chưa làm được xét nghiệm, soi nấm, X-quang."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · tối, ngoài giờ",
+   "tiep_don": "Nam 29 tuổi, bác sĩ nội trú, đến phòng khám ngoài giờ lúc 20 giờ. Đăng ký: \"nổi mảng đỏ rát ở ngực trái 3 ngày, đã tự bôi thuốc không đỡ\". Sinh hiệu lúc tiếp đón: mạch 84 l/p, HA 128/80 mmHg, nhiệt độ 36,8 °C, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Bác sĩ Hiếu bị chuyển cấp cứu tim mạch chỉ vì rát ngực trái. Anh ngồi chờ nửa đêm làm ECG, men tim trong khi chỗ đau ấn là tái hiện được và không liên quan gắng sức (ESC 2024 mục 3.1: nên thử tái tạo triệu chứng bằng ấn chẩn). Nỗi sợ tăng thêm, còn mảng ban vẫn chưa được tìm nguyên nhân nên tiếp tục tiếp xúc tác nhân.",
+    "nhap_vien": "Anh Hiếu nhập viện để theo dõi \"nhiễm trùng da, đau ngực\". Không có sốt, không lan tỏa, tổn thương chỉ một mảng nhỏ nên không thuộc thể lan tỏa, nặng (QĐ 4416, Viêm da tiếp xúc mục 3.2.1). Anh mất ca mổ sáng mai, tốn giường và dễ bị cho kháng sinh tiêm không cần thiết.",
+    "chuyen_tuyen": "Anh được giới thiệu lên Da liễu tuyến trên để làm test áp trước khi điều trị. Test áp không làm trên vùng đặt thử đang viêm hoặc vừa bôi corticoid mạnh (ESCD 2026 mục 2.2.1), nên anh đi một chuyến không làm được gì, điều trị chậm thêm và rượu thuốc vẫn tiếp tục được bôi."
+   },
+   "loi_mo": "Chào anh chị, em là Hiếu, nội trú bên Ngoại chấn thương. Ngực trái em nổi mảng đỏ, rát với ngứa ba hôm nay, em bôi thuốc rồi không ăn thua. Chắc nó bội nhiễm rồi, anh chị kê cho em kháng sinh uống với, mai em còn đứng mổ.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "128/80",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Nổi mảng đỏ ở ngực trái 3 ngày, rát khi áo cọ vào, ngứa. Tự bôi thuốc chưa đỡ nên xin kháng sinh.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời gian"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Tối ngày đầu chỉ là vệt đỏ ngứa chạy xuống dưới, hôm sau đậm lên thành mảng, nổi hai mụn nước. Ngứa nhiều hơn rát.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hình thái, diễn tiến, ngứa hay đau"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Tối ban nổi em vừa ăn ốc xào với bún ở quán vỉa hè cổng viện, nên em nghĩ dị ứng đồ ăn.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "am_tinh_an",
+     "noi_dung": "Không mày đay chỗ khác, không sưng môi mắt, không đau bụng, không tiêu chảy. Trước nay ăn ốc không sao, hai bạn ăn cùng cũng bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại dị ứng thức ăn, mày đay"
+    },
+    {
+     "id": "ruou_thuoc",
+     "noi_dung": "Sáu tối nay (lần cuối tối qua) em đổ rượu thuốc xoa bóp ngâm lá, rễ cây (người nhà bệnh nhân tặng, không nhãn) xoa lên ngực dưới bên trái vì tức; rượu chảy xuống, em mặc áo ba lỗ bó đi ngủ luôn. Năm ngoái trẹo gối em cũng xoa loại này vài hôm, không sao.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi trước khi nổi ban có bôi, xoa, đắp, dán gì lên vùng đó (kể cả không phải thuốc trị ban), hoặc hỏi về thuốc nam, dầu xoa. Hỏi \"có bôi thuốc gì chưa\" thì chỉ kể tuýp kem trị ban.",
+     "k": 1,
+     "y": "Tác nhân tiếp xúc: rượu thuốc xoa bóp"
+    },
+    {
+     "id": "corticoid",
+     "noi_dung": "Từ tối nổi ban em mua ở nhà thuốc cổng viện tuýp kem clobetasol propionat 0,05%, bôi sáng tối, được 3 ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Corticoid tự mua: tên, hoạt lực, số ngày"
+    },
+    {
+     "id": "ks_tu_dung",
+     "noi_dung": "Kháng sinh uống hay bôi thì em chưa dùng gì.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tuc_nguc",
+     "noi_dung": "Khoảng 3 tuần nay tức âm ỉ ngực dưới bên trái, tăng khi xoay người, đẩy tay, ấn vào đau; leo 5 tầng cầu thang không tăng, không khó thở, không vã mồ hôi. Em mới tập đẩy ngực lại hơn tháng nay.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi vì sao xoa rượu thuốc ở đó, có đau ngực hay đau nhức gì trước khi nổi ban không.",
+     "k": 1,
+     "y": "Tính chất đau ngực: không liên quan gắng sức, ấn đau"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Ba tuần trước một anh bác sĩ gây mê 34 tuổi cùng kíp bị nhồi máu cơ tim ngay ca trực. Từ đó em cứ sợ cái tức ngực này là tim. Em xoa rượu để thử, nếu đau cơ thì phải đỡ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi điều gì làm em lo nhất, em nghĩ mình bị gì, hoặc hỏi nhẹ nhàng về chuyện đau ngực lần thứ hai.",
+     "k": 1,
+     "y": "Nỗi lo thật: sợ nhồi máu cơ tim"
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Không hút thuốc, không tăng huyết áp, đái tháo đường, mỡ máu; khám sức khỏe nhân viên 6 tháng trước bình thường. Bố mẹ, anh em không ai bệnh tim sớm hay đột tử.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ tim mạch"
+    },
+    {
+     "id": "zona",
+     "noi_dung": "Trước khi nổi ban không có rát bỏng, châm chích hay tê trên da, chỉ tức sâu trong cơ. Hồi nhỏ từng thủy đậu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền triệu zona"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Không sốt, không mệt, không nổi hạch, chưa thấy chảy mủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu bội nhiễm"
+    },
+    {
+     "id": "co_dia",
+     "noi_dung": "Không viêm da cơ địa, hen, viêm mũi dị ứng; nhà không ai bị. Chưa từng dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơ địa dị ứng (loại chàm)"
+    },
+    {
+     "id": "nguoi_khac",
+     "noi_dung": "Phòng trực không ai ngứa giống, không nuôi chó mèo, không làm vườn.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Trực đêm 2–3 buổi một tuần, rửa tay, mang găng nhiều nhưng tay không sao.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "da": {
+     "a": "Mặt trước – bên thành ngực dưới bên trái: mảng đỏ sẫm hơi tím, khoảng 6 × 10 cm, hình thù góc cạnh, bờ khá rõ, có vệt kéo xuống theo hướng chất lỏng chảy; trên mảng có hai mụn nước nhỏ chứa dịch vàng trong; vài dát, chấm đỏ vệ tinh ngoài bờ. Không mủ, không nóng, không phù cứng lan rộng, không bờ vảy hình vòng, không xếp thành chùm dọc khoanh liên sườn.",
+     "k": 1,
+     "hien": "Mặt trước – bên thành ngực dưới bên trái, một mảng khoảng 6 × 10 cm.",
+     "media": [
+      {
+       "vi_tri": "Thành ngực dưới bên trái",
+       "id": "HA-DA-1502",
+       "chu": "Mảng đỏ sẫm hình góc cạnh có vệt kéo xuống dưới, hai mụn nước nhỏ dịch vàng trong, vài chấm đỏ rải quanh."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Ấn đau sụn sườn 6–7 và cơ liên sườn trước bên trái, tái hiện đúng cảm giác tức; đau tăng khi xoay thân và đẩy tay có kháng. Cột sống ngực không đau.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, vẻ lo, không sốt. Thể trạng cân đối (70 kg, 171 cm).",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Môi, mi mắt không phù. Không hạch cổ, hạch nách trái không sờ thấy.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, T1, T2 rõ, không âm thổi, không tiếng cọ màng tim.",
+     "k": 1,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran, không tiếng cọ màng phổi.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "da_dau_mong": {
+     "a": "Kẽ ngón chân, móng tay chân, bẹn không có tổn thương nấm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 84 l/p, trục bình thường, không ST chênh, không sóng Q, không T đảo bất thường.",
+     "n": "Đau ngực đã rõ nguồn thành ngực thì ECG không bắt buộc (ESC 2024, Bảng khuyến cáo 1: ghi ECG cho mọi người đau ngực trừ khi thấy rõ nguyên nhân ngoài tim, I, C). Làm vì người bệnh đang rất sợ tim là hợp lý."
+    },
+    "trop": {
+     "v": "n",
+     "n": "Không gợi ý hội chứng vành cấp; troponin chỉ khi lâm sàng hoặc ECG gợi ý (ESC 2024, Bảng khuyến cáo 1, I, B)."
+    },
+    "soi_nam": {
+     "v": "n",
+     "n": "Không có bờ vảy hình vòng hay lành giữa (QĐ 4416, Bệnh da do nấm sợi mục 2.1); ngoài giờ cũng không có kỹ thuật viên soi."
+    },
+    "test_ap": {
+     "v": "n",
+     "n": "Không làm lúc đang viêm và đang bôi corticoid; hẹn sau khi lành (ESCD 2026 mục 2.2.1)."
+    },
+    "tzanck": {
+     "v": "n",
+     "n": "Hình ảnh không gợi ý zona; ngoài giờ cũng không làm được."
+    },
+    "ctm": {
+     "v": "n",
+     "n": "Không sốt, không dấu nhiễm khuẩn; viêm da tiếp xúc chẩn đoán dựa lâm sàng và yếu tố tiếp xúc (QĐ 4416 mục 2.1.3)."
+    },
+    "crp": {
+     "v": "n",
+     "n": "Không có dấu nhiễm khuẩn."
+    },
+    "cay_dich_da": {
+     "v": "n",
+     "n": "Mụn nước dịch trong, không mủ."
+    },
+    "cxr": {
+     "v": "n",
+     "n": "Không triệu chứng hô hấp, đau tái hiện khi ấn thành ngực."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm da tiếp xúc cấp do rượu thuốc xoa bóp (nghĩ dị ứng), khu trú thành ngực trái, không bội nhiễm; đau thành ngực do cơ – sụn sườn",
+     "ok": 1,
+     "n": "Ban ngứa đúng nơi xoa và theo vệt rượu chảy, khởi phát khoảng 72 giờ sau lần xoa đầu, có mụn nước và chấm vệ tinh (QĐ 4416 mục 2.1.1). Dị ứng hay kích ứng rất khó phân biệt trên lâm sàng (QĐ 4416 mục 2.2.1); test áp giúp phân biệt. Ghi \"viêm da tiếp xúc\" (dị ứng hoặc kích ứng) do rượu thuốc đều đúng."
+    },
+    {
+     "t": "Zona ngực trái",
+     "n": "Zona có tiền triệu rát, châm chích 1–5 ngày, mụn nước thành chùm dọc đường thần kinh, một bên (QĐ 4416, Zona mục 2.1). Ở đây tức sâu đã 3 tuần, ngứa là chính, vệt đi xuống theo dòng rượu, không theo khoanh liên sườn."
+    },
+    {
+     "t": "Nấm da",
+     "n": "Nấm thân: mảng tròn hoặc nhiều cung, có vảy, lành giữa, lan ra xung quanh (QĐ 4416, Bệnh da do nấm sợi mục 2.1). Đã bôi corticoid thì hình ảnh có thể bị biến đổi (DermNet, tinea incognita – nguồn bổ sung), nhưng khởi phát cấp 3 ngày sau xoa rượu không hợp."
+    },
+    {
+     "t": "Chàm (viêm da cơ địa)",
+     "n": "Không tiền sử bản thân, gia đình dị ứng, không mạn tính tái phát, không ở nếp gấp; không đủ tiêu chuẩn Hanifin – Rajka (QĐ 4416, Viêm da cơ địa mục 2.3.1)."
+    },
+    {
+     "t": "Dị ứng thức ăn / mày đay do ăn ở quán vỉa hè",
+     "n": "Tổn thương cố định một chỗ đúng nơi xoa thuốc, có mụn nước; không sẩn phù di chuyển, không phù môi mắt, người ăn cùng không sao. Bữa ăn trùng thời điểm, không có bằng chứng là nguyên nhân."
+    },
+    {
+     "t": "Viêm mô bào / nhiễm khuẩn da",
+     "n": "Không sốt, không nóng, không sưng đau lan, không mủ, không hạch; dịch mụn nước vàng trong không phải mủ."
+    },
+    {
+     "t": "Hội chứng vành cấp / bệnh mạch vành",
+     "n": "Đau tăng khi ấn sườn, không liên quan gắng sức: đều làm giảm khả năng (ESC 2024, Hình 3). Bảng khả năng lâm sàng ESC bắt đầu từ 30 tuổi: nam 30–39, triệu chứng 0–1 điểm, 0–1 yếu tố nguy cơ chỉ khoảng 1% (Hình 4); Hiếu còn trẻ hơn và không có yếu tố nguy cơ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngừng ngay rượu thuốc xoa bóp (và mọi thứ tự xoa, đắp lên vùng này); rửa sạch da, giặt áo ba lỗ đã thấm rượu",
+     "v": "c",
+     "n": "Tìm và loại bỏ căn nguyên là nguyên tắc đầu tiên (QĐ 4416 mục 3.1; DDG 2022 mục 3.2). Không bỏ được tác nhân thì mọi điều trị triệu chứng đều thất bại (QĐ 75/2015, VDTX dị ứng mục 4a)."
+    },
+    {
+     "t": "Corticoid bôi loại mạnh (vd betamethason dipropionat 0,05% kem) 1–2 lần/ngày đến khi lành, không quá 4 tuần, thay cho clobetasol đang tự bôi",
+     "v": "c",
+     "n": "QĐ 4416: thể dị ứng khu trú (mục 3.2.1) dùng loại mạnh ở mặt duỗi, bàn tay, bàn chân; thể kích ứng nhẹ ngoài mặt và nếp gấp (mục 3.2.2) cũng dùng loại mạnh; 1–2 lần/ngày, 2–4 tuần. Bài không ghi riêng vùng thân cho thể dị ứng. DDG 2022 mục 3.3.1.2: corticoid bôi là đầu tay, ưu tiên nhóm chỉ số điều trị TIX ≥ 2, đợt cấp được dùng loại đủ mạnh."
+    },
+    {
+     "t": "Kem dưỡng ẩm không hương liệu bôi nhiều lần trong ngày",
+     "v": "c",
+     "n": "QĐ 4416 mục 3.2.1: kem dưỡng ẩm dùng nhiều lần trong ngày; DDG 2022 mục 3.3.1.1: chăm sóc nền phục hồi hàng rào da là thành phần chính, giai đoạn cấp nên dùng dạng kem, lotion."
+    },
+    {
+     "t": "Không kê kháng sinh; giải thích vì sao và dặn dấu hiệu bội nhiễm cần quay lại",
+     "v": "c",
+     "n": "QĐ 4416 mục 3.2.1: kháng sinh chỉ khi có bội nhiễm. Ở đây không sốt, không mủ, không sưng nóng đau."
+    },
+    {
+     "t": "Trả lời nỗi lo nhồi máu cơ tim: giải thích vì sao đau thành ngực không giống đau tim và dặn kiểu đau ngực phải gọi cấp cứu",
+     "v": "c",
+     "n": "ESC 2024, Hình 3: đau tăng khi ấn sườn, khi nghỉ, kéo dài làm giảm khả năng bệnh mạch vành. Không trả lời được thì người bệnh tiếp tục tự xoa, tự mua thuốc."
+    },
+    {
+     "t": "Hẹn tái khám sau khoảng 1 tuần, sớm hơn nếu lan rộng, mưng mủ, sốt",
+     "v": "c",
+     "n": "Đợt bôi 2–4 tuần (QĐ 4416 mục 3.2.1) cần kiểm tra đáp ứng; mốc 1 tuần là tự chọn."
+    },
+    {
+     "t": "Loratadin 10 mg 1 viên/ngày khi ngứa nhiều",
+     "v": "a",
+     "n": "QĐ 4416 mục 3.2.1: kháng histamin uống để giảm ngứa; liều người lớn theo QĐ 3942/2014 Bảng 3. Kháng histamin thế hệ 2 không hoặc ít gây buồn ngủ (QĐ 3942/2014), hợp người đứng mổ."
+    },
+    {
+     "t": "Đắp dung dịch Jarish khi mụn nước vỡ, rỉ dịch",
+     "v": "a",
+     "n": "QĐ 4416 mục 3.2.1: Jarish đắp vùng ướt, rỉ dịch."
+    },
+    {
+     "t": "Tiếp tục kem clobetasol đang có thêm vài ngày thay vì đổi thuốc",
+     "v": "a",
+     "n": "QĐ 4416 mục 3.2.2 dành loại cực mạnh cho thể nặng; thể nhẹ dùng loại mạnh là đủ. Ngắn ngày ở thân thì chấp nhận được."
+    },
+    {
+     "t": "Hẹn khám Da liễu giờ hành chính làm test áp sau khi lành, mang theo chai rượu thuốc",
+     "v": "a",
+     "n": "ESCD 2026 mục 2.2: test áp cho người nghi dị ứng tiếp xúc; mục 6: thử cả sản phẩm người bệnh mang đến. Không bắt buộc ngay ở đợt đầu đã rõ tác nhân."
+    },
+    {
+     "t": "Tạm giảm bài tập đẩy ngực vài tuần",
+     "v": "a",
+     "n": "Đau tái hiện khi đẩy kháng; không có khuyến cáo riêng trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê kháng sinh uống (cephalexin, amoxicillin-clavulanat…) theo yêu cầu",
+     "v": "w",
+     "n": "Không có bội nhiễm (QĐ 4416 mục 3.2.1). Kê theo yêu cầu thêm nguy cơ tác dụng phụ, kháng thuốc mà không chữa được viêm da."
+    },
+    {
+     "t": "Thêm mỡ kháng sinh (neomycin, gentamicin…) bôi phòng nhiễm trùng",
+     "v": "w",
+     "n": "DDG 2022 mục 3.3.1.7: kháng sinh bôi có nguy cơ gây mẫn cảm và kháng thuốc; khi bội nhiễm cũng ưu tiên dung dịch sát khuẩn."
+    },
+    {
+     "t": "Kem 3 thành phần (corticoid + kháng nấm + kháng sinh) cho chắc",
+     "v": "w",
+     "n": "Không có chỉ định kháng nấm, kháng sinh; thêm chất có thể gây mẫn cảm trên da đang viêm (DDG 2022 mục 3.3.1.7)."
+    },
+    {
+     "t": "Bôi kem kháng histamin để hết ngứa",
+     "v": "w",
+     "n": "DDG 2022 mục 3.3.1.7: tránh kháng histamin bôi vì dễ gây mẫn cảm."
+    },
+    {
+     "t": "Prednisolon uống",
+     "v": "w",
+     "n": "Tổn thương khoảng một bàn tay, không ở mặt, bàn tay, bàn chân, sinh dục, dưới 20% diện tích: không đủ chỉ định (QĐ 4416 mục 3.2.1; DDG 2022 mục 3.3.3.1)."
+    },
+    {
+     "t": "Uống thuốc kháng virus (acyclovir, valacyclovir) phòng khi là zona",
+     "v": "w",
+     "n": "Không có hình ảnh zona: mụn nước thành chùm dọc dây thần kinh (QĐ 4416, Zona mục 2.1)."
+    },
+    {
+     "t": "Chuyển cấp cứu tim mạch ngay",
+     "v": "w",
+     "n": "Đau tái hiện khi ấn, không liên quan gắng sức, không yếu tố nguy cơ; ESC 2024 Bảng khuyến cáo 1 đặt chỉ định chuyển cấp cứu khi lâm sàng hoặc ECG gợi ý hội chứng vành cấp, ở đây không có."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm da tiếp xúc cấp (nghĩ dị ứng, chưa loại kích ứng)",
+     "Tác nhân nghi ngờ: rượu thuốc xoa bóp ngâm thảo dược tự xoa 6 tối",
+     "Khu trú thành ngực dưới bên trái, không bội nhiễm, diện tích nhỏ",
+     "Đã tự bôi clobetasol propionat 0,05% 3 ngày",
+     "Kèm đau thành ngực do cơ – sụn sườn; lo nhồi máu cơ tim"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi theo thứ tự: ban bắt đầu khi nào, lúc đầu hình gì, ngứa hay đau; trước đó đã xoa, đắp, dán gì lên vùng này; đang tự dùng thuốc gì, mấy ngày; vì sao xoa thuốc ở đó; điều gì làm lo nhất. Câu \"đã bôi gì chưa\" chỉ lấy được tuýp kem, không lấy được chai rượu thuốc.",
+     "Khám: hình góc cạnh có vệt chảy xuống là dấu hiệu nguyên nhân từ ngoài. DDG 2022 Bảng 1 và mục 2.2 coi bờ rõ nghiêng về kích ứng, lan ra ngoài nghiêng về dị ứng; QĐ 4416 mục 2.1.1 lại mô tả dị ứng cấp \"ranh giới rõ\". Vì một bên mô tả hình thái giai đoạn cấp, một bên so sánh cơ chế, không dùng bờ rõ hay không để loại trừ.",
+     "Thời gian: nổi ban khoảng 72 giờ sau lần xoa đầu tiên đợt này; đã xoa cùng loại năm ngoái (có thể đã mẫn cảm). Ở người đã mẫn cảm, tổn thương xuất hiện từ 48 giờ (QĐ 4416 mục 2.1.1).",
+     "Loại trừ: zona (không tiền triệu rát bỏng, không chùm mụn nước dọc khoanh), nấm da (không vòng, không vảy rìa), chàm (không cơ địa, không tái phát), dị ứng thức ăn (tổn thương cố định đúng chỗ xoa), nhiễm khuẩn (không sốt, không mủ).",
+     "Đau ngực: ấn tái hiện đúng cơn, tăng khi xoay người, không theo gắng sức, không yếu tố nguy cơ: bệnh mạch vành rất ít khả năng. Khả năng rất thấp (≤ 5%) thì nên hoãn thăm dò thêm (ESC 2024, Bảng khuyến cáo 3, IIa, B; Hình 4).",
+     "Trước khi chốt, dừng lại một nhịp: \"Nếu không phải viêm da tiếp xúc thì là gì?\" Hai thứ không được bỏ sót ở ngực trái là zona và bệnh tim; cả hai đã được hỏi và khám."
+    ],
+    "phan_tich_xu_tri": [
+     "Bỏ tác nhân trước, rồi mới đến thuốc (QĐ 4416 mục 3.1).",
+     "Corticoid bôi loại mạnh ngắn ngày là đủ. Clobetasol thuộc nhóm rất mạnh (AAD-NPF 2021, bảng hoạt lực: nhóm 1); QĐ 4416 mục 3.2.2 dành loại cực mạnh cho thể nặng. Betamethason dipropionat 0,05% kem: nhóm 3 (mạnh).",
+     "Đòi kháng sinh, có thể nói: \"Mình hiểu em sợ mai có mủ trên bàn mổ. Nhưng giờ em không sốt, không nóng đau, dịch trong. Kháng sinh không làm viêm da tiếp xúc hết, mỡ kháng sinh còn dễ gây dị ứng thêm. Thấy mủ, sưng nóng, sốt thì quay lại ngay, mình khám và kê đúng thuốc.\"",
+     "Nỗi lo tim, nói rõ: \"Chỗ em đau, ấn là ra, xoay người thì tăng, leo cầu thang không sao, điện tim (nếu ghi) bình thường: đây là đau thành ngực. Đau đè nặng khi gắng sức, kèm khó thở, vã mồ hôi, hoặc kéo dài không dứt thì gọi cấp cứu.\"",
+     "Ngoài giờ không làm được soi nấm, test áp; quyết định vẫn đủ cơ sở bằng bệnh sử và khám (QĐ 4416 mục 2.1.3: chẩn đoán dựa lâm sàng và yếu tố tiếp xúc)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Betamethason dipropionat",
+      "ham_luong": "Kem 0,05%",
+      "lieu": "Bôi lớp mỏng lên đúng vùng đỏ",
+      "duong": "Bôi",
+      "thoi_diem": "Sáng và tối (1–2 lần/ngày)",
+      "so_ngay": "Đến khi lành (dự kiến khoảng 2 tuần), không quá 4 tuần",
+      "ghi_chu": "Loại mạnh, AAD-NPF 2021 nhóm 3. Ngừng clobetasol. Không băng kín. Theo dõi teo da, giãn mạch (QĐ 4416 mục 3.2.1). Thay được bằng betamethason valerat 0,1% hoặc loại có TIX ≥ 2 (DDG 2022 mục 3.3.1.2)."
+     },
+     {
+      "thuoc": "Kem dưỡng ẩm không hương liệu",
+      "ham_luong": "Kem",
+      "lieu": "Bôi nhiều lần trong ngày",
+      "duong": "Bôi",
+      "thoi_diem": "Cách lần bôi corticoid một lúc",
+      "so_ngay": "Trong đợt bệnh và sau khi lành",
+      "ghi_chu": "QĐ 4416 mục 3.2.1."
+     },
+     {
+      "thuoc": "Loratadin (tùy chọn)",
+      "ham_luong": "Viên 10 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi ngứa nhiều",
+      "so_ngay": "Trong thời gian còn ngứa",
+      "ghi_chu": "QĐ 3942/2014 Bảng 3."
+     }
+    ],
+    "dan_do": [
+     "Không xoa rượu thuốc, dầu nóng, cao dán lên vùng này; giữ lại chai để mang đi test.",
+     "Bôi đúng thuốc được kê, lớp mỏng, không băng dính, không gạc kín; không tự thêm thuốc khác.",
+     "Không cần kiêng ốc hay đồ ăn: chưa có bằng chứng ban này do thức ăn.",
+     "Quay lại ngay nếu có mủ, sưng nóng đau lan, sốt, hoặc ban lan rộng.",
+     "Gọi 115 nếu đau ngực đè nặng quá 15–20 phút không dứt hoặc tái lại dồn dập, kèm khó thở, vã mồ hôi, ngất (ESC 2023 hội chứng vành cấp mục 3.1.1: > 15 phút; QĐ 5332/2020: > 20 phút).",
+     "Tái khám sau khoảng 1 tuần (mốc tự chọn trong đợt bôi 2–4 tuần, QĐ 4416 mục 3.2.1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 7 ngày",
+   "tiep_don": "Tái khám sau 7 ngày, lại vào buổi tối ngoài giờ. Bệnh nhân báo \"không đỡ, ngứa hơn\". Sinh hiệu lúc tiếp đón: mạch 78 l/p, HA 122/78 mmHg, nhiệt độ 36,7 °C, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Anh Hiếu được chuyển Da liễu tuyến trên ngay tối nay vì \"điều trị thất bại\". Nguyên nhân thất bại chưa được hỏi ra nên vẫn tiếp diễn; test áp lúc này cũng không làm được khi đang viêm và đang bôi corticoid mạnh (ESCD 2026 mục 2.2.1). Hẹn khám sau khi lành mới có ích.",
+    "nhap_vien": "Anh nhập viện vì ban lan và ngứa nhiều, có thể bị truyền kháng sinh. Tổn thương vẫn khu trú, không sốt, không mủ, không thuộc thể lan tỏa nặng (QĐ 4416 mục 3.2.1). Anh mất ngày trực và vẫn mang theo thứ đang gây bệnh.",
+    "cap_cuu": "Chuyển cấp cứu vì tưởng phản ứng dị ứng nặng. Không phù môi, không khó thở, không tụt huyết áp. Anh chờ lâu, tốn kém, có nguy cơ bị tiêm corticoid toàn thân không cần thiết (DDG 2022 mục 3.3.3.1: chỉ ít trường hợp mới có chỉ định)."
+   },
+   "loi_mo": "Anh chị ơi, một tuần rồi mà không đỡ, còn loang rộng ra, ngứa không ngủ được. Em bôi thuốc anh chị kê đàng hoàng. Lần này chắc chắn nhiễm trùng, cho em kháng sinh đi.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "122/78",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Mấy hôm đầu bớt rát, từ khoảng ngày thứ tư ngứa dữ, đỏ loang rộng quanh chỗ cũ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Thời điểm xấu đi"
+    },
+    {
+     "id": "bo_ruou",
+     "noi_dung": "Rượu thuốc em bỏ từ hôm khám, áo giặt rồi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã ngừng tác nhân cũ chưa"
+    },
+    {
+     "id": "boi_thuoc",
+     "noi_dung": "Kem anh chị kê em bôi được mỗi ngày một lần, hôm trực quên một buổi; dưỡng ẩm thì ít bôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ thuốc"
+    },
+    {
+     "id": "neomycin",
+     "noi_dung": "Thấy mụn nước, em sợ nhiễm trùng nên từ ngày thứ hai lấy tuýp mỡ neomycin trong tủ nhà, bôi ngày hai lần lên trên.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi ngoài thuốc được kê có bôi, đắp thêm gì không, hoặc xin xem hết các tuýp đang dùng.",
+     "k": 1,
+     "y": "Tiếp xúc mới: mỡ neomycin tự bôi"
+    },
+    {
+     "id": "bang_dinh",
+     "noi_dung": "Sợ áo blouse cọ vào với dây thuốc, em phủ gạc rồi dán băng dính y tế bốn cạnh, thay mỗi ngày.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi có che, băng, dán gì lên chỗ đó, hoặc nhận xét về đường viền thẳng của vùng đỏ.",
+     "k": 1,
+     "y": "Tiếp xúc mới: băng dính, băng kín"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Không sốt, không đau nhức, không chảy mủ, không sưng môi, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bội nhiễm, phản ứng toàn thân"
+    },
+    {
+     "id": "nguc",
+     "noi_dung": "Từ hôm được giải thích em đỡ lo hẳn; chỗ sụn sườn chỉ còn hơi đau khi ấn, leo cầu thang vẫn bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đánh giá lại đau ngực"
+    },
+    {
+     "id": "ban_o_noi_khac",
+     "noi_dung": "Chỗ khác không nổi gì; kẽ chân, bẹn không ngứa.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "an_uong2",
+     "noi_dung": "Em kiêng ốc, hải sản cả tuần mà vẫn thế.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Ngứa về đêm, ngủ chập chờn, hôm qua có gãi.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "da": {
+     "a": "Thành ngực dưới bên trái: mảng cũ bớt nề, hai mụn nước đã xẹp, đóng vảy mỏng; quanh mảng có thêm vùng đỏ mới hình gần chữ nhật khoảng 10 × 13 cm, cạnh thẳng trùng mép gạc – băng dính, trong đó nhiều sẩn và mụn nước li ti, vài sẩn lan ra ngoài khung, có vết gãi. Không mủ, không vảy tiết vàng dày, không nóng, không đau chói, không bờ vảy hình vòng.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, mệt vì mất ngủ, không sốt.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Môi, mi mắt không phù. Không hạch nách.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Còn ấn đau nhẹ sụn sườn 6–7 trái.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Không ran, không rít.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "da_dau_mong": {
+     "a": "Kẽ ngón chân, móng, bẹn bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "soi_nam": {
+     "v": "a",
+     "r": "Không thấy sợi nấm.",
+     "n": "Ngoài giờ không soi được. Nếu sau khi bỏ hết tiếp xúc vẫn không lui hoặc lan có bờ vảy thì soi giờ hành chính: corticoid làm nấm da khó nhận (DermNet, tinea incognita)."
+    },
+    "test_ap": {
+     "v": "n",
+     "n": "Chưa làm khi đang viêm; hẹn sau khi lành, vùng đặt thử không bôi corticoid mạnh trong 14 ngày (ESCD 2026 mục 2.2.1)."
+    },
+    "cay_dich_da": {
+     "v": "n",
+     "n": "Không mủ, không dấu bội nhiễm."
+    },
+    "ctm": {
+     "v": "n",
+     "n": "Không sốt, không dấu nhiễm khuẩn."
+    },
+    "tzanck": {
+     "v": "n",
+     "n": "Không gợi ý zona hay herpes."
+    },
+    "ecg": {
+     "v": "n",
+     "n": "Đau ngực đã lui, chỉ còn ấn đau; không có triệu chứng mới."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm da tiếp xúc chưa khỏi do có tiếp xúc mới: mỡ neomycin tự bôi và băng dính y tế (nghĩ dị ứng), không bội nhiễm",
+     "ok": 1,
+     "n": "Xấu đi từ ngày thứ tư, vùng đỏ mới cạnh thẳng đúng mép băng dính, sẩn mụn nước lan ra. Thuốc bôi kháng sinh và một số băng dính là dị nguyên đã biết (QĐ 4416 mục 1.3); DDG 2022 mục 3.3.1.7 nêu nguy cơ mẫn cảm của kháng sinh bôi. Dị nguyên cụ thể cần test áp xác nhận."
+    },
+    {
+     "t": "Bội nhiễm vi khuẩn",
+     "n": "Không sốt, không mủ, không vảy vàng dày, không nóng đau; ngứa là chính."
+    },
+    {
+     "t": "Nấm da bị corticoid che lấp",
+     "n": "Phải nghĩ đến khi viêm da không lui dù bôi corticoid (DermNet, tinea incognita). Vùng mới có cạnh thẳng theo băng dính, không bờ vảy lan ly tâm; soi khi còn nghi."
+    },
+    {
+     "t": "Zona",
+     "n": "Vùng đỏ theo khung băng dính, không theo đường thần kinh, không đau bỏng."
+    },
+    {
+     "t": "Chàm (viêm da cơ địa)",
+     "n": "Không cơ địa, không tổn thương nơi khác; diễn tiến gắn với tiếp xúc mới."
+    },
+    {
+     "t": "Dị ứng chính kem corticoid được kê",
+     "n": "Có thể gặp và phải nghĩ khi không đỡ (DDG 2022 mục 3.3.1.2). Hiện đã có hai tiếp xúc mới giải thích được; nếu bỏ chúng mà vẫn xấu thì đổi thuốc và test áp."
+    },
+    {
+     "t": "Corticoid bôi không đủ mạnh, cần tăng bậc",
+     "n": "Vấn đề là còn tiếp xúc dị nguyên và bôi chưa đều, chưa phải thuốc yếu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngừng mỡ neomycin, bỏ gạc và băng dính; để da thoáng, mặc áo cotton rộng; không thêm bất cứ thuốc nào ngoài đơn",
+     "v": "c",
+     "n": "Loại bỏ dị nguyên (QĐ 4416 mục 3.1; DDG 2022 mục 3.2)."
+    },
+    {
+     "t": "Tiếp tục corticoid bôi loại mạnh, bôi đủ 2 lần/ngày, phủ cả vùng đỏ mới, đến khi lành, tổng cộng không quá 4 tuần",
+     "v": "c",
+     "n": "QĐ 4416 mục 3.2.1–3.2.2: loại mạnh 1–2 lần/ngày, 2–4 tuần hoặc tới khi lành; đoạn mạn tính mục 3.2.1 dặn không kéo dài quá 4 tuần. Tuần qua mới bôi 1 lần/ngày, có hôm quên."
+    },
+    {
+     "t": "Kem dưỡng ẩm đều, không gãi",
+     "v": "c",
+     "n": "QĐ 4416 mục 3.2.1; DDG 2022 mục 3.3.1.1: dưỡng ẩm không đủ làm kém hiệu quả điều trị."
+    },
+    {
+     "t": "Không kê kháng sinh; giải thích lần nữa và cho thấy chính thuốc kháng sinh tự bôi làm nặng thêm",
+     "v": "c",
+     "n": "Không bội nhiễm (QĐ 4416 mục 3.2.1)."
+    },
+    {
+     "t": "Ghi \"nghi dị ứng neomycin, băng dính, rượu thuốc\" vào hồ sơ; hẹn Da liễu test áp giờ hành chính sau khi lành, mang theo chai rượu, tuýp mỡ, băng dính",
+     "v": "c",
+     "n": "ESCD 2026 mục 2.2: chỉ định khi viêm da không đỡ với điều trị, nghi mẫn cảm thứ phát; mục 6: thử cả sản phẩm người bệnh mang đến. DDG 2022 mục 2.2.1: chẩn đoán dị ứng tiếp xúc dựa test áp."
+    },
+    {
+     "t": "Hẹn tái khám sau khoảng 1 tuần; không lui thì soi nấm, xem lại chẩn đoán và nghĩ dị ứng thuốc bôi",
+     "v": "c",
+     "n": "DDG 2022 mục 3.3.1.2: không đỡ hoặc nặng lên thì xét dị ứng corticoid hay thành phần tá dược; mốc 1 tuần là tự chọn."
+    },
+    {
+     "t": "Loratadin 10 mg 1 viên/ngày cho ngứa",
+     "v": "a",
+     "n": "QĐ 4416 mục 3.2.1; QĐ 3942/2014 Bảng 3."
+    },
+    {
+     "t": "Đổi sang corticoid mạnh khác (vd mometason furoat 0,1% mỡ) phòng khi dị ứng kem đang dùng",
+     "v": "a",
+     "n": "DDG 2022 mục 3.3.1.2: xét dị ứng corticoid khi không đỡ. AAD-NPF 2021: mometason mỡ nhóm 2 (mạnh). Chưa bắt buộc vì đã có nguyên nhân rõ."
+    },
+    {
+     "t": "Kê kháng sinh uống vì ban lan và ngứa",
+     "v": "w",
+     "n": "Lan theo khung băng dính và ngứa là dấu của viêm da tiếp xúc, không phải nhiễm khuẩn; kháng sinh chỉ khi bội nhiễm (QĐ 4416 mục 3.2.1)."
+    },
+    {
+     "t": "Đổi sang mỡ kháng sinh khác cho \"đỡ dị ứng\"",
+     "v": "w",
+     "n": "DDG 2022 mục 3.3.1.7: kháng sinh bôi có nguy cơ gây mẫn cảm."
+    },
+    {
+     "t": "Bôi corticoid rồi băng kín cho thuốc ngấm",
+     "v": "w",
+     "n": "Băng dính đang là một nghi phạm (QĐ 4416, Viêm da tiếp xúc mục 1.3); băng bịt làm tăng hấp thu thuốc (QĐ 4416, Sẩn ngứa mục 3.2.1)."
+    },
+    {
+     "t": "Prednisolon uống cho nhanh hết",
+     "v": "w",
+     "n": "Vẫn khu trú, diện nhỏ, không ở vị trí đặc biệt: chưa đủ chỉ định (QĐ 4416 mục 3.2.1; DDG 2022 mục 3.3.3.1)."
+    },
+    {
+     "t": "Chuyển sang thuốc kháng nấm và ngừng corticoid khi chưa soi",
+     "v": "w",
+     "n": "Không có dấu hiệu nấm da (QĐ 4416, Bệnh da do nấm sợi mục 2.1); ngừng corticoid làm viêm da tiếp xúc kéo dài."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm da tiếp xúc cấp chưa khỏi",
+     "Nguyên nhân thất bại: tiếp xúc mới với mỡ neomycin và băng dính; bôi corticoid chưa đủ lần",
+     "Không bội nhiễm, không có bằng chứng nấm da hay zona",
+     "Đau thành ngực đã lui, hết lo về tim"
+    ],
+    "phan_tich_chan_doan": [
+     "Không đỡ thì đi theo thứ tự: còn tiếp xúc tác nhân cũ không; có tiếp xúc mới không (thuốc tự thêm, băng, áo, găng); bôi có đúng, đủ không; bội nhiễm; chẩn đoán sai (nấm da bị corticoid che, zona); dị ứng chính thuốc được kê.",
+     "Chìa khóa là nhìn hình dạng: cạnh thẳng, góc vuông không do bệnh tự nhiên tạo ra. Hỏi \"em dán, che gì lên đây?\" và xin xem mọi tuýp thuốc.",
+     "Bác sĩ tự chữa cho mình dễ bỏ qua thứ \"không tính là thuốc\": băng dính, tuýp mỡ sẵn trong tủ.",
+     "Chẩn đoán đích không đổi. Dị nguyên nào trong số nghi ngờ thì chỉ test áp mới trả lời; chưa được khẳng định khi chưa thử."
+    ],
+    "phan_tich_xu_tri": [
+     "Sửa đúng nguyên nhân trước khi nghĩ đến tăng bậc thuốc: bỏ neomycin, băng dính; bôi đủ 2 lần mỗi ngày (QĐ 4416 mục 3.2.1).",
+     "Với kháng sinh: \"Em thấy không, vùng đỏ vuông đúng miếng băng, mụn li ti đúng chỗ bôi mỡ. Đó là da phản ứng, không phải vi khuẩn. Thêm kháng sinh là thêm một thứ để dị ứng.\"",
+     "Dị ứng corticoid bôi ít gặp hơn nhưng phải giữ trong đầu: bỏ tiếp xúc mới mà vẫn xấu thì đổi corticoid và test áp (DDG 2022 mục 3.3.1.2).",
+     "Soi nấm, test áp đều phải đợi giờ hành chính; quyết định tối nay không phụ thuộc kết quả đó."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Betamethason dipropionat",
+      "ham_luong": "Kem 0,05%",
+      "lieu": "Bôi lớp mỏng phủ cả mảng cũ và vùng đỏ mới",
+      "duong": "Bôi",
+      "thoi_diem": "Sáng và tối",
+      "so_ngay": "Đến khi lành, không quá 4 tuần tính cả đợt đầu",
+      "ghi_chu": "QĐ 4416 mục 3.2.1. Không băng kín. Nặng thêm dù đã bỏ tiếp xúc mới thì đổi thuốc và test áp."
+     },
+     {
+      "thuoc": "Kem dưỡng ẩm không hương liệu",
+      "ham_luong": "Kem",
+      "lieu": "Bôi nhiều lần trong ngày",
+      "duong": "Bôi",
+      "thoi_diem": "Cách lần bôi corticoid một lúc",
+      "so_ngay": "Kéo dài sau khi lành",
+      "ghi_chu": "QĐ 4416 mục 3.2.1."
+     },
+     {
+      "thuoc": "Loratadin",
+      "ham_luong": "Viên 10 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Khi còn ngứa",
+      "ghi_chu": "QĐ 3942/2014 Bảng 3."
+     }
+    ],
+    "dan_do": [
+     "Bỏ mỡ neomycin, băng dính, rượu thuốc; không bôi thêm gì ngoài đơn.",
+     "Đặt chuông nhắc bôi sáng và tối, mang tuýp thuốc theo khi trực.",
+     "Báo với đồng nghiệp kê đơn: nghi dị ứng neomycin, chờ test áp.",
+     "Quay lại ngay nếu mủ, sưng nóng đau, sốt, phù mặt hoặc ban lan toàn thân.",
+     "Tái khám sau khoảng 1 tuần (mốc tự chọn trong đợt bôi 2–4 tuần, QĐ 4416 mục 3.2.1); sau khi lành hẹn Da liễu test áp, mang theo các sản phẩm nghi ngờ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bỏ mỡ neomycin và băng dính, bôi đủ hai lần mỗi ngày: sau một tuần hết ngứa, sẩn xẹp; khoảng tuần thứ ba da lành, còn vệt thâm nhạt. Sáu tuần sau, test áp ở Da liễu dương tính với neomycin sulfat và rượu thuốc mang theo; băng dính âm tính (vùng đỏ vuông là do mỡ neomycin thấm khắp miếng gạc). Anh Hiếu bỏ chai rượu, ghi dị ứng neomycin vào hồ sơ sức khỏe. Không còn đau ngực, vẫn tập và đứng mổ bình thường.",
+ "nhieu": [
+  "Bữa ốc – bún vỉa hè trùng tối nổi ban: không có mày đay, người ăn cùng không sao, kiêng cả tuần vẫn không đỡ.",
+  "Mụn nước dịch vàng và lời khẳng định 'bội nhiễm' của một bác sĩ: không sốt, không mủ, không nóng đau.",
+  "Rát ngực bên trái kèm mụn nước dễ nghĩ zona; đồng nghiệp bị nhồi máu cơ tim làm người bệnh nghĩ tới tim.",
+  "Tuýp kem clobetasol được kể ngay, che mất câu chuyện chai rượu thuốc."
+ ],
+ "bai_hoc_bien": [
+  "Đòi kháng sinh: không cãi bằng nguyên tắc chung; chỉ vào dấu hiệu trên da (không nóng, không mủ), nói rõ cái hại (mỡ kháng sinh gây dị ứng) và hẹn mốc quay lại.",
+  "Người bệnh là bác sĩ: vẫn hỏi đủ như mọi người, kể cả \"đã xoa, dán gì\"; đừng để thuật ngữ của họ thay cho bệnh sử.",
+  "Không đỡ ở lượt 2: chạy đủ quy trình thất bại (tác nhân cũ, tiếp xúc mới, tuân thủ, bội nhiễm, sai chẩn đoán, dị ứng thuốc kê) trước khi tăng thuốc.",
+  "Sợ nhồi máu cơ tim là lý do thật: hỏi \"em lo nhất điều gì\" và trả lời bằng đặc điểm đau, khám, ECG.",
+  "Ngoài giờ không có kỹ thuật viên: chẩn đoán viêm da tiếp xúc là lâm sàng; hẹn soi nấm, test áp đúng lúc."
+ ],
+ "diem_nho": [
+  "Viêm da tiếp xúc chẩn đoán bằng lâm sàng và yếu tố tiếp xúc; test áp xác định dị nguyên (QĐ 4416 mục 2.1.3).",
+  "Điều trị: bỏ căn nguyên, corticoid bôi đúng hoạt lực theo vị trí, phục hồi hàng rào da; kháng sinh chỉ khi bội nhiễm (QĐ 4416 mục 3).",
+  "Hình góc cạnh, cạnh thẳng, vệt chảy gợi ý nguyên nhân từ bên ngoài.",
+  "Không đỡ: nghĩ còn tiếp xúc, tiếp xúc mới, dị ứng chính thuốc bôi (DDG 2022 mục 3.3.1.2).",
+  "Đau ngực ấn tái hiện vẫn phải hỏi tính chất gắng sức và nguy cơ trước khi trấn an (ESC 2024 Bảng khuyến cáo 1)."
+ ],
+ "nguon": [
+  "BYT – QĐ 4416/QĐ-BYT 2023, Hướng dẫn chẩn đoán và điều trị các bệnh da liễu – TL-0397 – Viêm da tiếp xúc (mục 1.3, 2, 3, 4); Zona mục 2.1; Bệnh da do nấm sợi mục 2.1; Viêm da cơ địa mục 2.3.1; Sẩn ngứa mục 3.2.1.",
+  "BYT – QĐ 75/QĐ-BYT 2015, Bệnh da liễu – Viêm da tiếp xúc dị ứng mục 4a.",
+  "DDG – German S1 guideline: Contact dermatitis 2022 – TL-0422 – Bảng 1; mục 2.2; 2.2.1; 3.2; 3.3.1.1; 3.3.1.2; 3.3.1.7; 3.3.3.1.",
+  "ESCD Guideline for Diagnostic Patch Testing 2026 – TL-0401 – mục 2.2, 2.2.1, 6.",
+  "ESC 2024 Guidelines for chronic coronary syndromes – TL-0304 – Hình 3, Bảng khuyến cáo 1, mục 3.2.",
+  "ESC 2023 Guidelines for acute coronary syndromes – TL-0069 – mục 3.1.1.",
+  "BYT – QĐ 5332/QĐ-BYT 2020, bệnh mạch vành – TL-0032.",
+  "BYT – QĐ 3942/QĐ-BYT 2014, Dị ứng – miễn dịch lâm sàng – Bảng 3.",
+  "Joint AAD-NPF guidelines, psoriasis topical therapy 2021 – TL-0425 – bảng hoạt lực corticoid bôi.",
+  "Nguồn bổ sung tự tìm: DermNet, Tinea incognita – https://dermnetnz.org/topics/tinea-incognita"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 28/12/2026. Ảnh HA-DA-1502 (SCIN, case -6056787988290380741, nhãn viêm da tiếp xúc; đã xem, không lộ mặt, hình xăm, chữ, trang sức). Ảnh cận cảnh không có mốc giải phẫu; vị trí ngực trái là thiết kế ca. Lượt 2 mô tả bằng lời vì không có ảnh khớp.",
+  "Theo sổ mâu thuẫn: hoạt lực corticoid ở thân người lớn (TH-0615), bờ tổn thương (DL-0107), ngưỡng thời gian đau ngực (TH-0384), corticoid toàn thân (DL-0085).",
+  "Đã đọc: TL-0397 (Viêm da tiếp xúc, Zona, Nấm sợi, Viêm da cơ địa), QĐ 75/2015, TL-0422, TL-0401, TL-0304, TL-0069, TL-0032, TL-0425, QĐ 3942/2014.",
+  "Thiếu trong tài liệu đã tải: corticoid cho viêm da tiếp xúc dị ứng ở riêng vùng thân; mốc tái khám; nấm da bị corticoid che (dùng DermNet); thành phần rượu thuốc; thay đổi bài tập trong đau thành ngực."
+ ]
+}
