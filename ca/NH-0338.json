@@ -1,0 +1,990 @@
+{
+ "ma_ca": "NH-0338",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2027-01-02)",
+ "benh": "NH_viem_tai_giua_cap_so_sinh_2_luot",
+ "so_cai": {
+  "chuyen_khoa": "Nhi ngoại trú",
+  "chan_doan_dich": "Viêm tai giữa cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm xương chũm",
+   "Viêm màng não"
+  ],
+  "nhom_tuoi": "Sơ sinh (0–28 ngày)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Hai chẩn đoán cùng lúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nam",
+  "nghe_nghiep": "Trẻ nhũ nhi (sơ sinh)",
+  "yeu_to_khoi_phat": "Phơi nắng lâu (bà nội phơi bé ngoài sân khoảng 40 phút theo tập quán, hôm trước khi đi khám)",
+  "thuoc_dang_dung": "Thuốc tránh thai đang dùng (mẹ đang cho bú, uống viên chỉ có progestin)",
+  "ly_do_that_su_den_kham": "Vấn đề tâm lý giấu sau triệu chứng (mẹ kiệt sức, buồn sau sinh, sợ mình làm con bệnh)"
+ },
+ "benh_nhan": {
+  "ten": "Lê Đình Bảo Lâm",
+  "tuoi": 0.04,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi (sơ sinh)",
+  "can_nang": 3.4,
+  "chieu_cao": 51,
+  "xung_ho": "Bé trai sơ sinh chỉ khóc, ngủ, bú. Mẹ (chị Kiều, 23 tuổi) bế bé và kể bệnh: gọi bác sĩ là 'bác sĩ', xưng 'em', gọi bé là 'cu Lâm'. Bà nội (bà Hậu, 58 tuổi) đi cùng, xưng 'bà', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Chị Kiều: con đầu, công nhân may đang nghỉ thai sản, nói nhỏ, hay cúi mặt, trả lời 'dạ' cho qua, mắt đỏ. Bà Hậu: nhanh miệng, thương cháu, tin cách chăm ngày xưa, hay đáp thay con dâu. Chồng chị (anh Tuấn) làm phụ hồ, thu nhập bấp bênh.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: chị Kiều mở đầu đã xin 'đừng thử máu nhiều', hỏi giá từng thứ, muốn lấy thuốc về. Cách gỡ: nói rõ xét nghiệm nào đổi được quyết định, xét nghiệm nào bỏ được, và quyền lợi bảo hiểm y tế của trẻ dưới 6 tuổi. Chị chỉ nói thật về thuốc đã mua và về bản thân khi được hỏi riêng, nhẹ nhàng.",
+  "nguoi_nha": "Mẹ bé (chị Kiều) và bà nội (bà Hậu). Hầu hết câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha), bà hay chen vào; bé chỉ khóc.",
+  "ten_nguoi_nha": "Mẹ bé (chị Kiều) và bà nội (bà Hậu)",
+  "ngoai_hinh": {
+   "da": "#eebd9b",
+   "toc": "#1d1512",
+   "kieuToc": "tre",
+   "ao": "#f3e3c3",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e3b08c",
+    "toc": "#231813",
+    "kieuToc": "bui",
+    "ao": "#b9cbe0",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé trai 15 ngày tuổi nóng, quấy, bú kém sau một buổi phơi nắng; mẹ xin thuốc về uống.",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · nóng, quấy, bú kém sau buổi phơi nắng (bé 15 ngày tuổi)",
+   "tiep_don": "Bé trai 15 ngày tuổi, mẹ (chị Kiều) và bà nội đưa đến lúc 8 giờ 30 vì nóng, quấy khóc, bú kém từ chiều qua, sau buổi phơi nắng. Sinh thường đủ tháng, cân lúc sinh 3,2 kg, nay 3,4 kg, bú mẹ. Sinh hiệu: nhiệt (nách) 38,2 °C, mạch 170 l/p, nhịp thở 52 l/p, SpO₂ 98%.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Cho bé Lâm về vì 'nóng do phơi nắng', kèm thuốc hạ sốt hoặc kháng sinh uống cho tai: bé 15 ngày, từ 38 °C là nhóm nguy cơ cao (NICE NG143 mục 1.2.12), phải cấy máu, lấy nước tiểu, chọc dò tủy và tiêm kháng sinh (mục 1.5.3–1.5.6; AAP 2021 KAS 1–6). Nếu kèm nhiễm khuẩn huyết hay viêm màng não thì thuốc uống không đủ, mà dấu hiệu nặng ở sơ sinh rất kín (bú kém, li bì, hạ thân nhiệt: WHO 2013 mục 3.6). Cả nhà đã tin là do nắng nên dễ chậm quay lại.",
+    "theo_doi": "Giữ bé ở phòng khám vài giờ, cởi áo cho 'hạ nắng' rồi đo lại, hết nóng thì cho về: nhiệt giảm sau vài giờ không cho phép phân biệt bệnh nặng hay nhẹ (NICE NG143 mục 1.1.6: phải coi trọng sốt người nhà ghi nhận). Mất giờ lấy cấy và dùng kháng sinh, trong khi phòng khám không có nhân viên theo dõi sơ sinh qua đêm (AAP 2021 KAS 6). Mẹ càng lo, càng tự trách.",
+    "chuyen_tuyen": "Chuyển bé đi bệnh viện Nhi tỉnh ngay là quá tay: bệnh viện này có khoa Nhi, cấy máu, chọc dò tủy và kháng sinh tiêm, đủ làm đúng quy trình (NICE NG143 mục 1.5.3–1.5.6; AAP 2021 KAS 6 chỉ đòi nơi có nhân viên quen chăm sơ sinh). Một chặng xe với bé đang sốt làm lùi giờ lấy cấy, có nguy cơ nhiễm lạnh (WHO 2013 mục 3.10.1), và gia đình khó khăn phải gánh thêm tiền đi lại, dễ bỏ về."
+   },
+   "loi_mo": "Bác sĩ ơi, hôm qua bà nội đem cu Lâm phơi nắng hơi lâu, từ chiều nó nóng, quấy, bú chút xíu lại nhả. Chắc tại nắng quá phải không bác sĩ? Nhà em đang kẹt, bác sĩ cho thuốc về uống được không, đừng thử máu nhiều nha.",
+   "sinh_hieu": {
+    "mach": 170,
+    "ha": "Không đo",
+    "nhiet": "38,2 (nách)",
+    "nhip_tho": 52,
+    "spo2": 98,
+    "canh_bao": [
+     "mach",
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Từ chiều qua bé quấy, khóc nhiều khi đặt nằm, bú vài phút rồi nhả; người sờ nóng. Bà nội nói do phơi nắng nên cho bé nằm quạt, chờ tự mát.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "phoi_nang",
+     "noi_dung": "Hỏi kỹ: khoảng 9 giờ sáng qua bà bế bé ra sân phơi chừng 40 phút 'cho cứng xương'. Vào nhà người bé đỏ và ấm, lát sau hết đỏ; tối và sáng nay vẫn nóng dù nằm trong nhà thoáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phơi nắng lâu; sốt còn kéo dài sau khi đã vào nhà nhiều giờ"
+    },
+    {
+     "id": "nhiet_do",
+     "noi_dung": "Mẹ đo nách bằng nhiệt kế điện tử: 38,3 °C lúc 22 giờ tối qua, 38,1 °C lúc 5 giờ sáng nay. Chưa cho thuốc hạ sốt nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt đã đo ở nhà"
+    },
+    {
+     "id": "mui_tai",
+     "noi_dung": "Bố bé sổ mũi khoảng 6 ngày trước; bé nghẹt mũi 3 ngày nay. Bé khóc hơn khi nằm nghiêng bên phải. Không chảy mủ tai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhiễm hô hấp trên, triệu chứng tai"
+    },
+    {
+     "id": "erythro",
+     "noi_dung": "Ba hôm trước thấy bé nghẹt mũi, chị sợ viêm phổi nên tự ra tiệm thuốc mua erythromycin gói 250 mg, mỗi lần 1/4 gói, ngày 3 lần, uống 3 ngày (liều cuối tối qua). Chị sợ bị mắng nên không nói.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Tự dùng macrolid lúc 12–14 ngày tuổi",
+     "dieu_kien_lo": "Chỉ khai khi bác sĩ hỏi cụ thể 'ngoài sữa mẹ bé có uống thuốc gì, mua ở đâu' bằng giọng không trách, hoặc hỏi riêng khi bà không nghe."
+    },
+    {
+     "id": "tro",
+     "noi_dung": "Hai hôm nay thỉnh thoảng trớ một ít sữa sau bú, 2–3 lần/ngày, chảy ra mép, không vọt xa, không màu xanh.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Trớ ít, chưa vọt"
+    },
+    {
+     "id": "bu_tieu",
+     "noi_dung": "24 giờ qua bú khoảng 6 cữ (mọi hôm 9–10 cữ), 5 tã ướt (mọi hôm 7–8), phân vàng sệt 3 lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú kém, số tã"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Không co giật, không tím, không ngưng thở, vẫn đánh thức được, không nôn xanh, không tiêu máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm khác"
+    },
+    {
+     "id": "chu_sinh",
+     "noi_dung": "Sinh thường 39 tuần, khóc ngay, về nhà ngày thứ 2. Mẹ không sốt khi sinh. Đã tiêm viêm gan B và lao. Rốn đã rụng, khô.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Chu sinh"
+    },
+    {
+     "id": "thuoc_me",
+     "noi_dung": "Lúc xuất viện sản, chị được kê viên tránh thai loại chỉ có progestin cho mẹ cho bú, uống đều mỗi ngày. Bà Hậu nói 'uống thuốc đó sữa nóng, con quấy là phải'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc mẹ đang dùng khi cho bú"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Anh Tuấn chờ lương, trong ví còn ít tiền. Chị hỏi xét nghiệm nào cần nhất, cái nào bỏ được, bé chưa có thẻ bảo hiểm thì sao (còn giữ giấy chứng sinh).",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nhiễu: thiếu tiền",
+     "nhieu": 1
+    },
+    {
+     "id": "me",
+     "noi_dung": "Từ khi sinh chị gần như không ngủ, ăn ít, hay khóc một mình, thấy mình không biết làm mẹ, sợ bế con sai; bà chê nên càng tủi. Chị đi khám một phần vì sợ mình đã làm con bệnh (mua thuốc, để bà phơi). Chị không có ý nghĩ làm hại bản thân hay con.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: mẹ cần được giúp",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ mời bà ra ngoài hoặc hỏi riêng, hỏi thăm chính chị (ngủ, khí sắc, lo lắng) và hỏi thẳng, nhẹ nhàng về ý nghĩ làm hại mình hay con."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh khi đánh thức, khóc to vừa, mút yếu hơn bình thường. Da hồng, ấm nóng, không vàng da, không tím. Niêm mạc ẩm, đổ đầy mao mạch 2 giây. Đo lại: nách 38,2 °C, hậu môn 38,5 °C. Cân 3,4 kg.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Tai phải: màng nhĩ đỏ, đục, phồng, mất tam giác sáng và mốc cán búa, kém di động; chưa thủng. Tai trái: màng nhĩ xám hồng, thấy mốc. Mũi nghẹt, dịch nhầy trong. Họng đỏ nhẹ.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng, mềm. Cổ mềm. Sau tai hai bên không sưng, không đỏ, vành tai không bị đẩy ra trước.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 170 l/p, T1 T2 rõ, không âm thổi. Mạch bẹn hai bên đều, bắt rõ.",
+     "k": 0,
+     "hien": "Tim đều, tần số 170 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 52 l/p, đều. Không rút lõm lồng ngực, không rên, không phập phồng cánh mũi. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 52 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không sờ thấy khối, không thấy sóng nhu động. Gan lách không to. Rốn khô, sạch.",
+     "k": 0
+    },
+    "da": {
+     "a": "Mặt và lưng không bỏng nắng, không ban, không chấm xuất huyết, không mụn mủ.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Trương lực tốt, cử động đều bốn chi, phản xạ Moro và nắm còn, mút yếu hơn. Không co giật.",
+     "k": 1
+    },
+    "quan_sat_bu_me": {
+     "a": "Ngậm bắt vú được, mút chừng 4–5 phút rồi nhả ra khóc, nghẹt mũi làm bé ngắt quãng. Sau bú trớ một ít sữa ở mép, không vọt.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 3,4 kg (lúc sinh 3,2 kg), dài 51 cm.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Khám mẹ (hỏi riêng): khí sắc trầm, khóc khi nói về con, tự trách, mất ngủ, ăn ít; tiếp xúc được, không có hoang tưởng hay ảo giác. Thang Edinburgh (EPDS): 12/30, câu 10 (ý nghĩ tự làm hại) trả lời 'không bao giờ'. Không có ý nghĩ làm hại con.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 16,8 G/L (neu 62%, ANC 10,4 G/L; lym 29%) · Hb 162 g/L · TC 340 G/L",
+     "n": "NICE NG143 mục 1.5.3. ANC vượt ngưỡng 4.000–5.200/mm³ của AAP 2021 (Hình 1 chú thích b).",
+     "bang": {
+      "wbc": 16.8,
+      "neu_pct": 62,
+      "neu": 10.42,
+      "lym_pct": 29,
+      "lym": 4.87,
+      "mono_pct": 7,
+      "mono": 1.18,
+      "eos_pct": 2,
+      "eos": 0.34,
+      "baso_pct": 0,
+      "baso": 0,
+      "hgb": 162,
+      "hct": 0.48,
+      "plt": 340
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn; khoảng tham chiếu sơ sinh: không có trong tài liệu đã tải."
+    },
+    "crp": {
+     "v": "e",
+     "r": "CRP 28 mg/L",
+     "n": "NICE NG143 mục 1.5.3; trên ngưỡng 20 mg/L của AAP 2021 (Hình 1 chú thích b). CRP bình thường cũng không cho phép bỏ cấy.",
+     "bang": {
+      "crp": 28
+     }
+    },
+    "ua": {
+     "v": "e",
+     "r": "Nước tiểu qua thông tiểu: bạch cầu âm, nitrit âm, soi không thấy bạch cầu đáng kể.",
+     "n": "Rẻ, đổi được quyết định: NICE NG143 mục 1.5.3; AAP 2021 KAS 1 (lấy qua thông tiểu hoặc chọc trên xương mu, cấy nếu dương tính).",
+     "bang": {
+      "u_sg": 1.008,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_ery": "Âm tính"
+     }
+    },
+    "cay": {
+     "v": "e",
+     "r": "Đã cấy máu trước liều kháng sinh đầu. Chưa có kết quả trong buổi khám.",
+     "n": "NICE NG143 mục 1.5.3; AAP 2021 KAS 2; WHO 2013 mục 3.8."
+    },
+    "cho_dich_nao_tuy": {
+     "v": "e",
+     "r": "Làm tại khoa Nhi trước kháng sinh: dịch trong; tế bào, protein, đường trong giới hạn theo tuổi; nhuộm Gram không thấy vi khuẩn. Cấy chờ.",
+     "n": "NICE NG143 mục 1.5.4–1.5.5 (mọi trẻ dưới 1 tháng có sốt); AAP 2021 KAS 4. Không được bỏ vì thiếu tiền."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "Đường huyết mao mạch 3,8 mmol/L",
+     "n": "Bú kém: kiểm tra đường; dưới 2,2 mmol/L mới phải bù ngay (WHO 2013 mục 3.6)."
+    },
+    "pct": {
+     "v": "a",
+     "r": "Procalcitonin 0,7 ng/mL",
+     "n": "AAP 2021 KAS 3: có thể làm (khuyến cáo yếu); bỏ được khi gia đình thiếu tiền vì ở 8–21 ngày quy trình không đổi theo kết quả."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Phim phổi không thấy tổn thương.",
+     "n": "NICE NG143 mục 1.5.3: chỉ chụp khi có dấu hiệu hô hấp; bé không thở nhanh, phổi trong."
+    },
+    "xq_schuller": {
+     "v": "a",
+     "r": "Thông bào xương chũm hai bên sáng, không hủy xương.",
+     "n": "Không cần thường quy khi không nghi biến chứng (WHO AWaRe 2022, mục viêm tai giữa cấp); QĐ 5643 mục 4.3.3 khuyên chụp trong khi dùng kháng sinh. Chụp không sai nhưng hôm nay phim không đổi xử trí, bỏ được khi thiếu tiền."
+    },
+    "ct_xuong_thai_duong": {
+     "v": "n",
+     "r": "Không chụp.",
+     "n": "Không có dấu hiệu viêm xương chũm (WHO 2013 mục 6.7.1); tốn tiền và bức xạ."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không chụp.",
+     "n": "Không có dấu thần kinh; viêm màng não được đánh giá bằng dịch não tủy (WHO 2013 mục 3.9)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Siêu âm bụng kèm môn vị: gan, thận bình thường; cơ môn vị dày 2,2 mm, ống môn vị 12 mm, sữa qua môn vị.",
+     "n": "Chưa nôn vọt nên chưa bắt buộc. Một lần siêu âm chưa đạt tiêu chuẩn không loại trừ hẹp môn vị về sau; ở trẻ ≤ 21 ngày số đo có thể còn thấp hơn ngưỡng (Leaphart 2008)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tai giữa cấp tai phải ở sơ sinh 15 ngày tuổi có sốt và bú kém (không do phơi nắng): chưa loại trừ nhiễm khuẩn xâm lấn, cần quy trình sốt sơ sinh",
+     "ok": 1,
+     "n": "Màng nhĩ đỏ, đục, phồng (WHO 2013 mục 6.7.2; QĐ 5643, Viêm tai giữa cấp mục 3.1.1); sốt 38,1–38,3 °C nhiều giờ sau khi đã vào nhà; dưới 3 tháng từ 38 °C là nguy cơ cao (NICE NG143 mục 1.2.12); chẩn đoán viêm tai giữa không đưa bé ra khỏi quy trình sốt (AAP 2021, phần đối tượng)."
+    },
+    {
+     "t": "Tăng thân nhiệt đơn thuần do phơi nắng",
+     "n": "Sốt còn sau nhiều giờ ở trong nhà, đo lại vẫn 38,2 °C, có màng nhĩ viêm và bú kém."
+    },
+    {
+     "t": "Viêm màng não",
+     "n": "Thóp phẳng, trương lực tốt, nhưng ở sơ sinh dấu hiệu kín; dịch não tủy là cách loại trừ (WHO 2013 mục 3.9; NICE NG143 mục 1.5.4)."
+    },
+    {
+     "t": "Viêm xương chũm",
+     "n": "Không sốt cao kèm sưng đau sau tai đẩy vành tai (WHO 2013 mục 6.7.1)."
+    },
+    {
+     "t": "Viêm mũi họng do virus đơn thuần (lây từ bố)",
+     "n": "Giải thích nghẹt mũi, không giải thích màng nhĩ phồng và không cho phép bỏ quy trình sốt."
+    },
+    {
+     "t": "Hẹp phì đại môn vị",
+     "n": "Chưa có bằng chứng (trớ ít, không vọt, đang tăng cân) nhưng đã uống erythromycin lúc dưới 6 tuần: phải theo dõi (CDC STI 2021; AAO 2018)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không gán sốt cho phơi nắng: lấy số đo ở nhà và đo lại (nách bằng nhiệt kế điện tử theo NICE, hoặc hậu môn theo AAP)",
+     "v": "c",
+     "n": "NICE NG143 mục 1.1.2, 1.1.6, 1.2.12; AAP 2021 (sốt hậu môn từ 38,0 °C, kể cả đo ở nhà trong 24 giờ)."
+    },
+    {
+     "t": "Nhập khoa Nhi của bệnh viện ngay, mẹ ở cùng cho bú",
+     "v": "c",
+     "n": "NICE NG143 mục 1.5.2, 1.5.6; AAP 2021 KAS 6; WHO 2013 mục 3.8; QĐ 2341/2024 mục 2.2.2 (bú kém, sốt là dấu hiệu bệnh nặng)."
+    },
+    {
+     "t": "Trước kháng sinh: công thức máu, CRP, cấy máu, nước tiểu qua thông tiểu, chọc dò tủy",
+     "v": "c",
+     "n": "NICE NG143 mục 1.5.3–1.5.5; AAP 2021 KAS 1–4."
+    },
+    {
+     "t": "Kháng sinh tiêm ngay sau khi lấy mẫu: ampicillin cộng gentamicin, hoặc cộng ceftazidime (AAP), hoặc cộng cephalosporin thế hệ 3 (NICE)",
+     "v": "c",
+     "n": "AAP 2021 KAS 5, Bảng 3 (8–21 ngày); WHO 2013 mục 3.8; NICE NG143 mục 1.5.7. Liều ở đơn thuốc."
+    },
+    {
+     "t": "Xếp ưu tiên khi thiếu tiền: giữ xét nghiệm đổi được quyết định, bỏ X-quang phổi, phim xương chũm, CT, procalcitonin; đưa giấy chứng sinh để hưởng bảo hiểm y tế trẻ em, nhờ bộ phận công tác xã hội",
+     "v": "c",
+     "n": "NICE NG143 mục 1.5.3 (X-quang chỉ khi có dấu hô hấp). Trẻ dưới 6 tuổi thuộc nhóm được BHYT chi trả 100% (LuatVietnam); chưa có thẻ thì xuất trình giấy chứng sinh (Nghị định 188/2025/NĐ-CP, Điều 37, qua Cổng xây dựng chính sách Chính phủ) – nguồn bổ sung tự tìm."
+    },
+    {
+     "t": "Ngừng erythromycin, ghi vào bệnh án; dặn mẹ và khoa theo dõi nôn vọt, đòi bú lại sau nôn, sụt cân (hẹp phì đại môn vị), ghi vào giấy ra viện",
+     "v": "c",
+     "n": "CDC STI 2021 và AAO Conjunctivitis PPP 2018: erythromycin uống liên quan hẹp phì đại môn vị ở trẻ dưới 6 tuần, cần theo dõi; WHO 2013 mục 9.2.2 (nôn vọt không mật, 3–6 tuần)."
+    },
+    {
+     "t": "Mẹ tiếp tục viên tránh thai chỉ có progestin và tiếp tục cho bú; giải thích thuốc không phải nguyên nhân sốt, quấy",
+     "v": "c",
+     "n": "US MEC 2024 (cho bú, dưới 21 ngày sau sinh: viên progestin mức 2); WHO MEC lần 6 (dưới 6 tuần: mức 2). Dùng được, không ngừng cho bú."
+    },
+    {
+     "t": "Hỏi riêng mẹ, sàng lọc trầm cảm sau sinh (EPDS), hỏi thẳng ý nghĩ làm hại mình hoặc con; đánh giá xác nhận, hẹn chuyên khoa tâm lý – tâm thần, huy động chồng và bà hỗ trợ khi mẹ đồng ý",
+     "v": "c",
+     "n": "USPSTF 2023 (sàng lọc trầm cảm cả người sau sinh, EPDS; dương tính phải đánh giá tiếp); ICD-11 6E20; NICE NG222 mục 1.2.8. Ngưỡng tham khảo: một thử nghiệm được Canadian Task Force 2025 trích dùng EPDS ≥ 10 hoặc có ý tưởng tự sát ở câu 10; ngưỡng bản tiếng Việt: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn bà ngừng phơi nắng bé trong đợt bệnh, giữ bé khô, mặc vừa đủ, không ủ; nói rõ sốt không được coi là 'do nắng' nếu chưa khám",
+     "v": "c",
+     "n": "WHO 2013 mục 3.10.1, 3.10.4 (giữ nhiệt độ môi trường phù hợp). Thời lượng tắm nắng an toàn cho sơ sinh: không có trong tài liệu đã tải (QĐ 3312 chỉ nêu có thể tắm nắng từ tuần thứ 2)."
+    },
+    {
+     "t": "Chích rạch màng nhĩ tại chỗ",
+     "v": "a",
+     "n": "QĐ 5643 mục 4.3.1b: chích khi trẻ nhỏ viêm tai có sốt, màng nhĩ căng phồng; để bác sĩ tai mũi họng quyết trong viện."
+    },
+    {
+     "t": "Dùng thuốc hạ sốt cho sơ sinh để 'cho mát' hoặc lau mát rồi cho về",
+     "v": "w",
+     "n": "WHO 2013 mục 3.10.4: không dùng thuốc hạ sốt để kiểm soát sốt ở trẻ nhỏ; NICE NG143 mục 1.6.2–1.6.3: không lau mát bằng nước ấm, không ủ hay cởi quá mức."
+    },
+    {
+     "t": "Kê kháng sinh uống (kể cả tiếp tục erythromycin) rồi cho về",
+     "v": "h",
+     "n": "NICE NG143 mục 1.5.6; AAP 2021 KAS 5–6: sơ sinh sốt phải tiêm kháng sinh và theo dõi trong viện; erythromycin còn có nguy cơ hẹp môn vị."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tai giữa cấp tai phải (màng nhĩ đỏ, đục, phồng, chưa thủng) sau nhiễm hô hấp trên, ở sơ sinh 15 ngày tuổi",
+     "Sốt ở trẻ dưới 1 tháng, bú kém: nhóm nguy cơ cao, chưa loại trừ nhiễm khuẩn huyết, viêm màng não, nhiễm khuẩn tiểu; chưa có viêm xương chũm",
+     "Yếu tố làm lệch hướng: buổi phơi nắng lâu; đã tự dùng erythromycin (nguy cơ hẹp môn vị, cần theo dõi)",
+     "Mẹ: sàng lọc trầm cảm sau sinh dương tính (EPDS 12), không có ý nghĩ tự hại; gia đình khó khăn về tiền"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi (nhiệt độ đo ở nhà và giờ đo, phơi nắng, cữ bú, tã ướt, mũi tai, MỌI thuốc đã cho, chu sinh, người ốm trong nhà) → khám (toàn trạng, thóp, tai hai bên, sau tai, phổi, bụng, da, một cữ bú) → cận lâm sàng chọn lọc → chẩn đoán → xử trí → hỏi riêng mẹ.",
+     "Bẫy thứ nhất là nhãn 'nóng do nắng': lời giải thích có sẵn, cả nhà tin, bé lại vừa phơi nắng thật. Dữ kiện không khớp: 5 giờ sáng hôm sau vẫn 38,1 °C trong nhà thoáng. Sốt người nhà ghi nhận phải được coi trọng (NICE NG143 mục 1.1.6).",
+     "Thấy tai rồi vẫn chưa xong: sơ sinh sốt kèm viêm tai giữa vẫn làm đủ quy trình sốt (AAP 2021; NICE NG143 mục 1.5.4–1.5.6). Tiêu chuẩn chẩn đoán viêm tai giữa riêng cho dưới 1 tháng: không có trong tài liệu đã tải (AAP 2013 từ 6 tháng); dựa vào hình ảnh màng nhĩ theo WHO 2013 mục 6.7.2 và QĐ 5643.",
+     "Loại trừ: viêm xương chũm (sau tai bình thường, WHO 2013 mục 6.7.1); viêm màng não bằng dịch não tủy (mục 3.9).",
+     "Hỏi thuốc làm lộ erythromycin: liên quan hẹp phì đại môn vị dưới 6 tuần (CDC STI 2021). Hôm nay chưa có bệnh đó, nhưng phải ghi nhận và dặn trước. Vừa dùng kháng sinh ở trẻ trên 2 tuần: vẫn làm đủ quy trình, kết quả phải diễn giải riêng (AAP 2021, phần đối tượng)."
+    ],
+    "phan_tich_xu_tri": [
+     "Nhập viện tại chỗ: đủ nguồn lực, không cần chuyển. Lấy cấy máu, nước tiểu, dịch não tủy trước kháng sinh (NICE NG143 mục 1.5.5; AAP 2021 KAS 1–5).",
+     "Kháng sinh: ampicillin cộng gentamicin hoặc ceftazidime (AAP Bảng 3), hoặc cephalosporin thế hệ 3 cộng ampicillin (NICE 1.5.7). Gentamicin: 7,5 mg/kg (WHO 2013 mục 3.14) hoặc 4 mg/kg (AAP), con số AAP thận trọng hơn.",
+     "Thời gian: viêm tai giữa là ổ nhiễm khuẩn riêng nên không ngưng sớm khi cấy âm (AAP 2021 KAS 7a còn đòi không có lý do nằm viện khác; KAS 14b, 21a ở nhóm lớn hơn nêu đích danh viêm tai giữa); WHO 2013 mục 3.8: nhiễm khuẩn nặng sơ sinh ít nhất 7–10 ngày; Italian Consensus 2025 khuyến cáo 4.1: 7 hoặc 10 ngày khi nguy cơ cao (phạm vi từ 1 tháng).",
+     "Thiếu tiền không phải lý do bỏ cấy máu, nước tiểu, dịch não tủy. Bỏ được: X-quang phổi, phim xương chũm, CT, procalcitonin.",
+     "Mẹ: câu hỏi 'chị ngủ được không, chị đang lo nhất điều gì' mở được cửa. Không trách chuyện mua thuốc, vì chị đã tự trách sẵn."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ampicillin",
+      "ham_luong": "Lọ 250 mg",
+      "lieu": "50 mg/kg = 170 mg mỗi 8 giờ (3,4 kg)",
+      "duong": "Tiêm tĩnh mạch hoặc bắp",
+      "thoi_diem": "Sau khi đã lấy cấy và dịch não tủy",
+      "so_ngay": "7–10 ngày (còn viêm tai giữa nên không ngưng ở 24–36 giờ)",
+      "ghi_chu": "WHO 2013 mục 3.14 (tuần 2–4: mỗi 8 giờ); AAP 2021 Bảng 3: 150 mg/kg/ngày chia mỗi 8 giờ."
+     },
+     {
+      "thuoc": "Gentamicin (hoặc thay bằng ceftazidime 170 mg mỗi 8 giờ, hoặc cefotaxim 170 mg mỗi 6 giờ)",
+      "ham_luong": "Ống pha loãng 10 mg/mL",
+      "lieu": "7,5 mg/kg = 25 mg (WHO) hoặc 4 mg/kg = 13,6 mg (AAP), mỗi 24 giờ",
+      "duong": "Tiêm tĩnh mạch hoặc bắp",
+      "thoi_diem": "Cùng ampicillin",
+      "so_ngay": "Theo kết quả cấy và đáp ứng",
+      "ghi_chu": "WHO 2013 mục 3.14 (gentamicin 7,5 mg/kg; cefotaxim 50 mg/kg mỗi 6 giờ, tuần 2–4); AAP 2021 Bảng 3 (gentamicin 4 mg/kg; ceftazidime 150 mg/kg/ngày chia mỗi 8 giờ)."
+     },
+     {
+      "thuoc": "Erythromycin gói đang tự uống",
+      "ham_luong": "250 mg",
+      "lieu": "NGỪNG",
+      "duong": "Không dùng",
+      "thoi_diem": "Từ nay",
+      "so_ngay": "—",
+      "ghi_chu": "CDC STI 2021, AAO 2018 Table 3: liên quan hẹp phì đại môn vị dưới 6 tuần."
+     },
+     {
+      "thuoc": "Thuốc hạ sốt",
+      "ham_luong": "—",
+      "lieu": "Không dùng thường quy (WHO), hoặc chỉ khi bé khó chịu (NICE)",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "WHO 2013 mục 3.10.4; NICE NG143 mục 1.6.4–1.6.5; liều paracetamol cho dưới 1 tháng: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Viên tránh thai chỉ có progestin (của mẹ)",
+      "ham_luong": "Theo đơn sản khoa",
+      "lieu": "Tiếp tục 1 viên/ngày như đang dùng",
+      "duong": "Uống",
+      "thoi_diem": "Giờ cố định",
+      "so_ngay": "Tiếp tục",
+      "ghi_chu": "US MEC 2024 mức 2; không đổi đơn đang dùng."
+     }
+    ],
+    "dan_do": [
+     "Bé nóng không phải chỉ vì nắng: tai phải đang viêm, và bé dưới 1 tháng có sốt phải được lấy máu, nước tiểu, nước tủy rồi tiêm thuốc trong viện (NICE NG143 mục 1.5.3–1.5.6).",
+     "Trong viện báo ngay nếu bé li bì, bỏ bú, tím, thở nhanh, co giật, thóp phồng (WHO 2013 mục 3.6, 3.9).",
+     "Không cho uống thêm erythromycin hay thuốc mua ngoài. Những tuần tới nếu bé ói vọt xa, ói xong đói đòi bú, ít tiểu, sụt cân thì quay lại ngay (WHO 2013 mục 9.2.2).",
+     "Chị vẫn cho bú và uống viên tránh thai đang dùng (US MEC 2024).",
+     "Với chị Kiều: buồn, mất ngủ, tự trách sau sinh là bệnh chữa được, không phải chị dở. Nếu có lúc muốn làm hại mình hay con, nói ngay với người nhà và đến viện (NICE NG222 mục 1.2.8, 1.2.11)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám vì không đỡ (bé 27 ngày tuổi, 5 ngày sau ra viện)",
+   "tiep_don": "Bé Lâm 27 ngày tuổi, mẹ (chị Kiều) và bà nội đưa đến lúc 10 giờ, 5 ngày sau ra viện, vì 'không đỡ': quấy, ói sữa, gầy đi. Giấy ra viện: viêm tai giữa phải, tiêm kháng sinh 7 ngày, cân lúc ra viện 3,65 kg. Nay cân 3,45 kg. Sinh hiệu: nhiệt (nách) 36,7 °C, mạch 168 l/p, nhịp thở 34 l/p, SpO₂ 97%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho bé về với thuốc chống nôn, chống trào ngược hoặc đổi kháng sinh vì 'tai chưa khỏi': bé đã sụt 200 g, ít tiểu; tắc ở môn vị không thuốc nào mở được, nôn tiếp làm mất nước và rối loạn điện giải nặng thêm (WHO 2013 mục 9.2.2), kiềm chuyển hóa chưa sửa còn ảnh hưởng hô hấp trong thời gian quanh mổ (Bašković 2022). Chị Kiều đang kiệt sức sẽ càng tin con ói là do mình.",
+    "theo_doi": "Giữ bé ở phòng khám, cho bú từng ít một và đợi vài giờ xem còn ói không: mỗi cữ bú lại ói, thêm mất dịch và acid dạ dày, thêm nguy cơ sặc; bụng tắc nghẽn phải ngừng cho ăn đường miệng (WHO 2013 mục 3.10.2, 9.2.2). Lỡ cả buổi mà không siêu âm, không đường truyền, không xe chuyển.",
+    "nhap_vien": "Nhận vào khoa Nhi ở đây để truyền dịch, đổi sữa, đổi kháng sinh rồi theo dõi vài ngày: bệnh viện không có ngoại nhi, mà hẹp môn vị cần bác sĩ phẫu thuật nhi xem khẩn (WHO 2013 mục 9.2.2). Bù dịch nên bắt đầu tại đây nhưng không thay được chuyển tuyến; bé sụt cân tiếp và gia đình tốn thêm tiền nằm viện."
+   },
+   "loi_mo": "Bác sĩ ơi, em về được mấy bữa mà cu Lâm vẫn không đỡ: bú vô là ói, khóc hoài, người nhỏ đi. Chắc cái tai chưa hết hả bác sĩ, hay đổi thuốc khác mạnh hơn? Bà nói tại em uống thuốc ngừa thai nên sữa làm nó ói.",
+   "sinh_hieu": {
+    "mach": 168,
+    "ha": "Không đo",
+    "nhiet": "36,7 (nách)",
+    "nhip_tho": 34,
+    "spo2": 97,
+    "canh_bao": [
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "hien_nay",
+     "noi_dung": "Về nhà bé quấy, ít ngủ, bú vào là ói; cả nhà nghĩ tai chưa khỏi hoặc do sữa mẹ có thuốc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ"
+    },
+    {
+     "id": "kieu_oi",
+     "noi_dung": "Từ hôm ra viện về trớ nhiều hơn; 3 ngày nay gần như cữ nào cũng ói vọt xa cả gang tay đến nửa mét ngay sau bú, toàn sữa đông, không xanh, không vàng, không máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn vọt không mật, tăng dần"
+    },
+    {
+     "id": "doi",
+     "noi_dung": "Ói xong bé mút tay, đòi bú lại ngay, bú ngấu nghiến.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đói sau nôn"
+    },
+    {
+     "id": "tieu_phan",
+     "noi_dung": "Hôm qua chỉ 3 tã ướt (lúc ra viện 7–8), nước tiểu sậm; đi phân 1 lần, ít.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất nước, ít phân"
+    },
+    {
+     "id": "giay",
+     "noi_dung": "Giấy ra viện: cấy máu, cấy dịch não tủy âm, nước tiểu bình thường; ampicillin cộng gentamicin 7 ngày; ghi 'đã uống erythromycin trước nhập viện, theo dõi nôn vọt'. Chị nhớ bác sĩ dặn ói vọt thì quay lại, nhưng tưởng do tai hoặc do sữa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Điều trị trước, erythromycin"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Không sốt, không chảy tai, nằm nghiêng phải không khóc hơn, không sưng sau tai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tai không nặng lên"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Sau ra viện không cho bé uống thuốc gì. Chị ngừng viên tránh thai 2 ngày nay vì nghe bà nói.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mẹ tự ngừng thuốc"
+    },
+    {
+     "id": "nang",
+     "noi_dung": "Sáng nay bà lại phơi nắng bé gần nửa giờ 'cho ấm bụng', vào nhà môi khô hơn.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Phơi nắng làm thêm khát"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Chị hỏi siêu âm bao nhiêu tiền, đi tỉnh tốn lắm, xin thuốc chống ói uống thử trước.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Nhiễu: thiếu tiền",
+     "nhieu": 1
+    },
+    {
+     "id": "me",
+     "noi_dung": "Ở viện chị đã được hỏi chuyện và hẹn khám tâm lý nhưng chưa đi. Nay chị thức trắng, thấy con ói là do mình; thỉnh thoảng nghĩ 'giá em biến đi thì người khác chăm con tốt hơn'. Chị chưa tính cách làm nào, không nghĩ làm hại con, sợ chồng và bà biết.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Trầm cảm nặng lên, có ý nghĩ tiêu cực",
+     "dieu_kien_lo": "Chỉ nói khi được hỏi riêng, hỏi tiếp việc lần trước (đã đi khám tâm lý chưa) và hỏi thẳng về ý nghĩ muốn chết hay làm hại mình, hại con."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, quấy, mút tay đòi bú. Mắt hơi trũng, niêm mạc khô, nếp véo da mất chậm nhẹ, đổ đầy mao mạch 2–3 giây. Da hồng, không vàng. Cân 3,45 kg (ra viện 3,65 kg).",
+     "k": 1
+    },
+    "bung": {
+     "a": "Sau cho bú thử, vùng trên rốn hơi chướng, thấy sóng nhu động chạy từ trái sang phải. Sau khi ói, bụng mềm, sờ được khối nhỏ chắc, di động, như quả ô liu ở thượng vị lệch phải.",
+     "k": 1
+    },
+    "quan_sat_bu_me": {
+     "a": "Bú ngấu nghiến, vài phút sau ói vọt sữa đông, không lẫn mật, rồi lại đòi bú. Mẹ ngậm bắt vú đúng, bà nhắc đổi sang sữa bột.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Tai phải: màng nhĩ hết phồng, còn hơi đục, hơi ửng khi bé khóc, mốc cán búa thấy mờ, kém di động nhẹ (còn dịch); không thủng, không mủ. Tai trái bình thường. Sau tai không sưng.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước hơi trũng, không phồng. Cổ mềm. Sau tai hai bên bình thường.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 168 l/p, T1 T2 rõ, không âm thổi. Mạch bẹn hai bên đều, bắt rõ.",
+     "k": 0,
+     "hien": "Tim đều, tần số 168 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 34 l/p, đều. Không rút lõm lồng ngực, không rên, không phập phồng cánh mũi. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 34 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trương lực bình thường, Moro còn, không co giật.",
+     "k": 0
+    },
+    "bui_tinh_hoan": {
+     "a": "Hai tinh hoàn trong bìu; vùng bẹn không có khối thoát vị.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 3,45 kg (lượt 1: 3,4 kg; ra viện: 3,65 kg), dài 52,5 cm: sụt cân trong 5 ngày.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Khám mẹ (hỏi riêng): khí sắc trầm rõ, nói chậm, tự trách, mất ngủ. EPDS 18/30, câu 10 trả lời 'thỉnh thoảng'. Có ý nghĩ muốn biến mất, chưa có kế hoạch, không có ý nghĩ làm hại con; không hoang tưởng, không ảo giác.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "abdus": {
+     "v": "e",
+     "r": "Siêu âm bụng kèm môn vị: dạ dày còn ứ sữa dịch dù đã nhịn; cơ môn vị dày 4,3 mm, ống môn vị dài 18 mm, sữa gần như không qua. Gan, thận bình thường.",
+     "n": "Xét nghiệm đổi quyết định nhất. Vượt cả ngưỡng cơ > 3 mm, ống > 15 mm (Bašković 2022) và cơ > 4 mm, ống > 15 mm (Leaphart 2008)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 133 · K 3,1 · Cl 88 mmol/L",
+     "n": "Hạ clo, hạ kali: phải sửa trước mổ (Bašković 2022); WHO 2013 mục 9.2.2: mất nước, rối loạn điện giải thường gặp.",
+     "bang": {
+      "na": 133,
+      "k": 3.1,
+      "cl": 88
+     }
+    },
+    "abg": {
+     "v": "e",
+     "r": "Khí máu mao mạch: pH 7,50 · PaCO₂ 47 · HCO₃⁻ 35 · BE +10",
+     "n": "Kiềm chuyển hóa do mất acid dạ dày (Bašković 2022); chưa sửa thì ảnh hưởng hô hấp quanh mổ.",
+     "bang": {
+      "ph": 7.5,
+      "paco2": 47,
+      "hco3": 35,
+      "be": 10
+     }
+    },
+    "glu_mm": {
+     "v": "e",
+     "r": "Đường huyết mao mạch 3,4 mmol/L",
+     "n": "Bé ói nhiều, sẽ nhịn bú: theo dõi đường; dưới 2,2 mmol/L phải bù ngay (WHO 2013 mục 3.6)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 7,8 mmol/L · creatinin 41 µmol/L",
+     "n": "Đánh giá mất nước và thận trước khi thêm kali; khoảng tham chiếu sơ sinh: không có trong tài liệu đã tải.",
+     "bang": {
+      "ure": 7.8,
+      "creat": 41
+     }
+    },
+    "ctm": {
+     "v": "a",
+     "r": "BC 9,6 G/L (neu 35%, lym 52%) · Hb 158 g/L · TC 420 G/L",
+     "n": "Không bắt buộc khi không sốt; giúp yên tâm về nhiễm khuẩn.",
+     "bang": {
+      "wbc": 9.6,
+      "neu_pct": 35,
+      "neu": 3.36,
+      "lym_pct": 52,
+      "lym": 4.99,
+      "mono_pct": 10,
+      "mono": 0.96,
+      "eos_pct": 3,
+      "eos": 0.29,
+      "baso_pct": 0,
+      "baso": 0,
+      "hgb": 158,
+      "hct": 0.47,
+      "plt": 420
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn; khoảng tham chiếu sơ sinh: không có trong tài liệu đã tải."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Bạch cầu âm, nitrit âm, tỷ trọng 1,025, ceton âm.",
+     "n": "Nước tiểu lượt 1 bình thường; nôn là triệu chứng không đặc hiệu cho nhiễm khuẩn tiểu (NICE NG224, phần lý do khuyến cáo). Làm được thì tốt, không trì hoãn chuyển.",
+     "bang": {
+      "u_sg": 1.025,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_ket": "Âm tính"
+     }
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 3 mg/L",
+     "n": "Bỏ được khi thiếu tiền: bé không sốt, không đổi xử trí.",
+     "bang": {
+      "crp": 3
+     }
+    },
+    "cay": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không sốt, không dấu nhiễm khuẩn mới; cấy lượt trước âm."
+    },
+    "cho_dich_nao_tuy": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không sốt, thóp không phồng, tỉnh (WHO 2013 mục 3.9)."
+    },
+    "xq_schuller": {
+     "v": "n",
+     "r": "Không chụp.",
+     "n": "Sau tai bình thường, không đổi xử trí; tốn tiền."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không chụp.",
+     "n": "Nôn có nguyên nhân ở bụng, thần kinh bình thường."
+    },
+    "oae_abr": {
+     "v": "a",
+     "r": "Chưa làm; hẹn sau khi bé ổn.",
+     "n": "QĐ 5643, Nghe kém ở trẻ em mục 1, 2.3.1 (đo OAE/ABR sau nhiễm khuẩn và thuốc có thể hại tai); không làm trong ngày chuyển."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Hai bệnh cùng lúc: hẹp phì đại môn vị (nôn vọt không mật, mất nước, kiềm chuyển hóa hạ clo – hạ kali) ở trẻ 27 ngày từng uống erythromycin, và viêm tai giữa cấp tai phải đã đáp ứng điều trị, còn dịch tai giữa",
+     "ok": 1,
+     "n": "Vọt, đói sau ói, sóng nhu động, khối ô liu, sụt cân, siêu âm đạt tiêu chuẩn (WHO 2013 mục 9.2.2; Bašković 2022). Tai hết phồng, không sốt; dịch còn là thường gặp (AAP 2013, mục Persistent MEE)."
+    },
+    {
+     "t": "Viêm tai giữa thất bại điều trị, cần đổi kháng sinh mạnh hơn",
+     "n": "Không sốt, không đau, màng nhĩ hết phồng; không giải thích được nôn vọt và kiềm hạ clo."
+    },
+    {
+     "t": "Viêm xương chũm",
+     "n": "Không sưng đau sau tai, không sốt (WHO 2013 mục 6.7.1)."
+    },
+    {
+     "t": "Viêm màng não hoặc tăng áp lực nội sọ",
+     "n": "Thóp không phồng, tỉnh, không sốt; dịch não tủy lượt trước bình thường."
+    },
+    {
+     "t": "Trào ngược dạ dày – thực quản, trớ do bú quá nhiều",
+     "n": "Không giải thích được sụt cân, kiềm hạ clo, sóng nhu động và môn vị dày."
+    },
+    {
+     "t": "Tắc ruột thấp hơn (teo ruột, xoắn ruột)",
+     "n": "Nôn không có mật, bụng không chướng; nôn xanh là cấp cứu ngoại (WHO 2013 mục 9.2.2)."
+    },
+    {
+     "t": "Nôn do thuốc tránh thai qua sữa mẹ",
+     "n": "Viên progestin không thấy gây hại cho trẻ bú hay sự phát triển (US MEC 2024, phần bằng chứng cho bú; chất lượng hạn chế), và không giải thích được môn vị dày."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển ngay trong ngày tới bệnh viện có ngoại nhi, gọi báo trước",
+     "v": "c",
+     "n": "WHO 2013 mục 9.2.2: hồi sức nhanh và bác sĩ phẫu thuật nhi xem khẩn; phẫu thuật mở cơ môn vị sau khi sửa dịch, điện giải (Bašković 2022)."
+    },
+    {
+     "t": "Ngừng cho ăn đường miệng; đặt ống thông dạ dày nếu còn nôn hoặc chướng",
+     "v": "c",
+     "n": "WHO 2013 mục 9.2.2; mục 3.10.2 (ngừng ăn khi nôn hết mọi thứ)."
+    },
+    {
+     "t": "Lập đường truyền, bù dịch ngay: 10–20 mL/kg NaCl 0,9% pha glucose 5% hoặc Darrow nửa nồng độ trong 20 phút (WHO), hoặc 20 mL/kg NaCl 0,9% rồi 4–6 mL/kg/giờ (Bašković); cân kali sau khi có nước tiểu",
+     "v": "c",
+     "n": "WHO 2013 mục 9.2.2; Bašković 2022. Tổng dịch và loại dịch duy trì: theo dõi sát tránh quá tải (WHO 2013 mục 3.10.2)."
+    },
+    {
+     "t": "Theo dõi đường huyết, giữ ấm, đi xe cứu thương có điều dưỡng; giấy chuyển ghi cân nặng, dịch đã truyền, khí máu, siêu âm, erythromycin, đợt viêm tai",
+     "v": "c",
+     "n": "WHO 2013 mục 3.6 (đường huyết), 3.10.1 (giữ ấm)."
+    },
+    {
+     "t": "Không đổi, không kê thêm kháng sinh cho tai; giải thích dịch sau màng nhĩ còn lại là bình thường sau viêm tai",
+     "v": "c",
+     "n": "AAP 2013, mục Persistent MEE (60–70% còn dịch sau 2 tuần; số liệu từ trẻ lớn hơn); AAP 2021 KAS 14b, 21a (ngưng kháng sinh khi không còn nhiễm khuẩn cần điều trị)."
+    },
+    {
+     "t": "Nói thẳng với mẹ và bà: con ói không phải do tai, do sữa mẹ hay do thuốc tránh thai; mẹ tiếp tục vắt sữa giữ nguồn sữa, uống lại viên tránh thai và hỏi sản khoa về 2 ngày đã ngừng",
+     "v": "c",
+     "n": "US MEC 2024 (viên progestin mức 2 khi cho bú dưới 30 ngày); WHO 2013 mục 9.2.2 (hẹp môn vị là tắc cơ học)."
+    },
+    {
+     "t": "Mẹ: đánh giá nguy cơ ngay, không để một mình, được mẹ đồng ý thì báo chồng; khám chuyên khoa tâm thần trong ngày (tại bệnh viện tuyến trên) và lập kế hoạch an toàn",
+     "v": "c",
+     "n": "NICE NG222 mục 1.2.8–1.2.9; USPSTF 2023 (dương tính phải đánh giá tiếp); ICD-11 6E20."
+    },
+    {
+     "t": "Giải quyết nỗi lo tiền: giấy chứng sinh/thẻ bảo hiểm trẻ em, giấy chuyển tuyến, công tác xã hội; không hạ chuẩn xử trí",
+     "v": "c",
+     "n": "Trẻ dưới 6 tuổi được BHYT 100% trong phạm vi quyền lợi (LuatVietnam, Cổng xây dựng chính sách Chính phủ – nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Kháng sinh ampicillin, gentamicin, metronidazole trước chuyển",
+     "v": "a",
+     "n": "WHO 2013 mục 9.2.2 nêu cho tắc ruột sơ sinh nói chung; bài tổng quan về hẹp môn vị đã đọc không nêu; để ngoại nhi quyết, không làm trễ chuyển."
+    },
+    {
+     "t": "Dặn bà ngừng phơi nắng và không đổi sữa, không cho uống nước, nước cơm, thuốc lá",
+     "v": "c",
+     "n": "WHO 2013 mục 9.2.2 (không cho gì qua miệng khi tắc)."
+    },
+    {
+     "t": "Kê thuốc chống nôn hoặc chống trào ngược, hoặc đổi sữa rồi cho về",
+     "v": "h",
+     "n": "Hẹp môn vị là tắc cơ học; cho về làm mất nước, rối loạn điện giải nặng hơn (WHO 2013 mục 9.2.2; Bašković 2022)."
+    },
+    {
+     "t": "Trấn an mẹ 'ai mới sinh cũng buồn, cố lên' rồi thôi",
+     "v": "w",
+     "n": "Trầm cảm chu sinh khác 'buồn thoáng qua' vì nặng hơn, kéo dài, ảnh hưởng việc chăm con (ICD-11 6E20); phải đánh giá ý tưởng tự hại (NICE NG222 mục 1.2.8)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Hẹp phì đại môn vị ở sơ sinh 27 ngày (cơ 4,3 mm, ống 18 mm), phơi nhiễm erythromycin lúc 12–14 ngày tuổi",
+     "Biến chứng: mất nước, sụt cân 200 g, kiềm chuyển hóa hạ clo, hạ kali",
+     "Đồng thời: viêm tai giữa cấp tai phải đã đáp ứng, còn dịch tai giữa; không viêm xương chũm, không viêm màng não",
+     "Mẹ: nghi trầm cảm sau sinh nặng lên (EPDS 18, có ý nghĩ muốn biến mất, chưa có kế hoạch): cần tâm thần trong ngày"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi (ói kiểu gì, bao giờ, màu gì, đói không, tã ướt; giấy ra viện; thuốc đã dùng; tai) → khám (mất nước, cân so lúc ra viện, bụng trước và sau cho bú, tai) → siêu âm môn vị, điện giải, khí máu, đường → chẩn đoán → bù dịch, chuyển → hỏi riêng mẹ.",
+     "Dữ kiện KHÔNG giải thích được bằng viêm tai giữa: ói vọt không mật tăng dần, đói ngay sau ói, sóng nhu động, khối ô liu, sụt cân, kiềm hạ clo. Một màng nhĩ còn đục đủ làm người khám dừng lại (đóng hồ sơ sớm) và đổi kháng sinh.",
+     "Bốn lời giải thích sẵn có đều hấp dẫn: tai chưa khỏi, thuốc tiêm còn lại, sữa mẹ có thuốc, trớ sinh lý. Không cái nào giải thích được cả bộ dữ kiện.",
+     "Tuổi 3–6 tuần, nôn vọt không mật là bệnh cảnh của hẹp phì đại môn vị (WHO 2013 mục 9.2.2); erythromycin, azithromycin uống dưới 6 tuần làm tăng cảnh giác (CDC STI 2021).",
+     "Loại trừ: viêm xương chũm (sau tai bình thường), viêm màng não (không sốt, thóp không phồng)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển vì cần phẫu thuật nhi, nhưng ổn định ngay từ đây: nhịn ăn, đường truyền, bù dịch. Phải sửa xong dịch và điện giải rồi mới mổ, thường sau 12–48 giờ (tài liệu bổ sung Bašković 2022).",
+     "Hai cách bù ban đầu đều được: WHO 10–20 mL/kg trong 20 phút (bé 3,45 kg: 35–69 mL); Bašković 20 mL/kg NaCl 0,9% (69 mL) rồi 4–6 mL/kg/giờ (14–21 mL/giờ). Liều kali: không có trong tài liệu đã tải.",
+     "Thiếu tiền: ưu tiên siêu âm, điện giải, khí máu, đường; bỏ cấy, CRP, phim xương chũm, CT.",
+     "Mẹ: chuyển con cũng là lúc mẹ dễ sụp; sắp người đi cùng, hẹn tâm thần tại nơi con nằm, ghi vào giấy chuyển với sự đồng ý của chị."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "NaCl 0,9% (có thể pha glucose 5%) hoặc Darrow nửa nồng độ",
+      "ham_luong": "Chai 100–500 mL",
+      "lieu": "35–69 mL trong 20 phút, sau đó 14–21 mL/giờ",
+      "duong": "Truyền tĩnh mạch, dùng buồng đếm giọt",
+      "thoi_diem": "Ngay, trước và trong lúc chuyển",
+      "so_ngay": "Đến khi tuyến trên đánh giá lại",
+      "ghi_chu": "WHO 2013 mục 9.2.2, 3.10.2; Bašković 2022."
+     },
+     {
+      "thuoc": "Kali clorid",
+      "ham_luong": "—",
+      "lieu": "Chưa cho; tuyến trên tính sau khi có nước tiểu",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "Liều: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Kháng sinh cho tai",
+      "ham_luong": "—",
+      "lieu": "Không kê",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "AAP 2013, Persistent MEE; đợt trước đã đủ 7 ngày theo giấy ra viện."
+     },
+     {
+      "thuoc": "Thuốc chống nôn, thuốc dạ dày, erythromycin, azithromycin",
+      "ham_luong": "—",
+      "lieu": "Không dùng",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "CDC STI 2021 (macrolid và hẹp môn vị); WHO 2013 mục 9.2.2."
+     },
+     {
+      "thuoc": "Viên tránh thai chỉ có progestin (của mẹ)",
+      "ham_luong": "Theo đơn sản khoa",
+      "lieu": "Uống lại",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Tiếp tục",
+      "ghi_chu": "US MEC 2024 mức 2; không đổi thuốc đang dùng."
+     }
+    ],
+    "dan_do": [
+     "Bé ói vì cơ cửa ra dạ dày dày lên, sữa không xuống được; không phải tại tai, tại sữa chị hay tại chị chăm sai. Bé cần bác sĩ mổ nhi, trước mổ phải truyền dịch cho cân bằng lại (WHO 2013 mục 9.2.2).",
+     "Từ giờ không cho bú, không cho uống gì cho tới khi bác sĩ ngoại cho phép. Chị vắt sữa để giữ sữa.",
+     "Nếu bé ói xanh, bụng chướng, lừ đừ, co giật trên đường đi: báo điều dưỡng đi cùng ngay (WHO 2013 mục 3.6, 9.2.2).",
+     "Tai còn dịch là thường gặp; sau khi bé ổn sẽ hẹn soi lại tai và đo nghe (QĐ 5643, Nghe kém ở trẻ em mục 1).",
+     "Chị Kiều không ở một mình hôm nay. Chị gặp bác sĩ tâm thần trong ngày; khi ý nghĩ muốn biến mất trở nên rõ hơn, gọi người nhà và đến cấp cứu ngay (NICE NG222 mục 1.2.9)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Lượt 1, bé nhập khoa Nhi, lấy đủ mẫu rồi tiêm ampicillin cộng gentamicin 7 ngày; cấy máu, dịch não tủy âm, nước tiểu bình thường, bé ra viện khi tai đã đỡ, giấy ra viện ghi theo dõi nôn vọt. Năm ngày sau bé quay lại, được nhận ra hẹp phì đại môn vị, bù dịch và chuyển bệnh viện Nhi tỉnh ngay trong buổi sáng. Sau hơn một ngày sửa điện giải, bé được mở cơ môn vị, bú lại tốt, không biến chứng. Một tháng sau bé tăng cân đều, tai khô, đo nghe đạt. Chị Kiều được bác sĩ tâm thần chẩn đoán trầm cảm sau sinh, điều trị và theo dõi; anh Tuấn và bà Hậu thay phiên chăm cháu, bà không còn phơi cháu lâu.",
+ "nhieu": [
+  "Không đủ tiền xét nghiệm (nhiễu chính): mẹ xin thuốc về, ngại thử máu, ngại đi tỉnh. Cách gỡ: chia xét nghiệm thành 'đổi quyết định' và 'bỏ được', nói rõ quyền lợi bảo hiểm y tế của trẻ, không hạ chuẩn ở phần sống còn.",
+  "Lời giải thích của gia đình: 'nóng do nắng' ở lượt 1, 'tai chưa khỏi' và 'sữa có thuốc tránh thai' ở lượt 2.",
+  "Lý do thật: mẹ kiệt sức, tự trách, sợ mình làm con bệnh; giấu erythromycin và giấu tâm trạng."
+ ],
+ "bai_hoc_bien": [
+  "Đóng hồ sơ sớm: đã có một chẩn đoán đúng (viêm tai giữa) thì triệu chứng mới dễ bị nhét vào nó. Trước khi đổi kháng sinh, tự hỏi: dữ kiện nào bệnh này không giải thích được?",
+  "Phơi nắng chỉ là mốc thời gian, không phải nguyên nhân sốt cho đến khi đã loại trừ nhiễm khuẩn; số đo ở nhà có giá trị (NICE NG143 mục 1.1.6).",
+  "Hỏi thuốc phải hỏi cả thuốc người nhà tự mua: một gói erythromycin đổi cách dặn dò và cách đọc triệu chứng hai tuần sau.",
+  "Khi mẹ đưa con đi khám vì quấy khóc, 'không đỡ', hãy hỏi thăm chính người mẹ; khi nghĩ tới trầm cảm, hỏi thẳng và nhẹ nhàng về ý nghĩ tự hại (NICE NG222 mục 1.2.8: luôn hỏi trực tiếp).",
+  "Thiếu tiền: xếp ưu tiên theo xét nghiệm nào đổi được quyết định."
+ ],
+ "diem_nho": [
+  "Dưới 3 tháng, từ 38 °C là nguy cơ cao; dưới 1 tháng có sốt: công thức máu, CRP, cấy máu, nước tiểu, dịch não tủy, kháng sinh tiêm (NICE NG143 mục 1.2.12, 1.5.3–1.5.6).",
+  "Viêm tai giữa không đưa sơ sinh sốt ra khỏi quy trình (AAP 2021).",
+  "Nôn vọt không mật ở 3–6 tuần: nghĩ hẹp phì đại môn vị; tìm khối ô liu; nôn xanh là cấp cứu ngoại (WHO 2013 mục 9.2.2).",
+  "Erythromycin, azithromycin uống dưới 6 tuần liên quan hẹp phì đại môn vị (CDC STI 2021).",
+  "Siêu âm: cơ > 3 mm, ống > 15 mm (Bašković 2022) hoặc cơ > 4 mm, ống > 15 mm (Leaphart 2008, trẻ dưới 3 tuần có thể thấp hơn).",
+  "Cho bú: viên chỉ có progestin dùng được sớm sau sinh (US MEC 2024 mức 2)."
+ ],
+ "nguon": [
+  "NICE NG143 2019 (cập nhật 26/11/2021) – Fever in under 5s – TL-0262 – ĐÃ ĐỌC: mục 1.1.2, 1.1.6, 1.2.12, 1.5.2–1.5.7, 1.5.15, 1.6",
+  "AAP 2021 – Well-appearing febrile infants 8 to 60 days old, Pediatrics 148(2):e2021052228 – TL-0261 – ĐÃ ĐỌC: đối tượng, KAS 1–7, 14a–b, 21a, Hình 1, Bảng 3",
+  "WHO 2013 – Pocket book of hospital care for children – TL-0250 – ĐÃ ĐỌC: mục 3.6, 3.8, 3.9, 3.10.1, 3.10.2, 3.10.4, 3.14, 6.7.1–6.7.2, 9.2.2",
+  "QĐ 5643/QĐ-BYT 2015 – Tai Mũi Họng – TL-0130 – ĐÃ ĐỌC: Viêm tai giữa cấp trẻ em mục 2, 3.1, 4.3; Nghe kém ở trẻ em mục 1, 2.3.1",
+  "QĐ 3312/QĐ-BYT 2015 – Nhi khoa – TL-0037 – ĐÃ ĐỌC: Còi xương mục 6.2 (tắm nắng)",
+  "QĐ 2341/QĐ-BYT 2024 – IMCI – ĐÃ ĐỌC: mục 2.2.2",
+  "AAP/AAFP 2013 – Acute otitis media – TL-0271 – ĐÃ ĐỌC: mục Persistent MEE (tr. e985)",
+  "WHO AWaRe antibiotic book 2022 – TL-0018 – ĐÃ ĐỌC: Acute otitis media (chẩn đoán hình ảnh)",
+  "Canadian Task Force 2025 – Screening adults for depression – ĐÃ ĐỌC: phần lợi ích sàng lọc (ngưỡng EPDS trong thử nghiệm)",
+  "Nghị định 188/2025/NĐ-CP, Điều 37 (đọc qua Cổng xây dựng chính sách Chính phủ – nguồn bổ sung tự tìm)",
+  "Italian Consensus 2025 – Antibiotic treatment of AOM in children – ĐÃ ĐỌC: khuyến cáo 4.1",
+  "CDC 2021 – STI Treatment Guidelines – ĐÃ ĐỌC: Chlamydia sơ sinh (chú thích về hẹp môn vị)",
+  "AAO 2018 – Conjunctivitis PPP – TL-0266 – ĐÃ ĐỌC: Table 3 chú thích",
+  "CDC 2024 – US MEC – TL-0620 – ĐÃ ĐỌC: Bảng A1, C1 (cho bú)",
+  "WHO 2025 – Medical eligibility criteria for contraceptive use, ấn bản 6 – TL-0610 – ĐÃ ĐỌC: POC khi cho bú",
+  "USPSTF 2023 – Screening for depression and suicide risk in adults – TL-0582 – ĐÃ ĐỌC",
+  "WHO 2024 – ICD-11 CDDR – TL-0571 – ĐÃ ĐỌC: 6E20",
+  "NICE NG222 2022 – Depression in adults – ĐÃ ĐỌC: mục 1.2.8–1.2.11",
+  "NICE NG224 2022 – UTI in under 16s – ĐÃ ĐỌC: phần lý do về triệu chứng không đặc hiệu",
+  "Nguồn bổ sung tự tìm (PubMed Central): Bašković M, Sinjeri D. Diagnostic accuracy of acid-base status in infants with hypertrophic pyloric stenosis. Children 2022;9:1815. https://doi.org/10.3390/children9121815",
+  "Nguồn bổ sung tự tìm (PubMed): Leaphart CL et al. Hypertrophic pyloric stenosis in newborns younger than 21 days. J Pediatr Surg 2008;43:998-1001. https://doi.org/10.1016/j.jpedsurg.2008.02.022",
+  "Nguồn bổ sung tự tìm (web): https://xaydungchinhsach.chinhphu.vn/quy-dinh-thu-tuc-kham-chua-benh-bao-hiem-y-te-119250815064952805.htm ; https://luatvietnam.vn/bao-hiem-y-te/tu-1-1-2026-nhung-truong-hop-nao-duoc-huong-bao-hiem-y-te-100-585-106217-article.html",
+  "KHÔNG CÓ TRONG TÀI LIỆU ĐÃ TẢI: tiêu chuẩn viêm tai giữa riêng cho dưới 1 tháng; thời lượng tắm nắng an toàn; liều paracetamol sơ sinh; liều kali khi bù trong hẹp môn vị; điểm cắt EPDS bản tiếng Việt; khoảng tham chiếu xét nghiệm sơ sinh"
+ ],
+ "ghi_chu_bien_tap": [
+  "02/01/2027 – viết bản 1. Đặc tả: sơ sinh nam, 2 lượt (15 và 27 ngày tuổi), bẫy hai chẩn đoán cùng lúc (lượt 2: viêm tai giữa còn dịch + hẹp phì đại môn vị), lượt 1 nhập viện, lượt 2 chuyển ngoại nhi.",
+  "Biến: phơi nắng lâu (bà nội); thuốc tránh thai = viên progestin của mẹ; lý do thật = trầm cảm sau sinh; không đủ tiền = nhiễu; không đỡ = nôn tăng sau ra viện.",
+  "Mâu thuẫn ghi cả hai: đo nhiệt nách/hậu môn; gentamicin 7,5/4 mg/kg; kháng sinh phối hợp; bù dịch WHO/Bašković; ngưỡng siêu âm môn vị.",
+  "Chi tiết tự chọn (diễn tiến trong viện, số đo CLS, EPDS, kết cục) là dữ liệu ca, không phải số liệu từ tài liệu."
+ ]
+}
